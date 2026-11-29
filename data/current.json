@@ -1,55 +1,91 @@
 {
   "date": "2026-11-28",
-  "generatedAt": "2026-11-28T20:49:34.262Z",
+  "generatedAt": "2026-11-29T01:56:07.399Z",
   "home": [
     {
-      "clusterId": "e5fe88666889fd53",
-      "slug": "c56d95fc943d6560",
-      "titulo": "Tribunal internacional rejeita pedido argentino de barrar exploração de petróleo nas Malvinas",
-      "resumo": "O Tribunal Internacional do Direito do Mar, em Hamburgo, votou por 18 a 3 contra a Argentina que tentou impedir a exploração de petróleo nas águas próximas às Ilhas Malvinas. O projeto britânico, chamado Sea Lion, tem recursos estimados em 500 milhões de barris. A decisão foi tomada em 27 de outubro e a Argentina declarou que a disputa jurídica continua. O Reino Unido e Israel apoiaram o projeto.",
-      "porQueImporta": "A decisão afeta a disputa de soberania sobre as Malvinas e a possibilidade de exploração de recursos petrolíferos na região.",
-      "category": "geral",
+      "clusterId": "2d13e76783fcf07a",
+      "slug": "b540601afe1e5dcb",
+      "titulo": "Polícia Federal prende Augusto Lima, ex-sócio do Banco Master",
+      "resumo": "Augusto Lima, ex-diretor do Banco Master, foi preso em Brasília após ordem do STF por descumprimento de medidas cautelares impostas em dezembro de 2025. A prisão faz parte da 11ª fase da Operação Compliance Zero, que investiga fraudes bilionárias no banco. Lima já havia sido detido na primeira fase em novembro de 2025 e libertado com outras medidas restritivas. A medida preventiva foi autorizada pelo ministro Edson Fachin.",
+      "porQueImporta": "A prisão reforça a investigação sobre supostas fraudes e lavagem de dinheiro no Banco Master.",
+      "category": "politica",
       "sources": [
         {
-          "name": "Poder360",
-          "url": "https://www.poder360.com.br/poder-internacional/argentina-perde-disputa-judicial-por-exploracao-de-petroleo-nas-malvinas/"
-        },
-        {
-          "name": "Metrópoles",
-          "url": "https://www.metropoles.com/mundo/argentina-nao-consegue-barrar-exploracao-de-petroleo-nas-ilhas-malvinas"
-        },
-        {
           "name": "G1",
-          "url": "https://g1.globo.com/ap/amapa/noticia/2026/11/28/justica-do-ap-extingue-acao-sobre-impactos-do-petroleo-e-mpf-recorre-pedindo-suspensao-de-licenca-para-a-exploracao.ghtml"
+          "url": "https://g1.globo.com/jornal-nacional/noticia/2026/11/28/pf-prende-augusto-lima-ex-diretor-do-banco-master-por-descumprimento-de-medidas-cautelares.ghtml"
         },
         {
-          "name": "BBC Brasil",
-          "url": "https://www.bbc.com/portuguese/articles/cm62pnnvpd30o?at_medium=RSS&at_campaign=rss"
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/brasil/pf-prende-augusto-lima-ex-socio-de-vorcaro-no-master/"
+        },
+        {
+          "name": "Veja",
+          "url": "https://veja.abril.com.br/politica/pf-prende-augusto-lima-ex-socio-de-daniel-vorcaro-em-brasilia/"
+        },
+        {
+          "name": "Poder360",
+          "url": "https://www.poder360.com.br/poder-justica/pf-prende-augusto-lima-ex-socio-de-vorcaro-no-banco-master/"
+        },
+        {
+          "name": "CartaCapital",
+          "url": "https://www.cartacapital.com.br/politica/pf-prende-augusto-lima-ex-socio-de-vorcaro/"
         },
         {
           "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/internacional/argentina-perde-tentativa-de-impedir-exploracao-de-petroleo-nas-malvinas/"
+          "url": "https://www.cnnbrasil.com.br/politica/ex-socio-de-vorcaro-augusto-lima-e-preso-pela-pf/"
+        }
+      ],
+      "updatedAt": "2026-11-29T00:39:38.000Z",
+      "imageUrl": "https://s2-g1.glbimg.com/2BlXikw6lK2nKpaRgg84wSoHpkA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/a/L/VLIczhTzuv1Xfbb6BTRg/captura-de-tela-2026-11-28-213712.png"
+    },
+    {
+      "clusterId": "dc2e574b5fe2b3c6",
+      "slug": "948bb1b6e1d03ad4",
+      "titulo": "Muslera anuncia aposentadoria após derrota do Estudiantes na final da Libertadores",
+      "resumo": "O goleiro uruguaio Fernando Muslera, do Estudiantes de La Plata, encerrou sua carreira profissional aos 40 anos depois da derrota por 1 a 0 para o Palmeiras na final da Copa Libertadores, no Estádio Centenário, em Montevidéu. O título do Palmeiras, conquistado com gol de Ramón Sosa, marcou o tetracampeonato do clube paulista e o fim da carreira de Muslera em seu país natal. Muslera expressou satisfação em ter encerrado sua trajetória no gramado uruguaio.",
+      "porQueImporta": "A aposentadoria de um dos goleiros mais experientes da América e o triunfo do Palmeiras reforçam a importância da Libertadores como palco de encerramentos de carreira e conquistas históricas.",
+      "category": "esportes",
+      "sources": [
+        {
+          "name": "CartaCapital",
+          "url": "https://www.cartacapital.com.br/esporte/muslera-do-estudiantes-anuncia-aposentadoria-apos-vice-da-libertadores-para-o-palmeiras/"
         },
         {
-          "name": "DW Brasil",
-          "url": "https://www.dw.com/pt-br/argentina-fracassa-ao-barrar-exploração-de-petróleo-nas-ilhas-malvinas/a-80086282?maca=bra-rss-br-all-1030-rdf"
+          "name": "GE",
+          "url": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/11/28/goleiro-do-estudiantes-muslera-anuncia-aposentadoria-apos-perder-a-libertadores-para-o-palmeiras.ghtml"
+        },
+        {
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/esportes/palmeiras-tem-sosa-com-heroi-bate-o-estudiantes-e-conquista-o-tetra-da-libertadores/"
+        },
+        {
+          "name": "Veja",
+          "url": "https://veja.abril.com.br/esporte/palmeiras-derrota-estudiantes-e-se-torna-tetracampeao-da-copa-conmbebol-libertadores/"
+        },
+        {
+          "name": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/esportes/futebol/palmeiras/palmeiras-fatura-premiacao-milionaria-com-titulo-da-libertadores/"
         },
         {
           "name": "Exame",
-          "url": "https://exame.com/mundo/malvinas-argentina-perde-no-tribunal-do-mar-reino-unido-comemora-e-milei-promete-reagir/"
+          "url": "https://exame.com/esporte/palmeiras-vence-estudiantes-por-1-a-0-e-conquista-a-libertadores-em-montevideu/"
         }
       ],
-      "updatedAt": "2026-11-28T20:32:24.000Z",
-      "imageUrl": "https://images.metroimg.com/2023/11/23102232/Ilhas-Malvinas-Falklands.jpg"
+      "updatedAt": "2026-11-28T23:34:09.000Z",
+      "imageUrl": "https://www.cartacapital.com.br/wp-content/uploads/2026/11/palmeiras-v-estudiantes-final-copa-conmebol-libertadores-2026-9-1024x683.jpg"
     },
     {
-      "clusterId": "91617f542b947ecc",
+      "clusterId": "15b97d74ff9c67b9",
       "slug": "9c2509b839209f8d",
       "titulo": "Terremoto de magnitude 5 ocorre perto de Los Angeles",
       "resumo": "Um terremoto de magnitude 5 registrou profundidade de 12 km, próximo a Manhattan Beach, às 9h30 (horário local). Não há relatos de feridos nem danos estruturais significativos, e não há risco de tsunami. Autoridades pediram que moradores se preparem para possíveis sismos secundários.",
       "porQueImporta": "O evento demonstra a atividade sísmica contínua na região costeira da Califórnia, afetando a segurança e planejamento urbano.",
-      "category": "economia",
+      "category": "geral",
       "sources": [
+        {
+          "name": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/internacional/apos-terremoto-los-angeles-registra-pelo-menos-40-tremores-secundarios/"
+        },
         {
           "name": "Veja",
           "url": "https://veja.abril.com.br/mundo/terremoto-de-magnitude-5-atinge-los-angeles/"
@@ -57,14 +93,6 @@
         {
           "name": "Olhar Digital",
           "url": "https://olhardigital.com.br/2026/11/28/ciencia-e-espaco/terremoto-de-magnitude-5-atinge-los-angeles/"
-        },
-        {
-          "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/mundo/terremoto-de-magnitude-5-atinge-regiao-de-los-angeles/"
-        },
-        {
-          "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/internacional/terremoto-de-magnitude-atinge-a-costa-dos-eua-perto-de-los-angeles/"
         },
         {
           "name": "G1",
@@ -75,239 +103,271 @@
           "url": "https://exame.com/mundo/terremoto-de-magnitude-50-atinge-litoral-da-california-e-e-sentido-em-los-angeles/"
         }
       ],
-      "updatedAt": "2026-11-28T20:34:08.000Z",
+      "updatedAt": "2026-11-28T23:36:48.000Z",
       "imageUrl": "https://veja.abril.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-28-at-17.37.54.jpeg"
     },
     {
-      "clusterId": "ba1a105fda1bcfc2",
-      "slug": "87d2f1b31975f87d",
-      "titulo": "Luiz Carlos Trabuco confirmado como ministro da Fazenda no quarto mandato de Lula",
-      "resumo": "O presidente Luiz Inácio Lula da Silva anunciou que Luiz Carlos Trabuco, presidente do Conselho de Administração do Bradesco, aceitará o cargo de ministro da Fazenda a partir de 2027. Trabuco, de 75 anos, tem longa trajetória no setor bancário e é visto como nome que pode trazer credibilidade à política econômica. A escolha foi recebida com apoio de parlamentares governistas e de setores do mercado, que esperam que ele facilite a aprovação de ajustes fiscais e reduza a taxa de juros. O anúncio também provocou reação positiva no mercado, com queda do dólar e alta no Ibovespa.",
-      "porQueImporta": "A nomeação de Trabuco pode influenciar a estabilidade fiscal e a confiança dos investidores no Brasil.",
-      "category": "politica",
+      "clusterId": "58fb9d0707104840",
+      "slug": "3e5b285eb69c07a2",
+      "titulo": "Brasil supera Argentina em títulos da Libertadores",
+      "resumo": "O Palmeiras venceu o Estudiantes por 1 a 0 em Montevidéu, garantindo o 26º título da Conmebol Libertadores ao país. Com essa conquista, o Brasil ultrapassa a Argentina, que possui 25 títulos. O Palmeiras e o Flamengo lideram o ranking brasileiro com quatro títulos cada. A vitória consolidou o Brasil como o país com mais conquistas do torneio continental.",
+      "porQueImporta": "A conquista destaca a superioridade do futebol brasileiro na competição continental.",
+      "category": "geral",
       "sources": [
-        {
-          "name": "G1",
-          "url": "https://g1.globo.com/politica/noticia/2026/11/28/preciso-trazer-um-top-diz-lula-sobre-escolha-de-trabuco-para-fazenda.ghtml"
-        },
-        {
-          "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/politica/lula-diz-que-relacao-com-trabuco-comecou-com-cartao-de-credito-do-pt-em-95/"
-        },
-        {
-          "name": "Exame",
-          "url": "https://exame.com/brasil/jamais-traria-alguem-para-trabalhar-contra-o-povo-pobre-diz-lula-sobre-trabuco-na-fazenda/"
-        },
-        {
-          "name": "DW Brasil",
-          "url": "https://www.dw.com/pt-br/quem-é-luiz-carlos-trabuco-o-novo-ministro-da-fazenda-de-lula/a-80080281?maca=bra-rss-br-all-1030-rdf"
-        },
-        {
-          "name": "BBC Brasil",
-          "url": "https://www.bbc.com/portuguese/articles/c95y12eme1jgo?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "updatedAt": "2026-11-28T15:58:04.000Z",
-      "imageUrl": "https://s2-g1.glbimg.com/AfhIw1hoOeBzEldzGssE9BEI7Ic=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/w/x/lwYgxJS9OcsAWUnX0ymQ/54075991548-7feeea8a25-k.jpg"
-    },
-    {
-      "clusterId": "18b1cb18f277e504",
-      "slug": "5d67ef9c016de03f",
-      "titulo": "Senador brasileiro visita Argentina enquanto crise com Milei se intensifica e Senado argentino suspende eleições primárias",
-      "resumo": "O presidente da Comissão de Relações Exteriores do Senado brasileiro desembarcou em Buenos Aires para tentar reduzir tensões com o presidente argentino Javier Milei. Ao mesmo tempo, o Senado argentino aprovou a suspensão das eleições primárias obrigatórias, medida que pode favorecer a reeleição de Milei. A decisão ocorre em meio a uma crise de popularidade e desaceleração econômica no país. A visita visa dialogar sobre a situação política e econômica entre os dois países.",
-      "porQueImporta": "A suspensão das primárias pode consolidar a posição de Milei, enquanto a visita do senador busca mitigar a tensão bilateral.",
-      "category": "politica",
-      "sources": [
-        {
-          "name": "Veja",
-          "url": "https://veja.abril.com.br/mundo/a-resposta-de-milei-sobre-nao-ter-sido-convidado-para-posse-de-lula/"
-        },
-        {
-          "name": "Poder360",
-          "url": "https://www.poder360.com.br/poder-internacional/milei-diz-nao-ter-interesse-em-ser-convidado-para-posse-de-lula/"
-        },
-        {
-          "name": "G1",
-          "url": "https://g1.globo.com/mundo/noticia/2026/11/28/javier-milei-diz-nao-ter-interesse-em-ser-convidado-para-a-cerimonia-de-posse-de-lula.ghtml"
-        },
         {
           "name": "CartaCapital",
-          "url": "https://www.cartacapital.com.br/cartaexpressa/milei-volta-a-atacar-lula-apos-nao-receber-convite-para-a-posse/"
-        }
-      ],
-      "updatedAt": "2026-11-28T20:45:02.000Z",
-      "imageUrl": "https://veja.abril.com.br/wp-content/uploads/2026/11/gettyimages-2300748869-594x594-1.jpg"
-    },
-    {
-      "clusterId": "9f7eb6a8fbf0cca3",
-      "slug": "8cf584ad27b02ad7",
-      "titulo": "Jogadora brasileira de futebol de areia presa na Rússia por porte de haxixe",
-      "resumo": "Letícia Villar Pais, atleta da seleção brasileira de futebol de areia, foi detida em julho de 2025 ao entrar na Rússia com seis gramas de haxixe para consumo próprio. Ela foi condenada a cinco anos e dois meses de prisão e está cumprindo a pena em uma colônia penal na região de Mordóvia, onde trabalha costurando uniformes militares. A defesa e a família pedem extradição e apoio do governo brasileiro, enquanto o Itamaraty acompanha o caso.",
-      "porQueImporta": "O caso destaca a vulnerabilidade de cidadãos brasileiros em jurisdições estrangeiras e a necessidade de intervenção diplomática.",
-      "category": "mundo",
-      "sources": [
-        {
-          "name": "Poder360",
-          "url": "https://www.poder360.com.br/poder-internacional/quem-e-o-espiao-russo-que-pode-ser-trocado-por-atleta-brasileira/"
-        },
-        {
-          "name": "Metrópoles",
-          "url": "https://www.metropoles.com/mundo/russia-estaria-negociando-trocar-jogadora-brasileira-por-espiao-preso-no-df"
+          "url": "https://www.cartacapital.com.br/esporte/brasil-supera-argentina-e-se-isola-em-titulos-de-libertadores/"
         },
         {
           "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/internacional/russia-vincula-volta-de-jogadora-presa-a-entrega-de-espiao-diz-advogado/"
-        },
-        {
-          "name": "G1",
-          "url": "https://g1.globo.com/mundo/noticia/2026/11/28/tortura-escravidao-e-frio-intenso-como-e-a-prisao-russa-onde-esta-jogadora-brasileira.ghtml"
-        }
-      ],
-      "updatedAt": "2026-11-28T20:43:33.000Z",
-      "imageUrl": "https://images.metroimg.com/2026/11/jogadorafeutebol-espiaorusso.jpg"
-    },
-    {
-      "clusterId": "4b5759be4bacaefc",
-      "slug": "f77cd471c5a7fc1c",
-      "titulo": "George Russell conquista pole no GP do Catar",
-      "resumo": "George Russell garantiu a pole position do Grande Prêmio do Catar, superando Kimi Antonelli por 0,128 segundos. Gabriel Bortoleto terminou em 13º, enquanto Rafael Câmara foi punido com a perda de três posições e largará em 18º. A classificação foi dominada pela Mercedes, que obteve a dobradinha na primeira fila.",
-      "porQueImporta": "Define a vantagem inicial da Mercedes na corrida e impacta a posição de largada dos pilotos brasileiros.",
-      "category": "esportes",
-      "sources": [
-        {
-          "name": "Metrópoles",
-          "url": "https://www.metropoles.com/esportes/f1-russell-conquista-pole-no-gp-do-catar-bortoleto-e-13o-e-camara-18o"
+          "url": "https://www.cnnbrasil.com.br/esportes/futebol/palmeiras/com-titulo-do-palmeiras-brasil-supera-argentina-em-tacas-da-libertadores/"
         },
         {
           "name": "GE",
-          "url": "https://ge.globo.com/motor/formula-1/noticia/2026/11/28/camara-perde-tres-posicoes-por-atrapalhar-bortoleto-na-classificacao-do-catar.ghtml"
-        },
-        {
-          "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/esportes/automobilismo/russell-conquista-a-pole-position-no-catar-antonelli-demonstra-irritacao/"
-        }
-      ],
-      "updatedAt": "2026-11-28T20:37:06.000Z",
-      "imageUrl": "https://images.metroimg.com/2026/08/russell-f1-holanda.jpg"
-    },
-    {
-      "clusterId": "443bd94cf6e9871e",
-      "slug": "d389673201c68736",
-      "titulo": "Lula comenta estado de saúde de ex-presidente FHC",
-      "resumo": "O presidente Lula afirmou que visitou Fernando Henrique Cardoso e que o ex-presidente, de 95 anos, está com demência e Alzheimer em estágio avançado. Lula descreveu FHC como um \"morto-vivo\", indicando que ele não reconhece familiares e tem dificuldades cognitivas. O comentário foi feito em discurso para idosos.",
-      "porQueImporta": "Ilustra a situação de saúde de um ex-presidente e a postura de Lula em relação ao tema.",
-      "category": "politica",
-      "sources": [
-        {
-          "name": "Poder360",
-          "url": "https://www.poder360.com.br/poder-justica/gilmar-enaltece-fhc-depois-de-lula-chama-lo-de-morto-vivo/"
-        },
-        {
-          "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/politica/lula-pede-desculpas-apos-chamar-fhc-de-morto-vivo-em-agenda-presidencial/"
-        },
-        {
-          "name": "G1",
-          "url": "https://g1.globo.com/politica/noticia/2026/11/28/fundacao-fhc-lamenta-fala-de-lula-que-chamou-ex-presidente-de-morto-vivo.ghtml"
-        }
-      ],
-      "updatedAt": "2026-11-28T20:29:36.000Z",
-      "imageUrl": "https://s2-g1.glbimg.com/8DBBxTGIialXUXmQ2t_c4wEMlEM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2024/6/2/eCRFAOS8ieyHBCzJwaAQ/imagem-do-whatsapp-de-2024-06-24-a-s-15.20.39-2d02e216.jpg"
-    },
-    {
-      "clusterId": "88122ffc1485a0a9",
-      "slug": "25c99b9e1957dd5d",
-      "titulo": "Alckmin aceita comandar novo Ministério da Segurança Pública",
-      "resumo": "O vice‑presidente Luiz Alckmin confirmou que aceitará comandar o novo Ministério da Segurança Pública, já montando equipe e indicando o promotor Lincoln Gakiya para uma das secretarias. O anúncio será feito em breve, por meio de medida provisória. O ministério, que já existiu em 2018 sob Temer e foi extinto em 2022, será criado após a aprovação da PEC da Segurança Pública.",
-      "porQueImporta": "Define quem liderará a nova pasta que centralizará políticas de segurança no país.",
-      "category": "politica",
-      "sources": [
-        {
-          "name": "Poder360",
-          "url": "https://www.poder360.com.br/poder-governo/alckmin-na-seguranca-publica-e-boa-escolha-diz-tarso-genro/"
+          "url": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/11/28/brasil-supera-argentina-e-vira-o-pais-com-o-maior-numero-de-titulos-da-libertadores-veja-a-lista.ghtml"
         },
         {
           "name": "Exame",
-          "url": "https://exame.com/brasil/alckmin-aceita-comandar-o-novo-ministerio-da-seguranca-publica-diz-jornal/"
-        },
-        {
-          "name": "G1",
-          "url": "https://g1.globo.com/politica/noticia/2026/11/28/ministerio-da-seguranca-publica-nao-e-inedito-no-brasil-veja-como-era-e-o-que-especialistas-esperam-do-novo-orgao.ghtml"
+          "url": "https://exame.com/esporte/com-tetra-do-palmeiras-brasil-passa-argentina-e-lidera-ranking-da-libertadores/"
         }
       ],
-      "updatedAt": "2026-11-28T20:21:52.000Z",
-      "imageUrl": "https://s2-g1.glbimg.com/2r8wPYATq8QM_vGpe7rdTGu9ZW4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/S/B/2qCcNiTRy62sBYIdzXKQ/pf.jpg"
+      "updatedAt": "2026-11-28T23:47:12.000Z",
+      "imageUrl": "https://www.cartacapital.com.br/wp-content/uploads/2026/11/palmeiras-v-estudiantes-final-copa-conmebol-libertadores-2026-2-1-1024x683.jpg"
     },
     {
-      "clusterId": "3ccaa46ab8175e1e",
-      "slug": "c5d36d3bd8ac9ddb",
-      "titulo": "Talibã proíbe uso de nomes femininos em documentos oficiais no Afeganistão",
-      "resumo": "O regime talibã proibiu que mulheres tenham nomes registrados em documentos oficiais na província de Balkh, no norte do Afeganistão. A medida também se aplica a registros médicos, como prescrições e prontuários hospitalares. As mulheres são forçadas a usar termos genéricos como ‘vovó’, ‘cabra’ ou ‘vaca’ para se identificar. A decisão foi divulgada por veículos de imprensa espanhola e afegã.",
-      "porQueImporta": "A restrição viola direitos básicos de identidade e acesso à saúde das mulheres afegãs.",
+      "clusterId": "e3084e1682823c7c",
+      "slug": "de1737cdd95fbdf1",
+      "titulo": "Bolsonaro segue em melhora clínica e passa para dieta cremosa",
+      "resumo": "O ex-presidente Jair Bolsonaro, hospitalizado desde 20 de novembro com suboclusão intestinal e broncopneumonia, apresenta melhora clínica e foi autorizado a iniciar dieta cremosa. O boletim médico indica que o paciente continua em tratamento e não há previsão de alta. Ele permanece sob prisão domiciliar enquanto recebe cuidados médicos.",
+      "porQueImporta": "A evolução do estado de saúde de Bolsonaro pode influenciar decisões sobre sua detenção e sobre o andamento de processos judiciais em que está envolvido.",
       "category": "geral",
       "sources": [
         {
           "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/mundo/mulheres-perdem-direito-a-ter-nomes-registrados-em-regiao-do-afeganistao-diz-jornal/"
+          "url": "https://www.infomoney.com.br/politica/bolsonaro-segue-em-melhora-clinica-e-passou-a-dieta-cremosa-diz-boletim-medico/"
+        },
+        {
+          "name": "Veja",
+          "url": "https://veja.abril.com.br/politica/bolsonaro-apresenta-melhora-clinica-e-passa-para-dieta-cremosa-diz-boletim-medico/"
         },
         {
           "name": "Poder360",
-          "url": "https://www.poder360.com.br/poder-internacional/taliba-proibe-uso-de-nomes-de-mulheres-em-documentos-diz-jornal/"
+          "url": "https://www.poder360.com.br/poder-saude/bolsonaro-tem-melhora-clinica-e-avanca-para-dieta-cremosa-diz-boletim/"
         },
         {
-          "name": "G1",
-          "url": "https://g1.globo.com/mundo/noticia/2026/11/27/mulheres-afegas-perdem-o-direito-de-ter-nomes-e-passam-a-ser-identificadas-como-vovo-cabra-ou-vaca-diz-jornal.ghtml"
+          "name": "Metrópoles",
+          "url": "https://www.metropoles.com/brasil/bolsonaro-apresenta-melhora-em-novo-boletim-medico"
         }
       ],
-      "updatedAt": "2026-11-28T19:27:19.000Z",
-      "imageUrl": "https://www.infomoney.com.br/wp-content/uploads/2026/11/Captura-de-tela-2026-11-28-162425.png?fit=300%2C164&amp;quality=70&amp;strip=all"
+      "updatedAt": "2026-11-28T23:37:57.000Z",
+      "imageUrl": "https://www.infomoney.com.br/wp-content/uploads/2025/09/2025-09-12T152748Z_1_LYNXNPEL8B0PZ_RTROPTP_4_POLITICA-BOLSONARO-CONDENADO-SAIBAMAIS.jpg?fit=300%2C200&amp;quality=70&amp;strip=all"
     },
     {
-      "clusterId": "abe657db160a5be1",
-      "slug": "485f7c29162dc5b8",
-      "titulo": "Vila Nova conquista acesso à Série A após 41 anos",
-      "resumo": "O Vila Nova venceu o Atlético-GO por 2 a 0 na segunda fase dos playoffs, garantindo a vaga na Série A do Campeonato Brasileiro. Foi a primeira vez que o clube goiano se classificou para a elite nacional, e o Tigre será o único time do estado na competição. A conquista foi celebrada com homenagens a jogadores e familiares, e o clube planeja disputar a Série A em 2027.",
-      "porQueImporta": "O acesso marca a estreia do Vila Nova na Série A e destaca a singularidade de ser o único clube goiano na elite nacional.",
-      "category": "esportes",
+      "clusterId": "e24468e6b39d7164",
+      "slug": "2aeb3cd70441ec71",
+      "titulo": "Netanyahu propõe rodízio com Eisenkot para evitar oposição",
+      "resumo": "O primeiro-ministro israelense, Benjamin Netanyahu, ofereceu a Gadi Eisenkot o cargo de primeiro-ministro em troca de apoio para formar um governo de união. A proposta visa impedir a formação de uma coalizão opositora. Eisenkot aceitou testar a ideia, mas aliados de ambos os lados expressaram desconfiança.",
+      "porQueImporta": "A negociação pode definir a estabilidade política de Israel e influenciar decisões sobre segurança e economia.",
+      "category": "economia",
       "sources": [
         {
-          "name": "GE",
-          "url": "https://ge.globo.com/go/futebol/times/vila-nova/noticia/2026/11/28/vila-nova-sera-o-unico-clube-goiano-na-serie-a-pela-primeira-vez.ghtml"
+          "name": "BBC Brasil",
+          "url": "https://www.bbc.com/portuguese/articles/cqx2xrejxz19o?at_medium=RSS&at_campaign=rss"
         },
         {
           "name": "CartaCapital",
-          "url": "https://www.cartacapital.com.br/esporte/jogador-preso-em-mesma-operacao-que-david-do-vasco-e-homenageado-em-acesso-do-vila-nova/"
+          "url": "https://www.cartacapital.com.br/mundo/governo-rotativo-a-inusitada-proposta-de-netanyahu-a-eisenkot-para-nao-largar-o-poder-em-israel/"
+        },
+        {
+          "name": "Exame",
+          "url": "https://exame.com/mundo/netanyahu-aceita-deixar-cargo-de-premie-e-eisenkot-vive-triplo-dilema-em-israel/"
+        },
+        {
+          "name": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/internacional/netanyahu-propoe-acordo-de-rodizio-com-rival-para-liderar-israel/"
+        }
+      ],
+      "updatedAt": "2026-11-28T22:32:15.000Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7477/live/bada5500-eb5e-11f1-9cf7-135cfa88f02c.png"
+    },
+    {
+      "clusterId": "3ae1c8e15beb4193",
+      "slug": "586eeba241ab21ae",
+      "titulo": "Ataque cibernético faz serviços de previdência do Reino Unido caírem",
+      "resumo": "O Departamento de Trabalho e Previdência do Reino Unido sofreu um ataque cibernético que levou à retirada de vários serviços online, incluindo o pagamento de pensões e benefícios sociais. A equipe de segurança continua investigando o incidente. O órgão garante que os pagamentos serão realizados normalmente e espera restaurar os serviços em breve.",
+      "porQueImporta": "Interrompe o acesso a serviços essenciais de previdência para cidadãos britânicos.",
+      "category": "mundo",
+      "sources": [
+        {
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/mundo/reino-unido-departamento-de-trabalho-e-pensoes-confirma-ciberataque-a-sistemas/"
+        },
+        {
+          "name": "DW Brasil",
+          "url": "https://www.dw.com/pt-br/departamento-de-pensões-do-reino-unido-sofre-ciberataque/a-80088438?maca=bra-rss-br-all-1030-rdf"
+        },
+        {
+          "name": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/internacional/ataque-cibernetico-atinge-departamento-de-aposentadorias-do-reino-unido/"
         },
         {
           "name": "G1",
-          "url": "https://g1.globo.com/go/goias/noticia/2026/11/28/pai-de-felipe-araujo-percorre-gramado-de-joelhos-apos-vila-nova-garantir-acesso-a-serie-a-cantor-comemorou-ao-lado-da-familia.ghtml"
+          "url": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/11/27/reino-unido-tira-servicos-do-ar-apos-incidente-cibernetico-em-orgao-que-paga-aposentadorias.ghtml"
         }
       ],
-      "updatedAt": "2026-11-28T19:00:01.000Z",
-      "imageUrl": "https://s2-ge.glbimg.com/5Y4DuPS941sxce8wzCzBT_KE2HI=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/3/1/yu3Nz0Teim1xAhiuPbxA/vila-nova-foto.png"
+      "updatedAt": "2026-11-28T21:27:40.000Z",
+      "imageUrl": "https://www.infomoney.com.br/wp-content/uploads/2026/02/Captura-de-tela-2026-02-05-092541.png?fit=300%2C202&amp;quality=70&amp;strip=all"
+    },
+    {
+      "clusterId": "f6a2ac090f592489",
+      "slug": "c56d95fc943d6560",
+      "titulo": "Tribunal internacional rejeita pedido argentino de barrar exploração de petróleo nas Malvinas",
+      "resumo": "O Tribunal Internacional do Direito do Mar, em Hamburgo, votou por 18 a 3 contra a Argentina que tentou impedir a exploração de petróleo nas águas próximas às Ilhas Malvinas. O projeto britânico, chamado Sea Lion, tem recursos estimados em 500 milhões de barris. A decisão foi tomada em 27 de outubro e a Argentina declarou que a disputa jurídica continua. O Reino Unido e Israel apoiaram o projeto.",
+      "porQueImporta": "A decisão afeta a disputa de soberania sobre as Malvinas e a possibilidade de exploração de recursos petrolíferos na região.",
+      "category": "geral",
+      "sources": [
+        {
+          "name": "BBC Brasil",
+          "url": "https://www.bbc.com/portuguese/articles/cm62pnnvpd30o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "DW Brasil",
+          "url": "https://www.dw.com/pt-br/argentina-fracassa-em-tentativa-de-barrar-exploração-de-petróleo-nas-malvinas/a-80086282?maca=bra-rss-br-all-1030-rdf"
+        },
+        {
+          "name": "Exame",
+          "url": "https://exame.com/mundo/malvinas-argentina-perde-no-tribunal-do-mar-reino-unido-comemora-e-milei-promete-reagir/"
+        },
+        {
+          "name": "G1",
+          "url": "https://g1.globo.com/mundo/noticia/2026/11/28/argentina-perde-tentativa-de-barrar-exploracao-de-petroleo-nas-ilhas-malvinas.ghtml"
+        }
+      ],
+      "updatedAt": "2026-11-28T19:21:12.000Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1615/live/b6e6bd30-eb1d-11f1-8743-3f686b14075c.jpg"
+    },
+    {
+      "clusterId": "5c2628b66ae00ae0",
+      "slug": "edb2213e97a027ea",
+      "titulo": "Avião da Delta Air Lines aborta pouso em Los Angeles após terremoto",
+      "resumo": "Um avião da Delta Air Lines tentou pousar em Los Angeles quando um terremoto de magnitude 4,7 ou 5 atingiu a cidade. O piloto cancelou o pouso imediatamente, instruindo a tripulação a “arremeter” e a “estarem tendo um terremoto”. O tremor também fez um estúdio de TV tremer e interrompeu a transmissão ao vivo de um apresentador.",
+      "porQueImporta": "O incidente demonstra como eventos sísmicos podem afetar operações aéreas e transmissões de mídia em tempo real.",
+      "category": "geral",
+      "sources": [
+        {
+          "name": "Poder360",
+          "url": "https://www.poder360.com.br/poder-internacional/aviao-interrompe-pouso-no-momento-de-terremoto-nos-eua-assista/"
+        },
+        {
+          "name": "Metrópoles",
+          "url": "https://www.metropoles.com/entretenimento/terremoto-tv-interrompe-ao-vivo"
+        },
+        {
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/mundo/aviao-aborta-pouso-nos-eua-em-tremor-arremeta-estamos-tendo-um-terremoto/"
+        }
+      ],
+      "updatedAt": "2026-11-29T01:12:59.000Z",
+      "imageUrl": "https://images.metroimg.com/2026/11/terremoto-faz-estudio-de-tv-tremer-e-ancora-interrompe-transmissao-ao-vivo.jpg"
+    },
+    {
+      "clusterId": "d62bd2126b8939a5",
+      "slug": "45a32bf32e1460cb",
+      "titulo": "Augusto Lima é preso novamente pela PF por descumprimento de medida cautelar",
+      "resumo": "O ex-CEO do Banco Master, Augusto Lima, voltou a ser preso pela Polícia Federal em 28 de novembro, após violar ordem que o proibia de gerir empresas. A prisão ocorre no contexto da Operação Compliance Zero, que investigou supostas vantagens indevidas concedidas a políticos do PT na Bahia. Lima mantém laços com figuras como Jaques Wagner e Rui Costa, que foram citados como beneficiados por seu apoio parlamentar. A medida reforça a continuidade das investigações sobre corrupção envolvendo empresários e políticos baianos.",
+      "porQueImporta": "A prisão destaca a persistência de investigações de corrupção envolvendo o setor bancário e o PT na Bahia.",
+      "category": "politica",
+      "sources": [
+        {
+          "name": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/politica/entenda-a-relacao-de-augusto-lima-com-jaques-wagner-e-pt-da-bahia/"
+        },
+        {
+          "name": "Poder360",
+          "url": "https://www.poder360.com.br/poder-economia/saiba-quem-e-augusto-lima-ex-socio-de-vorcaro-ligado-ao-pt-da-bahia/"
+        },
+        {
+          "name": "G1",
+          "url": "https://g1.globo.com/politica/noticia/2026/11/28/augusto-lima-que-voltou-a-ser-preso-pela-pf-e-ligado-a-petistas-da-bahia.ghtml"
+        }
+      ],
+      "updatedAt": "2026-11-29T00:47:37.000Z",
+      "imageUrl": "https://s2-g1.glbimg.com/viZhNw68U00x-bonaG-Fq-izXuc=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/4/Q/g0MHKZQWaDvLRI5yPQLQ/banco-pleno.jpg"
     }
   ],
   "categorias": {
     "politica": [
       {
-        "clusterId": "ba1a105fda1bcfc2",
-        "slug": "87d2f1b31975f87d",
-        "titulo": "Luiz Carlos Trabuco confirmado como ministro da Fazenda no quarto mandato de Lula",
-        "resumo": "O presidente Luiz Inácio Lula da Silva anunciou que Luiz Carlos Trabuco, presidente do Conselho de Administração do Bradesco, aceitará o cargo de ministro da Fazenda a partir de 2027. Trabuco, de 75 anos, tem longa trajetória no setor bancário e é visto como nome que pode trazer credibilidade à política econômica. A escolha foi recebida com apoio de parlamentares governistas e de setores do mercado, que esperam que ele facilite a aprovação de ajustes fiscais e reduza a taxa de juros. O anúncio também provocou reação positiva no mercado, com queda do dólar e alta no Ibovespa.",
-        "porQueImporta": "A nomeação de Trabuco pode influenciar a estabilidade fiscal e a confiança dos investidores no Brasil.",
+        "clusterId": "2d13e76783fcf07a",
+        "slug": "b540601afe1e5dcb",
+        "titulo": "Polícia Federal prende Augusto Lima, ex-sócio do Banco Master",
+        "resumo": "Augusto Lima, ex-diretor do Banco Master, foi preso em Brasília após ordem do STF por descumprimento de medidas cautelares impostas em dezembro de 2025. A prisão faz parte da 11ª fase da Operação Compliance Zero, que investiga fraudes bilionárias no banco. Lima já havia sido detido na primeira fase em novembro de 2025 e libertado com outras medidas restritivas. A medida preventiva foi autorizada pelo ministro Edson Fachin.",
+        "porQueImporta": "A prisão reforça a investigação sobre supostas fraudes e lavagem de dinheiro no Banco Master.",
         "category": "politica",
         "sources": [
           {
             "name": "G1",
-            "url": "https://g1.globo.com/politica/noticia/2026/11/28/preciso-trazer-um-top-diz-lula-sobre-escolha-de-trabuco-para-fazenda.ghtml"
+            "url": "https://g1.globo.com/jornal-nacional/noticia/2026/11/28/pf-prende-augusto-lima-ex-diretor-do-banco-master-por-descumprimento-de-medidas-cautelares.ghtml"
+          },
+          {
+            "name": "InfoMoney",
+            "url": "https://www.infomoney.com.br/brasil/pf-prende-augusto-lima-ex-socio-de-vorcaro-no-master/"
+          },
+          {
+            "name": "Veja",
+            "url": "https://veja.abril.com.br/politica/pf-prende-augusto-lima-ex-socio-de-daniel-vorcaro-em-brasilia/"
+          },
+          {
+            "name": "Poder360",
+            "url": "https://www.poder360.com.br/poder-justica/pf-prende-augusto-lima-ex-socio-de-vorcaro-no-banco-master/"
+          },
+          {
+            "name": "CartaCapital",
+            "url": "https://www.cartacapital.com.br/politica/pf-prende-augusto-lima-ex-socio-de-vorcaro/"
           },
           {
             "name": "CNN Brasil",
-            "url": "https://www.cnnbrasil.com.br/politica/lula-diz-que-relacao-com-trabuco-comecou-com-cartao-de-credito-do-pt-em-95/"
+            "url": "https://www.cnnbrasil.com.br/politica/ex-socio-de-vorcaro-augusto-lima-e-preso-pela-pf/"
+          }
+        ],
+        "updatedAt": "2026-11-29T00:39:38.000Z",
+        "imageUrl": "https://s2-g1.glbimg.com/2BlXikw6lK2nKpaRgg84wSoHpkA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/a/L/VLIczhTzuv1Xfbb6BTRg/captura-de-tela-2026-11-28-213712.png"
+      },
+      {
+        "clusterId": "d62bd2126b8939a5",
+        "slug": "45a32bf32e1460cb",
+        "titulo": "Augusto Lima é preso novamente pela PF por descumprimento de medida cautelar",
+        "resumo": "O ex-CEO do Banco Master, Augusto Lima, voltou a ser preso pela Polícia Federal em 28 de novembro, após violar ordem que o proibia de gerir empresas. A prisão ocorre no contexto da Operação Compliance Zero, que investigou supostas vantagens indevidas concedidas a políticos do PT na Bahia. Lima mantém laços com figuras como Jaques Wagner e Rui Costa, que foram citados como beneficiados por seu apoio parlamentar. A medida reforça a continuidade das investigações sobre corrupção envolvendo empresários e políticos baianos.",
+        "porQueImporta": "A prisão destaca a persistência de investigações de corrupção envolvendo o setor bancário e o PT na Bahia.",
+        "category": "politica",
+        "sources": [
+          {
+            "name": "CNN Brasil",
+            "url": "https://www.cnnbrasil.com.br/politica/entenda-a-relacao-de-augusto-lima-com-jaques-wagner-e-pt-da-bahia/"
           },
           {
-            "name": "Exame",
-            "url": "https://exame.com/brasil/jamais-traria-alguem-para-trabalhar-contra-o-povo-pobre-diz-lula-sobre-trabuco-na-fazenda/"
+            "name": "Poder360",
+            "url": "https://www.poder360.com.br/poder-economia/saiba-quem-e-augusto-lima-ex-socio-de-vorcaro-ligado-ao-pt-da-bahia/"
+          },
+          {
+            "name": "G1",
+            "url": "https://g1.globo.com/politica/noticia/2026/11/28/augusto-lima-que-voltou-a-ser-preso-pela-pf-e-ligado-a-petistas-da-bahia.ghtml"
+          }
+        ],
+        "updatedAt": "2026-11-29T00:47:37.000Z",
+        "imageUrl": "https://s2-g1.glbimg.com/viZhNw68U00x-bonaG-Fq-izXuc=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/4/Q/g0MHKZQWaDvLRI5yPQLQ/banco-pleno.jpg"
+      },
+      {
+        "clusterId": "76514992b0ec3516",
+        "slug": "e1027ac570400def",
+        "titulo": "Lula confirma Luiz Carlos Trabuco como ministro da Fazenda",
+        "resumo": "O presidente Luiz Inácio Lula da Silva anunciou que Luiz Carlos Trabuco, presidente do Conselho de Administração do Bradesco, aceitará o cargo de ministro da Fazenda no quarto mandato. Lula destacou a confiança de longa data e a experiência de Trabuco no mercado financeiro como motivos da escolha. A indicação foi recebida com entusiasmo pelo mercado, que registrou queda no dólar e alta no Ibovespa, e com apoio de parlamentares de diferentes espectros políticos. Trabuco deverá enfrentar desafios como ajuste fiscal, controle da dívida e manutenção de programas sociais.",
+        "porQueImporta": "A escolha de um banqueiro de alto nível para a pasta da Fazenda sinaliza a intenção de Lula de fortalecer a credibilidade fiscal e atender às expectativas do mercado internacional.",
+        "category": "politica",
+        "sources": [
+          {
+            "name": "G1",
+            "url": "https://g1.globo.com/jornal-nacional/noticia/2026/11/28/lula-diz-que-escolheu-trabuco-para-a-fazenda-por-relacao-de-confianca-e-experiencia-no-mercado-financeiro.ghtml"
           },
           {
             "name": "DW Brasil",
@@ -315,110 +375,98 @@
           },
           {
             "name": "BBC Brasil",
-            "url": "https://www.bbc.com/portuguese/articles/c95y12eme1jgo?at_medium=RSS&at_campaign=rss"
+            "url": "https://www.bbc.com/portuguese/articles/cv8e014e88xgo?at_medium=RSS&at_campaign=rss"
           }
         ],
-        "updatedAt": "2026-11-28T15:58:04.000Z",
-        "imageUrl": "https://s2-g1.glbimg.com/AfhIw1hoOeBzEldzGssE9BEI7Ic=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/w/x/lwYgxJS9OcsAWUnX0ymQ/54075991548-7feeea8a25-k.jpg"
+        "updatedAt": "2026-11-29T00:19:50.000Z",
+        "imageUrl": "https://s2-g1.glbimg.com/1Tt1kGFyED3dq4gcArP21Gw0zVc=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/7/y/wn030uSmSBVIK9KagB1g/captura-de-tela-2026-11-28-211716.png"
       },
       {
-        "clusterId": "18b1cb18f277e504",
-        "slug": "5d67ef9c016de03f",
-        "titulo": "Senador brasileiro visita Argentina enquanto crise com Milei se intensifica e Senado argentino suspende eleições primárias",
-        "resumo": "O presidente da Comissão de Relações Exteriores do Senado brasileiro desembarcou em Buenos Aires para tentar reduzir tensões com o presidente argentino Javier Milei. Ao mesmo tempo, o Senado argentino aprovou a suspensão das eleições primárias obrigatórias, medida que pode favorecer a reeleição de Milei. A decisão ocorre em meio a uma crise de popularidade e desaceleração econômica no país. A visita visa dialogar sobre a situação política e econômica entre os dois países.",
-        "porQueImporta": "A suspensão das primárias pode consolidar a posição de Milei, enquanto a visita do senador busca mitigar a tensão bilateral.",
+        "clusterId": "adb2ee939888e681",
+        "slug": "b5c822af6aabd7a6",
+        "titulo": "Médicos Sem Fronteiras denuncia mortes de dois funcionários em Gaza",
+        "resumo": "Dois funcionários da ONG foram mortos em um ataque israelense em uma clínica na Cidade de Gaza. A organização exige responsabilização e nega que os mortos fossem membros do Hamas, como alegado por Israel. Médicos Sem Fronteiras expressou indignação e pediu investigação sobre o incidente.",
+        "porQueImporta": "O caso destaca a vulnerabilidade de trabalhadores humanitários em zonas de conflito.",
+        "category": "politica",
+        "sources": [
+          {
+            "name": "Poder360",
+            "url": "https://www.poder360.com.br/poder-internacional/msf-manifesta-indignacao-pela-morte-de-2-funcionarios-em-gaza/"
+          },
+          {
+            "name": "Veja",
+            "url": "https://veja.abril.com.br/mundo/dois-funcionarios-de-medicos-sem-fronteiras-morrem-em-bombardeio-israelense-em-gaza/"
+          },
+          {
+            "name": "CNN Brasil",
+            "url": "https://www.cnnbrasil.com.br/internacional/medicos-sem-fronteiras-condena-ataque-de-israel-que-matou-dois-funcionarios/"
+          }
+        ],
+        "updatedAt": "2026-11-28T23:41:20.000Z",
+        "imageUrl": "https://veja.abril.com.br/wp-content/uploads/2026/11/AFP__20261125__D8HZ6KE__v1__HighRes__PalestinianIsraelConflictGazaAfpPicturesOfTheYe.jpg"
+      },
+      {
+        "clusterId": "906ba90ce65ef336",
+        "slug": "8df8e81984666686",
+        "titulo": "Santarem decreta emergência em saúde pública por fumaça de queimadas",
+        "resumo": "A fumaça das queimadas no oeste do Pará levou a 169 casos de intoxicação em Santarém, com 172 atendimentos no serviço de saúde. A prefeitura decretou emergência em saúde pública por 180 dias, enquanto a qualidade do ar atingiu 163 pontos, considerado insalubre. Uma criança foi internada em estado grave na UTI pediátrica do Hospital Municipal.",
+        "porQueImporta": "A situação demonstra risco imediato à saúde pública e à qualidade de vida da população local.",
+        "category": "politica",
+        "sources": [
+          {
+            "name": "Poder360",
+            "url": "https://www.poder360.com.br/poder-saude/fumaca-de-queimadas-leva-172-pessoas-a-buscar-atendimento-no-para/"
+          },
+          {
+            "name": "G1",
+            "url": "https://g1.globo.com/jornal-nacional/noticia/2026/11/28/fumaca-de-queimadas-provoca-169-casos-de-intoxicacao-em-santarem-no-para-crianca-foi-internada-em-estado-grave-na-uti.ghtml"
+          }
+        ],
+        "updatedAt": "2026-11-29T00:27:01.000Z",
+        "imageUrl": "https://s2-g1.glbimg.com/SzIi6peVJzLxxi4MHXU12VwhV48=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/b/v/Wl1rYBRIGYT4KV8XDfoQ/captura-de-tela-2026-11-28-204659.png"
+      },
+      {
+        "clusterId": "b993272c1a5761c9",
+        "slug": "6e7fab3f2dcb5b1b",
+        "titulo": "Amazonas pede ao STF que Pará intensifique combate às queimadas",
+        "resumo": "O governo do Amazonas acionou o STF para exigir que o Pará apresente medidas emergenciais de fiscalização e combate às queimadas em até 48 horas. A ação foi motivada pelo aumento de 281% na concentração de poluentes em Manaus e pela nuvem de fumaça que afeta vários municípios. O Pará deve apresentar um plano de ação para reduzir a fumaça e melhorar a qualidade do ar.",
+        "porQueImporta": "A decisão visa proteger a saúde pública e o meio ambiente na região amazônica.",
+        "category": "politica",
+        "sources": [
+          {
+            "name": "Poder360",
+            "url": "https://www.poder360.com.br/poder-justica/amazonas-pede-ao-stf-que-para-intensifique-combate-as-queimadas/"
+          },
+          {
+            "name": "G1",
+            "url": "https://g1.globo.com/jornal-nacional/noticia/2026/11/28/amazonas-aciona-stf-e-cobra-medidas-do-para-contra-queimadas-que-espalham-fumaca-pelo-estado.ghtml"
+          }
+        ],
+        "updatedAt": "2026-11-29T00:21:05.000Z",
+        "imageUrl": "https://s2-g1.glbimg.com/Rp4dSY3vpXRvZORNmjwPty0mfHI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/M/U/A9TYJ3TXaE7gZhyyPU7w/captura-de-tela-2026-11-28-205019.png"
+      },
+      {
+        "clusterId": "4c951e4d7d6e4933",
+        "slug": "9832dcc9964fe60c",
+        "titulo": "Presidente do PL Valdemar Costa Neto confirma reunião com Lula",
+        "resumo": "O presidente do PL, Valdemar Costa Neto, anunciou que se reunirá com o presidente Luiz Inácio Lula da Silva na terça-feira, às 16h, no Palácio do Planalto. A reunião foi solicitada por Valdemar, que já conversou com o dirigente do PT, Edinho Silva, e consultou sua base partidária. O encontro visa discutir a atuação do PL, que pretende manter oposição ao PT, mas orientar seus membros a apoiar medidas que favoreçam o avanço do país.",
+        "porQueImporta": "A reunião demonstra a tentativa do PL de influenciar a agenda governamental enquanto mantém sua postura de oposição.",
         "category": "politica",
         "sources": [
           {
             "name": "Veja",
-            "url": "https://veja.abril.com.br/mundo/a-resposta-de-milei-sobre-nao-ter-sido-convidado-para-posse-de-lula/"
-          },
-          {
-            "name": "Poder360",
-            "url": "https://www.poder360.com.br/poder-internacional/milei-diz-nao-ter-interesse-em-ser-convidado-para-posse-de-lula/"
+            "url": "https://veja.abril.com.br/brasil/com-aval-de-bolsonaro-valdemar-se-reune-com-lula-na-terca-feira/"
           },
           {
             "name": "G1",
-            "url": "https://g1.globo.com/mundo/noticia/2026/11/28/javier-milei-diz-nao-ter-interesse-em-ser-convidado-para-a-cerimonia-de-posse-de-lula.ghtml"
-          },
-          {
-            "name": "CartaCapital",
-            "url": "https://www.cartacapital.com.br/cartaexpressa/milei-volta-a-atacar-lula-apos-nao-receber-convite-para-a-posse/"
+            "url": "https://g1.globo.com/politica/blog/andreia-sadi/post/2026/11/28/encontro-presidente-pl-valdemar-lula.ghtml"
           }
         ],
-        "updatedAt": "2026-11-28T20:45:02.000Z",
-        "imageUrl": "https://veja.abril.com.br/wp-content/uploads/2026/11/gettyimages-2300748869-594x594-1.jpg"
+        "updatedAt": "2026-11-28T21:50:04.000Z",
+        "imageUrl": "https://veja.abril.com.br/wp-content/uploads/2023/01/SPC313791.JPG.jpg"
       },
       {
-        "clusterId": "443bd94cf6e9871e",
-        "slug": "d389673201c68736",
-        "titulo": "Lula comenta estado de saúde de ex-presidente FHC",
-        "resumo": "O presidente Lula afirmou que visitou Fernando Henrique Cardoso e que o ex-presidente, de 95 anos, está com demência e Alzheimer em estágio avançado. Lula descreveu FHC como um \"morto-vivo\", indicando que ele não reconhece familiares e tem dificuldades cognitivas. O comentário foi feito em discurso para idosos.",
-        "porQueImporta": "Ilustra a situação de saúde de um ex-presidente e a postura de Lula em relação ao tema.",
-        "category": "politica",
-        "sources": [
-          {
-            "name": "Poder360",
-            "url": "https://www.poder360.com.br/poder-justica/gilmar-enaltece-fhc-depois-de-lula-chama-lo-de-morto-vivo/"
-          },
-          {
-            "name": "CNN Brasil",
-            "url": "https://www.cnnbrasil.com.br/politica/lula-pede-desculpas-apos-chamar-fhc-de-morto-vivo-em-agenda-presidencial/"
-          },
-          {
-            "name": "G1",
-            "url": "https://g1.globo.com/politica/noticia/2026/11/28/fundacao-fhc-lamenta-fala-de-lula-que-chamou-ex-presidente-de-morto-vivo.ghtml"
-          }
-        ],
-        "updatedAt": "2026-11-28T20:29:36.000Z",
-        "imageUrl": "https://s2-g1.glbimg.com/8DBBxTGIialXUXmQ2t_c4wEMlEM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2024/6/2/eCRFAOS8ieyHBCzJwaAQ/imagem-do-whatsapp-de-2024-06-24-a-s-15.20.39-2d02e216.jpg"
-      },
-      {
-        "clusterId": "88122ffc1485a0a9",
-        "slug": "25c99b9e1957dd5d",
-        "titulo": "Alckmin aceita comandar novo Ministério da Segurança Pública",
-        "resumo": "O vice‑presidente Luiz Alckmin confirmou que aceitará comandar o novo Ministério da Segurança Pública, já montando equipe e indicando o promotor Lincoln Gakiya para uma das secretarias. O anúncio será feito em breve, por meio de medida provisória. O ministério, que já existiu em 2018 sob Temer e foi extinto em 2022, será criado após a aprovação da PEC da Segurança Pública.",
-        "porQueImporta": "Define quem liderará a nova pasta que centralizará políticas de segurança no país.",
-        "category": "politica",
-        "sources": [
-          {
-            "name": "Poder360",
-            "url": "https://www.poder360.com.br/poder-governo/alckmin-na-seguranca-publica-e-boa-escolha-diz-tarso-genro/"
-          },
-          {
-            "name": "Exame",
-            "url": "https://exame.com/brasil/alckmin-aceita-comandar-o-novo-ministerio-da-seguranca-publica-diz-jornal/"
-          },
-          {
-            "name": "G1",
-            "url": "https://g1.globo.com/politica/noticia/2026/11/28/ministerio-da-seguranca-publica-nao-e-inedito-no-brasil-veja-como-era-e-o-que-especialistas-esperam-do-novo-orgao.ghtml"
-          }
-        ],
-        "updatedAt": "2026-11-28T20:21:52.000Z",
-        "imageUrl": "https://s2-g1.glbimg.com/2r8wPYATq8QM_vGpe7rdTGu9ZW4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/S/B/2qCcNiTRy62sBYIdzXKQ/pf.jpg"
-      },
-      {
-        "clusterId": "7ecc46af6e44c012",
-        "slug": "a742b8b335f1feac",
-        "titulo": "STF agenda julgamento de súmula que pode impedir criação de leis sem fonte de custeio",
-        "resumo": "O Supremo Tribunal Federal marcou o julgamento de uma súmula para 11 de dezembro. A proposta, apresentada pelo ministro Gilmar Mendes, declara inconstitucional a criação de leis ou atos que gerem novas despesas sem indicar a fonte de custeio ou medidas compensatórias. O objetivo é impedir que o Congresso aprove pautas-bomba sem respaldo financeiro. A decisão pode limitar a capacidade legislativa em relação a novas despesas públicas.",
-        "porQueImporta": "A súmula pode restringir a criação de leis que aumentem gastos públicos sem garantias de financiamento.",
-        "category": "politica",
-        "sources": [
-          {
-            "name": "CartaCapital",
-            "url": "https://www.cartacapital.com.br/justica/stf-marca-para-dezembro-analise-sobre-pautas-bomba/"
-          },
-          {
-            "name": "CNN Brasil",
-            "url": "https://www.cnnbrasil.com.br/politica/stf-marca-para-11-de-dezembro-julgamento-de-sumula-para-barrar-pautas-bomba/"
-          }
-        ],
-        "updatedAt": "2026-11-28T18:47:07.000Z",
-        "imageUrl": "https://www.cartacapital.com.br/wp-content/uploads/2026/11/mca_abr_161019893.jpg"
-      },
-      {
-        "clusterId": "794c2fa0e8445ef8",
+        "clusterId": "6af3d61873d8a339",
         "slug": "41c1f200e7cf434b",
         "titulo": "Bruno Moretti permanece como ministro do Planejamento após aprovação de Lula",
         "resumo": "O presidente Lula confirmou a permanência de Bruno Moretti no Ministério do Planejamento, reforçando a continuidade de sua gestão após a saída de Simone Tebet. Moretti, já atuando na Casa Civil, foi responsável pelo primeiro pacote de medidas fiscais que visa equilibrar as contas públicas e cumprir metas de 2027. A decisão evita conflitos entre os ministérios da Fazenda e do Planejamento, enquanto Luiz Carlos Trabuco recebe autonomia para liderar a política econômica. A manutenção de Moretti é vista como praticamente certa e sinaliza estabilidade na equipe de confiança de Lula.",
@@ -436,84 +484,36 @@
         ],
         "updatedAt": "2026-11-28T18:07:47.000Z",
         "imageUrl": "https://veja.abril.com.br/wp-content/uploads/2026/11/decreto-escala-5x2-mc_abr_19112026-9.jpg"
-      },
-      {
-        "clusterId": "f78b9ced1e8cc6fc",
-        "slug": "e0e0aa60c418560c",
-        "titulo": "Ataque aéreo atinge casamento em Mianmar e causa dezenas de mortes",
-        "resumo": "Um bombardeio do Exército de Mianmar atingiu uma residência onde ocorria uma cerimônia de casamento em Moe Bye, na fronteira entre Shan e Kayah. Testemunhas relatam cerca de 20 a 21 mortos e vítimas feridas. O ataque aconteceu em zona de conflito da guerra civil que já causou mais de 100 mil vítimas desde o golpe de 2021.",
-        "porQueImporta": "Ilustra a continuidade dos combates civis e o impacto direto sobre civis em áreas de conflito.",
-        "category": "politica",
-        "sources": [
-          {
-            "name": "G1",
-            "url": "https://g1.globo.com/mundo/noticia/2026/11/28/bombardeio-casamento-em-mianmar.ghtml"
-          },
-          {
-            "name": "CartaCapital",
-            "url": "https://www.cartacapital.com.br/mundo/bombardeio-atinge-casamento-em-mianmar-e-deixa-21-mortos/"
-          }
-        ],
-        "updatedAt": "2026-11-28T17:02:49.000Z",
-        "imageUrl": "https://www.cartacapital.com.br/wp-content/uploads/2026/11/Myanmar.jpg"
-      },
-      {
-        "clusterId": "aee7591b29b6152d",
-        "slug": "dc92940d73efc694",
-        "titulo": "Lula defende nomeação de Trabuco como ministro",
-        "resumo": "O presidente Lula afirmou que o nome do banqueiro Trabuco será bem recebido e que a escolha foi considerada \"top\" para o quarto mandato. Ele reconheceu que a esquerda pode desconfiar do candidato, mas destacou que a escolha foi feita com base em critérios de competência. Lula também mencionou que o nome de Trabuco já havia sido sugerido para Dilma em 2014. A decisão foi apresentada em live com Janones.",
-        "porQueImporta": "A nomeação de Trabuco pode influenciar a composição do governo e a confiança da oposição.",
-        "category": "politica",
-        "sources": [
-          {
-            "name": "CartaCapital",
-            "url": "https://www.cartacapital.com.br/politica/em-live-com-janones-lula-defende-trabuco-terao-muito-orgulho/"
-          },
-          {
-            "name": "CNN Brasil",
-            "url": "https://www.cnnbrasil.com.br/politica/voces-vao-ter-muito-orgulho-do-trabalho-do-amigo-trabuco-diz-lula/"
-          }
-        ],
-        "updatedAt": "2026-11-28T16:32:29.000Z",
-        "imageUrl": "https://www.cartacapital.com.br/wp-content/uploads/2026/10/55606591304_a50f0c34c9_k.jpg"
       }
     ],
     "economia": [
       {
-        "clusterId": "91617f542b947ecc",
-        "slug": "9c2509b839209f8d",
-        "titulo": "Terremoto de magnitude 5 ocorre perto de Los Angeles",
-        "resumo": "Um terremoto de magnitude 5 registrou profundidade de 12 km, próximo a Manhattan Beach, às 9h30 (horário local). Não há relatos de feridos nem danos estruturais significativos, e não há risco de tsunami. Autoridades pediram que moradores se preparem para possíveis sismos secundários.",
-        "porQueImporta": "O evento demonstra a atividade sísmica contínua na região costeira da Califórnia, afetando a segurança e planejamento urbano.",
+        "clusterId": "e24468e6b39d7164",
+        "slug": "2aeb3cd70441ec71",
+        "titulo": "Netanyahu propõe rodízio com Eisenkot para evitar oposição",
+        "resumo": "O primeiro-ministro israelense, Benjamin Netanyahu, ofereceu a Gadi Eisenkot o cargo de primeiro-ministro em troca de apoio para formar um governo de união. A proposta visa impedir a formação de uma coalizão opositora. Eisenkot aceitou testar a ideia, mas aliados de ambos os lados expressaram desconfiança.",
+        "porQueImporta": "A negociação pode definir a estabilidade política de Israel e influenciar decisões sobre segurança e economia.",
         "category": "economia",
         "sources": [
           {
-            "name": "Veja",
-            "url": "https://veja.abril.com.br/mundo/terremoto-de-magnitude-5-atinge-los-angeles/"
+            "name": "BBC Brasil",
+            "url": "https://www.bbc.com/portuguese/articles/cqx2xrejxz19o?at_medium=RSS&at_campaign=rss"
           },
           {
-            "name": "Olhar Digital",
-            "url": "https://olhardigital.com.br/2026/11/28/ciencia-e-espaco/terremoto-de-magnitude-5-atinge-los-angeles/"
-          },
-          {
-            "name": "InfoMoney",
-            "url": "https://www.infomoney.com.br/mundo/terremoto-de-magnitude-5-atinge-regiao-de-los-angeles/"
-          },
-          {
-            "name": "CNN Brasil",
-            "url": "https://www.cnnbrasil.com.br/internacional/terremoto-de-magnitude-atinge-a-costa-dos-eua-perto-de-los-angeles/"
-          },
-          {
-            "name": "G1",
-            "url": "https://g1.globo.com/mundo/noticia/2026/11/28/terremoto-de-magnitude-5-atinge-california.ghtml"
+            "name": "CartaCapital",
+            "url": "https://www.cartacapital.com.br/mundo/governo-rotativo-a-inusitada-proposta-de-netanyahu-a-eisenkot-para-nao-largar-o-poder-em-israel/"
           },
           {
             "name": "Exame",
-            "url": "https://exame.com/mundo/terremoto-de-magnitude-50-atinge-litoral-da-california-e-e-sentido-em-los-angeles/"
+            "url": "https://exame.com/mundo/netanyahu-aceita-deixar-cargo-de-premie-e-eisenkot-vive-triplo-dilema-em-israel/"
+          },
+          {
+            "name": "CNN Brasil",
+            "url": "https://www.cnnbrasil.com.br/internacional/netanyahu-propoe-acordo-de-rodizio-com-rival-para-liderar-israel/"
           }
         ],
-        "updatedAt": "2026-11-28T20:34:08.000Z",
-        "imageUrl": "https://veja.abril.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-28-at-17.37.54.jpeg"
+        "updatedAt": "2026-11-28T22:32:15.000Z",
+        "imageUrl": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7477/live/bada5500-eb5e-11f1-9cf7-135cfa88f02c.png"
       },
       {
         "clusterId": "92fc7edb8e28d2b7",
@@ -540,24 +540,24 @@
         "imageUrl": "https://s2-g1.glbimg.com/hevGr5p8O74qqihCCWPqTXjP81g=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/W/X/wtpawBQCqRshNAFBKgIw/55677007514-1efdff5fae-o.jpg"
       },
       {
-        "clusterId": "df3a8ed452dcd27b",
-        "slug": "1d4b4ff44b9ff431",
-        "titulo": "Black Friday gera R$ 5,45 bi em comércio eletrônico",
-        "resumo": "O faturamento do e-commerce brasileiro atingiu R$ 5,45 bilhões na sexta‑feira, representando um aumento anual de 3%. Foram registrados 10,49 milhões de pedidos, um crescimento de 10,5% em relação ao mesmo período do ano anterior. O tíquete médio diminuiu 5,5%, refletindo menores valores médios por compra. Eletrodomésticos lideraram o faturamento, enquanto Beleza e Perfumaria apresentaram maior avanço em volume.",
-        "porQueImporta": "O resultado demonstra a resiliência do comércio eletrônico no Brasil e a importância da Black Friday como motor de vendas online.",
+        "clusterId": "3abfec0b21d4640e",
+        "slug": "528ca219511f6ddb",
+        "titulo": "Moeda iraniana atinge mínima histórica próximo a 3 milhões de riais por dólar",
+        "resumo": "A moeda iraniana, o rial, caiu para quase 3 milhões de riais por dólar, atingindo seu menor valor em décadas. A desvalorização ocorre em meio a um forte aumento da inflação e ao endurecimento das sanções dos Estados Unidos. O câmbio paralelo registrou valores entre 2,990 e 2,997 milhões de riais por dólar no último sábado.",
+        "porQueImporta": "Reflete a pressão econômica e política sobre o Irã, afetando o poder de compra da população e as relações internacionais.",
         "category": "economia",
         "sources": [
           {
-            "name": "InfoMoney",
-            "url": "https://www.infomoney.com.br/consumo/black-friday-comercio-eletronico-movimenta-r-545-bi-na-6a-alta-anual-de-3/"
+            "name": "CNN Brasil",
+            "url": "https://www.cnnbrasil.com.br/economia/money/mercado/3-milhoes-de-riais-por-us-1-moeda-do-ira-tem-minima-historica-com-sancoes/"
           },
           {
-            "name": "CNN Brasil",
-            "url": "https://www.cnnbrasil.com.br/economia/money/negocios/black-friday-tem-leve-alta-no-faturamento-e-soma-r-545-bi-diz-pesquisa/"
+            "name": "G1",
+            "url": "https://g1.globo.com/mundo/noticia/2026/11/28/sancoes-e-bloqueio-dos-eua-fazem-moeda-iraniana-cair-para-3-milhoes-por-dolar-e-atingir-minima-historica.ghtml"
           }
         ],
-        "updatedAt": "2026-11-28T20:04:00.000Z",
-        "imageUrl": "https://www.infomoney.com.br/wp-content/uploads/2026/11/2026-11-27T073543Z_618910725_RC27WOAA5NCR_RTRMADP_3_HOLIDAYSHOPPING-RETAIL-BLACK-FRIDAY.jpg?fit=300%2C200&amp;quality=70&amp;strip=all"
+        "updatedAt": "2026-11-29T00:02:35.000Z",
+        "imageUrl": "https://s2-g1.glbimg.com/FVtb7NJcNKscUY5V4CKDMYB-Yk4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/l/n/9RoUo5TtSi0dgPAh11qg/2026-07-13t092001z-835446081-rc2tcmavf1y0-rtrmadp-3-iran-crisis.jpg"
       },
       {
         "clusterId": "07551e9d8d9da733",
@@ -600,45 +600,6 @@
         "imageUrl": "https://s2-g1.glbimg.com/Fu1D_5AS2s9cBCbUSq73ENOgCLc=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/B/J/Kht0fqSKK1FgrKd9BKcA/2026-11-28t025132z-66335124-rc2yaoa21uah-rtrmadp-3-united-fidelity-bank-m-a-first-citizen-1-1-.jpg"
       },
       {
-        "clusterId": "092e62dc6bd7a827",
-        "slug": "7da173ddb89f2eda",
-        "titulo": "Dois funcionários da ONG Médicos Sem Fronteiras mortos em ataque israelense em Gaza",
-        "resumo": "Um ataque com drone israelense matou dois seguranças da ONG Médicos Sem Fronteiras em uma clínica na Cidade de Gaza. O incidente aumentou o número total de funcionários da organização mortos em Gaza para 17 desde o início da ofensiva em 7 de outubro de 2023. Israel alegou que os mortos eram membros do Hamas.",
-        "porQueImporta": "A morte de funcionários de uma ONG humanitária destaca os riscos crescentes a profissionais de saúde em zonas de conflito.",
-        "category": "economia",
-        "sources": [
-          {
-            "name": "InfoMoney",
-            "url": "https://www.infomoney.com.br/mundo/medicos-sem-fronteiras-condena-ataque-com-drone-israelense-que-matou-2-em-gaza/"
-          },
-          {
-            "name": "Veja",
-            "url": "https://veja.abril.com.br/mundo/dois-funcionarios-de-medicos-sem-fronteiras-morrem-em-bombardeio-israelense-em-gaza/"
-          }
-        ],
-        "updatedAt": "2026-11-28T19:11:36.000Z",
-        "imageUrl": "https://www.infomoney.com.br/wp-content/uploads/2024/10/2024-10-28T120517Z_1_LYNXMPEK9R0D6_RTROPTP_4_ISRAEL-PALESTINIANS-GAZA-JABALIA.jpg?fit=300%2C169&amp;quality=70&amp;strip=all"
-      },
-      {
-        "clusterId": "e03bd4a9566f2ba0",
-        "slug": "2aeb3cd70441ec71",
-        "titulo": "Netanyahu propõe rodízio com Eisenkot para evitar oposição",
-        "resumo": "O primeiro-ministro israelense, Benjamin Netanyahu, ofereceu a Gadi Eisenkot o cargo de primeiro-ministro em troca de apoio para formar um governo de união. A proposta visa impedir a formação de uma coalizão opositora. Eisenkot aceitou testar a ideia, mas aliados de ambos os lados expressaram desconfiança.",
-        "porQueImporta": "A negociação pode definir a estabilidade política de Israel e influenciar decisões sobre segurança e economia.",
-        "category": "economia",
-        "sources": [
-          {
-            "name": "CNN Brasil",
-            "url": "https://www.cnnbrasil.com.br/internacional/netanyahu-propoe-acordo-de-rodizio-com-rival-para-liderar-israel/"
-          },
-          {
-            "name": "Exame",
-            "url": "https://exame.com/mundo/netanyahu-e-eisenkot-se-reunem-no-domingo-para-negociar-governo-de-uniao-em-israel/"
-          }
-        ],
-        "updatedAt": "2026-11-28T17:44:39.000Z"
-      },
-      {
         "clusterId": "29203c1b5a799fa2",
         "slug": "04551e86d9072b7c",
         "titulo": "Black Friday: maioria dos produtos mantém desconto, mas parte aumenta preço",
@@ -657,39 +618,43 @@
         ],
         "updatedAt": "2026-11-28T15:19:34.000Z",
         "imageUrl": "https://s2-g1.glbimg.com/lANilD_BAG0gEfXdruqFMuWIgAE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/B/N/FJfY8DRdAflDnlYjueaA/globo-canal-4-20261125-2000-frame-97229.jpeg"
+      },
+      {
+        "clusterId": "2dfad223f63d9a23",
+        "slug": "02d0a8656ce02bee",
+        "titulo": "Brent e WTI diferem por restrição de oferta marítima",
+        "resumo": "A diferença entre os preços do Brent e do WTI se deve à maior restrição da oferta de petróleo transportado por via marítima, causada por riscos geopolíticos no Oriente Médio. Essa restrição afeta principalmente o Brent, que reflete o mercado global, enquanto o WTI, baseado no mercado norte‑americano, é menos impactado. Assim, a volatilidade nos preços do Brent aumenta quando há incertezas na região.",
+        "porQueImporta": "Entender essa distinção ajuda investidores e analistas a avaliar riscos e oportunidades nos mercados de petróleo.",
+        "category": "economia",
+        "sources": [
+          {
+            "name": "InfoMoney",
+            "url": "https://www.infomoney.com.br/mercados/petroleo-por-que-o-brent-se-diferencia-do-preco-do-wti/"
+          }
+        ],
+        "updatedAt": "2026-11-28T21:22:32.000Z",
+        "imageUrl": "https://www.infomoney.com.br/wp-content/uploads/2026/03/2026-03-18T145228Z_1941725695_RC217KA1781F_RTRMADP_3_USA-OIL-EIA.jpg?fit=300%2C199&amp;quality=70&amp;strip=all"
+      },
+      {
+        "clusterId": "0a8028c88ce6d534",
+        "slug": "85cddc057236dcb8",
+        "titulo": "XP atualiza projeções de farmácias com chegada de alternativas mais baratas de GLP-1",
+        "resumo": "A XP Investimentos revisou suas projeções de receita para farmácias, considerando a entrada no mercado de alternativas mais baratas ao GLP-1. A expectativa é que a demanda por medicamentos de maior custo seja diluída, reduzindo a margem de lucro das farmácias. A empresa ajustou seus modelos financeiros para refletir essa mudança no cenário competitivo.",
+        "porQueImporta": "A mudança pode impactar a rentabilidade das farmácias e influenciar decisões de investimento no setor.",
+        "category": "economia",
+        "sources": [
+          {
+            "name": "InfoMoney",
+            "url": "https://www.infomoney.com.br/mercados/glp-1-xp-atualiza-projecoes-para-farmacias-com-chegada-de-alternativas-mais-baratas/"
+          }
+        ],
+        "updatedAt": "2026-11-28T21:00:00.000Z",
+        "imageUrl": "https://www.infomoney.com.br/wp-content/uploads/2026/02/haberdoedas-TzKc7FGaL7Y-unsplash-1.jpg?fit=300%2C225&amp;quality=70&amp;strip=all"
       }
     ],
     "mundo": [
       {
-        "clusterId": "9f7eb6a8fbf0cca3",
-        "slug": "8cf584ad27b02ad7",
-        "titulo": "Jogadora brasileira de futebol de areia presa na Rússia por porte de haxixe",
-        "resumo": "Letícia Villar Pais, atleta da seleção brasileira de futebol de areia, foi detida em julho de 2025 ao entrar na Rússia com seis gramas de haxixe para consumo próprio. Ela foi condenada a cinco anos e dois meses de prisão e está cumprindo a pena em uma colônia penal na região de Mordóvia, onde trabalha costurando uniformes militares. A defesa e a família pedem extradição e apoio do governo brasileiro, enquanto o Itamaraty acompanha o caso.",
-        "porQueImporta": "O caso destaca a vulnerabilidade de cidadãos brasileiros em jurisdições estrangeiras e a necessidade de intervenção diplomática.",
-        "category": "mundo",
-        "sources": [
-          {
-            "name": "Poder360",
-            "url": "https://www.poder360.com.br/poder-internacional/quem-e-o-espiao-russo-que-pode-ser-trocado-por-atleta-brasileira/"
-          },
-          {
-            "name": "Metrópoles",
-            "url": "https://www.metropoles.com/mundo/russia-estaria-negociando-trocar-jogadora-brasileira-por-espiao-preso-no-df"
-          },
-          {
-            "name": "CNN Brasil",
-            "url": "https://www.cnnbrasil.com.br/internacional/russia-vincula-volta-de-jogadora-presa-a-entrega-de-espiao-diz-advogado/"
-          },
-          {
-            "name": "G1",
-            "url": "https://g1.globo.com/mundo/noticia/2026/11/28/tortura-escravidao-e-frio-intenso-como-e-a-prisao-russa-onde-esta-jogadora-brasileira.ghtml"
-          }
-        ],
-        "updatedAt": "2026-11-28T20:43:33.000Z",
-        "imageUrl": "https://images.metroimg.com/2026/11/jogadorafeutebol-espiaorusso.jpg"
-      },
-      {
-        "clusterId": "1a9405070fa0933e",
+        "clusterId": "3ae1c8e15beb4193",
         "slug": "586eeba241ab21ae",
         "titulo": "Ataque cibernético faz serviços de previdência do Reino Unido caírem",
         "resumo": "O Departamento de Trabalho e Previdência do Reino Unido sofreu um ataque cibernético que levou à retirada de vários serviços online, incluindo o pagamento de pensões e benefícios sociais. A equipe de segurança continua investigando o incidente. O órgão garante que os pagamentos serão realizados normalmente e espera restaurar os serviços em breve.",
@@ -697,23 +662,95 @@
         "category": "mundo",
         "sources": [
           {
+            "name": "InfoMoney",
+            "url": "https://www.infomoney.com.br/mundo/reino-unido-departamento-de-trabalho-e-pensoes-confirma-ciberataque-a-sistemas/"
+          },
+          {
+            "name": "DW Brasil",
+            "url": "https://www.dw.com/pt-br/departamento-de-pensões-do-reino-unido-sofre-ciberataque/a-80088438?maca=bra-rss-br-all-1030-rdf"
+          },
+          {
             "name": "CNN Brasil",
             "url": "https://www.cnnbrasil.com.br/internacional/ataque-cibernetico-atinge-departamento-de-aposentadorias-do-reino-unido/"
           },
           {
             "name": "G1",
-            "url": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/11/28/ataque-hacker-tira-do-ar-servicos-de-previdencia-e-beneficios-do-governo-britanico.ghtml"
+            "url": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/11/27/reino-unido-tira-servicos-do-ar-apos-incidente-cibernetico-em-orgao-que-paga-aposentadorias.ghtml"
           }
         ],
-        "updatedAt": "2026-11-28T20:27:00.000Z",
-        "imageUrl": "https://s2-g1.glbimg.com/Veh5p5L9Uwmr1gkIwzhyYB3EzrU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/B/D/9Q8nk1RuGrll5s7uldEg/kevin-horvat-pyjp2zmxulk-unsplash.jpg"
+        "updatedAt": "2026-11-28T21:27:40.000Z",
+        "imageUrl": "https://www.infomoney.com.br/wp-content/uploads/2026/02/Captura-de-tela-2026-02-05-092541.png?fit=300%2C202&amp;quality=70&amp;strip=all"
       },
       {
-        "clusterId": "f8dc5faab3aedd11",
-        "slug": "a9a81c38787fbde2",
-        "titulo": "Eleições na Espanha podem mudar o cenário para brasileiros residentes",
-        "resumo": "As eleições gerais de 29 de novembro podem colocar o partido Vox, de direita radical e anti‑imigração, no governo, alterando políticas que beneficiam os quase 200 mil brasileiros que vivem na Espanha. O país tem sido visto como um porto seguro para imigrantes, com um aumento de 40 % de brasileiros que se mudaram no terceiro trimestre. Mudanças no governo podem afetar direitos e benefícios concedidos a estrangeiros. A decisão política pode impactar a segurança e a qualidade de vida dos brasileiros no exterior.",
-        "porQueImporta": "A composição do governo espanhol influencia diretamente as políticas de imigração que afetam a comunidade brasileira no país.",
+        "clusterId": "b219fa9fa3ddc1ae",
+        "slug": "a2df905210f43b3f",
+        "titulo": "Desfile de Ação de Graças da Macy’s adiado por ventos fortes",
+        "resumo": "O centenário do desfile da Macy’s em Nova York foi adiado de quinta-feira, dia de Ação de Graças, para sábado devido a previsão de tempestade com ventos fortes. O evento contou com balões infláveis, carros alegóricos e apresentações musicais. A mudança de data foi anunciada pelo prefeito de Manhattan. A edição histórica atraiu multidões apesar das condições climáticas adversas.",
+        "porQueImporta": "O adiamento marca a primeira vez em 100 anos que o desfile não ocorre na data tradicional, refletindo a preocupação com a segurança pública.",
+        "category": "mundo",
+        "sources": [
+          {
+            "name": "Poder360",
+            "url": "https://www.poder360.com.br/poder-internacional/desfile-de-acao-de-gracas-e-realizado-fora-da-data-pela-1a-vez-nos-eua/"
+          },
+          {
+            "name": "Exame",
+            "url": "https://exame.com/casual/parada-de-acao-de-gracas-da-macys-celebra-centenario-com-edicao-historica-em-nova-york/"
+          },
+          {
+            "name": "G1",
+            "url": "https://g1.globo.com/mundo/noticia/2026/11/28/fotos-baloes-sao-atracao-no-famoso-desfile-da-macys-que-celebra-o-dia-de-acao-de-gracas-nos-eua.ghtml"
+          }
+        ],
+        "updatedAt": "2026-11-28T23:15:23.000Z",
+        "imageUrl": "https://s2-g1.glbimg.com/XTc8iNCvFIRlPiD460VqJtbsdRM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/m/M/gOrfABRK2FFbQxLZgzcA/2026-11-28t134517z-1212685329-rc20xoa6rnj8-rtrmadp-3-usa-thanksgiving-parade.jpg"
+      },
+      {
+        "clusterId": "677952057eaac3d0",
+        "slug": "3361e242ddbdb9d1",
+        "titulo": "Estudantes e manifestantes separam em protesto violento em Tirana",
+        "resumo": "Na capital da Albânia, estudantes e outros manifestantes separam de uma marcha pacífica e atacam a polícia com pedras e coquetéis molotov. A polícia responde com jatos de água e gás lacrimogêneo. O protesto faz parte de uma série de manifestações exigindo a renúncia do primeiro-ministro Edi Rama e denunciando corrupção e problemas na educação.",
+        "porQueImporta": "Revela a crescente insatisfação popular e a instabilidade política no país.",
+        "category": "mundo",
+        "sources": [
+          {
+            "name": "CNN Brasil",
+            "url": "https://www.cnnbrasil.com.br/internacional/estudantes-lideram-protesto-violento-contra-o-governo-na-capital-da-albania/"
+          },
+          {
+            "name": "G1",
+            "url": "https://g1.globo.com/mundo/noticia/2026/11/28/confrontos-eclodem-na-capital-da-albania-enquanto-manifestantes-pedem-a-renuncia-do-primeiro-ministro.ghtml"
+          }
+        ],
+        "updatedAt": "2026-11-28T22:27:51.000Z",
+        "imageUrl": "https://s2-g1.glbimg.com/paNtJQ5Z9ZhxCch-1dXZF6ODgi4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/A/P/wF75UfSEivJFWl4Rdn5w/ap26332509833411.jpg"
+      },
+      {
+        "clusterId": "be32dcfbdcf2ab03",
+        "slug": "3b41394fefbdf50f",
+        "titulo": "Jihadismo global em mudança de foco",
+        "resumo": "Os grupos jihadistas têm se concentrado cada vez mais em conflitos locais, em vez de perseguir objetivos globais de terrorismo. Essa mudança pode indicar uma adaptação estratégica às pressões internacionais e à perda de apoio financeiro. A tendência sugere que o jihadismo está se tornando mais fragmentado e regionalizado. A análise ainda questiona se essa mudança representa um fracasso do movimento global ou apenas uma evolução tática.",
+        "porQueImporta": "Entender a evolução do jihadismo ajuda a orientar políticas de segurança e prevenção de conflitos.",
+        "category": "mundo",
+        "sources": [
+          {
+            "name": "G1",
+            "url": "https://g1.globo.com/mundo/noticia/2026/11/28/o-jihadismo-global-falhou-ou-esta-apenas-mudando-de-forma.ghtml"
+          },
+          {
+            "name": "BBC Brasil",
+            "url": "https://www.bbc.com/portuguese/articles/cv1j6nx6l24do?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "updatedAt": "2026-11-28T20:53:42.000Z",
+        "imageUrl": "https://s2-g1.glbimg.com/IvIgTEJKUN2pMgZCKbMc_nKfnlY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/X/M/I9VYbfTGeLPjEcIQ0BHQ/43ebb3c0-ea5b-11f1-a094-5fdc692f3e33.jpg.webp"
+      },
+      {
+        "clusterId": "574dcea8d1873fd2",
+        "slug": "37d2f5ebd99a8da3",
+        "titulo": "Eleições na Espanha podem mudar a situação dos brasileiros no país",
+        "resumo": "As eleições gerais na Espanha, agendadas para 29 de novembro, podem resultar na entrada do Vox, partido de direita radical, no governo. Isso pode alterar a política de imigração, que atualmente favorece os brasileiros, que já representam quase 200 mil residentes no país. O Vox tem um discurso anti‑imigração e sua ascensão pode transformar a Espanha de um porto seguro para imigrantes. A mudança dependerá do resultado final das urnas.",
+        "porQueImporta": "A decisão política pode afetar direitos e condições de vida de brasileiros que vivem na Espanha.",
         "category": "mundo",
         "sources": [
           {
@@ -727,6 +764,26 @@
         ],
         "updatedAt": "2026-11-28T20:10:05.000Z",
         "imageUrl": "https://s2-g1.glbimg.com/km8t3a_vppdNZI2heZcfw4_xG7Q=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/3/o/KjBxJ9TCmhK9AA3Ag31A/2026-11-26t204736z-1156398756-rc2wvoamkv4o-rtrmadp-3-spain-election-debate.jpg"
+      },
+      {
+        "clusterId": "dd243f4a88b9435f",
+        "slug": "8cf584ad27b02ad7",
+        "titulo": "Jogadora brasileira de futebol de areia presa na Rússia por porte de haxixe",
+        "resumo": "Letícia Villar Pais, atleta da seleção brasileira de futebol de areia, foi detida em julho de 2025 ao entrar na Rússia com seis gramas de haxixe para consumo próprio. Ela foi condenada a cinco anos e dois meses de prisão e está cumprindo a pena em uma colônia penal na região de Mordóvia, onde trabalha costurando uniformes militares. A defesa e a família pedem extradição e apoio do governo brasileiro, enquanto o Itamaraty acompanha o caso.",
+        "porQueImporta": "O caso destaca a vulnerabilidade de cidadãos brasileiros em jurisdições estrangeiras e a necessidade de intervenção diplomática.",
+        "category": "mundo",
+        "sources": [
+          {
+            "name": "CNN Brasil",
+            "url": "https://www.cnnbrasil.com.br/internacional/russia-vincula-volta-de-jogadora-presa-a-entrega-de-espiao-diz-advogado/"
+          },
+          {
+            "name": "G1",
+            "url": "https://g1.globo.com/mundo/noticia/2026/11/28/tortura-escravidao-e-frio-intenso-como-e-a-prisao-russa-onde-esta-jogadora-brasileira.ghtml"
+          }
+        ],
+        "updatedAt": "2026-11-28T19:48:41.000Z",
+        "imageUrl": "https://s2-g1.glbimg.com/xRkItqxB4JI-tmT4MXd-yTYbyXo=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/x/v/TynMBSSByciKOAPrcVfw/meow-meow-meow-meow-92-.png"
       },
       {
         "clusterId": "836af5c059ea1040",
@@ -749,66 +806,20 @@
         "imageUrl": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/80ce/live/c66ee8b0-e4ef-11f1-8781-bf15c9202663.jpg"
       },
       {
-        "clusterId": "39399e184c8b6187",
-        "slug": "3b41394fefbdf50f",
-        "titulo": "Jihadismo global em mudança de foco",
-        "resumo": "Os grupos jihadistas têm se concentrado cada vez mais em conflitos locais, em vez de perseguir objetivos globais de terrorismo. Essa mudança pode indicar uma adaptação estratégica às pressões internacionais e à perda de apoio financeiro. A tendência sugere que o jihadismo está se tornando mais fragmentado e regionalizado. A análise ainda questiona se essa mudança representa um fracasso do movimento global ou apenas uma evolução tática.",
-        "porQueImporta": "Entender a evolução do jihadismo ajuda a orientar políticas de segurança e prevenção de conflitos.",
+        "clusterId": "00f951e83698663d",
+        "slug": "6e0826bd7b76e680",
+        "titulo": "Espanha convoca eleições antecipadas em meio a protestos contra a alta dos aluguéis",
+        "resumo": "A Espanha realizará eleições gerais neste domingo, 29 de outubro, em caráter antecipado. A convocação ocorre em meio a protestos contra a crise da moradia e o aumento dos aluguéis. Cerca de 39 milhões de eleitores poderão votar para renovar o Parlamento e definir a formação do próximo governo. O dia de reflexão, no sábado, proibiu campanhas dos candidatos.",
+        "porQueImporta": "As eleições decidirão quem governará o país nos próximos quatro anos, em meio a crises sociais e econômicas.",
         "category": "mundo",
         "sources": [
           {
-            "name": "BBC Brasil",
-            "url": "https://www.bbc.com/portuguese/articles/cv1j6nx6l24do?at_medium=RSS&at_campaign=rss"
+            "name": "G1",
+            "url": "https://g1.globo.com/jornal-nacional/noticia/2026/11/28/espanha-vai-as-urnas-em-eleicao-antecipada-apos-crise-da-moradia-e-onda-de-protestos.ghtml"
           }
         ],
-        "updatedAt": "2026-11-28T20:27:12.000Z",
-        "imageUrl": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e3fb/live/63f6fad0-ea5b-11f1-89b9-f318b11567ea.jpg"
-      },
-      {
-        "clusterId": "62c34a5791f7b70a",
-        "slug": "a202e19dc907697c",
-        "titulo": "Pastor americano defende revogação do voto feminino com base em interpretação patriarcal",
-        "resumo": "Um pastor dos Estados Unidos afirmou que o patriarcado está de acordo com a forma como Deus criou o mundo, defendendo a revogação do direito ao voto das mulheres. A proposta tem ganhado apoio entre cristãos conservadores nos EUA e em outros países, incluindo o Brasil. A discussão envolve a interpretação de textos religiosos sobre papéis de gênero e direitos civis. A posição do pastor tem sido citada em debates sobre a influência da religião nas políticas de gênero.",
-        "porQueImporta": "A proposta pode afetar direitos civis e a participação política das mulheres em vários países.",
-        "category": "mundo",
-        "sources": [
-          {
-            "name": "BBC Brasil",
-            "url": "https://www.bbc.com/portuguese/articles/cq4gnz3epz83o?at_medium=RSS&at_campaign=rss"
-          }
-        ],
-        "updatedAt": "2026-11-28T19:59:39.000Z",
-        "imageUrl": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/912a/live/002f0ad0-e9c8-11f1-aab6-291bfb79f59f.jpg"
-      },
-      {
-        "clusterId": "1f81a46295fbdfe7",
-        "slug": "f7745593605c2fc2",
-        "titulo": "Grécia resgata mais de mil migrantes na ilha de Creta",
-        "resumo": "A Grécia recuperou mais de mil migrantes que chegaram à ilha de Creta, localizada a cerca de 300 quilômetros ao norte da Líbia. A ilha, maior da Grécia, tem registrado um aumento significativo nas chegadas de migrantes nos últimos anos. O resgate foi realizado em colaboração com as autoridades locais e organizações internacionais. A operação reforça os esforços de controle de fronteiras e assistência humanitária na região.",
-        "porQueImporta": "Demonstrou a capacidade da Grécia em gerenciar fluxos migratórios e colaborar com parceiros internacionais.",
-        "category": "mundo",
-        "sources": [
-          {
-            "name": "DW Brasil",
-            "url": "https://www.dw.com/pt-br/grécia-resgata-mais-de-mil-migrantes-junto-à-ilha-de-creta/a-80087835?maca=bra-rss-br-all-1030-rdf"
-          }
-        ],
-        "updatedAt": "2026-11-28T18:53:00.000Z"
-      },
-      {
-        "clusterId": "f5114a29652432bf",
-        "slug": "6ccbc578e0cf37aa",
-        "titulo": "Bruxelas abre novo museu de arte contemporânea no antigo complexo da Citroën",
-        "resumo": "O Kanal-Centre Pompidou, museu de arte contemporânea, foi inaugurado em Bruxelas neste fim de semana. O espaço ocupa o antigo complexo industrial da montadora Citroën. A instalação oferece exposições de artistas contemporâneos e eventos culturais. O museu faz parte de um projeto de revitalização urbana.",
-        "porQueImporta": "A inauguração amplia a oferta cultural da cidade e transforma um local industrial em espaço de arte contemporânea.",
-        "category": "mundo",
-        "sources": [
-          {
-            "name": "DW Brasil",
-            "url": "https://www.dw.com/pt-br/bruxelas-ganha-novo-museu-em-antigo-complexo-industrial-da-citroën/a-80087177?maca=bra-rss-br-all-1030-rdf"
-          }
-        ],
-        "updatedAt": "2026-11-28T17:43:00.000Z"
+        "updatedAt": "2026-11-29T00:26:24.000Z",
+        "imageUrl": "https://s2-g1.glbimg.com/2jJYnc1NVDPfA7H7wrCPMtg6D7A=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/F/u/SnGz0STdCX9YABra3KfA/captura-de-tela-2026-11-28-212046.png"
       }
     ],
     "tecnologia": [
@@ -831,6 +842,41 @@
         ],
         "updatedAt": "2026-11-28T20:36:36.000Z",
         "imageUrl": "https://tl.ctcdn.com.br/m4J9q2VMO3_z6UWSRDaoXx3k9S8=/1200x675/smart/filters:format(webp):quality(85)/7ceecdbe-bcec-4a81-9fc8-8b4336d10465.jpg"
+      },
+      {
+        "clusterId": "716fb20ee02648eb",
+        "slug": "a1cf30b534557ef0",
+        "titulo": "Dell XPS 13 e Dell 15 se destacam na Black Friday",
+        "resumo": "O Dell XPS 13, ultrafino e leve, pesa cerca de 1 kg, tem espessura de 12,7 mm e bateria de 52 Wh com autonomia de até 17 horas em vídeo. Já o Dell 15 oferece tela de 15,6\" Full HD com 120 Hz, processadores Intel Core e memória suficiente para estudos. Ambos são fabricados no Brasil e atendem a diferentes perfis de uso, desde mobilidade até desempenho acadêmico. A escolha depende do equilíbrio entre portabilidade e potência exigida pelo usuário.",
+        "porQueImporta": "Esses modelos ilustram as opções mais equilibradas entre desempenho e portabilidade disponíveis na Black Friday, ajudando consumidores a fazer escolhas informadas.",
+        "category": "tecnologia",
+        "sources": [
+          {
+            "name": "Canaltech",
+            "url": "https://canaltech.com.br/notebook/melhor-notebook-fino-leve-portatil-dell-xps-13-black-friday/"
+          },
+          {
+            "name": "G1",
+            "url": "https://g1.globo.com/guia/guia-de-compras/tecnologia/notebook-ideal-como-escolher-um-com-boa-configuracao-na-black-friday.ghtml"
+          }
+        ],
+        "updatedAt": "2026-11-27T21:02:37.000Z",
+        "imageUrl": "https://tl.ctcdn.com.br/B1jm0VV4DbE0zqeRamypFVINNuw=/1200x675/smart/filters:format(webp):quality(85)/00008765-3f4e-4708-8ecf-54088ba8d99f.png"
+      },
+      {
+        "clusterId": "e5d1bc84819c57e6",
+        "slug": "0bd5f5dee857b496",
+        "titulo": "Papelão reciclado e regolito simulam material isolante para base lunar",
+        "resumo": "Pesquisadores criaram um isolante usando regolito simulado e fibras de papelão reciclado, visando proteger futuros habitantes da Lua de temperaturas extremas. O material pode ser usado na construção de bases lunares, reduzindo custos e aproveitando recursos locais. A tecnologia demonstra viabilidade de reciclagem de materiais terrestres em ambientes espaciais.",
+        "porQueImporta": "Permite reduzir custos e aumentar a sustentabilidade na construção de habitats lunares.",
+        "category": "tecnologia",
+        "sources": [
+          {
+            "name": "Olhar Digital",
+            "url": "https://olhardigital.com.br/2026/11/28/ciencia-e-espaco/poeira-lunar-e-papelao-reciclado-podem-ajudar-nasa-a-construir-base-na-lua/"
+          }
+        ],
+        "updatedAt": "2026-11-28T20:43:21.000Z"
       },
       {
         "clusterId": "25b9ccb41f5acc04",
@@ -908,40 +954,41 @@
           }
         ],
         "updatedAt": "2026-11-28T19:30:00.000Z"
-      },
-      {
-        "clusterId": "0fdabff8c370900d",
-        "slug": "a27b0c40c487090b",
-        "titulo": "AMD Ryzen 7 9700X recebe corte de 32% na Amazon",
-        "resumo": "O processador AMD Ryzen 7 9700X, normalmente vendido por R$ 2.449,90, teve seu preço reduzido para R$ 1.672,93 no pagamento via PIX na Amazon, representando quase 32% de desconto. A oferta destaca a boa relação custo-benefício para quem busca desempenho em jogos e tarefas pesadas. A promoção é temporária e pode encerrar rapidamente.",
-        "porQueImporta": "Reduz o custo de montar ou atualizar um PC, tornando o processador mais acessível para consumidores.",
-        "category": "tecnologia",
-        "sources": [
-          {
-            "name": "Canaltech",
-            "url": "https://canaltech.com.br/hardware/ryzen-7-9700x-tem-corte-de-32-e-fica-muito-barato-na-amazon/"
-          }
-        ],
-        "updatedAt": "2026-11-28T19:16:59.000Z",
-        "imageUrl": "https://tl.ctcdn.com.br/a3pxdG5vAGc1w-4HTW6GgjFjqU4=/1200x675/smart/filters:format(webp):quality(85)/8b069099-a0bb-481a-b916-e5a9d517dca0.jpg"
-      },
-      {
-        "clusterId": "f81b978756d04d41",
-        "slug": "448c161662e29639",
-        "titulo": "Robôs do tamanho de um grão de arroz podem entregar antibióticos direto ao coração",
-        "resumo": "Pesquisadores da Universidade Johns Hopkins desenvolveram microrrobôs do tamanho de um grão de arroz capazes de transportar antibióticos diretamente ao coração. Esses dispositivos podem reduzir a necessidade de cirurgias invasivas para tratar infecções cardíacas. O sistema utiliza motores miniaturizados que navegam pelo sistema circulatório. A tecnologia ainda está em fase experimental e requer testes adicionais em modelos animais.",
-        "porQueImporta": "Permite tratamento mais preciso e menos invasivo de infecções cardíacas, potencialmente reduzindo complicações cirúrgicas.",
-        "category": "tecnologia",
-        "sources": [
-          {
-            "name": "Olhar Digital",
-            "url": "https://olhardigital.com.br/2026/11/28/medicina-e-saude/robos-do-tamanho-de-um-arroz-podem-levar-antibioticos-direto-ao-coracao-e-evitar-cirurgias/"
-          }
-        ],
-        "updatedAt": "2026-11-28T19:11:46.000Z"
       }
     ],
     "ciencia": [
+      {
+        "clusterId": "92844232d395578a",
+        "slug": "bc9746d07379478f",
+        "titulo": "Beethoven sofria de problemas de saúde que ainda não foram totalmente explicados",
+        "resumo": "O compositor Ludwig van Beethoven apresentava dores gastrointestinais, cirrose hepática e perda progressiva da audição. Estudos analisaram seus fios de cabelo para tentar compreender a origem desses sintomas. A ciência ainda não chegou a uma conclusão definitiva sobre as causas de sua fragilidade física.",
+        "porQueImporta": "Entender a saúde de Beethoven pode oferecer insights sobre doenças antigas e a relação entre saúde e criatividade.",
+        "category": "ciencia",
+        "sources": [
+          {
+            "name": "Super Interessante",
+            "url": "https://super.abril.com.br/historia/o-misterio-por-tras-da-saude-fragil-de-beethoven-de-acordo-com-seus-fios-de-cabelos/"
+          }
+        ],
+        "updatedAt": "2026-11-28T23:00:30.000Z",
+        "imageUrl": "https://super.abril.com.br/wp-content/uploads/2026/11/SI_-DNA-do-cabelo-de-Beethoven-revelou-uma-surpresa-200-anos-depois_site.jpg"
+      },
+      {
+        "clusterId": "f8d74d753f98b423",
+        "slug": "bc670aebc4542f82",
+        "titulo": "James Webb observa supergigante engolindo estrela vizinha em Andrômeda",
+        "resumo": "A sonda James Webb registrou, pela primeira vez, uma supergigante na galáxia de Andrômeda engolindo sua estrela companheira. O fenômeno, chamado de fusão estelar, mostra a interação entre duas estrelas em estágio avançado de evolução. A observação confirma modelos teóricos sobre a vida de estrelas massivas e seus ciclos de vida.",
+        "porQueImporta": "A descoberta oferece evidências empíricas de processos de fusão estelar, contribuindo para a compreensão da evolução e morte de estrelas massivas.",
+        "category": "ciencia",
+        "sources": [
+          {
+            "name": "Super Interessante",
+            "url": "https://super.abril.com.br/ciencia/james-webb-flagra-estrela-gigante-devorando-estrela-vizinha/"
+          }
+        ],
+        "updatedAt": "2026-11-28T21:00:15.000Z",
+        "imageUrl": "https://super.abril.com.br/wp-content/uploads/2026/11/SI_James-Webb-flagra-estrela-devorando-outra-estrela_site.jpg"
+      },
       {
         "clusterId": "9e20555a869a1681",
         "slug": "6295e58b7c921416",
@@ -1037,38 +1084,6 @@
         ],
         "updatedAt": "2026-11-27T22:30:17.000Z",
         "imageUrl": "https://jornal.usp.br/wp-content/uploads/2024/02/perfil_-articulistas_gildogamalhaes.jpg"
-      },
-      {
-        "clusterId": "1280b0a7c9cc88e5",
-        "slug": "85ef1648c3bb0a15",
-        "titulo": "Festa do Livro da USP reúne leitores em celebração de histórias e descobertas",
-        "resumo": "O evento, organizado pela Editora da USP, contou com a participação de mais de 240 editoras e ofereceu descontos de pelo menos 50% em todos os livros. A festa atraiu diversos públicos em busca de boas leituras e oportunidades de compra. A programação incluiu sessões de leitura, debates e atividades culturais. A presença de tantas editoras reforça a diversidade de títulos disponíveis para os participantes.",
-        "porQueImporta": "A iniciativa amplia o acesso à leitura e fortalece o mercado editorial universitário.",
-        "category": "ciencia",
-        "sources": [
-          {
-            "name": "Jornal da USP",
-            "url": "https://jornal.usp.br/universidade/festa-do-livro-transforma-a-leitura-em-um-grande-encontro-na-usp/"
-          }
-        ],
-        "updatedAt": "2026-11-27T21:34:43.000Z",
-        "imageUrl": "https://jornal.usp.br/wp-content/uploads/2026/11/20261127_00_festa_do_livro_usp09-1024x538.jpg"
-      },
-      {
-        "clusterId": "d9b4caa127f7e2db",
-        "slug": "07f07f3b3f2294e2",
-        "titulo": "Eurivaldo Sampaio de Almeida contribuiu para a construção do SUS",
-        "resumo": "Eurivaldo Sampaio de Almeida, professor da Faculdade de Saúde Pública da USP, teve papel fundamental na consolidação do Sistema Único de Saúde. Seu trabalho acadêmico e político ajudou a definir diretrizes e políticas públicas de saúde no Brasil. Ele participou de debates e projetos que fortaleceram a estrutura do SUS, garantindo acesso universal e equitativo.",
-        "porQueImporta": "Sua atuação ajudou a garantir a saúde como direito de todos os brasileiros.",
-        "category": "ciencia",
-        "sources": [
-          {
-            "name": "Jornal da USP",
-            "url": "https://jornal.usp.br/artigos/o-legado-de-eurivaldo-sampaio-de-almeida-na-construcao-do-sus/"
-          }
-        ],
-        "updatedAt": "2026-11-27T21:01:51.000Z",
-        "imageUrl": "https://jornal.usp.br/wp-content/uploads/2026/11/20261127_paulocapel-1024x538.jpg"
       }
     ],
     "saude": [
@@ -1091,8 +1106,8 @@
         "clusterId": "7b588724d9960160",
         "slug": "0bc62b1028e827b9",
         "titulo": "Lei garante até três dias de ausência remunerada para exames preventivos de HPV e câncer",
-        "resumo": "A nova lei assegura às trabalhadoras até três dias de licença remunerada para realização de exames preventivos de HPV e câncer do colo do útero. O benefício aplica-se a mulheres em idade produtiva, que são as mais afetadas por esse tipo de câncer. A medida visa facilitar o acesso a exames de rastreamento e aumentar a detecção precoce. A lei altera disposições da CLT para incluir esse direito às trabalhadoras.",
-        "porQueImporta": "A licença remunerada pode aumentar a taxa de detecção precoce do câncer do colo do útero, reduzindo mortalidade.",
+        "resumo": "A nova norma da CLT permite que mulheres em idade produtiva tenham até três dias de licença remunerada para realizar exames preventivos de HPV e câncer do colo do útero. O benefício visa facilitar o diagnóstico precoce e reduzir a mortalidade por câncer cervical. A medida reforça a proteção das trabalhadoras contra doenças que afetam principalmente essa faixa etária.",
+        "porQueImporta": "A licença remunerada aumenta a adesão a exames preventivos, contribuindo para a detecção precoce e redução de mortes por câncer cervical.",
         "category": "saude",
         "sources": [
           {
@@ -1101,175 +1116,108 @@
           }
         ],
         "updatedAt": "2026-11-27T18:00:00.000Z"
-      },
-      {
-        "clusterId": "951816fda2de8d7a",
-        "slug": "0f659dbb974762df",
-        "titulo": "Peso não é único parâmetro de saúde",
-        "resumo": "O peso corporal não reflete completamente a saúde de uma pessoa. A composição corporal, como a proporção de massa muscular e gordura, e outros indicadores, como circunferência abdominal e níveis de atividade física, são fundamentais para avaliar o bem-estar. Avaliar esses fatores oferece uma visão mais precisa do estado de saúde e orienta melhor as intervenções.",
-        "porQueImporta": "Entender que o peso não é o único critério ajuda a evitar diagnósticos simplistas e a promover cuidados mais adequados.",
-        "category": "saude",
-        "sources": [
-          {
-            "name": "Drauzio Varella",
-            "url": "https://drauziovarella.uol.com.br/videos/o-peso-nao-e-o-unico-parametro-de-saude-o-que-observar-alem-da-balanca/"
-          }
-        ],
-        "updatedAt": "2026-11-26T21:31:00.000Z"
       }
     ],
     "esportes": [
       {
-        "clusterId": "4b5759be4bacaefc",
-        "slug": "f77cd471c5a7fc1c",
-        "titulo": "George Russell conquista pole no GP do Catar",
-        "resumo": "George Russell garantiu a pole position do Grande Prêmio do Catar, superando Kimi Antonelli por 0,128 segundos. Gabriel Bortoleto terminou em 13º, enquanto Rafael Câmara foi punido com a perda de três posições e largará em 18º. A classificação foi dominada pela Mercedes, que obteve a dobradinha na primeira fila.",
-        "porQueImporta": "Define a vantagem inicial da Mercedes na corrida e impacta a posição de largada dos pilotos brasileiros.",
+        "clusterId": "dc2e574b5fe2b3c6",
+        "slug": "948bb1b6e1d03ad4",
+        "titulo": "Muslera anuncia aposentadoria após derrota do Estudiantes na final da Libertadores",
+        "resumo": "O goleiro uruguaio Fernando Muslera, do Estudiantes de La Plata, encerrou sua carreira profissional aos 40 anos depois da derrota por 1 a 0 para o Palmeiras na final da Copa Libertadores, no Estádio Centenário, em Montevidéu. O título do Palmeiras, conquistado com gol de Ramón Sosa, marcou o tetracampeonato do clube paulista e o fim da carreira de Muslera em seu país natal. Muslera expressou satisfação em ter encerrado sua trajetória no gramado uruguaio.",
+        "porQueImporta": "A aposentadoria de um dos goleiros mais experientes da América e o triunfo do Palmeiras reforçam a importância da Libertadores como palco de encerramentos de carreira e conquistas históricas.",
+        "category": "esportes",
+        "sources": [
+          {
+            "name": "CartaCapital",
+            "url": "https://www.cartacapital.com.br/esporte/muslera-do-estudiantes-anuncia-aposentadoria-apos-vice-da-libertadores-para-o-palmeiras/"
+          },
+          {
+            "name": "GE",
+            "url": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/11/28/goleiro-do-estudiantes-muslera-anuncia-aposentadoria-apos-perder-a-libertadores-para-o-palmeiras.ghtml"
+          },
+          {
+            "name": "InfoMoney",
+            "url": "https://www.infomoney.com.br/esportes/palmeiras-tem-sosa-com-heroi-bate-o-estudiantes-e-conquista-o-tetra-da-libertadores/"
+          },
+          {
+            "name": "Veja",
+            "url": "https://veja.abril.com.br/esporte/palmeiras-derrota-estudiantes-e-se-torna-tetracampeao-da-copa-conmbebol-libertadores/"
+          },
+          {
+            "name": "CNN Brasil",
+            "url": "https://www.cnnbrasil.com.br/esportes/futebol/palmeiras/palmeiras-fatura-premiacao-milionaria-com-titulo-da-libertadores/"
+          },
+          {
+            "name": "Exame",
+            "url": "https://exame.com/esporte/palmeiras-vence-estudiantes-por-1-a-0-e-conquista-a-libertadores-em-montevideu/"
+          }
+        ],
+        "updatedAt": "2026-11-28T23:34:09.000Z",
+        "imageUrl": "https://www.cartacapital.com.br/wp-content/uploads/2026/11/palmeiras-v-estudiantes-final-copa-conmebol-libertadores-2026-9-1024x683.jpg"
+      },
+      {
+        "clusterId": "50b0039bcb498ec4",
+        "slug": "f6d72498b54121ab",
+        "titulo": "Abel Ferreira conquista terceiro título da Libertadores com Palmeiras",
+        "resumo": "O técnico Abel Ferreira venceu a Conmebol Libertadores pela terceira vez, tornando-se o primeiro treinador brasileiro a alcançar três títulos da competição. A vitória foi por 1 a 0 sobre o Estudiantes, em Montevidéu, e marcou o 12º título do Palmeiras no período de seis anos de Abel. O treinador e o jogador Gustavo Gómez ampliaram seus recordes como maiores campeões da história do clube.",
+        "porQueImporta": "O feito consolida Abel Ferreira como referência no futebol brasileiro e destaca o Palmeiras como potência continental.",
         "category": "esportes",
         "sources": [
           {
             "name": "Metrópoles",
-            "url": "https://www.metropoles.com/esportes/f1-russell-conquista-pole-no-gp-do-catar-bortoleto-e-13o-e-camara-18o"
-          },
-          {
-            "name": "GE",
-            "url": "https://ge.globo.com/motor/formula-1/noticia/2026/11/28/camara-perde-tres-posicoes-por-atrapalhar-bortoleto-na-classificacao-do-catar.ghtml"
+            "url": "https://www.metropoles.com/esportes/abel-ferreira-se-torna-2-tecnico-com-mais-libertadores-na-historia"
           },
           {
             "name": "CNN Brasil",
-            "url": "https://www.cnnbrasil.com.br/esportes/automobilismo/russell-conquista-a-pole-position-no-catar-antonelli-demonstra-irritacao/"
-          }
-        ],
-        "updatedAt": "2026-11-28T20:37:06.000Z",
-        "imageUrl": "https://images.metroimg.com/2026/08/russell-f1-holanda.jpg"
-      },
-      {
-        "clusterId": "abe657db160a5be1",
-        "slug": "485f7c29162dc5b8",
-        "titulo": "Vila Nova conquista acesso à Série A após 41 anos",
-        "resumo": "O Vila Nova venceu o Atlético-GO por 2 a 0 na segunda fase dos playoffs, garantindo a vaga na Série A do Campeonato Brasileiro. Foi a primeira vez que o clube goiano se classificou para a elite nacional, e o Tigre será o único time do estado na competição. A conquista foi celebrada com homenagens a jogadores e familiares, e o clube planeja disputar a Série A em 2027.",
-        "porQueImporta": "O acesso marca a estreia do Vila Nova na Série A e destaca a singularidade de ser o único clube goiano na elite nacional.",
-        "category": "esportes",
-        "sources": [
+            "url": "https://www.cnnbrasil.com.br/esportes/futebol/palmeiras/abel-ferreira-emocao-e-protestos-na-final-da-libertadores/"
+          },
           {
             "name": "GE",
-            "url": "https://ge.globo.com/go/futebol/times/vila-nova/noticia/2026/11/28/vila-nova-sera-o-unico-clube-goiano-na-serie-a-pela-primeira-vez.ghtml"
-          },
-          {
-            "name": "CartaCapital",
-            "url": "https://www.cartacapital.com.br/esporte/jogador-preso-em-mesma-operacao-que-david-do-vasco-e-homenageado-em-acesso-do-vila-nova/"
-          },
-          {
-            "name": "G1",
-            "url": "https://g1.globo.com/go/goias/noticia/2026/11/28/pai-de-felipe-araujo-percorre-gramado-de-joelhos-apos-vila-nova-garantir-acesso-a-serie-a-cantor-comemorou-ao-lado-da-familia.ghtml"
+            "url": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/11/28/abel-ferreira-e-gustavo-gomez-ampliam-recorde-como-maiores-campeoes-da-historia-do-palmeiras.ghtml"
           }
         ],
-        "updatedAt": "2026-11-28T19:00:01.000Z",
-        "imageUrl": "https://s2-ge.glbimg.com/5Y4DuPS941sxce8wzCzBT_KE2HI=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/3/1/yu3Nz0Teim1xAhiuPbxA/vila-nova-foto.png"
+        "updatedAt": "2026-11-28T22:48:57.000Z",
+        "imageUrl": "https://images.metroimg.com/2026/10/abel-ferreira-6-anos-palmeiras.jpg"
       },
       {
-        "clusterId": "22fb48c2d2a892b7",
-        "slug": "395a2c6bd20d30c4",
-        "titulo": "Botafogo enfrenta Bahia na penúltima rodada do Brasileirão",
-        "resumo": "O Botafogo e o Bahia se enfrentarão neste sábado, 28, na 37ª rodada do Campeonato Brasileiro. O jogo é decisivo para o Botafogo, que precisa vencer para garantir a permanência na elite do futebol brasileiro. A partida pode ser influenciada pelo resultado da final da Libertadores, que determinará a sétima vaga para a próxima edição da competição intercontinental. O Botafogo está em busca de uma vitória para evitar o rebaixamento.",
-        "porQueImporta": "O resultado pode decidir a permanência do Botafogo na Série A.",
+        "clusterId": "bce1231a6f49a352",
+        "slug": "02b4840cfbab2a20",
+        "titulo": "Botafogo enfrenta Bahia na 37ª rodada do campeonato",
+        "resumo": "O jogo entre Botafogo e Bahia está marcado para as 21h, no Estádio Nilton Santos, Engenhão. O Bahia divulgou a lista de 25 jogadores, com as ausências de Acevedo e Everaldo, que foram expulso na partida anterior. Ambas as equipes buscam melhorar suas posições na competição.",
+        "porQueImporta": "O resultado pode influenciar a classificação das equipes na temporada.",
         "category": "esportes",
         "sources": [
-          {
-            "name": "Veja",
-            "url": "https://veja.abril.com.br/esporte/botafogo-x-bahia-no-brasileirao-onde-assistir-horario-e-escalacoes-2/"
-          },
           {
             "name": "GE",
             "url": "https://ge.globo.com/rj/futebol/brasileirao-serie-a/jogo/28-11-2026/botafogo-bahia.ghtml"
           },
           {
-            "name": "CartaCapital",
-            "url": "https://www.cartacapital.com.br/esporte/jogando-para-escapar-de-um-possivel-rebaixamento-botafogo-recebe-o-bahia-pelo-brasileirao/"
+            "name": "InfoMoney",
+            "url": "https://www.infomoney.com.br/esportes/botafogo-bahia-onde-assistir-2/"
           }
         ],
-        "updatedAt": "2026-11-28T17:30:46.000Z",
-        "imageUrl": "https://veja.abril.com.br/wp-content/uploads/2025/07/GettyImages-2211587454.jpg"
+        "updatedAt": "2026-11-29T01:44:40.000Z",
+        "imageUrl": "https://www.infomoney.com.br/wp-content/uploads/2026/11/thumb-botafogo-x-bahia.jpg?fit=300%2C191&amp;quality=70&amp;strip=all"
       },
       {
-        "clusterId": "0f27ce2872fb7c1b",
-        "slug": "c113d68f646caf2c",
-        "titulo": "Palmeiras enfrenta Estudiantes na final da Libertadores em Montevidéu",
-        "resumo": "O Palmeiras e o Estudiantes disputarão a decisão da Conmebol Libertadores no Estádio Centenário, em Montevidéu, neste sábado, às 17h (horário de Brasília). O técnico Abel Ferreira deve titularizar o atacante Sosa, enquanto Murilo e Piquerez retornam ao time. O jogo é transmitido ao vivo pela Globo e pela ge TV, e o vencedor receberá prêmio milionário e vaga em competições internacionais.",
-        "porQueImporta": "A final decide o campeão continental e influencia a participação em torneios globais.",
-        "category": "esportes",
-        "sources": [
-          {
-            "name": "GE",
-            "url": "https://ge.globo.com/sp/futebol/libertadores/jogo/28-11-2026/palmeiras-estudiantes-lp.ghtml"
-          },
-          {
-            "name": "CNN Brasil",
-            "url": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/libertadores-da-america/palmeiras-x-estudiantes-assista-a-transmissao-ao-vivo-da-libertadores/"
-          }
-        ],
-        "updatedAt": "2026-11-28T20:46:01.000Z",
-        "imageUrl": "https://s2-ge.glbimg.com/0dgEQFcKtJz3eRP5fYx_vhzAvsc=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/d/l/2LPjn3QdWms5GSLEPEjg/whatsapp-image-2026-11-28-at-15.10.50.jpeg"
-      },
-      {
-        "clusterId": "b55b2118f27ea460",
-        "slug": "d22d9c230ce0e184",
-        "titulo": "Chapecoense homenageada na Libertadores pelos 10 anos da tragédia",
-        "resumo": "Na final da Libertadores, o Estádio Centenário iniciou com um minuto de silêncio em homenagem à Chapecoense, celebrando a década desde o acidente aéreo. O gesto ocorreu antes do jogo entre Palmeiras e Estudiantes. A memória do desastre permanece viva na comunidade do clube e no futebol sul-americano.",
-        "porQueImporta": "Reforça a memória e o legado da Chapecoense no cenário esportivo internacional.",
+        "clusterId": "e9caa34472566f19",
+        "slug": "1873cd600e870041",
+        "titulo": "Fortaleza vence Criciúma e volta à Série A",
+        "resumo": "O Fortaleza venceu o Criciúma por 2 a 0 no Castelão, com gols de Maílton e Lucas Gazal, garantindo o acesso à primeira divisão. O jogo contou com o maior público da Série B de 2026, com 56.422 espectadores. O triunfo encerra o ano de ausência do clube na Série A e consolida a liderança da torcida no campeonato.",
+        "porQueImporta": "A vitória assegura o retorno do Fortaleza à elite do futebol brasileiro, impactando sua posição financeira e competitiva.",
         "category": "esportes",
         "sources": [
           {
             "name": "Metrópoles",
-            "url": "https://www.metropoles.com/esportes/chapecoense-e-homenageada-na-libertadores-pelos-10-anos-da-tragedia"
+            "url": "https://www.metropoles.com/esportes/fortaleza-vence-o-criciuma-e-esta-de-volta-a-primeira-divisao-apos-um-ano"
           },
           {
             "name": "GE",
-            "url": "https://ge.globo.com/sc/blogs/em-cima-do-lance/post/2026/11/28/chapecoense-e-os-10-anos-de-uma-saudade-que-nao-passa.ghtml"
+            "url": "https://ge.globo.com/ce/futebol/brasileirao-serie-b/jogo/28-11-2026/fortaleza-criciuma.ghtml"
           }
         ],
-        "updatedAt": "2026-11-28T20:20:15.000Z",
-        "imageUrl": "https://images.metroimg.com/2026/11/palmeiras-minuto-de-silencio-chapecoense-final-libertadores.jpg"
-      },
-      {
-        "clusterId": "19626b677a14c2d2",
-        "slug": "4544552632cbbbea",
-        "titulo": "Canadá garante vaga na Copa do Mundo Feminina 2027 após goleada sobre Panamá",
-        "resumo": "A seleção canadense, comandada por Casey Stoney, venceu o Panamá por 4 a 0 nas quartas de final da Concacaf W Championship, competição classificatória para o Mundial. Shelina Zadorsky abriu o placar aos 13 minutos, Evelyne Viens marcou dois gols e Annabelle Chukwu completou o resultado. A vitória assegura a 21ª vaga da Concacaf na Copa do Mundo Feminina de 2027, que será sediada no Brasil.",
-        "porQueImporta": "A conquista confirma a presença do Canadá no torneio mais importante do futebol feminino mundial.",
-        "category": "esportes",
-        "sources": [
-          {
-            "name": "GE",
-            "url": "https://ge.globo.com/futebol/copa-do-mundo/noticia/2026/11/28/copa-do-mundo-feminina-2027-canada-goleia-o-panama-e-garante-classificacao.ghtml"
-          },
-          {
-            "name": "CNN Brasil",
-            "url": "https://www.cnnbrasil.com.br/esportes/futebol/copa-do-mundo/eua-e-jamaica-garantem-vaga-na-copa-do-mundo-feminina-2027/"
-          }
-        ],
-        "updatedAt": "2026-11-28T19:55:52.000Z",
-        "imageUrl": "https://s2-ge.glbimg.com/l9l-iEu4fk6H_4dElwj_rv3kjK0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/k/E/0cBojhSsq5cgJsmP9CAA/2026-11-28t171313z-2033727229-mt1usatoday30464120-rtrmadp-3-soccer-soccer-concacaf-w-championship-quarterfinal-panama-v-canada.jpg"
-      },
-      {
-        "clusterId": "0586cdc5b49c3a5c",
-        "slug": "4dfaaeeaefbb9d25",
-        "titulo": "Corinthians enfrenta Grêmio com dúvidas na escalação e questões salariais",
-        "resumo": "O técnico Clarence Seedorf terá força máxima no Corinthians para o duelo contra o Grêmio, mas ainda há incertezas sobre a zaga, o meio‑campo e o ataque. O Grêmio chega com 25 jogadores, mas o volante Noriega permanece suspenso. Seedorf demonstra confiança no elenco, enquanto o presidente Osmar Stabile reconhece que atrasos salariais afetam o relacionamento com os atletas.",
-        "porQueImporta": "O resultado determinará a permanência de ambos os clubes na elite do Campeonato Brasileiro.",
-        "category": "esportes",
-        "sources": [
-          {
-            "name": "GE",
-            "url": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/11/28/escalacao-do-corinthians-seedorf-faz-misterio-mas-tera-forca-maxima-para-enfrentar-o-gremio.ghtml"
-          },
-          {
-            "name": "CNN Brasil",
-            "url": "https://www.cnnbrasil.com.br/esportes/futebol/corinthians/atraso-salarial-no-corinthians-nao-interfere-diz-presidente/"
-          }
-        ],
-        "updatedAt": "2026-11-28T19:44:41.000Z",
-        "imageUrl": "https://s2-ge.glbimg.com/4dKGXM3t3ZFYO9-usABW07ZyTkM=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/e/C/GOIfBwSBWoGukcjW24eQ/4041f644-28c1-421b-a8b3-adc9a91a6edf.jpg"
+        "updatedAt": "2026-11-29T01:24:46.000Z",
+        "imageUrl": "https://images.metroimg.com/2026/11/fortaleza-ec-acesso.jpg"
       },
       {
         "clusterId": "2a381ca1f4a2cadb",
@@ -1288,7 +1236,67 @@
             "url": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/futebol-ingles/manchester-united-e-goleado-em-dia-de-estreia-de-pochettino-em-old-trafford/"
           }
         ],
-        "updatedAt": "2026-11-28T19:14:40.000Z"
+        "updatedAt": "2026-11-29T00:26:58.000Z"
+      },
+      {
+        "clusterId": "946acfe17c051124",
+        "slug": "a3b1183917fd35f6",
+        "titulo": "Leila Pereira cumpre promessa e dança funk após Palmeiras conquistar título da Libertadores",
+        "resumo": "A presidente do Palmeiras, Leila Pereira, cumpriu a promessa feita durante a semana e dançou funk com os jogadores do clube no gramado do Estádio Centenário, em Montevidéu, após a vitória sobre o Estudiantes. A celebração ocorreu logo após a conquista do título da Libertadores. A presidente destacou que a dança foi com os jogadores, incluindo Vitor Roque e Barboza, e que foi um momento de alegria coletiva.",
+        "porQueImporta": "A ação reforça a imagem de liderança e celebração do clube, mostrando o envolvimento da presidência nas conquistas esportivas.",
+        "category": "esportes",
+        "sources": [
+          {
+            "name": "Metrópoles",
+            "url": "https://www.metropoles.com/esportes/leila-pereira-cumpre-promessa-e-danca-funk-apos-titulo-da-libertadores"
+          },
+          {
+            "name": "GE",
+            "url": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/11/28/leila-pereira-cumpre-promessa-e-danca-funk-com-titulo-da-libertadores-conquistado-pelo-palmeiras.ghtml"
+          }
+        ],
+        "updatedAt": "2026-11-28T23:48:02.000Z",
+        "imageUrl": "https://images.metroimg.com/2026/11/leila-pereira-palmeiras.jpg"
+      },
+      {
+        "clusterId": "788a5ece5f2ade21",
+        "slug": "05deafbe88a5e95b",
+        "titulo": "Rafael Câmara perde três posições na classificação do GP do Catar",
+        "resumo": "O piloto da Haas, Rafael Câmara, foi punido com a perda de três posições no grid após atrapalhar a volta rápida de Gabriel Bortoleto durante a sessão de qualificação. Ele estava em 15º e largará em 18º. O incidente ocorreu quando Bortoleto, da Audi, estava em lap. A punição foi aplicada pelos comissários da FIA.",
+        "porQueImporta": "A mudança de posição afeta a estratégia de corrida e a competitividade da equipe Haas no Grande Prêmio do Catar.",
+        "category": "esportes",
+        "sources": [
+          {
+            "name": "GE",
+            "url": "https://ge.globo.com/motor/formula-1/noticia/2026/11/28/rafa-camara-justifica-incidente-com-bortoleto-na-classificacao-no-catar.ghtml"
+          },
+          {
+            "name": "CNN Brasil",
+            "url": "https://www.cnnbrasil.com.br/esportes/automobilismo/f1-camara-e-punido-e-perde-posicoes-no-grid-do-gp-catar/"
+          }
+        ],
+        "updatedAt": "2026-11-28T22:16:04.000Z",
+        "imageUrl": "https://s2-ge.glbimg.com/2MdVcTUekOUfPtpb4fGG1baJbr0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/g/E/zOKdgEQBihArhvveEugg/afp-20261128-d8wv7zp-v1-highres-autoprixf1qatqualifying.jpg"
+      },
+      {
+        "clusterId": "7943646a17213b80",
+        "slug": "49f110d2da8bec7d",
+        "titulo": "Adolescente de 16 anos é morto a facadas em praça em Palmas",
+        "resumo": "Um adolescente de 16 anos, Fabio Rodrigues de Souza Junior, foi assassinado na tarde de sábado (28) em uma praça na quadra 1.203 Sul, em Palmas. O crime ocorreu com golpes de arma branca, segundo a Secretaria da Segurança Pública do Tocantins. Nenhum suspeito foi localizado até a última atualização da reportagem. O corpo foi removido pelo IML de Palmas.",
+        "porQueImporta": "O caso destaca a violência contra jovens na região sul de Palmas.",
+        "category": "esportes",
+        "sources": [
+          {
+            "name": "G1",
+            "url": "https://g1.globo.com/to/tocantins/noticia/2026/11/28/adolescente-de-16-anos-e-morto-a-facadas-em-praca-na-regiao-sul-de-palmas.ghtml"
+          },
+          {
+            "name": "GE",
+            "url": "https://ge.globo.com/to/futebol/futebol-feminino/noticia/2026/11/28/copa-palmas-de-futebol-feminino-sub-17-comeca-com-chuva-de-gols-neste-sabado.ghtml"
+          }
+        ],
+        "updatedAt": "2026-11-28T21:52:52.000Z",
+        "imageUrl": "https://s2-g1.glbimg.com/wsGfGDD3pyBM6o9PqTWT0TJW9cg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/S/N/HlgHXfSRCE02SGjnZQgA/carro-iml-palmas.png"
       }
     ],
     "entretenimento": [
@@ -1311,6 +1319,22 @@
         ],
         "updatedAt": "2026-11-28T17:50:50.000Z",
         "imageUrl": "https://s2-g1.glbimg.com/1yL_91xi17000eY-yMDOvHImZrU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/I/4/ejUf7iQyaUJGjlBAOCeg/fotos-g1-1920-x-1080-px-1-.png"
+      },
+      {
+        "clusterId": "fc38e97987ccfc84",
+        "slug": "05d3206a33561f5a",
+        "titulo": "Joanna e Karen Keldani lançam EP de Natal",
+        "resumo": "A cantora Joanna, conhecida na MPB desde 1979, lançou o EP \"Duas vozes e um só Natal\" em 27 de novembro. O disco reúne repertório natalino e conta com a participação da cantora Karen Keldani, também do cenário musical católico. O projeto marca a primeira colaboração entre as duas artistas e traz um retorno ao tema religioso após 24 anos desde o álbum \"Joanna em oração\".",
+        "porQueImporta": "O lançamento reforça a presença de artistas brasileiros no mercado de música natalina, oferecendo novas opções para o público religioso e de MPB.",
+        "category": "entretenimento",
+        "sources": [
+          {
+            "name": "G1",
+            "url": "https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2026/11/28/joanna-se-une-a-cantora-de-musica-crista-karen-keldani-em-ep-de-natal.ghtml"
+          }
+        ],
+        "updatedAt": "2026-11-28T19:37:44.000Z",
+        "imageUrl": "https://s2-g1.glbimg.com/gTHWnFLiQxoPM0cDNw_Q9xarSU0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Q/S/BV57KvSm2gaJPrzE9vbg/joannakaren.jpg"
       },
       {
         "clusterId": "7e4cf919a2c08253",
@@ -1379,9 +1403,9 @@
       {
         "clusterId": "0c002db719ed4e00",
         "slug": "f96afa569faa4643",
-        "titulo": "Zeca Veloso lança single 'Máquina do Rio' com rap de Xamã",
-        "resumo": "Zeca Veloso lançou o single 'Máquina do Rio', reciclando a faixa do seu álbum solo 'Boas novas' de 2025. A nova versão conta com rap de Xamã Lucas Nogueira, ampliando a colaboração entre os artistas. O lançamento ocorre um ano após o álbum, reforçando a presença de Zeca na cena musical digital.",
-        "porQueImporta": "Mostra a estratégia de reciclagem de conteúdo e colaboração entre artistas para manter relevância na indústria musical.",
+        "titulo": "Zeca Veloso lança single \"Máquina do Rio\" com rap de Xamã",
+        "resumo": "O cantor carioca Zeca Veloso lançou o single \"Máquina do Rio\", reciclando a faixa do seu álbum solo \"Boas novas\" de 2025. A nova versão conta com rap de Xamã Lucas Nogueira, ampliando o alcance da música na era digital. O lançamento reforça a presença de Veloso na cena musical contemporânea.",
+        "porQueImporta": "Mostra a estratégia de reutilização de material musical para manter relevância e engajamento com o público.",
         "category": "entretenimento",
         "sources": [
           {
@@ -1395,9 +1419,9 @@
       {
         "clusterId": "53e10347efc8f108",
         "slug": "2848eea4be5f8fbb",
-        "titulo": "Djavan regrava balada de 1999 com Mariza em novo álbum",
-        "resumo": "Djavan e a cantora portuguesa Mariza gravaram uma nova versão da balada ‘Um amor puro’, lançada em 1999, para o álbum ‘Amor’. A gravação foi feita durante a turnê comemorativa dos 50 anos de carreira de Djavan em Lisboa. O dueto foi apresentado ao público português no show ‘Djavanear 50 anos – Só sucessos’ na Meo Arena, em 11 de outubro. A faixa faz parte do álbum ‘Amor’, que foi lançado em 27 de novembro.",
-        "porQueImporta": "A colaboração reúne dois artistas de destaque no cenário musical brasileiro e português, ampliando o alcance da obra original.",
+        "titulo": "Djavan regrava balada de 1999 em dueto com Mariza",
+        "resumo": "Djavan e a cantora portuguesa Mariza gravaram a balada ‘Um amor puro’, lançada em 1999, para o álbum ‘Amor’. A gravação foi feita durante a turnê comemorativa dos 50 anos de carreira de Djavan em Lisboa. O dueto foi apresentado ao público português no show ‘Djavanear 50 anos – Só sucessos’ na Meo Arena, em 11 de outubro. O álbum foi lançado em 27 de novembro.",
+        "porQueImporta": "A colaboração reúne dois artistas de destaque no cenário musical lusófono, reforçando a continuidade e renovação de clássicos da música brasileira.",
         "category": "entretenimento",
         "sources": [
           {
@@ -1407,22 +1431,6 @@
         ],
         "updatedAt": "2026-11-27T13:01:30.000Z",
         "imageUrl": "https://s2-g1.glbimg.com/F58OjN8pvYhwCpahcX4ofKYbE1I=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/R/j/mqF9JiQk6CAebuo4titA/djavanpriscilaprade.jpg"
-      },
-      {
-        "clusterId": "f68f749eaf1f5563",
-        "slug": "ffc45b76dfbd75bf",
-        "titulo": "Brad Pitt retorna como Cliff Booth em novo filme dirigido por David Fincher",
-        "resumo": "O longa‑metragem \"As Novas Desventuras de Cliff Booth\" estreou em cinemas no dia 25 de novembro e chegará à Netflix em 23 de dezembro. Dirigido por David Fincher, o filme conta com Brad Pitt no papel principal e foi escrito por Quentin Tarantino, criador da obra original de 2019. A produção foi bem recebida pelo público, que achou a surpresa agradável, apesar de pouca expectativa inicial.",
-        "porQueImporta": "O filme reúne nomes de destaque e amplia o universo de Tarantino, atraindo atenção de fãs e críticos.",
-        "category": "entretenimento",
-        "sources": [
-          {
-            "name": "G1",
-            "url": "https://g1.globo.com/pop-arte/cinema/noticia/2026/11/27/com-brad-pitt-carismatico-as-novas-desventuras-de-cliff-booth-diverte-do-inicio-ao-fim-g1-ja-viu.ghtml"
-          }
-        ],
-        "updatedAt": "2026-11-27T07:00:00.000Z",
-        "imageUrl": "https://s2-g1.glbimg.com/jROaU85DHuPPJ8oVW3tab6tP5aE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/X/o/2THjSkRBGFu0hVAQNpAQ/ufp25-r4-rec709-2p4gamma-6188x3240-20260828.0363314-r2.jpg"
       }
     ]
   }
