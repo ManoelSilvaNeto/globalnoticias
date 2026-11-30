@@ -1,66 +1,98 @@
 {
-  "date": "2026-11-29",
-  "generatedAt": "2026-11-30T01:51:37.460Z",
+  "date": "2026-11-30",
+  "generatedAt": "2026-11-30T11:19:11.133Z",
   "home": [
     {
-      "clusterId": "180959035bef7004",
-      "slug": "9280d755cf70d1d3",
-      "titulo": "Eleições na Espanha resultam em vitória da direita e fim do governo de Pedro Sánchez",
-      "resumo": "O Partido Popular (PP) venceu as eleições legislativas, obtendo 132 cadeiras, enquanto o PSOE de Pedro Sánchez ficou com 116. O partido de extrema-direita Vox conquistou 52 assentos, permitindo ao PP formar governo com seu apoio. Sánchez reconheceu a derrota e se despediu do cargo, enquanto o líder do PP, Alberto Núñez Feijóo, será o próximo primeiro-ministro. A vitória encerra oito anos de governo socialista e marca a entrada da direita no poder pela primeira vez desde a ditadura de Franco.",
-      "porQueImporta": "O resultado altera o equilíbrio político da Espanha, influenciando políticas internas e a relação com a União Europeia.",
-      "category": "politica",
+      "clusterId": "26bc655f183cdc92",
+      "slug": "7c27bf390d3dec6e",
+      "titulo": "Partido Popular vence eleições na Espanha e pode formar governo com Vox",
+      "resumo": "O Partido Popular (PP) obteve 32,4% dos votos e 132 assentos no Congresso, formando a maior bancada. Com a aliança com o Vox, o PP teria 185 cadeiras, suficiente para eleger Alberto Núñez Feijóo como presidente do governo. A vitória encerra oito anos de governo socialista de Pedro Sánchez. A inclusão do Vox no governo seria a primeira vez que a extrema direita teria participação no executivo nacional desde 1975.",
+      "porQueImporta": "A mudança de orientação política pode afetar políticas de imigração e relações comerciais da Espanha com a UE e o Mercosul.",
+      "category": "mundo",
       "sources": [
         {
-          "name": "Poder360",
-          "url": "https://www.poder360.com.br/poder-congresso/janones-lamenta-derrota-de-sanchez-na-espanha/"
+          "name": "G1",
+          "url": "https://g1.globo.com/mundo/noticia/2026/11/30/nobel-da-paz-maria-corina-machado-parabeniza-lider-da-extrema-direita-da-espanha-apos-resultado-de-eleicoes.ghtml"
         },
         {
-          "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/mundo/trump-sobre-derrota-de-sanchez-nas-eleicoes-da-espanha-isso-e-uma-otima-noticia/"
+          "name": "Veja",
+          "url": "https://veja.abril.com.br/mundo/quem-e-alberto-nunez-feijoo-figura-anti-sanchez-que-deve-ser-o-novo-chefe-de-governo-da-espanha/"
+        },
+        {
+          "name": "BBC Brasil",
+          "url": "https://www.bbc.com/portuguese/articles/cmq8l3vqyl4zo?at_medium=RSS&at_campaign=rss"
         },
         {
           "name": "CartaCapital",
-          "url": "https://www.cartacapital.com.br/mundo/sanchez-reconhece-derrota-na-espanha-e-uma-noite-triste-para-o-nosso-pais/"
+          "url": "https://www.cartacapital.com.br/mundo/quem-e-alberto-nunez-feijoo-que-se-prepara-para-suceder-sanchez-na-espanha/"
+        },
+        {
+          "name": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/internacional/espanha-direita-derrota-sanchez-e-abre-caminho-para-governo-do-pp-com-vox/"
         },
         {
           "name": "DW Brasil",
           "url": "https://www.dw.com/pt-br/direita-vence-eleição-na-espanha-e-deve-decretar-fim-do-governo-do-socialista-pedro-sánchez/a-80092874?maca=bra-rss-br-all-1030-rdf"
         },
         {
-          "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/internacional/sanchez-reconhece-reves-nas-eleicoes-da-espanha-noite-triste-para-o-pais/"
-        },
+          "name": "Exame",
+          "url": "https://exame.com/mundo/direita-vence-eleicoes-na-espanha-o-que-muda-para-o-brasil-e-para-a-uniao-europeia/"
+        }
+      ],
+      "updatedAt": "2026-11-30T10:27:14.000Z",
+      "imageUrl": "https://s2-g1.glbimg.com/5wmpn8g378_0SLjODw7zRflwD7Q=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/V/k/VwMcLQQyKB5BxjYBVPOA/montagem-horizontal-1280x720px.jpg"
+    },
+    {
+      "clusterId": "45fb4a94ab51be69",
+      "slug": "c53911f1e0636997",
+      "titulo": "Pedro Sánchez renuncia à liderança do Partido Socialista após derrota nas eleições espanholas",
+      "resumo": "O primeiro-ministro Pedro Sánchez anunciou sua renúncia como secretário-geral do PSOE e como deputado, mantendo o cargo de chefe de governo até a formação de novo governo. A decisão ocorreu após o PSOE perder a maioria no Parlamento, com o PP e aliados conservadores obtendo 184 cadeiras. Sánchez reconheceu a derrota e parabenizou o líder do PP, Alberto Núñez Feijóo, pela vitória. A mudança de liderança ocorre enquanto o país aguarda a formação de um governo que precisará do apoio do Vox para alcançar maioria.",
+      "porQueImporta": "A saída de Sánchez pode alterar a dinâmica política espanhola e influenciar a composição do próximo governo.",
+      "category": "geral",
+      "sources": [
         {
           "name": "Veja",
-          "url": "https://veja.abril.com.br/mundo/boca-de-urna-aponta-maioria-de-direita-na-espanha-sanchez-pode-deixar-o-poder/"
+          "url": "https://veja.abril.com.br/mundo/a-decisao-de-pedro-sanchez-sobre-lideranca-do-partido-socialista-apos-derrota-nas-eleicoes-da-espanha/"
+        },
+        {
+          "name": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/internacional/sanchez-renuncia-a-lideranca-do-partido-socialista-apos-derrota-na-espanha/"
+        },
+        {
+          "name": "Metrópoles",
+          "url": "https://www.metropoles.com/mundo/as-urnas-falaram-diz-sanchez-ao-reconhecer-derrota-nas-eleicoes"
         },
         {
           "name": "G1",
-          "url": "https://g1.globo.com/mundo/noticia/2026/11/29/eleicoes-espanha.ghtml"
+          "url": "https://g1.globo.com/mundo/noticia/2026/11/30/sanchez-reune-cupula-do-partido-socialista-apos-derrota-nas-eleicoes-da-espanha.ghtml"
         },
         {
           "name": "Exame",
-          "url": "https://exame.com/mundo/votacao-termina-na-espanha-e-boca-de-urna-aponta-direita-a-frente-de-sanchez/"
+          "url": "https://exame.com/mundo/sanchez-renuncia-o-cargo-de-lideranca-no-psoe-apos-derrota-eleitoral-na-espanha/"
+        },
+        {
+          "name": "CartaCapital",
+          "url": "https://www.cartacapital.com.br/mundo/sanchez-reconhece-derrota-na-espanha-e-uma-noite-triste-para-o-nosso-pais/"
         }
       ],
-      "updatedAt": "2026-11-30T01:33:12.000Z",
-      "imageUrl": "https://www.infomoney.com.br/wp-content/uploads/2026/11/2026-11-24T220218Z_1455087937_RC2KUOAYZ91P_RTRMADP_3_USA-TRUMP.jpg?fit=300%2C201&amp;quality=70&amp;strip=all"
+      "updatedAt": "2026-11-30T11:10:29.000Z",
+      "imageUrl": "https://veja.abril.com.br/wp-content/uploads/2026/11/AFP__20261129__D8ZF7KE__v1__HighRes__SpainElectionPoliticsVote.jpg"
     },
     {
-      "clusterId": "1c3b61bb75cca1e4",
-      "slug": "5540ccc766e0907c",
-      "titulo": "Corinthians vence Grêmio por 3 a 1 e afunda o Tricolor na zona de rebaixamento",
-      "resumo": "O Corinthians venceu o Grêmio por 3 a 1 na Neo Química Arena, garantindo 44 pontos e se aproximando da zona de permanência. O resultado deixou o Grêmio na 18ª posição, mais próximo da Série B. O Inter, que venceu o Bragantino por 1 a 0, subiu para o 17º lugar com 41 pontos. Ambos os clubes ainda precisam de resultados favoráveis em jogos paralelos para evitar o rebaixamento.",
-      "porQueImporta": "O jogo decide a permanência de dois clubes na elite do futebol brasileiro.",
+      "clusterId": "aa97534082be6b25",
+      "slug": "deb7283c9f4d5fcb",
+      "titulo": "Corinthians vence Grêmio por 3 a 1 na 37ª rodada",
+      "resumo": "O Corinthians venceu o Grêmio por 3 a 1 na Neo Química Arena, com Yuri Alberto marcando o primeiro gol. O técnico Renato Portaluppi criticou a atuação do VAR, alegando que a decisão favoreceu o Corinthians. O resultado garante ao Timão quase 100% de chances de permanência na Série A, enquanto o Grêmio entra na última rodada com risco de rebaixamento e ainda enfrenta o problema de expulsão de Wallace.",
+      "porQueImporta": "A partida decide a permanência do Corinthians na primeira divisão e aumenta a pressão sobre o Grêmio para evitar o rebaixamento.",
       "category": "esportes",
       "sources": [
         {
           "name": "GE",
-          "url": "https://ge.globo.com/rs/futebol/brasileirao-serie-a/noticia/2026/11/29/veja-o-que-gremio-e-inter-precisam-para-se-salvar-do-rebaixamento-na-ultima-rodada-do-brasileirao.ghtml"
+          "url": "https://ge.globo.com/rs/futebol/times/gremio/noticia/2026/11/30/renato-questiona-gol-de-yuri-alberto-contra-o-gremio-a-regra-foi-para-beneficiar-o-corinthians.ghtml"
         },
         {
-          "name": "Metrópoles",
-          "url": "https://www.metropoles.com/esportes/corinthians-vence-o-gremio-e-afunda-o-tricolor-na-zona-de-rebaixamento"
+          "name": "CartaCapital",
+          "url": "https://www.cartacapital.com.br/esporte/corinthians-liquida-confronto-direto-contra-gremio-em-17-minutos/"
         },
         {
           "name": "CNN Brasil",
@@ -69,388 +101,232 @@
         {
           "name": "Exame",
           "url": "https://exame.com/esporte/corinthians-vence-gremio-por-3x1-e-deixa-rival-mais-proximo-da-serie-b/"
-        },
-        {
-          "name": "CartaCapital",
-          "url": "https://www.cartacapital.com.br/esporte/corinthians-recebe-gremio-em-confronto-direto-contra-o-rebaixamento-no-brasileirao/"
         }
       ],
-      "updatedAt": "2026-11-30T00:55:22.000Z",
-      "imageUrl": "https://s2-ge.glbimg.com/n4YgY7jyFVnohFv3EMoldaHKrYU=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/A/t/oY61KgSCWhnNPfgcEARg/agif26101117533320.jpg"
+      "updatedAt": "2026-11-30T11:00:01.000Z",
+      "imageUrl": "https://s2-ge.glbimg.com/qH-ZMrIGgbzrryyuy3QpOkLbZEY=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/p/O/ZzZhVoTgaXi4RylFot4A/agif26112920373778.jpg"
     },
     {
-      "clusterId": "b2e4ea5f6a56a84b",
-      "slug": "1202cf7e3e00fadc",
-      "titulo": "Tragédia da Chapecoense: 10 anos depois famílias buscam indenizações",
-      "resumo": "Em 29 de novembro de 2016, o avião que transportava a delegação da Chapecoense caiu na Colômbia, matando 71 de 77 passageiros. Dez anos depois, as famílias das vítimas continuam em processos judiciais buscando indenizações, embora algumas já tenham sido pagas. O acidente permanece um marco doloroso na história do clube e de comunidades afetadas, como a de São José do Rio Preto. O caso também destaca questões de segurança aérea e responsabilidade civil.",
-      "porQueImporta": "A busca por justiça e compensação continua, refletindo o impacto duradouro do acidente na comunidade e no esporte.",
-      "category": "geral",
-      "sources": [
-        {
-          "name": "GE",
-          "url": "https://ge.globo.com/pa/futebol/times/paysandu/noticia/2026/11/29/paysandu-lembra-bruno-rangel-e-sergio-manoel-nos-10-anos-da-tragedia-da-chapecoense.ghtml"
-        },
-        {
-          "name": "Veja",
-          "url": "https://veja.abril.com.br/esporte/o-novo-memorial-dedicado-as-vitimas-da-tragedia-da-chapecoense-que-completa-10-anos/"
-        },
-        {
-          "name": "G1",
-          "url": "https://g1.globo.com/sc/santa-catarina/noticia/2026/11/29/pra-sempre-lembrados-tragedia-chapecoense-completa-10-anos-homenagens-novo-memorial-sc.ghtml"
-        },
-        {
-          "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/esportes/futebol/chapecoense-tragedia-completa-10-anos-com-homenagens-e-busca-por-respostas/"
-        },
-        {
-          "name": "BBC Brasil",
-          "url": "https://www.bbc.com/portuguese/articles/ckge32nj5zvxo?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "updatedAt": "2026-11-30T00:45:39.000Z",
-      "imageUrl": "https://s2-ge.glbimg.com/_KxKAHmXF-sJThL6wWWHkrKpVTI=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/V/q/ifuYA1RE6ak3lYgTBjeQ/1000725068.jpg"
-    },
-    {
-      "clusterId": "c94e0788eb628ff3",
-      "slug": "9516e916e3e494ec",
-      "titulo": "Deputado federal Eunício Oliveira, ex-presidente do Senado, morre em Brasília",
-      "resumo": "Eunício Oliveira, deputado federal pelo MDB do Ceará, faleceu aos 74 anos em Brasília, no Hospital Sírio-Libanês, após tratamento de leucemia e mielodisplasia. Ele havia sido presidente do Senado entre 2017 e 2019 e ministro de Lula. O velório será realizado no Salão Negro do Congresso Nacional. A morte foi lamentada por políticos e pela bancada do MDB.",
-      "porQueImporta": "A perda de um político de destaque na história recente do Senado e do Congresso Nacional.",
+      "clusterId": "55f7ef33cfaffd09",
+      "slug": "451b8052c0e4005f",
+      "titulo": "Anvisa aprova registro de duas novas canetas de semaglutida e liraglutida",
+      "resumo": "A Anvisa aprovou o registro de duas canetas injetáveis, a Moduclick da Althaia e a Conlira da Conlira, contendo semaglutida e liraglutida, respectivamente. Os medicamentos pertencem à classe dos agonistas do receptor GLP‑1 e são indicados para tratamento de obesidade, diabetes tipo 2 e esteato-hepatite. O uso requer prescrição médica e acompanhamento profissional.",
+      "porQueImporta": "A aprovação amplia opções terapêuticas para controle de peso e diabetes no Brasil.",
       "category": "politica",
       "sources": [
         {
-          "name": "Metrópoles",
-          "url": "https://www.metropoles.com/brasil/camilo-santana-lamenta-morte-de-eunicio-oliveira-e-exalta-parceria-no-ce"
-        },
-        {
           "name": "Poder360",
-          "url": "https://www.poder360.com.br/poder-congresso/politicos-lamentam-a-morte-de-eunicio-oliveira/"
+          "url": "https://www.poder360.com.br/poder-saude/anvisa-aprova-2-medicamentos-a-base-de-semaglutida-e-liraglutida/"
         },
         {
           "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/politica/morre-o-deputado-federal-eunicio-oliveira-ex-presidente-do-senado/"
+          "url": "https://www.cnnbrasil.com.br/saude/anvisa-aprova-primeira-caneta-de-semaglutida-sintetica-para-perda-de-peso/"
         },
         {
           "name": "G1",
-          "url": "https://g1.globo.com/ce/ceara/noticia/2026/11/29/eunicio-oliveira-deputado-federal-e-ex-presidente-do-senado-morre.ghtml"
+          "url": "https://g1.globo.com/saude/noticia/2026/11/30/anvisa-aprova-duas-novas-canetas-veja-quais.ghtml"
         }
       ],
-      "updatedAt": "2026-11-30T01:39:26.000Z",
-      "imageUrl": "https://images.metroimg.com/2024/03/01173855/Camilo-Santana-Metropoles-4.jpeg"
+      "updatedAt": "2026-11-30T10:45:34.000Z",
+      "imageUrl": "https://s2-g1.glbimg.com/qW3T0gQZ_lV_cixKuX5phCGf5aM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/6/j/Zc2b5TTIWB6dyFLijP6Q/adobestock-2204300186.jpeg"
     },
     {
-      "clusterId": "e01fba4c17bcca1c",
-      "slug": "7c27bf390d3dec6e",
-      "titulo": "Partido Popular vence eleições na Espanha e pode formar governo com Vox",
-      "resumo": "O Partido Popular (PP) obteve 32,4% dos votos e 132 assentos no Congresso, formando a maior bancada. Com a aliança com o Vox, o PP teria 185 cadeiras, suficiente para eleger Alberto Núñez Feijóo como presidente do governo. A vitória encerra oito anos de governo socialista de Pedro Sánchez. A inclusão do Vox no governo seria a primeira vez que a extrema direita teria participação no executivo nacional desde 1975.",
-      "porQueImporta": "A mudança de orientação política pode afetar políticas de imigração e relações comerciais da Espanha com a UE e o Mercosul.",
-      "category": "economia",
-      "sources": [
-        {
-          "name": "Metrópoles",
-          "url": "https://www.metropoles.com/mundo/feijoo-celebra-vitoria-do-pp-na-espanha-e-diz-que-partido-derrubou-o-muro"
-        },
-        {
-          "name": "G1",
-          "url": "https://g1.globo.com/mundo/noticia/2026/11/29/quem-e-alberto-nunez-feijoo.ghtml"
-        },
-        {
-          "name": "CartaCapital",
-          "url": "https://www.cartacapital.com.br/mundo/direita-e-extrema-direita-conquistam-a-maioria-do-parlamento-espanhol/"
-        },
-        {
-          "name": "Exame",
-          "url": "https://exame.com/mundo/direita-vence-eleicoes-na-espanha-o-que-muda-para-o-brasil-e-para-a-uniao-europeia/"
-        }
-      ],
-      "updatedAt": "2026-11-30T00:34:43.000Z",
-      "imageUrl": "https://images.metroimg.com/2026/11/feijoo-1-ministro.jpg"
-    },
-    {
-      "clusterId": "eedc56816a122efb",
-      "slug": "b61b65687c57f0c2",
-      "titulo": "Vendas de varejo nos EUA sobem 5,8% na Black Friday de 2026 e comércio eletrônico mantém ritmo de crescimento",
-      "resumo": "Na Black Friday de 2026, as vendas no varejo dos EUA aumentaram 5,8%, com o comércio eletrônico registrando crescimento de 13,4% em relação ao ano anterior e as lojas físicas subindo 3,8%. No dia seguinte, o faturamento do comércio eletrônico caiu 1,1%, embora o volume de unidades vendidas tenha avançado 1,4%. Enquanto isso, varejistas alemães expressaram insatisfação com os resultados da Black Friday, com apenas 23% celebrando ganhos. Em paralelo, o Guia de Compras do g1 identificou que Amazon e Magalu lideraram as maiores ofertas, e 48% dos 74 produtos monitorados ainda apresentavam descontos um dia depois, enquanto 43% tiveram preços mais altos.",
-      "porQueImporta": "Os dados mostram a resiliência do comércio eletrônico e a dinâmica de preços pós-Black Friday, relevantes para consumidores e varejistas.",
-      "category": "economia",
-      "sources": [
-        {
-          "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/mundo/vendas-no-varejo-dos-eua-sobem-58-na-black-friday-de-2026-diz-mastercard/"
-        },
-        {
-          "name": "DW Brasil",
-          "url": "https://www.dw.com/pt-br/varejistas-alemães-se-frustram-com-vendas-da-black-friday/a-80092054?maca=bra-rss-br-all-1030-rdf"
-        },
-        {
-          "name": "G1",
-          "url": "https://g1.globo.com/guia/guia-de-compras/black-friday-saiba-qual-loja-ofereceu-mais-descontos.ghtml"
-        },
-        {
-          "name": "Canaltech",
-          "url": "https://canaltech.com.br/smartphone/galaxy-z-fold6-5g-despenca-42-na-amazon-e-bate-menor-preco-da-black-friday-2026/"
-        }
-      ],
-      "updatedAt": "2026-11-29T22:30:00.000Z",
-      "imageUrl": "https://www.infomoney.com.br/wp-content/uploads/2025/11/tamanna-rumee-Wt33T42JNCM-unsplash.jpg?fit=300%2C190&amp;quality=70&amp;strip=all"
-    },
-    {
-      "clusterId": "410a32d2395e96fe",
-      "slug": "ed79844ce1970ed6",
-      "titulo": "Vasco vence Atlético-MG por 2 a 0 na Arena MRV",
-      "resumo": "O Vasco derrotou o Atlético-MG por 2 a 0, com gols de Bruno Duarte e Alan Lescano. A vitória mantém o time na disputa por uma vaga na Libertadores 2027. O técnico Pedro Emanuel destacou a bravura da equipe apesar de momentos de dificuldade. O resultado deixa o Vasco em 10º lugar, com 50 pontos, e a necessidade de vencer o Vitória na última rodada para garantir classificação.",
-      "porQueImporta": "O resultado influencia diretamente na posição do Vasco na tabela e na possibilidade de acesso à Libertadores 2027.",
-      "category": "esportes",
-      "sources": [
-        {
-          "name": "GE",
-          "url": "https://ge.globo.com/futebol/times/vasco/noticia/2026/11/29/pedro-emanuel-analisa-a-vitoria-do-vasco-sobre-o-atletico-mg.ghtml"
-        },
-        {
-          "name": "Metrópoles",
-          "url": "https://www.metropoles.com/esportes/brasileirao-vasco-vence-atletico-mg-por-2-x-0-na-arena-mrv"
-        },
-        {
-          "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/esportes/onde-assistir-atletico-mg-vasco/"
-        }
-      ],
-      "updatedAt": "2026-11-30T01:35:50.000Z",
-      "imageUrl": "https://s2-ge.glbimg.com/jk4ZKPguPV08FFi-47NkuDV1rjA=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/i/b/wOX8a2TrmGza9sArBtyw/agif26112920301139.jpg"
-    },
-    {
-      "clusterId": "c1b1229b4d99731e",
-      "slug": "cfcdc5522acec486",
-      "titulo": "Santos vence Vitória por 3 a 2 no Barradão",
-      "resumo": "Neymar marcou dois gols e deu uma assistência, ultrapassando a marca de 500 gols em sua carreira. O Santos venceu o Vitória por 3 a 2 na 37ª rodada do Campeonato Brasileiro, mantendo a disputa por vaga na Libertadores. O técnico Cuca elogiou a performance de Neymar, que havia sofrido gripe antes do jogo. O Vitória contou com gols de Baralhas e Renê, mas não conseguiu impedir a vitória do Peixe.",
-      "porQueImporta": "O resultado mantém o Santos na briga por vaga na Libertadores e destaca a importância de Neymar na conquista.",
-      "category": "esportes",
-      "sources": [
-        {
-          "name": "GE",
-          "url": "https://ge.globo.com/ba/futebol/brasileirao-serie-a/jogo/29-11-2026/vitoria-santos.ghtml"
-        },
-        {
-          "name": "CartaCapital",
-          "url": "https://www.cartacapital.com.br/esporte/neymar-brilha-santos-vence-o-vitoria-e-segue-vivo-na-briga-por-vaga-na-libertadores/"
-        },
-        {
-          "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/esportes/brasileirao/neymar-faz-dois-santos-bate-vitoria-e-sonha-com-libertadores/"
-        }
-      ],
-      "updatedAt": "2026-11-30T01:11:31.000Z",
-      "imageUrl": "https://s2-ge.glbimg.com/Mf_vdAhujBqzppCB3NaDFXhVScY=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/5/v/rwaLiBSOuvGqBPqhV39w/cuca.jpg"
-    },
-    {
-      "clusterId": "d8917764f4b158e7",
-      "slug": "7982af2da509defa",
-      "titulo": "Incêndio e explosões na Linha 11-Coral interrompem circulação entre Brás e Tatuapé",
-      "resumo": "Um curto‑circuito na fiação da Linha 11-Coral provocou fogo e explosões próximas à estação Brás, no Centro de São Paulo. Passageiros tiveram que desembarcar e caminhar sobre os trilhos enquanto a operação foi suspensa das 19h35 às 20h57. A concessionária Trivia Trens confirmou a interrupção entre Brás e Tatuapé, mas ainda não se pronunciou sobre a causa do incidente.",
-      "porQueImporta": "O evento afetou a mobilidade de milhares de usuários do transporte público na capital.",
-      "category": "geral",
-      "sources": [
-        {
-          "name": "Metrópoles",
-          "url": "https://www.metropoles.com/sao-paulo/explosao-proxima-a-estacao-bras-faz-passageiros-andarem-sobre-os-trilhos"
-        },
-        {
-          "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/video-mostra-fogo-em-trem-na-estacao-bras-passageiros-andam-nos-trilhos/"
-        },
-        {
-          "name": "G1",
-          "url": "https://g1.globo.com/sp/sao-paulo/noticia/2026/11/29/video-incendio-atinge-fiacao-sobre-trilhos-da-linha-11-coral-no-bras-e-circulacao-de-trens-esta-paralisada.ghtml"
-        }
-      ],
-      "updatedAt": "2026-11-30T01:01:19.000Z",
-      "imageUrl": "https://images.metroimg.com/2026/11/whatsapp-image-2026-11-29-at-21-32-05.jpeg"
-    },
-    {
-      "clusterId": "83cd8f73dae81e2b",
+      "clusterId": "0e982d095bc8d2fe",
       "slug": "9832dcc9964fe60c",
-      "titulo": "Presidente do PL Valdemar Costa Neto confirma reunião com Lula",
-      "resumo": "O presidente do PL, Valdemar Costa Neto, anunciou que se reunirá com o presidente Luiz Inácio Lula da Silva na terça-feira, às 16h, no Palácio do Planalto. A reunião foi solicitada por Valdemar, que já conversou com o dirigente do PT, Edinho Silva, e consultou sua base partidária. O encontro visa discutir a atuação do PL, que pretende manter oposição ao PT, mas orientar seus membros a apoiar medidas que favoreçam o avanço do país.",
-      "porQueImporta": "A reunião demonstra a tentativa do PL de influenciar a agenda governamental enquanto mantém sua postura de oposição.",
+      "titulo": "Valdemar Costa Neto cancela reunião com Lula e afirma que PL não fará parte da base do governo",
+      "resumo": "O presidente do PL, Valdemar Costa Neto, cancelou a reunião marcada com o presidente Lula, alegando que o PT teria distorcido o objetivo do encontro, que ele considerava exclusivamente sobre a anistia aos presos pelo 8 de janeiro. Valdemar afirmou que nenhum deputado do PL será base do governo. O PT, por sua vez, declarou que dialoga com todos os partidos, mas mantém a anistia a golpistas como inegociável.",
+      "porQueImporta": "O cancelamento reflete a tensão entre o PL e o PT sobre a política de anistia e a composição do governo.",
       "category": "politica",
       "sources": [
         {
           "name": "Veja",
-          "url": "https://veja.abril.com.br/politica/presidente-do-pl-nega-que-parte-do-partido-seria-base-de-lula-e-cancela-reuniao-com-o-petista/"
+          "url": "https://veja.abril.com.br/politica/por-que-a-reuniao-entre-valdemar-costa-neto-e-lula-foi-cancelada/"
         },
         {
-          "name": "Poder360",
-          "url": "https://www.poder360.com.br/poder-congresso/valdemar-costa-neto-cancela-encontro-que-havia-marcado-com-lula/"
+          "name": "Metrópoles",
+          "url": "https://www.metropoles.com/brasil/valdemar-ve-distorcao-deliberada-do-pt-sobre-encontro-com-encontro"
         },
         {
           "name": "G1",
           "url": "https://g1.globo.com/politica/blog/andreia-sadi/post/2026/11/29/valdemar-cancela-reuniao-com-lula-e-diz-que-pl-nao-fara-parte-da-base-do-governo.ghtml"
         }
       ],
-      "updatedAt": "2026-11-29T23:31:06.000Z",
-      "imageUrl": "https://veja.abril.com.br/wp-content/uploads/2026/04/056_muezima_politica_sp_30032026_0028.jpg.jpg"
+      "updatedAt": "2026-11-30T10:37:12.000Z",
+      "imageUrl": "https://veja.abril.com.br/wp-content/uploads/2026/11/55632680859_c31dc4ea13_o.jpg"
+    },
+    {
+      "clusterId": "12625c5bbea168a2",
+      "slug": "da032ff058e7b8df",
+      "titulo": "EUA destroem drone iraniano que tentava instalar minas no Estreito de Ormuz",
+      "resumo": "Forças dos Estados Unidos destruíram um drone marítimo iraniano que estava a fim de colocar minas no Estreito de Ormuz, segundo o Comando Central dos EUA. A aeronave americana disparou uma munição de precisão antes que qualquer explosivo fosse instalado. O ataque foi confirmado em vídeo e as principais rotas do estreito foram declaradas livres de minas.",
+      "porQueImporta": "O incidente demonstra a capacidade dos EUA de impedir a militarização do estreito, região estratégica para o comércio marítimo global.",
+      "category": "geral",
+      "sources": [
+        {
+          "name": "Poder360",
+          "url": "https://www.poder360.com.br/poder-internacional/eua-destroem-drone-do-ira-que-tentava-instalar-minas-em-ormuz/"
+        },
+        {
+          "name": "G1",
+          "url": "https://g1.globo.com/mundo/noticia/2026/11/30/eua-destroem-drone-do-ira-que-tentava-instalar-minas-no-estreito-de-ormuz.ghtml"
+        },
+        {
+          "name": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/internacional/eua-destroem-drone-iraniano-que-tentava-instalar-minas-no-estreito-de-ormuz/"
+        }
+      ],
+      "updatedAt": "2026-11-30T10:24:43.000Z",
+      "imageUrl": "https://s2-g1.glbimg.com/-30eRc7nIWjSEJlwgfVTQ7VL97A=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/E/A/vy56ZLTZ66fL4r70mdzA/gravaodetela2026-11-30030137-ezgif.com-optimize.gif"
+    },
+    {
+      "clusterId": "9ad0a08619d0706a",
+      "slug": "2797651c9733f66a",
+      "titulo": "Ex-presidente filipino Rodrigo Duterte julgado pelo Tribunal Penal Internacional",
+      "resumo": "O Tribunal de Haia iniciou o julgamento de Rodrigo Duterte, ex-presidente das Filipinas, acusado de crimes contra a humanidade relacionados à guerra contra as drogas. Duterte declarou-se inocente das três acusações no primeiro dia de audiência. O processo pode durar anos e é o primeiro caso de um ex-líder asiático a ser julgado pelo TPI.",
+      "porQueImporta": "O julgamento pode influenciar a percepção internacional sobre direitos humanos e a responsabilidade de líderes em conflitos.",
+      "category": "geral",
+      "sources": [
+        {
+          "name": "CartaCapital",
+          "url": "https://www.cartacapital.com.br/mundo/tribunal-de-haia-julga-rodrigo-duterte-ex-presidente-das-filipinas-acusado-de-crimes-contra-a-humanidade/"
+        },
+        {
+          "name": "DW Brasil",
+          "url": "https://www.dw.com/pt-br/quem-é-rodrigo-duterte-e-como-foi-a-guerra-às-drogas-nas-filipinas/a-71888377?maca=bra-rss-br-all-1030-rdf"
+        },
+        {
+          "name": "G1",
+          "url": "https://g1.globo.com/mundo/noticia/2026/11/30/ex-presidente-filipino-rodrigo-duterte-se-declara-inocente-julgamento-tpi.ghtml"
+        }
+      ],
+      "updatedAt": "2026-11-30T09:52:16.000Z",
+      "imageUrl": "https://www.cartacapital.com.br/wp-content/uploads/2026/11/AFP__20261130__D8ZV8F3__v1__MidRes__NetherlandsPhilippinesJusticeIccTrial.jpg"
+    },
+    {
+      "clusterId": "69e1c6ef8a219a88",
+      "slug": "d4132cd46e0f9fd5",
+      "titulo": "Bahia e Athletico-PR em disputa pela vaga na Libertadores",
+      "resumo": "Na última rodada do Brasileirão, o Bahia venceu o Botafogo e garante vaga na fase prévia da Libertadores 2027, mantendo a possibilidade de classificação direta. O Athletico-PR foi derrotado por 3 a 0 pelo Mirassol, o que abriu a disputa pelo G-5 e deixou a classificação final em aberto. A derrota do Athletico-PR, considerado favorito, foi vista como um desempenho abaixo do esperado, enquanto o Bahia permanece em posição de lutar por uma vaga direta.",
+      "porQueImporta": "A classificação final determinará os clubes que participarão da fase de grupos da Libertadores 2027, impactando finanças e reputação das equipes.",
+      "category": "esportes",
+      "sources": [
+        {
+          "name": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/esportes/brasileirao/os-cenarios-da-luta-por-vaga-na-libertadores-na-ultima-rodada-da-serie-a/"
+        },
+        {
+          "name": "GE",
+          "url": "https://ge.globo.com/ba/futebol/times/bahia/noticia/2026/11/30/veja-chances-do-bahia-por-vaga-direta-na-fase-de-grupos-da-libertadores.ghtml"
+        },
+        {
+          "name": "CartaCapital",
+          "url": "https://www.cartacapital.com.br/esporte/mirassol-vence-o-athletico-e-respira-no-brasileirao/"
+        }
+      ],
+      "updatedAt": "2026-11-30T09:50:01.000Z",
+      "imageUrl": "https://s2-ge.glbimg.com/gutIGUhB2J92leKiEy0mUWjlrnE=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/D/1/j2YB8pRMmxAmUXcTA24Q/55680254879-f07c750ed2-o.jpg"
+    },
+    {
+      "clusterId": "7322c02878e92e40",
+      "slug": "00328d8bbbe4a73f",
+      "titulo": "Lula nomeia Luiz Carlos Trabuco como ministro da Fazenda",
+      "resumo": "O presidente Lula designou Luiz Carlos Trabuco, presidente do Conselho de Administração do Bradesco, para o Ministério da Fazenda, gerando expectativa de foco em controle de gastos e crescimento da dívida. A escolha foi comparada à de Joaquim Levy no governo Dilma e recebeu elogios de Lula como um “top” para impulsionar a indústria e a economia. Economistas esperam que Trabuco tenha autonomia para conduzir ajustes fiscais e que a taxa Selic possa começar a cair no terceiro trimestre de 2027. O mercado financeiro reagiu positivamente, com alta no Ibovespa e queda no dólar.",
+      "porQueImporta": "A nomeação pode influenciar a política fiscal e monetária do Brasil nos próximos anos.",
+      "category": "geral",
+      "sources": [
+        {
+          "name": "BBC Brasil",
+          "url": "https://www.bbc.com/portuguese/articles/cwly4v0m8mzyo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Exame",
+          "url": "https://exame.com/invest/mercados/lula-esta-disposto-a-sacrificar-vacas-sagradas-diz-economista-sobre-trabuco-na-fazenda/"
+        },
+        {
+          "name": "G1",
+          "url": "https://g1.globo.com/podcast/o-assunto/noticia/2026/11/30/luiz-carlos-trabuco-o-que-pensa-o-escolhido-de-lula-para-comandar-a-economia-o-assunto-1855.ghtml"
+        }
+      ],
+      "updatedAt": "2026-11-30T08:36:36.000Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4903/live/3c838a00-ea9b-11f1-99b6-a35a62fa4264.jpg"
+    },
+    {
+      "clusterId": "07ab6c4a57c58620",
+      "slug": "86d203d7175ddb00",
+      "titulo": "Flamengo empata 2 a 2 com Coritiba em amistoso de luxo",
+      "resumo": "O Flamengo e o Coritiba terminaram empatados em 2 a 2 no Couto Pereira, na 37ª rodada do Brasileirão 2026. O jogo contou com a presença de jogadores que não atuavam há algum tempo e serviu como teste para o técnico Leonardo Jardim, que pode deixar o clube em 2027. O empate manteve o Coritiba perto da vaga na Sul-Americana e deixou o Flamengo com pontos importantes para a temporada. Jardim comentou sobre sua permanência e elogiu o atacante Samuel Lino.",
+      "porQueImporta": "O resultado influencia a posição do Flamengo na tabela e reflete a situação de saída do técnico.",
+      "category": "esportes",
+      "sources": [
+        {
+          "name": "GE",
+          "url": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/11/30/analise-em-amistoso-de-luxo-testes-de-jardim-dao-mostras-para-o-flamengo-versao-2027.ghtml"
+        },
+        {
+          "name": "CartaCapital",
+          "url": "https://www.cartacapital.com.br/esporte/leonardo-jardim-fala-sobre-futuro-no-flamengo-e-elogia-samuel-lino-apos-empate/"
+        },
+        {
+          "name": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/esportes/brasileirao/campeao-flamengo-empata-com-coritiba-e-ve-pedro-colando-na-artilharia/"
+        }
+      ],
+      "updatedAt": "2026-11-30T07:02:54.000Z",
+      "imageUrl": "https://s2-ge.glbimg.com/JqM7X4qAtvvJ1tDFHooQF_Zjidc=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/H/X/Cpwh34Spu204S0XOJZCw/whatsapp-image-2026-11-29-at-18.25.10.jpeg"
     }
   ],
   "categorias": {
     "politica": [
       {
-        "clusterId": "180959035bef7004",
-        "slug": "9280d755cf70d1d3",
-        "titulo": "Eleições na Espanha resultam em vitória da direita e fim do governo de Pedro Sánchez",
-        "resumo": "O Partido Popular (PP) venceu as eleições legislativas, obtendo 132 cadeiras, enquanto o PSOE de Pedro Sánchez ficou com 116. O partido de extrema-direita Vox conquistou 52 assentos, permitindo ao PP formar governo com seu apoio. Sánchez reconheceu a derrota e se despediu do cargo, enquanto o líder do PP, Alberto Núñez Feijóo, será o próximo primeiro-ministro. A vitória encerra oito anos de governo socialista e marca a entrada da direita no poder pela primeira vez desde a ditadura de Franco.",
-        "porQueImporta": "O resultado altera o equilíbrio político da Espanha, influenciando políticas internas e a relação com a União Europeia.",
+        "clusterId": "55f7ef33cfaffd09",
+        "slug": "451b8052c0e4005f",
+        "titulo": "Anvisa aprova registro de duas novas canetas de semaglutida e liraglutida",
+        "resumo": "A Anvisa aprovou o registro de duas canetas injetáveis, a Moduclick da Althaia e a Conlira da Conlira, contendo semaglutida e liraglutida, respectivamente. Os medicamentos pertencem à classe dos agonistas do receptor GLP‑1 e são indicados para tratamento de obesidade, diabetes tipo 2 e esteato-hepatite. O uso requer prescrição médica e acompanhamento profissional.",
+        "porQueImporta": "A aprovação amplia opções terapêuticas para controle de peso e diabetes no Brasil.",
         "category": "politica",
         "sources": [
           {
             "name": "Poder360",
-            "url": "https://www.poder360.com.br/poder-congresso/janones-lamenta-derrota-de-sanchez-na-espanha/"
-          },
-          {
-            "name": "InfoMoney",
-            "url": "https://www.infomoney.com.br/mundo/trump-sobre-derrota-de-sanchez-nas-eleicoes-da-espanha-isso-e-uma-otima-noticia/"
-          },
-          {
-            "name": "CartaCapital",
-            "url": "https://www.cartacapital.com.br/mundo/sanchez-reconhece-derrota-na-espanha-e-uma-noite-triste-para-o-nosso-pais/"
-          },
-          {
-            "name": "DW Brasil",
-            "url": "https://www.dw.com/pt-br/direita-vence-eleição-na-espanha-e-deve-decretar-fim-do-governo-do-socialista-pedro-sánchez/a-80092874?maca=bra-rss-br-all-1030-rdf"
+            "url": "https://www.poder360.com.br/poder-saude/anvisa-aprova-2-medicamentos-a-base-de-semaglutida-e-liraglutida/"
           },
           {
             "name": "CNN Brasil",
-            "url": "https://www.cnnbrasil.com.br/internacional/sanchez-reconhece-reves-nas-eleicoes-da-espanha-noite-triste-para-o-pais/"
-          },
-          {
-            "name": "Veja",
-            "url": "https://veja.abril.com.br/mundo/boca-de-urna-aponta-maioria-de-direita-na-espanha-sanchez-pode-deixar-o-poder/"
+            "url": "https://www.cnnbrasil.com.br/saude/anvisa-aprova-primeira-caneta-de-semaglutida-sintetica-para-perda-de-peso/"
           },
           {
             "name": "G1",
-            "url": "https://g1.globo.com/mundo/noticia/2026/11/29/eleicoes-espanha.ghtml"
-          },
-          {
-            "name": "Exame",
-            "url": "https://exame.com/mundo/votacao-termina-na-espanha-e-boca-de-urna-aponta-direita-a-frente-de-sanchez/"
+            "url": "https://g1.globo.com/saude/noticia/2026/11/30/anvisa-aprova-duas-novas-canetas-veja-quais.ghtml"
           }
         ],
-        "updatedAt": "2026-11-30T01:33:12.000Z",
-        "imageUrl": "https://www.infomoney.com.br/wp-content/uploads/2026/11/2026-11-24T220218Z_1455087937_RC2KUOAYZ91P_RTRMADP_3_USA-TRUMP.jpg?fit=300%2C201&amp;quality=70&amp;strip=all"
+        "updatedAt": "2026-11-30T10:45:34.000Z",
+        "imageUrl": "https://s2-g1.glbimg.com/qW3T0gQZ_lV_cixKuX5phCGf5aM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/6/j/Zc2b5TTIWB6dyFLijP6Q/adobestock-2204300186.jpeg"
       },
       {
-        "clusterId": "c94e0788eb628ff3",
-        "slug": "9516e916e3e494ec",
-        "titulo": "Deputado federal Eunício Oliveira, ex-presidente do Senado, morre em Brasília",
-        "resumo": "Eunício Oliveira, deputado federal pelo MDB do Ceará, faleceu aos 74 anos em Brasília, no Hospital Sírio-Libanês, após tratamento de leucemia e mielodisplasia. Ele havia sido presidente do Senado entre 2017 e 2019 e ministro de Lula. O velório será realizado no Salão Negro do Congresso Nacional. A morte foi lamentada por políticos e pela bancada do MDB.",
-        "porQueImporta": "A perda de um político de destaque na história recente do Senado e do Congresso Nacional.",
+        "clusterId": "0e982d095bc8d2fe",
+        "slug": "9832dcc9964fe60c",
+        "titulo": "Valdemar Costa Neto cancela reunião com Lula e afirma que PL não fará parte da base do governo",
+        "resumo": "O presidente do PL, Valdemar Costa Neto, cancelou a reunião marcada com o presidente Lula, alegando que o PT teria distorcido o objetivo do encontro, que ele considerava exclusivamente sobre a anistia aos presos pelo 8 de janeiro. Valdemar afirmou que nenhum deputado do PL será base do governo. O PT, por sua vez, declarou que dialoga com todos os partidos, mas mantém a anistia a golpistas como inegociável.",
+        "porQueImporta": "O cancelamento reflete a tensão entre o PL e o PT sobre a política de anistia e a composição do governo.",
         "category": "politica",
         "sources": [
+          {
+            "name": "Veja",
+            "url": "https://veja.abril.com.br/politica/por-que-a-reuniao-entre-valdemar-costa-neto-e-lula-foi-cancelada/"
+          },
           {
             "name": "Metrópoles",
-            "url": "https://www.metropoles.com/brasil/camilo-santana-lamenta-morte-de-eunicio-oliveira-e-exalta-parceria-no-ce"
-          },
-          {
-            "name": "Poder360",
-            "url": "https://www.poder360.com.br/poder-congresso/politicos-lamentam-a-morte-de-eunicio-oliveira/"
-          },
-          {
-            "name": "CNN Brasil",
-            "url": "https://www.cnnbrasil.com.br/politica/morre-o-deputado-federal-eunicio-oliveira-ex-presidente-do-senado/"
-          },
-          {
-            "name": "G1",
-            "url": "https://g1.globo.com/ce/ceara/noticia/2026/11/29/eunicio-oliveira-deputado-federal-e-ex-presidente-do-senado-morre.ghtml"
-          }
-        ],
-        "updatedAt": "2026-11-30T01:39:26.000Z",
-        "imageUrl": "https://images.metroimg.com/2024/03/01173855/Camilo-Santana-Metropoles-4.jpeg"
-      },
-      {
-        "clusterId": "83cd8f73dae81e2b",
-        "slug": "9832dcc9964fe60c",
-        "titulo": "Presidente do PL Valdemar Costa Neto confirma reunião com Lula",
-        "resumo": "O presidente do PL, Valdemar Costa Neto, anunciou que se reunirá com o presidente Luiz Inácio Lula da Silva na terça-feira, às 16h, no Palácio do Planalto. A reunião foi solicitada por Valdemar, que já conversou com o dirigente do PT, Edinho Silva, e consultou sua base partidária. O encontro visa discutir a atuação do PL, que pretende manter oposição ao PT, mas orientar seus membros a apoiar medidas que favoreçam o avanço do país.",
-        "porQueImporta": "A reunião demonstra a tentativa do PL de influenciar a agenda governamental enquanto mantém sua postura de oposição.",
-        "category": "politica",
-        "sources": [
-          {
-            "name": "Veja",
-            "url": "https://veja.abril.com.br/politica/presidente-do-pl-nega-que-parte-do-partido-seria-base-de-lula-e-cancela-reuniao-com-o-petista/"
-          },
-          {
-            "name": "Poder360",
-            "url": "https://www.poder360.com.br/poder-congresso/valdemar-costa-neto-cancela-encontro-que-havia-marcado-com-lula/"
+            "url": "https://www.metropoles.com/brasil/valdemar-ve-distorcao-deliberada-do-pt-sobre-encontro-com-encontro"
           },
           {
             "name": "G1",
             "url": "https://g1.globo.com/politica/blog/andreia-sadi/post/2026/11/29/valdemar-cancela-reuniao-com-lula-e-diz-que-pl-nao-fara-parte-da-base-do-governo.ghtml"
           }
         ],
-        "updatedAt": "2026-11-29T23:31:06.000Z",
-        "imageUrl": "https://veja.abril.com.br/wp-content/uploads/2026/04/056_muezima_politica_sp_30032026_0028.jpg.jpg"
+        "updatedAt": "2026-11-30T10:37:12.000Z",
+        "imageUrl": "https://veja.abril.com.br/wp-content/uploads/2026/11/55632680859_c31dc4ea13_o.jpg"
       },
       {
-        "clusterId": "f0f88c2330ba447b",
-        "slug": "cf7058e8b8784e3f",
-        "titulo": "Santarém decreta emergência após 172 casos de intoxicação por fumaça",
-        "resumo": "A cidade de Santarém, no Pará, decretou estado de emergência depois de registrar 172 casos de intoxicação por fumaça. O decreto tem validade de 180 dias e prevê reforço na assistência à população. A qualidade do ar foi classificada como “muito ruim” pela Ufopa, mantendo o nível de risco elevado.",
-        "porQueImporta": "A medida visa proteger a saúde pública diante de condições de ar perigosamente contaminado.",
-        "category": "politica",
-        "sources": [
-          {
-            "name": "CNN Brasil",
-            "url": "https://www.cnnbrasil.com.br/nacional/norte/pa/santarem-pa-decreta-emergencia-apos-172-casos-de-intoxicacao-por-fumaca/"
-          },
-          {
-            "name": "CartaCapital",
-            "url": "https://www.cartacapital.com.br/sociedade/santarem-tem-172-casos-de-intoxicacao-por-fumaca-e-decreta-emergencia/"
-          }
-        ],
-        "updatedAt": "2026-11-29T21:12:03.000Z",
-        "imageUrl": "https://www.cartacapital.com.br/wp-content/uploads/2026/11/agenciabrasil.ebc_.png"
-      },
-      {
-        "clusterId": "9a0302c60da6c3e6",
-        "slug": "f5a5152c239e3b33",
-        "titulo": "Inmet emite alerta de chuvas intensas em Juiz de Fora e 11 estados",
-        "resumo": "O Instituto Nacional de Meteorologia (Inmet) divulgou alerta de chuvas intensas em Juiz de Fora, com risco de alagamentos, transbordamentos de rios e deslizamentos, válido até 9h de segunda-feira. A previsão indica chuvas entre 30 e 60 mm/h ou 50 a 100 mm/dia. O alerta se aplica a 11 estados do país, alertando para temporais, ventos fortes e acumulados de até 100 mm.",
-        "porQueImporta": "O alerta informa condições de risco que podem afetar a segurança e a infraestrutura das regiões afetadas.",
-        "category": "politica",
-        "sources": [
-          {
-            "name": "G1",
-            "url": "https://g1.globo.com/mg/zona-da-mata/noticia/2026/11/29/juiz-de-fora-tem-novo-alerta-de-chuvas-intensas-com-risco-de-alagamentos-e-deslizamentos.ghtml"
-          },
-          {
-            "name": "CartaCapital",
-            "url": "https://www.cartacapital.com.br/clima/inmet-emite-alerta-de-chuvas-e-risco-de-alagamentos-em-11-estados/"
-          }
-        ],
-        "updatedAt": "2026-11-29T20:00:03.000Z",
-        "imageUrl": "https://s2-g1.glbimg.com/a6JB5y7odPvLhgplVB78YPYVI5c=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/3/T/HQ7pj2R92sccAegK0wZQ/rio-paraibuna.png"
-      },
-      {
-        "clusterId": "93e3979346c361c2",
-        "slug": "da5d31228ed3643f",
-        "titulo": "Carlos Bolsonaro cita “Papai Noel” após presidente do PT rejeitar anistia",
-        "resumo": "O deputado Carlos Bolsonaro fez referência a “Papai Noel” depois que o presidente do PT, Edinho Silva, declarou que não aceita anistia. Em paralelo, Valdemar Costa Neto anunciou que irá se reunir com Lula para tratar da situação dos presos do 8 de janeiro. A reunião foi confirmada por Costa Neto, mas ainda não há detalhes sobre o conteúdo da conversa. A posição do PT sobre a anistia permanece firme, enquanto a discussão sobre os presos continua em pauta.",
-        "porQueImporta": "A decisão sobre anistia e a reunião entre Lula e Valdemar Costa Neto podem influenciar o processo de justiça dos presos do 8 de janeiro.",
-        "category": "politica",
-        "sources": [
-          {
-            "name": "CNN Brasil",
-            "url": "https://www.cnnbrasil.com.br/politica/carlos-bolsonaro-cita-papai-noel-apos-presidente-do-pt-rejeitar-anistia/"
-          },
-          {
-            "name": "CartaCapital",
-            "url": "https://www.cartacapital.com.br/politica/nao-aceitamos-anistia-afirma-presidente-do-pt/"
-          }
-        ],
-        "updatedAt": "2026-11-29T18:22:22.000Z",
-        "imageUrl": "https://www.cartacapital.com.br/wp-content/uploads/2025/12/124A3710.jpg"
-      },
-      {
-        "clusterId": "10c4050a27475071",
+        "clusterId": "5604de20470537eb",
         "slug": "248dea4169fd28dd",
         "titulo": "STF analisa constitucionalidade da Lei da Dosimetria e pode beneficiar 455 condenados por 8 de janeiro",
         "resumo": "O Supremo Tribunal Federal iniciará a análise da constitucionalidade da Lei da Dosimetria na próxima sexta-feira. A norma pode permitir a revisão de penas de condenados pelos ataques de 8 de janeiro, incluindo o ex‑presidente Jair Bolsonaro. Ministros indicam que a maioria da Corte tende a confirmar a lei, com possíveis ajustes pontuais. Aproximadamente 455 condenados por crimes graves relacionados ao evento podem ser beneficiados.",
@@ -459,203 +335,346 @@
         "sources": [
           {
             "name": "CNN Brasil",
-            "url": "https://www.cnnbrasil.com.br/politica/lei-da-dosimetria-pode-beneficiar-ao-menos-455-condenados-pelo-8-de-janeiro/"
+            "url": "https://www.cnnbrasil.com.br/politica/aplicacao-da-lei-da-dosimetria-volta-a-pauta-do-stf-apos-seis-meses-parada/"
           },
           {
             "name": "G1",
             "url": "https://g1.globo.com/politica/noticia/2026/11/29/trama-golpista-decisao-do-stf-sobre-lei-da-dosimetria-pode-beneficiar-455-condenados-por-crimes-graves.ghtml"
           }
         ],
-        "updatedAt": "2026-11-29T16:58:28.000Z",
+        "updatedAt": "2026-11-30T07:30:39.000Z",
         "imageUrl": "https://s2-g1.glbimg.com/fyg47X71j-9c40nKRu8whCRTsV8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/R/X/4APWJaT0ANik5ovIvb4w/50969871752-3ac84c4596-k.jpg"
       },
       {
-        "clusterId": "7d487c16ca9e8bcd",
-        "slug": "f9a36c8700e0ab4a",
-        "titulo": "Lula reafirma compromisso de investir em educação no quarto mandato",
-        "resumo": "O presidente Luiz Inácio Lula da Silva participou de uma corrida e caminhada do Ministério da Educação em Brasília e, em seu discurso, prometeu continuar investindo em educação no próximo ano. Ele agradeceu aos eleitores que o apoiaram e afirmou que o quarto mandato será o \"mandato da minha vida\". Lula destacou a mobilização estudantil como fator que contribuiu para sua reeleição. O anúncio de novos ministros do MEC está previsto para os próximos dias.",
-        "porQueImporta": "O investimento em educação influencia diretamente no desenvolvimento social e econômico do país.",
+        "clusterId": "f2ba6772bf62de7b",
+        "slug": "7d4e441b5aa2a9d3",
+        "titulo": "Ministério da Saúde destina R$ 200 milhões para maternidades filantrópicas",
+        "resumo": "O Ministério da Saúde anunciou a destinação de R$ 200 milhões para custear a assistência em 893 unidades do Sistema Único de Saúde (SUS). O valor faz parte de um pacote de R$ 1 bilhão destinado a Santas Casas. O repasse visa fortalecer a infraestrutura e os serviços de maternidade nas filantrópicas. O investimento complementa esforços para ampliar o acesso à saúde materna no país.",
+        "porQueImporta": "A medida amplia o atendimento de maternidade em unidades filantrópicas, contribuindo para a redução de desigualdades no acesso à saúde.",
         "category": "politica",
         "sources": [
           {
-            "name": "CartaCapital",
-            "url": "https://www.cartacapital.com.br/politica/lula-promete-mais-investimentos-em-educacao-no-novo-mandato/"
-          },
-          {
-            "name": "G1",
-            "url": "https://g1.globo.com/politica/noticia/2026/11/29/lula-participa-de-corrida-do-mec-e-diz-que-vai-continuar-investindo-em-educacao-no-quarto-mandato-sera-o-mandato-da-minha-vida.ghtml"
+            "name": "Poder360",
+            "url": "https://www.poder360.com.br/poder-saude/ministerio-da-saude-destina-r-200-milhoes-para-maternidades-filantropicas/"
           }
         ],
-        "updatedAt": "2026-11-29T14:34:59.000Z",
-        "imageUrl": "https://www.cartacapital.com.br/wp-content/uploads/2026/11/55680151885_cdc5876e07_k.jpg"
+        "updatedAt": "2026-11-30T11:10:52.000Z"
+      },
+      {
+        "clusterId": "9a9ff39f35ee42a3",
+        "slug": "9ebe1f407a91478f",
+        "titulo": "Pedro Sánchez renuncia ao comando do PSOE após vitória da direita",
+        "resumo": "O presidente Pedro Sánchez pediu demissão do comando do Partido Socialista Operário Espanhol (PSOE). A decisão ocorreu um dia depois que partidos de direita conquistaram a maioria parlamentar na Espanha. O anúncio foi feito pelo jornal Poder360. A renúncia deixa o PSOE sem liderança em meio à nova configuração política.",
+        "porQueImporta": "A saída de Sánchez pode influenciar a direção do PSOE e a estabilidade do governo espanhol.",
+        "category": "politica",
+        "sources": [
+          {
+            "name": "Poder360",
+            "url": "https://www.poder360.com.br/poder-internacional/pedro-sanchez-demite-se-do-comando-do-psoe/"
+          }
+        ],
+        "updatedAt": "2026-11-30T11:02:26.000Z"
+      },
+      {
+        "clusterId": "ba11e29f3ab13312",
+        "slug": "98d828d4e69a638f",
+        "titulo": "Logística influencia compra e venda de trigo no Brasil",
+        "resumo": "A logística tem papel decisivo nas decisões de compra e venda de trigo no país. O Brasil importa trigo de 60 países e exporta para 142, com a possibilidade de dobrar a área de cultivo ao adicionar 4 milhões de hectares. A eficiência no transporte e armazenamento pode afetar preços e disponibilidade de trigo no mercado interno e externo.",
+        "porQueImporta": "O controle logístico pode alterar a oferta e os preços do trigo, impactando produtores e consumidores.",
+        "category": "politica",
+        "sources": [
+          {
+            "name": "Poder360",
+            "url": "https://www.poder360.com.br/poder-agro/logistica-influencia-compra-e-venda-de-trigo-no-brasil/"
+          }
+        ],
+        "updatedAt": "2026-11-30T11:00:30.000Z"
+      },
+      {
+        "clusterId": "28fde698ab74ed04",
+        "slug": "9da63840159cf93c",
+        "titulo": "Turismo chinês foca em idosos e famílias para crescimento",
+        "resumo": "A China está direcionando o setor turístico para idosos, famílias e viajantes de alto padrão, oferecendo experiências personalizadas. O objetivo é impulsionar o crescimento do turismo interno e atender a demanda crescente desses grupos. Estratégias incluem pacotes exclusivos e serviços adaptados às necessidades específicas desses públicos.",
+        "porQueImporta": "Foca em segmentos em expansão que podem revitalizar o turismo doméstico.",
+        "category": "politica",
+        "sources": [
+          {
+            "name": "Poder360",
+            "url": "https://www.poder360.com.br/poder-china/turismo-da-china-mira-idosos-e-familias-para-impulsionar-setor/"
+          }
+        ],
+        "updatedAt": "2026-11-30T10:50:31.000Z"
+      },
+      {
+        "clusterId": "41416995ab93b46f",
+        "slug": "ee7131b7cf915557",
+        "titulo": "Senacon determina retirada de anúncios de canetas injetoras no Alibaba e AliExpress",
+        "resumo": "O Senacon ordenou que o Alibaba e o AliExpress retirem, em até cinco dias, anúncios de canetas injetoras que não comprovam regularidade sanitária junto à Anvisa. A medida visa garantir a segurança dos consumidores. Caso não haja a remoção, a empresa poderá ser multada em R$ 100 mil por dia.",
+        "porQueImporta": "A ação protege consumidores de produtos potencialmente inseguros e reforça a fiscalização sanitária no comércio eletrônico.",
+        "category": "politica",
+        "sources": [
+          {
+            "name": "Poder360",
+            "url": "https://www.poder360.com.br/poder-justica/alibaba-e-aliexpress-tem-5-dias-para-retirar-anuncios-de-canetas-injetoras/"
+          }
+        ],
+        "updatedAt": "2026-11-30T10:27:57.000Z"
       }
     ],
     "economia": [
       {
-        "clusterId": "e01fba4c17bcca1c",
+        "clusterId": "a707ff5bae5d30f0",
+        "slug": "38be3fd0074e97fc",
+        "titulo": "Mega-Sena 3092 acumula prêmio de R$ 88 milhões",
+        "resumo": "No concurso 3092 da Mega-Sena, realizado em São Paulo, os números sorteados foram 03, 29, 30, 39, 44 e 51. Nenhum apostador acertou as seis dezenas, fazendo o prêmio principal acumular. Seis apostas do oeste do Pará e 19 apostas de Alagoas ganharam a quadra, recebendo entre R$ 818,19 e R$ 2.454,00. O próximo sorteio ocorrerá na terça-feira, 1º de dezembro.",
+        "porQueImporta": "O acúmulo do prêmio demonstra a alta expectativa dos apostadores e o potencial de ganhos significativos na próxima edição.",
+        "category": "economia",
+        "sources": [
+          {
+            "name": "G1",
+            "url": "https://g1.globo.com/al/alagoas/noticia/2026/11/30/mega-sena-3092-19-apostas-de-al-acertam-quatro-numeros-no-sorteio-confira.ghtml"
+          },
+          {
+            "name": "Veja",
+            "url": "https://veja.abril.com.br/economia/resultado-da-quina-friday-confira-os-numeros-sorteados-no-concurso-7173/"
+          }
+        ],
+        "updatedAt": "2026-11-30T11:01:08.000Z",
+        "imageUrl": "https://s2-g1.glbimg.com/PiWlLi5ewKcoHIeUBaB5eWHX9Yg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/3/n/hYlvhFRMWHYN7QY4XkQg/edicao-imagens-g1-45-.png"
+      },
+      {
+        "clusterId": "b682b010ab874ba5",
+        "slug": "03745b696e6f3f04",
+        "titulo": "Bolsas europeias sobem com tecnologia e resultado eleitoral na Espanha",
+        "resumo": "Os mercados europeus abriram em alta, impulsionados pelo setor de tecnologia e pela divulgação dos resultados das eleições na Espanha. As ações de empresas de tecnologia registraram ganhos significativos, contribuindo para o desempenho positivo das principais bolsas. Na Alemanha, as vendas no varejo de outubro cresceram 0,5%, abaixo das expectativas, mas ainda assim reforçaram a tendência de recuperação.",
+        "porQueImporta": "A valorização das bolsas e o desempenho do setor de tecnologia afetam investidores e a confiança no mercado europeu.",
+        "category": "economia",
+        "sources": [
+          {
+            "name": "InfoMoney",
+            "url": "https://www.infomoney.com.br/mercados/bolsas-da-europa-sobem-com-tecnologia-e-apos-resultado-eleitoral-na-espanha/"
+          },
+          {
+            "name": "CNN Brasil",
+            "url": "https://www.cnnbrasil.com.br/economia/money/mercado/bolsas-da-europa-operam-no-positivo-com-acoes-tech-e-eleicoes-na-espanha/"
+          }
+        ],
+        "updatedAt": "2026-11-30T10:55:55.000Z",
+        "imageUrl": "https://www.infomoney.com.br/wp-content/uploads/2025/11/2025-11-04T150523Z_788084831_RC2PPHA66QD7_RTRMADP_3_EUROPE-STOCKS.jpg?fit=300%2C202&amp;quality=70&amp;strip=all"
+      },
+      {
+        "clusterId": "4692515fded43195",
+        "slug": "a666d6a8bd215195",
+        "titulo": "Indústria chinesa registra contração em novembro pela quarta vez em cinco meses",
+        "resumo": "O índice de atividade industrial da China caiu em novembro, marcando a quarta contração consecutiva em cinco meses. A queda indica que a demanda interna continua fraca, refletindo preocupações sobre o ritmo de recuperação econômica do país. Apesar da contração, os mercados asiáticos tiveram ganhos, impulsionados por setores de tecnologia.",
+        "porQueImporta": "A desaceleração industrial sinaliza fragilidade na economia chinesa, o que pode afetar mercados globais e cadeias de suprimentos.",
+        "category": "economia",
+        "sources": [
+          {
+            "name": "InfoMoney",
+            "url": "https://www.infomoney.com.br/economia/industria-da-china-registra-contracao-em-novembro-pela-quarta-vez-em-cinco-meses/"
+          },
+          {
+            "name": "Veja",
+            "url": "https://veja.abril.com.br/economia/bolsas-asiaticas-sobem-com-valorizacao-em-tecnologia-mesmo-com-contracao-de-industria-na-china/"
+          }
+        ],
+        "updatedAt": "2026-11-30T10:53:07.000Z",
+        "imageUrl": "https://www.infomoney.com.br/wp-content/uploads/2024/10/2024-10-03T140848Z_2_LYNXMPEK920F5_RTROPTP_4_CHINA-CLIMA-METAS.jpg?fit=300%2C200&amp;quality=70&amp;strip=all"
+      },
+      {
+        "clusterId": "60ce6c7c56def738",
+        "slug": "e6af71b7e17fb191",
+        "titulo": "Mercados asiáticos ampliam alta com apoio de Pequim e retomada de ações de tecnologia",
+        "resumo": "O índice de Xangai fechou em alta de 1,89%, acumulando 2,1% no mês após sinal de apoio do governo chinês ao mercado. Ações de tecnologia na região recuperaram terreno, refletindo menor preocupação com gastos em inteligência artificial e retorno de investimentos. O movimento impulsionou os mercados asiáticos, que seguiram tendência de valorização.",
+        "porQueImporta": "A valorização dos mercados asiáticos pode influenciar fluxos de capitais globais e afetar empresas de tecnologia e setores correlatos.",
+        "category": "economia",
+        "sources": [
+          {
+            "name": "InfoMoney",
+            "url": "https://www.infomoney.com.br/mercados/acoes-chinesas-ampliam-alta-apos-pequim-sinalizar-apoio-ao-mercado/"
+          },
+          {
+            "name": "CNN Brasil",
+            "url": "https://www.cnnbrasil.com.br/economia/money/mercado/mercados-da-asia-ampliam-alta-com-retomada-de-acoes-de-tecnologia/"
+          }
+        ],
+        "updatedAt": "2026-11-30T10:48:40.000Z",
+        "imageUrl": "https://www.infomoney.com.br/wp-content/uploads/2026/11/Captura-de-tela-2026-11-30-074615.png?fit=300%2C199&amp;quality=70&amp;strip=all"
+      },
+      {
+        "clusterId": "8a240e7e426b10b1",
+        "slug": "92a0c4463fe1d8b3",
+        "titulo": "Presidente do BoJ indica possibilidade de aumento de juros em dezembro",
+        "resumo": "O presidente do Banco do Japão, Ueda, sugeriu que a próxima reunião do banco pode incluir um aumento de juros, indicando que a política monetária pode mudar já em dezembro. A declaração foi interpretada pelos investidores como um sinal de que o banco pode agir mais cedo do que o previsto. A possibilidade de elevação dos juros tem implicações para a economia japonesa e para os mercados financeiros globais.",
+        "porQueImporta": "Um aumento de juros no Japão pode influenciar a taxa de câmbio, o consumo interno e os investimentos estrangeiros no país.",
+        "category": "economia",
+        "sources": [
+          {
+            "name": "InfoMoney",
+            "url": "https://www.infomoney.com.br/economia/ueda-presidente-do-boj-sinaliza-possivel-alta-de-juros-no-japao-em-dezembro/"
+          },
+          {
+            "name": "Metrópoles",
+            "url": "https://www.metropoles.com/blog-do-noblat/enquetes/sera-possivel"
+          }
+        ],
+        "updatedAt": "2026-11-30T10:45:47.000Z",
+        "imageUrl": "https://www.infomoney.com.br/wp-content/uploads/2024/06/2024-06-06T105351Z_1_LYNXMPEK550G4_RTROPTP_4_MACRO-BANCOJAPAO-TITULOS.jpg?fit=300%2C216&amp;quality=70&amp;strip=all"
+      },
+      {
+        "clusterId": "d4241c0fee28c8fe",
+        "slug": "fecfe17b7dd031d2",
+        "titulo": "13º salário começa a ser pago nesta segunda",
+        "resumo": "O pagamento da primeira parcela do 13º salário deve ser efetuado até a próxima segunda-feira, 30 de novembro de 2026, para trabalhadores com carteira assinada. A segunda parcela será depositada até 18 de dezembro, prazo ajustado por ser domingo. O valor líquido pode ser maior em 2026 devido à nova faixa de isenção do Imposto de Renda que também se aplica ao benefício.",
+        "porQueImporta": "É importante para trabalhadores planejarem recebimento e uso do benefício.",
+        "category": "economia",
+        "sources": [
+          {
+            "name": "CNN Brasil",
+            "url": "https://www.cnnbrasil.com.br/economia/seu-bolso/meu-dinheiro/13o-salario-1o-parcela-deve-ser-paga-ate-esta-segunda-30/"
+          },
+          {
+            "name": "G1",
+            "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/11/30/13o-salario-prazo-para-receber.ghtml"
+          }
+        ],
+        "updatedAt": "2026-11-30T10:32:23.000Z",
+        "imageUrl": "https://s2-g1.glbimg.com/Nc02LV_cPHaMX73yM2_CVq7J1gA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/B/a/B2CTBcTQ6pUVuBCqJikQ/dinheiro-salario-1-.jpg"
+      },
+      {
+        "clusterId": "a7b46d12d50a0b3d",
+        "slug": "156a18854b7fd9cf",
+        "titulo": "JPMorgan rebaixa avaliação da Petrobras para neutra",
+        "resumo": "O banco JPMorgan reduziu a recomendação da Petrobras de compra para neutra, citando que a relação risco‑retorno da companhia tornou‑se menos convincente. A mudança reflete uma mudança de perspectiva em relação ao potencial de valorização da empresa. A avaliação anterior posicionava a Petrobras entre as principais recomendações do setor de petróleo na América Latina em 2026.",
+        "porQueImporta": "A alteração na recomendação pode influenciar investidores que acompanham o desempenho da Petrobras e do mercado de energia na região.",
+        "category": "economia",
+        "sources": [
+          {
+            "name": "InfoMoney",
+            "url": "https://www.infomoney.com.br/mercados/petr3-petr4-jpmorgan-rebaixa-petrobras-para-neutra-relacao-risco-retorno-menos-convincente-desempenho-acoes/"
+          }
+        ],
+        "updatedAt": "2026-11-30T11:15:41.000Z",
+        "imageUrl": "https://www.infomoney.com.br/wp-content/uploads/2026/05/petrobras-agencia-brasil.webp?fit=300%2C180&amp;quality=70&amp;strip=all"
+      },
+      {
+        "clusterId": "a59c1e2ecf16dd9a",
+        "slug": "5069a2a9ff2f6c95",
+        "titulo": "China compra mais 1 milhão de toneladas de soja dos EUA",
+        "resumo": "Após a cúpula em Shenzhen, a China adquiriu mais 1 milhão de toneladas de soja dos Estados Unidos, totalizando 22 milhões de toneladas compradas. Isso representa cerca de 88% das 25 milhões de toneladas que o país se comprometeu a comprar na safra 2026/27, de acordo com a Casa Branca. A compra foi realizada em um contexto de negociações bilaterais entre os dois países.",
+        "porQueImporta": "A transação reforça a dependência da China em relação aos EUA como fornecedor de soja e pode influenciar os preços globais e as relações comerciais entre os dois países.",
+        "category": "economia",
+        "sources": [
+          {
+            "name": "InfoMoney",
+            "url": "https://www.infomoney.com.br/economia/apos-cupula-em-shenzen-china-compra-mais-1-mi-t-de-soja-dos-eua/"
+          }
+        ],
+        "updatedAt": "2026-11-30T11:14:47.000Z",
+        "imageUrl": "https://www.infomoney.com.br/wp-content/uploads/2026/11/soja-eua.jpg?fit=300%2C225&amp;quality=70&amp;strip=all"
+      }
+    ],
+    "mundo": [
+      {
+        "clusterId": "26bc655f183cdc92",
         "slug": "7c27bf390d3dec6e",
         "titulo": "Partido Popular vence eleições na Espanha e pode formar governo com Vox",
         "resumo": "O Partido Popular (PP) obteve 32,4% dos votos e 132 assentos no Congresso, formando a maior bancada. Com a aliança com o Vox, o PP teria 185 cadeiras, suficiente para eleger Alberto Núñez Feijóo como presidente do governo. A vitória encerra oito anos de governo socialista de Pedro Sánchez. A inclusão do Vox no governo seria a primeira vez que a extrema direita teria participação no executivo nacional desde 1975.",
         "porQueImporta": "A mudança de orientação política pode afetar políticas de imigração e relações comerciais da Espanha com a UE e o Mercosul.",
-        "category": "economia",
+        "category": "mundo",
         "sources": [
           {
-            "name": "Metrópoles",
-            "url": "https://www.metropoles.com/mundo/feijoo-celebra-vitoria-do-pp-na-espanha-e-diz-que-partido-derrubou-o-muro"
+            "name": "G1",
+            "url": "https://g1.globo.com/mundo/noticia/2026/11/30/nobel-da-paz-maria-corina-machado-parabeniza-lider-da-extrema-direita-da-espanha-apos-resultado-de-eleicoes.ghtml"
           },
           {
-            "name": "G1",
-            "url": "https://g1.globo.com/mundo/noticia/2026/11/29/quem-e-alberto-nunez-feijoo.ghtml"
+            "name": "Veja",
+            "url": "https://veja.abril.com.br/mundo/quem-e-alberto-nunez-feijoo-figura-anti-sanchez-que-deve-ser-o-novo-chefe-de-governo-da-espanha/"
+          },
+          {
+            "name": "BBC Brasil",
+            "url": "https://www.bbc.com/portuguese/articles/cmq8l3vqyl4zo?at_medium=RSS&at_campaign=rss"
           },
           {
             "name": "CartaCapital",
-            "url": "https://www.cartacapital.com.br/mundo/direita-e-extrema-direita-conquistam-a-maioria-do-parlamento-espanhol/"
+            "url": "https://www.cartacapital.com.br/mundo/quem-e-alberto-nunez-feijoo-que-se-prepara-para-suceder-sanchez-na-espanha/"
+          },
+          {
+            "name": "CNN Brasil",
+            "url": "https://www.cnnbrasil.com.br/internacional/espanha-direita-derrota-sanchez-e-abre-caminho-para-governo-do-pp-com-vox/"
+          },
+          {
+            "name": "DW Brasil",
+            "url": "https://www.dw.com/pt-br/direita-vence-eleição-na-espanha-e-deve-decretar-fim-do-governo-do-socialista-pedro-sánchez/a-80092874?maca=bra-rss-br-all-1030-rdf"
           },
           {
             "name": "Exame",
             "url": "https://exame.com/mundo/direita-vence-eleicoes-na-espanha-o-que-muda-para-o-brasil-e-para-a-uniao-europeia/"
           }
         ],
-        "updatedAt": "2026-11-30T00:34:43.000Z",
-        "imageUrl": "https://images.metroimg.com/2026/11/feijoo-1-ministro.jpg"
+        "updatedAt": "2026-11-30T10:27:14.000Z",
+        "imageUrl": "https://s2-g1.glbimg.com/5wmpn8g378_0SLjODw7zRflwD7Q=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/V/k/VwMcLQQyKB5BxjYBVPOA/montagem-horizontal-1280x720px.jpg"
       },
       {
-        "clusterId": "eedc56816a122efb",
-        "slug": "b61b65687c57f0c2",
-        "titulo": "Vendas de varejo nos EUA sobem 5,8% na Black Friday de 2026 e comércio eletrônico mantém ritmo de crescimento",
-        "resumo": "Na Black Friday de 2026, as vendas no varejo dos EUA aumentaram 5,8%, com o comércio eletrônico registrando crescimento de 13,4% em relação ao ano anterior e as lojas físicas subindo 3,8%. No dia seguinte, o faturamento do comércio eletrônico caiu 1,1%, embora o volume de unidades vendidas tenha avançado 1,4%. Enquanto isso, varejistas alemães expressaram insatisfação com os resultados da Black Friday, com apenas 23% celebrando ganhos. Em paralelo, o Guia de Compras do g1 identificou que Amazon e Magalu lideraram as maiores ofertas, e 48% dos 74 produtos monitorados ainda apresentavam descontos um dia depois, enquanto 43% tiveram preços mais altos.",
-        "porQueImporta": "Os dados mostram a resiliência do comércio eletrônico e a dinâmica de preços pós-Black Friday, relevantes para consumidores e varejistas.",
-        "category": "economia",
-        "sources": [
-          {
-            "name": "InfoMoney",
-            "url": "https://www.infomoney.com.br/mundo/vendas-no-varejo-dos-eua-sobem-58-na-black-friday-de-2026-diz-mastercard/"
-          },
-          {
-            "name": "DW Brasil",
-            "url": "https://www.dw.com/pt-br/varejistas-alemães-se-frustram-com-vendas-da-black-friday/a-80092054?maca=bra-rss-br-all-1030-rdf"
-          },
-          {
-            "name": "G1",
-            "url": "https://g1.globo.com/guia/guia-de-compras/black-friday-saiba-qual-loja-ofereceu-mais-descontos.ghtml"
-          },
-          {
-            "name": "Canaltech",
-            "url": "https://canaltech.com.br/smartphone/galaxy-z-fold6-5g-despenca-42-na-amazon-e-bate-menor-preco-da-black-friday-2026/"
-          }
-        ],
-        "updatedAt": "2026-11-29T22:30:00.000Z",
-        "imageUrl": "https://www.infomoney.com.br/wp-content/uploads/2025/11/tamanna-rumee-Wt33T42JNCM-unsplash.jpg?fit=300%2C190&amp;quality=70&amp;strip=all"
-      },
-      {
-        "clusterId": "33d4004feb72038d",
-        "slug": "849a218fe1ff1498",
-        "titulo": "Trabuco destaca necessidade de reduzir juros altos para diminuir o Custo Brasil",
-        "resumo": "O futuro ministro da Fazenda, Trabuco, afirma que os juros no Brasil estão entre os mais altos do mundo e que a redução desse custo é essencial para diminuir o Custo Brasil, que representa 27,5% do PIB. Ele ressalta que o custo do capital é um ponto crítico e que as demandas setoriais não podem ser tratadas isoladamente. Trabuco destaca que a redução do Custo Brasil exige paciência, diálogo e perseverança.",
-        "porQueImporta": "A redução do Custo Brasil é fundamental para melhorar a competitividade e atrair investimentos ao país.",
-        "category": "economia",
-        "sources": [
-          {
-            "name": "InfoMoney",
-            "url": "https://www.infomoney.com.br/economia/trabuco-diz-que-enfrentar-juro-alto-e-central-para-reduzir-o-custo-brasil/"
-          },
-          {
-            "name": "CNN Brasil",
-            "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/reduzir-custo-brasil-exige-paciencia-dialogo-e-perseveranca-diz-trabuco/"
-          }
-        ],
-        "updatedAt": "2026-11-29T23:59:23.000Z",
-        "imageUrl": "https://www.infomoney.com.br/wp-content/uploads/2026/11/Captura-de-tela-2026-11-27-073642.png?fit=300%2C200&amp;quality=70&amp;strip=all"
-      },
-      {
-        "clusterId": "7414ee8943849bbd",
-        "slug": "1fd93737d4f93d3b",
-        "titulo": "Opep+ manterá produção de petróleo inalterada no 1º trimestre de 2027",
-        "resumo": "O Opep+ decidiu não alterar a produção de petróleo no primeiro trimestre de 2027, mantendo as cotas atuais. A organização planeja reavaliar o volume de extração em junho, mas não descartou a possibilidade de revisão futura. A decisão foi anunciada em reunião realizada após a saída dos Emirados Árabes Unidos da Opep e da Opep+.",
-        "porQueImporta": "A estabilidade na produção afeta os preços globais e a oferta de petróleo.",
-        "category": "economia",
-        "sources": [
-          {
-            "name": "Exame",
-            "url": "https://exame.com/mundo/opep-reafirma-compromisso-com-estabilidade-do-mercado-de-petroleo-em-meio-a-tensoes-geopoliticas/"
-          },
-          {
-            "name": "CNN Brasil",
-            "url": "https://www.cnnbrasil.com.br/economia/money/mercado/opep-deve-manter-producao-de-petroleo-inalterada-no-1o-tri-de-2027/"
-          }
-        ],
-        "updatedAt": "2026-11-29T16:32:58.000Z"
-      },
-      {
-        "clusterId": "b00ec31fdaf9a593",
-        "slug": "c881b06c70b96f0e",
-        "titulo": "Renegociação de dívidas com descontos e prazos especiais",
-        "resumo": "Nesta semana, mutirões de renegociação de dívidas, incluindo campanhas da Serasa, cartórios e distribuidoras de energia, oferecem condições especiais de desconto. O prazo para renegociar dívidas com o Ibama termina em 30 de novembro, permitindo descontos de até 50% ou parcelamento em até 60 meses para débitos de até R$ 97 mil. O programa abrange pessoas físicas, microempresas e empresas de pequeno porte, e cobre multas ambientais ou cobranças administrativas já inscritas na dívida ativa.",
-        "porQueImporta": "Facilita a regularização de débitos e evita sanções adicionais.",
-        "category": "economia",
+        "clusterId": "83055c8483a072c7",
+        "slug": "ff146c80d7bb9381",
+        "titulo": "Ataques militares em Mianmar causam dezenas de mortes e feridos",
+        "resumo": "Ataques militares nas áreas controladas por rebeldes nos estados de Rakhine e Kayah deixaram 49 mortos e mais de 90 feridos, segundo a CNN Brasil. Em um vilarejo de Moe Bye, na fronteira entre Shan e Kayah, um bombardeio atingiu uma residência onde ocorria uma cerimônia de casamento, resultando em cerca de 20 mortes, conforme relatos do G1 e testemunhas.",
+        "porQueImporta": "O incidente destaca a escalada de violência no conflito de Mianmar e a vulnerabilidade de civis em áreas de conflito.",
+        "category": "mundo",
         "sources": [
           {
             "name": "CNN Brasil",
-            "url": "https://www.cnnbrasil.com.br/economia/seu-bolso/meu-dinheiro/mutiroes-para-renegociar-dividas-oferecem-descontos-nesta-semana/"
+            "url": "https://www.cnnbrasil.com.br/internacional/ataques-militares-deixam-mortos-e-mais-de-feridos-em-mianmar/"
           },
           {
             "name": "G1",
-            "url": "https://g1.globo.com/sp/sorocaba-jundiai/nosso-campo/noticia/2026/11/29/prazo-para-renegociar-dividas-com-ibama-termina-em-30-de-novembro.ghtml"
+            "url": "https://g1.globo.com/mundo/noticia/2026/11/28/bombardeio-casamento-em-mianmar.ghtml"
           }
         ],
-        "updatedAt": "2026-11-29T14:52:36.000Z",
-        "imageUrl": "https://s2-g1.glbimg.com/HqzlRa0QHDBX_8Nf0SlY7YdgJrM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/P/u/c1BWJFTR2TzktyE72CgA/ibama.jpeg"
+        "updatedAt": "2026-11-30T05:53:29.000Z"
       },
       {
-        "clusterId": "83a3dda51ee4c2a5",
-        "slug": "04a3a88dc0d9e21e",
-        "titulo": "Mega-Sena 3092 acumula prêmio de R$ 88 milhões",
-        "resumo": "No concurso 3.092, realizado em São Paulo, nenhum participante acertou as seis dezenas, fazendo o prêmio principal de R$ 82 milhões acumular. A estimativa para o próximo sorteio, em 1º de outubro, é de R$ 88 milhões. Em Mato Grosso do Sul, 44 apostas ganharam a quadra, enquanto em Sergipe, 12 apostas receberam R$ 438,52 cada.",
-        "porQueImporta": "O acúmulo aumenta o valor do prêmio, atraindo mais apostas e interesse público.",
-        "category": "economia",
+        "clusterId": "15991a266c77313e",
+        "slug": "9db8e1afb2773d64",
+        "titulo": "Kim Jong-un visitará China a convite de Xi Jinping",
+        "resumo": "O líder norte-coreano Kim Jong-un viajará para a China, marcando sua sétima visita ao país desde 2011. A viagem, convocada pelo presidente Xi Jinping, tem foco na ampliação da cooperação bilateral. A visita ocorre em meio a negociações sobre a questão nuclear e à aproximação com os EUA.",
+        "porQueImporta": "Reforça a relação entre Coreia do Norte e China, influenciando dinâmicas geopolíticas na região.",
+        "category": "mundo",
         "sources": [
+          {
+            "name": "CNN Brasil",
+            "url": "https://www.cnnbrasil.com.br/internacional/kim-jong-un-visitara-china-antes-de-possivel-encontro-com-trump/"
+          },
           {
             "name": "G1",
-            "url": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/11/29/mega-sena-acumula-em-r-88-milhoes-e-premia-44-apostas-de-ms.ghtml"
+            "url": "https://g1.globo.com/mundo/noticia/2026/11/30/kim-jong-un-visitara-china-a-convite-de-xi-jinping.ghtml"
           }
         ],
-        "updatedAt": "2026-11-29T22:20:43.000Z",
-        "imageUrl": "https://s2-g1.glbimg.com/PiWlLi5ewKcoHIeUBaB5eWHX9Yg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/3/n/hYlvhFRMWHYN7QY4XkQg/edicao-imagens-g1-45-.png"
+        "updatedAt": "2026-11-30T05:35:22.000Z",
+        "imageUrl": "https://s2-g1.glbimg.com/9uuyfHOf0Q99TxQ0QRc22sgrmqU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/e/p/jBD64wTPONneCZqgPm6A/2026-11-30t030523z-787967576-rc22yoairbzx-rtrmadp-3-china-northkorea.jpg"
       },
       {
-        "clusterId": "337f5ffdfc839c92",
-        "slug": "a58f2ac3ea402149",
-        "titulo": "Valor Investimentos anuncia aquisição da Ville Capital e alcança R$ 20 bi sob gestão",
-        "resumo": "A Valor Investimentos comprou a Ville Capital, ampliando sua presença em Itajaí, Florianópolis e Criciúma, em Santa Catarina. A operação eleva o patrimônio sob gestão da empresa para R$ 20 bilhões. A aquisição fortalece a posição da Valor no mercado de investimentos. A expansão inclui novos mercados estratégicos na região sul.",
-        "porQueImporta": "A compra aumenta a escala e a presença regional da Valor, consolidando sua posição no setor de investimentos.",
-        "category": "economia",
+        "clusterId": "5b3321319bf524f7",
+        "slug": "43830be56536c367",
+        "titulo": "Terremoto de magnitude 7,4-7,5 atinge região das Ilhas Aleutas no Alasca",
+        "resumo": "Um terremoto de magnitude 7,4 a 7,5 ocorreu no mar de Bering, próximo às Ilhas Aleutas, com profundidade de 31 km. O tremor gerou dezenas de réplicas e acionou um alerta de tsunami, que foi posteriormente suspenso. As autoridades dos EUA confirmaram que não há ameaça para as costas do Pacífico dos EUA e do Canadá.",
+        "porQueImporta": "O evento demonstra a atividade sísmica intensa na região e a importância dos sistemas de alerta para prevenir danos costeiros.",
+        "category": "mundo",
         "sources": [
           {
-            "name": "InfoMoney",
-            "url": "https://www.infomoney.com.br/advisor/valor-investimentos-anuncia-aquisicao-da-ville-capital-e-chega-a-r-20-bi-sob-gestao/"
+            "name": "CNN Brasil",
+            "url": "https://www.cnnbrasil.com.br/internacional/terremoto-de-magnitude-75-atinge-alasca-e-provoca-alerta-de-tsunami/"
+          },
+          {
+            "name": "G1",
+            "url": "https://g1.globo.com/mundo/noticia/2026/11/30/terremoto-alasca.ghtml"
           }
         ],
-        "updatedAt": "2026-11-29T22:15:00.000Z",
-        "imageUrl": "https://www.infomoney.com.br/wp-content/uploads/2025/11/Valor-Investimentos.webp?fit=300%2C243&amp;quality=70&amp;strip=all"
+        "updatedAt": "2026-11-30T03:44:30.000Z",
+        "imageUrl": "https://s2-g1.glbimg.com/gSKa_Kg3bBIeBSTUIyHQCXjbBgM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/s/a/XFSam6SzecBHJ3f1jxVw/captura-de-tela-2026-11-30-054906.png"
       },
-      {
-        "clusterId": "0975c57d0a1e07f8",
-        "slug": "50193e0c94780e4f",
-        "titulo": "Milton Leite passa mal na prisão e é hospitalizado",
-        "resumo": "O ex-governador Milton Leite, preso preventivamente desde 18 de setembro, sofreu mal-estar na cadeia e foi levado ao hospital. Após exames, o paciente foi liberado do hospital e retornou ao presídio. A internação ocorreu em circunstâncias que não foram detalhadas pela fonte. O caso foi registrado pela imprensa local.",
-        "porQueImporta": "A saúde de um político em custódia pode indicar condições de detenção e afetar a percepção pública sobre o sistema prisional.",
-        "category": "economia",
-        "sources": [
-          {
-            "name": "InfoMoney",
-            "url": "https://www.infomoney.com.br/politica/milton-leite-passa-mal-na-prisao-e-hospitalizado-e-retorna-ao-presidio/"
-          }
-        ],
-        "updatedAt": "2026-11-29T22:00:00.000Z",
-        "imageUrl": "https://www.infomoney.com.br/wp-content/uploads/2026/04/miltonleite.webp?fit=300%2C200&amp;quality=70&amp;strip=all"
-      }
-    ],
-    "mundo": [
       {
         "clusterId": "80674c06dc8a6480",
         "slug": "d26ca0d7a4fa9540",
@@ -677,44 +696,20 @@
         "imageUrl": "https://s2-g1.glbimg.com/XLCR64Q0o_DUtbPfI9uFQE_RsTM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/2/6/7g5K9wSNumIsmBnv0ZSg/73ced400-e58d-11f1-b6d4-5f603aaeb954.jpg.webp"
       },
       {
-        "clusterId": "cbcc204c34d67438",
-        "slug": "126cfda4b1217e4f",
-        "titulo": "Irã usou Starlink em ataques contra forças dos EUA",
-        "resumo": "O Irã teria empregado a rede de internet via satélite Starlink, de propriedade da SpaceX, em operações militares contra as forças americanas no Oriente Médio. A informação foi divulgada pelo jornal Washington Post, baseado em relatos de duas fontes. Elon Musk ficou furioso ao saber que seu serviço estava sendo usado por um adversário dos EUA em ações militares.",
-        "porQueImporta": "Ilustra a vulnerabilidade de tecnologias civis a usos militares e a preocupação de líderes empresariais com a segurança de suas infraestruturas.",
+        "clusterId": "a8ee6baf0764b4f8",
+        "slug": "685d621acf8e9ed8",
+        "titulo": "Iphan aprova tombamento de local do Massacre dos Porongos",
+        "resumo": "O Instituto do Patrimônio Histórico e Artístico Nacional (Iphan) aprovou o tombamento de um local marcado pelo Massacre dos Porongos, ocorrido durante a Guerra dos Farrapos. O episódio, que resultou na morte de mais de 100 soldados negros, é considerado um dos mais polêmicos da guerra. O tombamento visa preservar o sítio histórico e reconhecer a importância desse evento para a memória nacional.",
+        "porQueImporta": "O reconhecimento oficial do local reforça a memória histórica e a importância da preservação de eventos significativos da luta por direitos e igualdade.",
         "category": "mundo",
         "sources": [
           {
-            "name": "CNN Brasil",
-            "url": "https://www.cnnbrasil.com.br/economia/money/tecnologia/spacex-nega-uso-da-starlink-pelo-ira-para-atacar-forcas-dos-eua/"
-          },
-          {
-            "name": "G1",
-            "url": "https://g1.globo.com/mundo/noticia/2026/11/28/ira-usou-starlink-em-ataques-contra-forcas-dos-eua-e-deixou-musk-furioso-diz-jornal.ghtml"
+            "name": "BBC Brasil",
+            "url": "https://www.bbc.com/portuguese/articles/cmrlg2z9y26xo?at_medium=RSS&at_campaign=rss"
           }
         ],
-        "updatedAt": "2026-11-29T18:35:41.000Z",
-        "imageUrl": "https://s2-g1.glbimg.com/HMUry1r5yL6PId1nTbZbvhUPQSs=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/e/2/HJLgcVR06aVeEkh9jBKw/2025-02-14t192736z-633766360-rc2jscampz0b-rtrmadp-3-usa-trump-judges-leases.jpg"
-      },
-      {
-        "clusterId": "86e5f3bd208c33c2",
-        "slug": "40d5d3bbe8dce171",
-        "titulo": "Atleta brasileira presa na Rússia trabalha costurando uniformes para soldados",
-        "resumo": "Letícia Villar, jogadora de futebol de areia, está detida na região de Mordóvia há mais de um ano e trabalha diariamente das 6h às 21h em uma colônia penal. Ela produz uniformes que seriam enviados para soldados russos na guerra na Ucrânia. A defesa da atleta afirma que a rotina inclui atividades ao ar livre e trabalho em fábrica de vestuário militar.",
-        "porQueImporta": "Ilustra o envolvimento de presos brasileiros em atividades que apoiam a guerra russa na Ucrânia.",
-        "category": "mundo",
-        "sources": [
-          {
-            "name": "CNN Brasil",
-            "url": "https://www.cnnbrasil.com.br/internacional/brasileira-presa-na-russia-costura-uniformes-de-soldados-somos-escravas/"
-          },
-          {
-            "name": "G1",
-            "url": "https://g1.globo.com/mundo/noticia/2026/11/28/tortura-escravidao-e-frio-intenso-como-e-a-prisao-russa-onde-esta-jogadora-brasileira.ghtml"
-          }
-        ],
-        "updatedAt": "2026-11-29T15:43:10.000Z",
-        "imageUrl": "https://s2-g1.glbimg.com/xRkItqxB4JI-tmT4MXd-yTYbyXo=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/x/v/TynMBSSByciKOAPrcVfw/meow-meow-meow-meow-92-.png"
+        "updatedAt": "2026-11-30T10:42:49.000Z",
+        "imageUrl": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c2a6/live/d9d9d740-eca4-11f1-a094-5fdc692f3e33.png"
       },
       {
         "clusterId": "0223fa8b3b23f216",
@@ -737,38 +732,6 @@
         "imageUrl": "https://s2-g1.glbimg.com/MW-O3vyx-_7RSfRioML8JJZsY7I=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/g/G/HB2tuiTzS5WMKpxrl3gQ/whatsapp-image-2026-11-29-at-09.42.36-2-.jpeg"
       },
       {
-        "clusterId": "1168aa3bf008f134",
-        "slug": "979f6309e91d2bc1",
-        "titulo": "Conservadores espanhóis podem formar governo com Vox",
-        "resumo": "As eleições na Espanha resultaram na vitória do Partido Popular, liderado por Alberto Núñez Feijóo, que se tornou a principal força no Parlamento. O partido de direita radical Vox, conhecido por seu discurso anti‑imigração, tem chances de entrar em coalizão com o PP, formando o primeiro governo espanhol com a participação de um partido de extrema direita. O pleito contou com participação recorde e gerou grande expectativa na Europa.",
-        "porQueImporta": "A entrada do Vox no governo pode alterar a política espanhola e influenciar a postura europeia sobre imigração e direitos humanos.",
-        "category": "mundo",
-        "sources": [
-          {
-            "name": "BBC Brasil",
-            "url": "https://www.bbc.com/portuguese/articles/cm894ejjld27o?at_medium=RSS&at_campaign=rss"
-          }
-        ],
-        "updatedAt": "2026-11-30T00:18:26.000Z",
-        "imageUrl": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/aacd/live/73cf01b0-e9d8-11f1-a652-278841d9ecc5.jpg"
-      },
-      {
-        "clusterId": "fcd9e9d85531a33a",
-        "slug": "c9b06fb612bd66a6",
-        "titulo": "Alberto Núñez Feijóo precisa negociar com Vox para se tornar primeiro-ministro",
-        "resumo": "Alberto Núñez Feijóo, político de perfil moderado, enfrenta a necessidade de aliar-se ao partido Vox, de direita radical, para garantir a maioria no Parlamento e ser confirmado como primeiro-ministro. A coalizão demonstra a fragilidade de sua maioria e a dependência de apoio de partidos de extrema-direita. A negociação pode alterar a composição do governo e influenciar políticas de direita. A situação evidencia a complexidade das alianças políticas na Espanha.",
-        "porQueImporta": "A aliança com Vox pode mudar a orientação política do governo espanhol e afetar decisões sobre reformas e políticas sociais.",
-        "category": "mundo",
-        "sources": [
-          {
-            "name": "BBC Brasil",
-            "url": "https://www.bbc.com/portuguese/articles/c8wy5k3n2n4zo?at_medium=RSS&at_campaign=rss"
-          }
-        ],
-        "updatedAt": "2026-11-29T23:38:29.000Z",
-        "imageUrl": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1127/live/78584310-ec38-11f1-be29-e31c0c0834eb.png"
-      },
-      {
         "clusterId": "be32dcfbdcf2ab03",
         "slug": "3b41394fefbdf50f",
         "titulo": "Jihadismo global em transformação",
@@ -787,25 +750,116 @@
         ],
         "updatedAt": "2026-11-28T20:53:42.000Z",
         "imageUrl": "https://s2-g1.glbimg.com/IvIgTEJKUN2pMgZCKbMc_nKfnlY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/X/M/I9VYbfTGeLPjEcIQ0BHQ/43ebb3c0-ea5b-11f1-a094-5fdc692f3e33.jpg.webp"
-      },
-      {
-        "clusterId": "bd3eec65d8493822",
-        "slug": "e4363f01f7f1c6b2",
-        "titulo": "Mulher de 21 anos no corredor da morte no Irã sofre lesões graves",
-        "resumo": "Taraneh Rahimi, de 21 anos, está presa no corredor da morte em Teerã após ser espancada nas pernas e sofrer uma infecção de ouvido que afeta seu equilíbrio. Ela mantém o ânimo, mas às vezes desaba em lágrimas. A situação foi relatada por seu primo, Masoud Nourmohammadi, e destaca as condições de detenção no Irã.",
-        "porQueImporta": "Ilustra a condição de presos políticos e a falta de cuidados médicos adequados no país.",
-        "category": "mundo",
-        "sources": [
-          {
-            "name": "G1",
-            "url": "https://g1.globo.com/mundo/noticia/2026/11/29/as-mensagens-desesperadas-de-mulheres-no-corredor-da-morte-no-ira-enquanto-eu-estiver-viva-tenho-esperanca.ghtml"
-          }
-        ],
-        "updatedAt": "2026-11-29T17:53:58.000Z",
-        "imageUrl": "https://s2-g1.glbimg.com/dDKWPAezb9I5xalO5IQDO-C5w5A=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/S/X/brJGhpSW2V0Rfq8veSIw/whatsapp-image-2026-11-29-at-14.48.40-1-.jpeg"
       }
     ],
     "tecnologia": [
+      {
+        "clusterId": "198cc26c411493f7",
+        "slug": "09d8ffe4b31e0b3b",
+        "titulo": "Samsung planeja apresentar seu primeiro robô humanoide na CES 2027",
+        "resumo": "A Samsung pretende revelar seu primeiro robô humanoide na CES 2027, que ocorrerá de 6 a 9 de janeiro em Las Vegas. A empresa já demonstrou um protótipo ao conselho administrativo e criou uma divisão exclusiva para o desenvolvimento dessa tecnologia em julho. O anúncio será o primeiro grande passo da companhia em robótica com aparência e movimentos humanos.",
+        "porQueImporta": "Isso indica a entrada da Samsung no mercado de robótica avançada, ampliando sua presença em tecnologias emergentes.",
+        "category": "tecnologia",
+        "sources": [
+          {
+            "name": "Canaltech",
+            "url": "https://canaltech.com.br/produtos/samsung-deve-apresentar-seu-primeiro-robo-humanoide-na-ces-2027/"
+          }
+        ],
+        "updatedAt": "2026-11-30T11:12:52.000Z",
+        "imageUrl": "https://tl.ctcdn.com.br/C9Q_PfS1IFM7g34OzL_wiqinwrI=/1200x675/smart/filters:format(webp):quality(85)/4c9fddc4-f6e3-47c7-9604-746beb86a49e.jpg"
+      },
+      {
+        "clusterId": "cc46942d5f34b074",
+        "slug": "e6cf3069aba53d25",
+        "titulo": "Lua em fase de quarto crescente no dia 30 de novembro de 2026",
+        "resumo": "No dia 30 de novembro de 2026 a Lua está em fase de quarto crescente, com a metade direita iluminada. A fase ocorre quando a Lua está entre o nascer e o meio-dia lunar. O calendário astronômico indica que a fase se aproxima do quarto crescente completo. A observação pode ser útil para astrônomos amadores e para quem planeja atividades ao ar livre.",
+        "porQueImporta": "Conhecer a fase lunar ajuda na programação de observações e eventos que dependem da luminosidade do céu.",
+        "category": "tecnologia",
+        "sources": [
+          {
+            "name": "Olhar Digital",
+            "url": "https://olhardigital.com.br/2026/11/30/ciencia-e-espaco/lua-hoje-confira-a-fase-da-lua-desta-segunda-feira-30-11-2026/"
+          }
+        ],
+        "updatedAt": "2026-11-30T10:58:00.000Z"
+      },
+      {
+        "clusterId": "5c6f0b82dcf359f8",
+        "slug": "8f337a31114958eb",
+        "titulo": "Crise envolvendo Jensen Huang pressiona evento da Nvidia em Washington",
+        "resumo": "A Nvidia está realizando a GTC 2026 em Washington, Washington, com foco em segurança de modelos abertos e agentes de IA, apesar de um escândalo envolvendo o CEO Jensen Huang. O evento não inclui políticos na agenda, mas está sob escrutínio político. A crise tem gerado atenção à liderança da empresa e à sua reputação no setor de tecnologia.",
+        "porQueImporta": "A situação pode afetar a percepção pública e a confiança dos investidores na Nvidia.",
+        "category": "tecnologia",
+        "sources": [
+          {
+            "name": "Olhar Digital",
+            "url": "https://olhardigital.com.br/2026/11/30/pro/crise-envolvendo-jensen-huang-pressiona-evento-da-nvidia-em-washington/"
+          }
+        ],
+        "updatedAt": "2026-11-30T10:37:32.000Z"
+      },
+      {
+        "clusterId": "9209ac015ccb187d",
+        "slug": "e3eb3a88fea53740",
+        "titulo": "Samsung pode lançar Galaxy Fit 4 com bateria 15% maior",
+        "resumo": "A Samsung pode lançar o Galaxy Fit 4 com bateria de 230 mAh, cerca de 15 % maior que a do modelo anterior. A informação veio de certificação sul-coreana, onde a bateria identificada como HQ‑8339EV tem capacidade nominal de 230 mAh, podendo ser divulgada como 240 mAh.",
+        "porQueImporta": "Maior duração de bateria melhora a experiência do usuário em dispositivos fitness.",
+        "category": "tecnologia",
+        "sources": [
+          {
+            "name": "Canaltech",
+            "url": "https://canaltech.com.br/smartwatch/vazamento-nova-pulseira-da-samsung-pode-ter-bateria-15-maior/"
+          }
+        ],
+        "updatedAt": "2026-11-30T10:13:50.000Z",
+        "imageUrl": "https://tl.ctcdn.com.br/I_nIHn0GFTALMBJbL8RCzQy4v9c=/1200x675/smart/filters:format(webp):quality(85)/bbbadb7c-fc6d-430c-936f-c54bfaeac5d0.jpg"
+      },
+      {
+        "clusterId": "f3dd0bc2fca8a11d",
+        "slug": "760832b4db2482cc",
+        "titulo": "HBO Max destaca terceira temporada de Só Acontece na Flórida e novela turca Leyla: Sombras do Passado",
+        "resumo": "Na semana de 30 de novembro a 6 de dezembro, a HBO Max lançou a terceira temporada da série \"Só Acontece\" na Flórida, além de apresentar a novela turca \"Leyla: Sombras do Passado\". Ambos os títulos foram apontados como destaques da programação da plataforma. A disponibilidade desses conteúdos amplia o catálogo internacional da HBO Max para os assinantes brasileiros.",
+        "porQueImporta": "A inclusão de séries e novelas internacionais reforça a estratégia da HBO Max de diversificar seu conteúdo para atrair e reter assinantes.",
+        "category": "tecnologia",
+        "sources": [
+          {
+            "name": "Olhar Digital",
+            "url": "https://olhardigital.com.br/2026/11/30/cinema-e-streaming/hbo-max-lancamentos-da-semana-30-de-novembro-a-6-de-dezembro/"
+          }
+        ],
+        "updatedAt": "2026-11-30T08:40:00.000Z"
+      },
+      {
+        "clusterId": "cd6f998e8ae85697",
+        "slug": "49d4a6945384ae4b",
+        "titulo": "Novos lançamentos de fim de ano nas principais plataformas de streaming",
+        "resumo": "Na semana de 30 de novembro a 6 de dezembro, o Amazon Prime Video trouxe o filme Missão Resgate de Natal e a última temporada de A Hora do Diabo. O Disney+ apresentou O Diário de um Banana no Natal: Apertem os Cintos, onde a família Heffley troca o Natal tradicional por uma viagem a uma ilha. A Netflix lançou as séries Trinity e Orgulho e Preconceito.",
+        "porQueImporta": "Esses lançamentos ampliam o catálogo de conteúdo festivo e de interesse cultural nas plataformas, oferecendo opções variadas para os assinantes.",
+        "category": "tecnologia",
+        "sources": [
+          {
+            "name": "Olhar Digital",
+            "url": "https://olhardigital.com.br/2026/11/30/cinema-e-streaming/amazon-prime-video-lancamentos-da-semana-30-de-novembro-a-6-de-dezembro/"
+          }
+        ],
+        "updatedAt": "2026-11-30T08:03:00.000Z"
+      },
+      {
+        "clusterId": "97a18ab2e4d138ec",
+        "slug": "3e886d008ddfa2b2",
+        "titulo": "ChatGPT celebra quatro anos de evolução e expansão de recursos",
+        "resumo": "Lançado em 30 de novembro de 2022, o ChatGPT evoluiu para incluir voz, capacidade de ponderar respostas e uso de recursos computacionais em nome do usuário. Em quatro anos, a IA passou de um simples chatbot para uma ferramenta que pode executar tarefas complexas e interagir de forma mais natural. A trajetória demonstra avanços significativos na inteligência artificial e na experiência do usuário.",
+        "porQueImporta": "Mostra o rápido progresso tecnológico e o impacto crescente da IA no cotidiano.",
+        "category": "tecnologia",
+        "sources": [
+          {
+            "name": "Olhar Digital",
+            "url": "https://olhardigital.com.br/2026/11/30/pro/resumo-do-od-no-aniversario-do-chatgpt-a-festa-da-ia-chega-ao-fim/"
+          }
+        ],
+        "updatedAt": "2026-11-30T07:59:25.000Z"
+      },
       {
         "clusterId": "336f796b9b816e75",
         "slug": "0f277216477b1b70",
@@ -820,116 +874,25 @@
           }
         ],
         "updatedAt": "2026-11-29T21:02:08.000Z"
-      },
-      {
-        "clusterId": "899991695db3aefb",
-        "slug": "6daebfcb7168d865",
-        "titulo": "BYD lança minivan elétrica Whale com autonomia de até 900 km",
-        "resumo": "A BYD apresentou a minivan elétrica Whale, com 5,27 metros de comprimento e capacidade para sete passageiros. O veículo promete autonomia de até 900 km por carga. A bateria pode ser recarregada de 10% a 70% em apenas cinco minutos.",
-        "porQueImporta": "A tecnologia de carga rápida e a alta autonomia podem reduzir custos e aumentar a adoção de veículos elétricos em mobilidade urbana.",
-        "category": "tecnologia",
-        "sources": [
-          {
-            "name": "Olhar Digital",
-            "url": "https://olhardigital.com.br/2026/11/29/carros-e-tecnologia/byd-anuncia-a-whale-minivan-eletrica-com-ate-900-km-de-autonomia/"
-          }
-        ],
-        "updatedAt": "2026-11-29T20:22:45.000Z"
-      },
-      {
-        "clusterId": "e98a9a5fceb50421",
-        "slug": "18afabfccfd997c0",
-        "titulo": "Número de marcas chinesas de carros no Brasil atinge 28 em 2026",
-        "resumo": "Em 2026, o mercado brasileiro conta com 28 marcas chinesas de automóveis, segundo levantamento da revista Quatro Rodas. A presença chinesa inclui fabricantes que abriram concessionárias, anunciaram fábricas e competem em segmentos tradicionalmente dominados por marcas nacionais. A expansão reflete a crescente influência da indústria automotiva chinesa no país.",
-        "porQueImporta": "A entrada de mais marcas chinesas indica mudança na competitividade e opções disponíveis para consumidores brasileiros.",
-        "category": "tecnologia",
-        "sources": [
-          {
-            "name": "Canaltech",
-            "url": "https://canaltech.com.br/carros/quantas-marcas-chinesas-de-carro-ha-no-brasil-em-2026-descubra/"
-          }
-        ],
-        "updatedAt": "2026-11-29T20:01:00.000Z",
-        "imageUrl": "https://tl.ctcdn.com.br/jHmnGcwSQt0OxRfgUImsw8e4spE=/1200x675/smart/filters:format(webp):quality(85)/431956cc-2037-42b7-83c0-0021881d6f6a.jpeg"
-      },
-      {
-        "clusterId": "9510141adb639835",
-        "slug": "fa982f1615fa932d",
-        "titulo": "Estudo de galáxia de 13 bilhões de anos revela pistas sobre as primeiras estrelas",
-        "resumo": "Um estudo publicado na revista Nature analisou uma galáxia com 13 bilhões de anos para investigar a origem dos elementos químicos no universo. A pesquisa examinou a composição e a estrutura da galáxia, identificando evidências que apontam para a formação de estrelas primordiais. Os resultados sugerem que as primeiras estrelas desempenharam um papel crucial na produção de elementos mais pesados. A análise contribui para compreender a evolução química do cosmos.",
-        "porQueImporta": "Ajuda a esclarecer como os elementos essenciais foram formados nas primeiras etapas do universo.",
-        "category": "tecnologia",
-        "sources": [
-          {
-            "name": "Olhar Digital",
-            "url": "https://olhardigital.com.br/2026/11/29/ciencia-e-espaco/galaxia-de-13-bilhoes-de-anos-guarda-pistas-das-primeiras-estrelas/"
-          }
-        ],
-        "updatedAt": "2026-11-29T19:50:46.000Z"
-      },
-      {
-        "clusterId": "a284c2217a0ed02f",
-        "slug": "2a08abaf0e3dbde2",
-        "titulo": "Escolas dos EUA bloqueiam IA do Google e ameaçam mudar de buscador",
-        "resumo": "Diversos distritos escolares nos Estados Unidos impediram o acesso à inteligência artificial do Google em suas plataformas de busca, citando preocupações sobre privacidade e conteúdo inadequado. O bloqueio tem gerado discussões sobre a dependência de serviços de tecnologia e a necessidade de alternativas seguras para estudantes. A medida pode levar a migração para outros buscadores, alterando a dinâmica de fornecimento de conteúdo educacional.",
-        "porQueImporta": "Impacta a forma como estudantes acessam informação e a relação entre instituições de ensino e grandes empresas de tecnologia.",
-        "category": "tecnologia",
-        "sources": [
-          {
-            "name": "Olhar Digital",
-            "url": "https://olhardigital.com.br/2026/11/29/inteligencia-artificial/escolas-dos-eua-bloqueiam-ia-do-google-e-ameacam-deixar-buscador/"
-          }
-        ],
-        "updatedAt": "2026-11-29T17:55:33.000Z"
-      },
-      {
-        "clusterId": "6ba85ce1bd0b2da6",
-        "slug": "d9655fbe4a79bc7e",
-        "titulo": "Erro no reconhecimento facial expulsa clientes de supermercados no Reino Unido",
-        "resumo": "Vários clientes foram expulsos de supermercados britânicos após falhas no sistema de reconhecimento facial, que identificou erroneamente pessoas como suspeitas. As lojas afirmam que o algoritmo não substitui a checagem humana e que a responsabilidade recai sobre os operadores. A ocorrência gerou questionamentos sobre a confiabilidade e a segurança desses sistemas em ambientes de varejo.",
-        "porQueImporta": "Ilustra os riscos e a necessidade de revisão de tecnologias de reconhecimento facial em espaços públicos.",
-        "category": "tecnologia",
-        "sources": [
-          {
-            "name": "Olhar Digital",
-            "url": "https://olhardigital.com.br/2026/11/29/inteligencia-artificial/erro-no-reconhecimento-facial-leva-clientes-a-serem-expulsos-de-lojas-no-reino-unido/"
-          }
-        ],
-        "updatedAt": "2026-11-29T16:56:32.000Z"
-      },
-      {
-        "clusterId": "b1f511a90a8248d3",
-        "slug": "380881f2ce76517b",
-        "titulo": "Honda City Sedan tem preços reduzidos em novembro",
-        "resumo": "A Honda reduziu os preços do sedan City em novembro, oferecendo descontos e isenções fiscais em todas as quatro versões. A campanha combina a venda direta com benefícios para pessoas com deficiência, resultando em valores abaixo do preço sugerido. A maior redução ocorre na configuração de entrada, mas todas as versões recebem benefícios.",
-        "porQueImporta": "A queda de preço torna o sedan mais acessível para consumidores e pode aumentar as vendas no segmento.",
-        "category": "tecnologia",
-        "sources": [
-          {
-            "name": "Canaltech",
-            "url": "https://canaltech.com.br/carros/sedan-japones-fica-com-precos-no-chao-em-novembro-veja-condicoes/"
-          }
-        ],
-        "updatedAt": "2026-11-29T16:04:00.000Z",
-        "imageUrl": "https://tl.ctcdn.com.br/2KbZ4qfZHgljESLY6Q3Vjig2BSY=/1200x675/smart/filters:format(webp):quality(85)/2cec4618-5f1d-464b-8825-3251d696a528.jpg"
-      },
-      {
-        "clusterId": "71b585ee87933520",
-        "slug": "782ee8a97a1e20d8",
-        "titulo": "Europa decide em dezembro se terá programa espacial tripulado próprio",
-        "resumo": "A União Europeia planeja decidir em dezembro se continuará com um programa espacial tripulado. A decisão surge em meio a incertezas nos Estados Unidos, planos da Rússia e o avanço da SpaceX. O objetivo é buscar autonomia espacial e revitalizar a indústria local. A escolha afetará a participação europeia em missões futuras.",
-        "porQueImporta": "A decisão determinará a capacidade da Europa de competir e inovar no setor espacial internacional.",
-        "category": "tecnologia",
-        "sources": [
-          {
-            "name": "Olhar Digital",
-            "url": "https://olhardigital.com.br/2026/11/29/ciencia-e-espaco/europa-decide-em-dezembro-se-tera-programa-espacial-tripulado-proprio/"
-          }
-        ],
-        "updatedAt": "2026-11-29T15:42:18.000Z"
       }
     ],
     "ciencia": [
+      {
+        "clusterId": "b4f68527238e8e68",
+        "slug": "d68d7618d3c32e0d",
+        "titulo": "Cientistas buscam sinais de vida no cosmos com projetos milionários e avanços tecnológicos",
+        "resumo": "Pesquisadores utilizam missões espaciais e telescópios avançados para detectar bioassinaturas em exoplanetas e corpos celestes. Os projetos envolvem investimentos significativos e tecnologias de alta precisão, como espectroscopia e análise de atmosferas. A abordagem científica se diferencia de relatos sem evidências de fenômenos aéreos, focando em dados observáveis e replicáveis.",
+        "porQueImporta": "Esses esforços ampliam a compreensão da possibilidade de vida fora da Terra e orientam futuras missões de exploração espacial.",
+        "category": "ciencia",
+        "sources": [
+          {
+            "name": "Super Interessante",
+            "url": "https://super.abril.com.br/ciencia/esqueca-a-ufologia-entenda-como-cientistas-realmente-buscam-sinais-de-vida-no-cosmos/"
+          }
+        ],
+        "updatedAt": "2026-11-30T10:00:41.000Z",
+        "imageUrl": "https://super.abril.com.br/wp-content/uploads/2020/11/SI_421_Novas_ondas_radio.jpg"
+      },
       {
         "clusterId": "32f55f26d3d39996",
         "slug": "b056342f4684f347",
@@ -998,8 +961,8 @@
         "clusterId": "4ac46f9fae01003e",
         "slug": "f53f07a431fc5b4e",
         "titulo": "95% dos pensamentos diários são negativos, diz estudo",
-        "resumo": "Um estudo aponta que cerca de 95% dos pensamentos que temos diariamente são negativos. A pesquisa destaca que a maioria das reflexões internas tende a focar em aspectos negativos, o que pode impactar o bem‑estar mental. Os autores sugerem estratégias de reestruturação cognitiva para reduzir esse padrão. A análise também alerta para a necessidade de verificar a veracidade de informações circulantes na internet.",
-        "porQueImporta": "Entender a predominância de pensamentos negativos ajuda a promover intervenções que melhoram a saúde mental.",
+        "resumo": "Um estudo indica que a maioria dos pensamentos que temos ao longo do dia são negativos, com cerca de 95% deles. A pesquisa aponta que esses pensamentos podem influenciar o humor e a percepção de situações. A análise sugere que a maioria das pessoas tende a focar em aspectos negativos sem perceber. O artigo alerta para a importância de questionar informações encontradas na internet.",
+        "porQueImporta": "Entender a predominância de pensamentos negativos pode ajudar na busca por estratégias de bem‑estar mental.",
         "category": "ciencia",
         "sources": [
           {
@@ -1027,55 +990,39 @@
         "imageUrl": "https://s2-g1.glbimg.com/0MJp2G6KhPT0fToMbchOe-NplXw=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/0/m/fpVAOsS9SOOS5zoy0trw/anaameliacamaranolivro2026.webp"
       },
       {
-        "clusterId": "92844232d395578a",
-        "slug": "bc9746d07379478f",
-        "titulo": "Beethoven sofria de problemas de saúde que ainda não foram totalmente explicados",
-        "resumo": "O compositor Ludwig van Beethoven apresentava dores gastrointestinais, cirrose hepática e perda progressiva da audição. Estudos analisaram seus fios de cabelo para tentar compreender a origem desses sintomas. A ciência ainda não chegou a uma conclusão definitiva sobre as causas de sua fragilidade física.",
-        "porQueImporta": "Entender a saúde de Beethoven pode oferecer insights sobre doenças antigas e a relação entre saúde e criatividade.",
+        "clusterId": "87baf785f0f5ab2e",
+        "slug": "be4554dacb00cfb0",
+        "titulo": "Imagens de Marte revelam formas que parecem árvores, mas são ilusão de perspectiva",
+        "resumo": "Fotografia da sonda Mars Reconnaissance Orbiter mostra estruturas escuras sobre dunas rosadas no polo norte marciano, que lembram árvores. Ao observar a mesma área de outro ângulo, a ilusão desaparece, indicando que as formas são artefatos de perspectiva. A NASA confirma que não há evidências de vegetação em Marte.",
+        "porQueImporta": "A descoberta ajuda a esclarecer a natureza do terreno marciano e a evitar interpretações errôneas de imagens planetárias.",
         "category": "ciencia",
         "sources": [
           {
-            "name": "Super Interessante",
-            "url": "https://super.abril.com.br/historia/o-misterio-por-tras-da-saude-fragil-de-beethoven-de-acordo-com-seus-fios-de-cabelos/"
+            "name": "G1",
+            "url": "https://g1.globo.com/ciencia/noticia/2026/11/29/o-que-esta-por-tras-das-arvores-de-marte.ghtml"
           }
         ],
-        "updatedAt": "2026-11-28T23:00:30.000Z",
-        "imageUrl": "https://super.abril.com.br/wp-content/uploads/2026/11/SI_-DNA-do-cabelo-de-Beethoven-revelou-uma-surpresa-200-anos-depois_site.jpg"
-      },
-      {
-        "clusterId": "f8d74d753f98b423",
-        "slug": "bc670aebc4542f82",
-        "titulo": "James Webb observa supergigante engolindo estrela vizinha em Andrômeda",
-        "resumo": "A sonda James Webb registrou, pela primeira vez, uma supergigante na galáxia de Andrômeda engolindo sua estrela companheira. O fenômeno, chamado de fusão estelar, mostra a interação entre duas estrelas em estágio avançado de evolução. A observação confirma modelos teóricos sobre a vida de estrelas massivas e seus ciclos de vida.",
-        "porQueImporta": "A descoberta oferece evidências empíricas de processos de fusão estelar, contribuindo para a compreensão da evolução e morte de estrelas massivas.",
-        "category": "ciencia",
-        "sources": [
-          {
-            "name": "Super Interessante",
-            "url": "https://super.abril.com.br/ciencia/james-webb-flagra-estrela-gigante-devorando-estrela-vizinha/"
-          }
-        ],
-        "updatedAt": "2026-11-28T21:00:15.000Z",
-        "imageUrl": "https://super.abril.com.br/wp-content/uploads/2026/11/SI_James-Webb-flagra-estrela-devorando-outra-estrela_site.jpg"
+        "updatedAt": "2026-11-29T06:01:18.000Z",
+        "imageUrl": "https://s2-g1.glbimg.com/sy_VYw0jpoQlRBJqeO129Tndpsw=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/9/2/dSmJ5sSJWvwV5OJQ7MGQ/imagem-cortada-60-.jpg"
       }
     ],
     "saude": [],
     "esportes": [
       {
-        "clusterId": "1c3b61bb75cca1e4",
-        "slug": "5540ccc766e0907c",
-        "titulo": "Corinthians vence Grêmio por 3 a 1 e afunda o Tricolor na zona de rebaixamento",
-        "resumo": "O Corinthians venceu o Grêmio por 3 a 1 na Neo Química Arena, garantindo 44 pontos e se aproximando da zona de permanência. O resultado deixou o Grêmio na 18ª posição, mais próximo da Série B. O Inter, que venceu o Bragantino por 1 a 0, subiu para o 17º lugar com 41 pontos. Ambos os clubes ainda precisam de resultados favoráveis em jogos paralelos para evitar o rebaixamento.",
-        "porQueImporta": "O jogo decide a permanência de dois clubes na elite do futebol brasileiro.",
+        "clusterId": "aa97534082be6b25",
+        "slug": "deb7283c9f4d5fcb",
+        "titulo": "Corinthians vence Grêmio por 3 a 1 na 37ª rodada",
+        "resumo": "O Corinthians venceu o Grêmio por 3 a 1 na Neo Química Arena, com Yuri Alberto marcando o primeiro gol. O técnico Renato Portaluppi criticou a atuação do VAR, alegando que a decisão favoreceu o Corinthians. O resultado garante ao Timão quase 100% de chances de permanência na Série A, enquanto o Grêmio entra na última rodada com risco de rebaixamento e ainda enfrenta o problema de expulsão de Wallace.",
+        "porQueImporta": "A partida decide a permanência do Corinthians na primeira divisão e aumenta a pressão sobre o Grêmio para evitar o rebaixamento.",
         "category": "esportes",
         "sources": [
           {
             "name": "GE",
-            "url": "https://ge.globo.com/rs/futebol/brasileirao-serie-a/noticia/2026/11/29/veja-o-que-gremio-e-inter-precisam-para-se-salvar-do-rebaixamento-na-ultima-rodada-do-brasileirao.ghtml"
+            "url": "https://ge.globo.com/rs/futebol/times/gremio/noticia/2026/11/30/renato-questiona-gol-de-yuri-alberto-contra-o-gremio-a-regra-foi-para-beneficiar-o-corinthians.ghtml"
           },
           {
-            "name": "Metrópoles",
-            "url": "https://www.metropoles.com/esportes/corinthians-vence-o-gremio-e-afunda-o-tricolor-na-zona-de-rebaixamento"
+            "name": "CartaCapital",
+            "url": "https://www.cartacapital.com.br/esporte/corinthians-liquida-confronto-direto-contra-gremio-em-17-minutos/"
           },
           {
             "name": "CNN Brasil",
@@ -1084,167 +1031,159 @@
           {
             "name": "Exame",
             "url": "https://exame.com/esporte/corinthians-vence-gremio-por-3x1-e-deixa-rival-mais-proximo-da-serie-b/"
-          },
-          {
-            "name": "CartaCapital",
-            "url": "https://www.cartacapital.com.br/esporte/corinthians-recebe-gremio-em-confronto-direto-contra-o-rebaixamento-no-brasileirao/"
           }
         ],
-        "updatedAt": "2026-11-30T00:55:22.000Z",
-        "imageUrl": "https://s2-ge.glbimg.com/n4YgY7jyFVnohFv3EMoldaHKrYU=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/A/t/oY61KgSCWhnNPfgcEARg/agif26101117533320.jpg"
+        "updatedAt": "2026-11-30T11:00:01.000Z",
+        "imageUrl": "https://s2-ge.glbimg.com/qH-ZMrIGgbzrryyuy3QpOkLbZEY=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/p/O/ZzZhVoTgaXi4RylFot4A/agif26112920373778.jpg"
       },
       {
-        "clusterId": "410a32d2395e96fe",
-        "slug": "ed79844ce1970ed6",
-        "titulo": "Vasco vence Atlético-MG por 2 a 0 na Arena MRV",
-        "resumo": "O Vasco derrotou o Atlético-MG por 2 a 0, com gols de Bruno Duarte e Alan Lescano. A vitória mantém o time na disputa por uma vaga na Libertadores 2027. O técnico Pedro Emanuel destacou a bravura da equipe apesar de momentos de dificuldade. O resultado deixa o Vasco em 10º lugar, com 50 pontos, e a necessidade de vencer o Vitória na última rodada para garantir classificação.",
-        "porQueImporta": "O resultado influencia diretamente na posição do Vasco na tabela e na possibilidade de acesso à Libertadores 2027.",
+        "clusterId": "69e1c6ef8a219a88",
+        "slug": "d4132cd46e0f9fd5",
+        "titulo": "Bahia e Athletico-PR em disputa pela vaga na Libertadores",
+        "resumo": "Na última rodada do Brasileirão, o Bahia venceu o Botafogo e garante vaga na fase prévia da Libertadores 2027, mantendo a possibilidade de classificação direta. O Athletico-PR foi derrotado por 3 a 0 pelo Mirassol, o que abriu a disputa pelo G-5 e deixou a classificação final em aberto. A derrota do Athletico-PR, considerado favorito, foi vista como um desempenho abaixo do esperado, enquanto o Bahia permanece em posição de lutar por uma vaga direta.",
+        "porQueImporta": "A classificação final determinará os clubes que participarão da fase de grupos da Libertadores 2027, impactando finanças e reputação das equipes.",
         "category": "esportes",
         "sources": [
-          {
-            "name": "GE",
-            "url": "https://ge.globo.com/futebol/times/vasco/noticia/2026/11/29/pedro-emanuel-analisa-a-vitoria-do-vasco-sobre-o-atletico-mg.ghtml"
-          },
-          {
-            "name": "Metrópoles",
-            "url": "https://www.metropoles.com/esportes/brasileirao-vasco-vence-atletico-mg-por-2-x-0-na-arena-mrv"
-          },
-          {
-            "name": "InfoMoney",
-            "url": "https://www.infomoney.com.br/esportes/onde-assistir-atletico-mg-vasco/"
-          }
-        ],
-        "updatedAt": "2026-11-30T01:35:50.000Z",
-        "imageUrl": "https://s2-ge.glbimg.com/jk4ZKPguPV08FFi-47NkuDV1rjA=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/i/b/wOX8a2TrmGza9sArBtyw/agif26112920301139.jpg"
-      },
-      {
-        "clusterId": "c1b1229b4d99731e",
-        "slug": "cfcdc5522acec486",
-        "titulo": "Santos vence Vitória por 3 a 2 no Barradão",
-        "resumo": "Neymar marcou dois gols e deu uma assistência, ultrapassando a marca de 500 gols em sua carreira. O Santos venceu o Vitória por 3 a 2 na 37ª rodada do Campeonato Brasileiro, mantendo a disputa por vaga na Libertadores. O técnico Cuca elogiou a performance de Neymar, que havia sofrido gripe antes do jogo. O Vitória contou com gols de Baralhas e Renê, mas não conseguiu impedir a vitória do Peixe.",
-        "porQueImporta": "O resultado mantém o Santos na briga por vaga na Libertadores e destaca a importância de Neymar na conquista.",
-        "category": "esportes",
-        "sources": [
-          {
-            "name": "GE",
-            "url": "https://ge.globo.com/ba/futebol/brasileirao-serie-a/jogo/29-11-2026/vitoria-santos.ghtml"
-          },
-          {
-            "name": "CartaCapital",
-            "url": "https://www.cartacapital.com.br/esporte/neymar-brilha-santos-vence-o-vitoria-e-segue-vivo-na-briga-por-vaga-na-libertadores/"
-          },
           {
             "name": "CNN Brasil",
-            "url": "https://www.cnnbrasil.com.br/esportes/brasileirao/neymar-faz-dois-santos-bate-vitoria-e-sonha-com-libertadores/"
-          }
-        ],
-        "updatedAt": "2026-11-30T01:11:31.000Z",
-        "imageUrl": "https://s2-ge.glbimg.com/Mf_vdAhujBqzppCB3NaDFXhVScY=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/5/v/rwaLiBSOuvGqBPqhV39w/cuca.jpg"
-      },
-      {
-        "clusterId": "ce41bd70309b888e",
-        "slug": "efa31e40e90a102e",
-        "titulo": "Vários jogos de futebol programados para 2026",
-        "resumo": "O site globoesporte.com disponibiliza informações sobre partidas de diferentes campeonatos, incluindo o Campeonato Pernambucano, o Campeonato Brasileiro, a Copa MS e a Copa Santa Catarina. As páginas oferecem escalações, fotos e detalhes do jogo para cada confronto, como Central x Petrolina, Vitória x Santos, Coritiba x Flamengo, entre outros.",
-        "porQueImporta": "Esses dados permitem que torcedores acompanhem os jogos e planejem sua participação.",
-        "category": "esportes",
-        "sources": [
-          {
-            "name": "Metrópoles",
-            "url": "https://www.metropoles.com/esportes/corinthians-quase-garante-permanencia-na-serie-a-dupla-gre-nal-se-complica"
+            "url": "https://www.cnnbrasil.com.br/esportes/brasileirao/os-cenarios-da-luta-por-vaga-na-libertadores-na-ultima-rodada-da-serie-a/"
           },
           {
             "name": "GE",
-            "url": "https://ge.globo.com/sp/futebol/brasileirao-serie-a/jogo/29-11-2026/corinthians-gremio.ghtml"
-          }
-        ],
-        "updatedAt": "2026-11-30T01:16:43.000Z",
-        "imageUrl": "https://images.metroimg.com/2026/11/corinthians-gremio-brasileirao.jpg"
-      },
-      {
-        "clusterId": "2774c7f9cd06827d",
-        "slug": "274fcd182d08d3fb",
-        "titulo": "Internacional vence Bragantino e mantém posição na luta contra o rebaixamento",
-        "resumo": "O Internacional venceu o Bragantino por 1 a 0 no Beira-Rio, com gol de Matheus Bahia no primeiro tempo. O resultado garante ao Colorado a permanência na rodada final do Brasileirão. A equipe manteve a pressão sobre o adversário e assegurou a vitória em casa.",
-        "porQueImporta": "O triunfo mantém o Inter na disputa pela sobrevivência na Série A, evitando a queda para a segunda divisão.",
-        "category": "esportes",
-        "sources": [
-          {
-            "name": "GE",
-            "url": "https://ge.globo.com/rs/futebol/brasileirao-serie-a/jogo/29-11-2026/internacional-bragantino.ghtml"
+            "url": "https://ge.globo.com/ba/futebol/times/bahia/noticia/2026/11/30/veja-chances-do-bahia-por-vaga-direta-na-fase-de-grupos-da-libertadores.ghtml"
           },
           {
-            "name": "Metrópoles",
-            "url": "https://www.metropoles.com/esportes/internacional-vence-bragantino-e-segue-vivo-na-luta-contra-o-rebaixamento"
+            "name": "CartaCapital",
+            "url": "https://www.cartacapital.com.br/esporte/mirassol-vence-o-athletico-e-respira-no-brasileirao/"
           }
         ],
-        "updatedAt": "2026-11-30T00:02:22.000Z",
-        "imageUrl": "https://images.metroimg.com/2026/11/matheus-bahia-sc-internacional.jpg"
+        "updatedAt": "2026-11-30T09:50:01.000Z",
+        "imageUrl": "https://s2-ge.glbimg.com/gutIGUhB2J92leKiEy0mUWjlrnE=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/D/1/j2YB8pRMmxAmUXcTA24Q/55680254879-f07c750ed2-o.jpg"
       },
       {
-        "clusterId": "076f1c6d98ed273a",
-        "slug": "32c54f725cf37c55",
-        "titulo": "Coritiba empata com Flamengo e se aproxima da Sul-Americana",
-        "resumo": "O Coritiba terminou 2 a 2 contra o Flamengo na 37ª rodada, mantendo a posição 12ª e se aproximando de vaga na Sul-Americana de 2027. O técnico interino Guilherme Bossle elogiou o crescimento do time na reta final e destacou a atuação de Josué, que marcou e foi considerado o melhor do jogo. Pedro do Flamengo marcou pênalti, igualando 21 gols na artilharia junto a Viveros. O resultado evita a zona de rebaixamento e reforça a estabilidade do Coritiba.",
-        "porQueImporta": "O empate mantém o Coritiba em posição de competição continental e destaca jogadores chave para o futuro da equipe.",
+        "clusterId": "07ab6c4a57c58620",
+        "slug": "86d203d7175ddb00",
+        "titulo": "Flamengo empata 2 a 2 com Coritiba em amistoso de luxo",
+        "resumo": "O Flamengo e o Coritiba terminaram empatados em 2 a 2 no Couto Pereira, na 37ª rodada do Brasileirão 2026. O jogo contou com a presença de jogadores que não atuavam há algum tempo e serviu como teste para o técnico Leonardo Jardim, que pode deixar o clube em 2027. O empate manteve o Coritiba perto da vaga na Sul-Americana e deixou o Flamengo com pontos importantes para a temporada. Jardim comentou sobre sua permanência e elogiu o atacante Samuel Lino.",
+        "porQueImporta": "O resultado influencia a posição do Flamengo na tabela e reflete a situação de saída do técnico.",
         "category": "esportes",
         "sources": [
           {
             "name": "GE",
-            "url": "https://ge.globo.com/pr/futebol/times/coritiba/noticia/2026/11/29/interino-elogia-crescimento-do-coritiba-na-reta-final-e-despista-sobre-futuro-de-josue-e-morisco.ghtml"
+            "url": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/11/30/analise-em-amistoso-de-luxo-testes-de-jardim-dao-mostras-para-o-flamengo-versao-2027.ghtml"
+          },
+          {
+            "name": "CartaCapital",
+            "url": "https://www.cartacapital.com.br/esporte/leonardo-jardim-fala-sobre-futuro-no-flamengo-e-elogia-samuel-lino-apos-empate/"
           },
           {
             "name": "CNN Brasil",
             "url": "https://www.cnnbrasil.com.br/esportes/brasileirao/campeao-flamengo-empata-com-coritiba-e-ve-pedro-colando-na-artilharia/"
           }
         ],
-        "updatedAt": "2026-11-29T23:50:02.000Z",
-        "imageUrl": "https://s2-ge.glbimg.com/PRDuoi9w37063H6wPHhuTbR6lBY=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/D/Z/35SAsOQlKWFejXLBrgrA/55680570643-6a0f10c38a-o.jpg"
+        "updatedAt": "2026-11-30T07:02:54.000Z",
+        "imageUrl": "https://s2-ge.glbimg.com/JqM7X4qAtvvJ1tDFHooQF_Zjidc=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/H/X/Cpwh34Spu204S0XOJZCw/whatsapp-image-2026-11-29-at-18.25.10.jpeg"
       },
       {
-        "clusterId": "c4d62d8b5b30f3c1",
-        "slug": "05390a6da9051787",
-        "titulo": "Bahia vence Botafogo e garante vaga na Libertadores",
-        "resumo": "O Bahia venceu o Botafogo por 2 a 1 no Nilton Santos, com gol decisivo no final do segundo tempo. A vitória garante ao time baiano a classificação para a fase de grupos da Copa Libertadores. O Botafogo, que estava na 38ª rodada com 43 pontos, permanece em risco de rebaixamento. A derrota frustou o investidor que havia apostado na equipe.",
-        "porQueImporta": "A conquista da Libertadores aumenta a visibilidade e os recursos financeiros do Bahia, enquanto o Botafogo enfrenta a possibilidade de cair para a segunda divisão.",
+        "clusterId": "07fc4e543fd5d150",
+        "slug": "c0a5d3ec315fcd1b",
+        "titulo": "Gui Santos garante vitória do Warriors sobre os Clippers com cesta no último segundo",
+        "resumo": "O jogador brasileiro Gui Santos acertou a cesta decisiva no estouro do relógio, levando o Golden State Warriors a vencer o Los Angeles Clippers por 105 a 103. A jogada ocorreu com apenas 0,1 segundo restantes no tempo. Santos terminou o jogo com quatro pontos e duas assistências, mas foi o protagonista da partida. A vitória foi celebrada no Chase Center, em São Francisco.",
+        "porQueImporta": "A performance de Santos demonstra seu crescente papel na equipe de Steve Kerr e destaca a importância de jogadores brasileiros na NBA.",
+        "category": "esportes",
+        "sources": [
+          {
+            "name": "CNN Brasil",
+            "url": "https://www.cnnbrasil.com.br/esportes/basquete/nba-gui-santos-decide-e-garante-vitoria-do-warriors-no-ultimo-lance/"
+          },
+          {
+            "name": "GE",
+            "url": "https://ge.globo.com/basquete/nba/noticia/2026/11/30/gui-santos-decide-no-estouro-do-relogio-e-warriors-vencem-clippers-na-nba.ghtml"
+          }
+        ],
+        "updatedAt": "2026-11-30T10:26:35.000Z",
+        "imageUrl": "https://s2-ge.glbimg.com/5D4Yqy9jTGKAJFunHR6QjoVVvxI=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/d/s/xX7BVDQmS5u2n8Wbqjdg/gui-santos.jpg"
+      },
+      {
+        "clusterId": "92cf190b9884757a",
+        "slug": "c0d78a16322937a1",
+        "titulo": "Inter e Grêmio entram na última rodada do Brasileirão na zona de rebaixamento",
+        "resumo": "Inter e Grêmio disputam a 38ª rodada do Campeonato Brasileiro na zona de rebaixamento, somando 41 pontos cada. Ambos precisam vencer seus jogos e contar com resultados favoráveis de outras partidas para evitar a queda. O Inter venceu o Bragantino na 36ª rodada, subindo para 17º lugar. A situação permanece incerta, pois os resultados dependem de múltiplos fatores.",
+        "porQueImporta": "A classificação determina se os clubes permanecem na Série A ou são rebaixados.",
+        "category": "esportes",
+        "sources": [
+          {
+            "name": "CNN Brasil",
+            "url": "https://www.cnnbrasil.com.br/esportes/brasileirao/inter-e-gremio-vao-a-38a-rodada-do-brasileiro-no-z4-e-podem-cair-juntos/"
+          },
+          {
+            "name": "GE",
+            "url": "https://ge.globo.com/rs/futebol/brasileirao-serie-a/noticia/2026/11/29/veja-o-que-gremio-e-inter-precisam-para-se-salvar-do-rebaixamento-na-ultima-rodada-do-brasileirao.ghtml"
+          }
+        ],
+        "updatedAt": "2026-11-30T10:16:44.000Z",
+        "imageUrl": "https://s2-ge.glbimg.com/n4YgY7jyFVnohFv3EMoldaHKrYU=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/A/t/oY61KgSCWhnNPfgcEARg/agif26101117533320.jpg"
+      },
+      {
+        "clusterId": "62e9ea12f2165d3e",
+        "slug": "6e83e5ad1c30443d",
+        "titulo": "Vasco vence Atlético-MG na Arena MRV e mantém vaga na Libertadores",
+        "resumo": "O Vasco venceu o Atlético-MG por 2 a 0 na Arena MRV, com gols de Bruno Duarte e Lescano. A vitória coloca o time na décima posição, com 50 pontos, e mantém a possibilidade de classificação para a Libertadores 2027. O resultado foi alcançado apesar de vários desfalques e demonstra a eficácia da gestão de Pedro Emanuel. O clube agora encara a última rodada com a esperança de garantir a vaga na fase prévia da competição.",
+        "porQueImporta": "A conquista mantém o Vasco na disputa pela Libertadores, um objetivo importante para a equipe e seus torcedores.",
         "category": "esportes",
         "sources": [
           {
             "name": "GE",
-            "url": "https://ge.globo.com/futebol/times/botafogo/noticia/2026/11/29/veja-do-que-o-botafogo-precisa-para-escapar-do-rebaixamento-no-brasileirao.ghtml"
+            "url": "https://ge.globo.com/futebol/times/vasco/noticia/2026/11/30/vasco-arranca-no-brasileirao-com-pedro-emanuel-e-tem-numeros-de-g-6-no-returno.ghtml"
           },
           {
             "name": "CartaCapital",
-            "url": "https://www.cartacapital.com.br/esporte/derrota-para-o-bahia-deixa-cicatriz-no-botafogo-e-frusta-nono-investidor/"
+            "url": "https://www.cartacapital.com.br/esporte/vasco-bate-o-atletico-mg-fora-de-casa-e-chega-vivo-a-ultima-rodada-na-briga-pela-libertadores/"
           }
         ],
-        "updatedAt": "2026-11-29T23:32:21.000Z",
-        "imageUrl": "https://s2-ge.glbimg.com/ppopl1MSsnWDOdRASbfVkGx58JA=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/B/D/8v3JqARqyRJZpcmlvZKQ/agif2611182141461.jpg"
+        "updatedAt": "2026-11-30T09:00:00.000Z",
+        "imageUrl": "https://s2-ge.glbimg.com/Y0AjQBTRoWghY6Q9g7HQfO_fTNA=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/Y/T/q4oSHmQrentfXbWntBXQ/agif26112920300731.jpg"
       },
       {
-        "clusterId": "f99a72938bed6d76",
-        "slug": "60a781568dc9b0c1",
-        "titulo": "Gabriel Bortoleto pontua no GP do Catar com 10º lugar",
-        "resumo": "O piloto brasileiro Gabriel Bortoleto, da Audi, largou da 13ª posição e terminou a corrida no 10º lugar, garantindo um ponto na penúltima etapa da temporada 2026. A pontuação foi a quinta vez que ele entrou na zona de pontuação no ano. O resultado acompanha a vitória de Felipe Antonelli, que venceu o evento após incidentes envolvendo Russell.",
-        "porQueImporta": "O ponto reforça a posição de Bortoleto no campeonato e demonstra a competitividade da Audi na temporada.",
+        "clusterId": "6d0dfb0417b82979",
+        "slug": "53154e1d4816a0bf",
+        "titulo": "Internacional vence Red Bull Bragantino e permanece no Z-4 do Brasileirão",
+        "resumo": "O Internacional venceu o Red Bull Bragantino por 1 a 0, com gol de Matheus Bahia, no Beira-Rio, na penúltima rodada do Brasileirão. O gol foi marcado aos nove minutos do primeiro tempo, e o Bragantino teve mais posse de bola, mas foi pouco efetivo no ataque. Com a vitória, o Colorado mantém a posição no Z-4 e depende da última rodada para garantir a permanência na Série A.",
+        "porQueImporta": "A partida determina a permanência do Inter na Série A, influenciando a classificação final e o risco de rebaixamento.",
+        "category": "esportes",
+        "sources": [
+          {
+            "name": "CartaCapital",
+            "url": "https://www.cartacapital.com.br/esporte/internacional-vence-o-red-bull-bragantino-mas-segue-no-z-4-do-brasileirao/"
+          },
+          {
+            "name": "GE",
+            "url": "https://ge.globo.com/rs/futebol/brasileirao-serie-a/jogo/29-11-2026/internacional-bragantino.ghtml"
+          }
+        ],
+        "updatedAt": "2026-11-30T00:03:16.000Z",
+        "imageUrl": "https://www.cartacapital.com.br/wp-content/uploads/2026/11/55680818599_f550bf6df4_o-1024x683.jpg"
+      },
+      {
+        "clusterId": "a627325d58e83ce0",
+        "slug": "f2b9cc786efd6f77",
+        "titulo": "Vitória não terá Ramon e Zé Vitor na última rodada contra o Vasco",
+        "resumo": "O Vitória não contará com o volante Zé Vitor e o lateral-esquerdo Ramon na partida contra o Vasco, marcada para a última rodada do Campeonato Brasileiro. Ambos receberam o terceiro cartão amarelo na derrota para o Santos, no último domingo, no Barradão. A ausência pode afetar a defesa e o meio‑campo do clube.",
+        "porQueImporta": "A falta desses jogadores pode influenciar o resultado do último jogo do campeonato e a posição final da equipe.",
         "category": "esportes",
         "sources": [
           {
             "name": "GE",
-            "url": "https://ge.globo.com/motor/formula-1/noticia/2026/11/29/bortoleto-celebra-ponto-com-10o-lugar-no-catar-e-uma-vitoria-para-a-gente.ghtml"
-          },
-          {
-            "name": "CNN Brasil",
-            "url": "https://www.cnnbrasil.com.br/esportes/automobilismo/antonelli-vence-gp-do-catar-apos-azar-mudar-os-rumos-de-russell-na-corrida/"
+            "url": "https://ge.globo.com/ba/futebol/times/vitoria/noticia/2026/11/30/vitoria-nao-vai-ter-ramon-e-ze-vitor-em-ultimo-jogo-na-serie-a-contra-o-vasco.ghtml"
           }
         ],
-        "updatedAt": "2026-11-29T22:27:41.000Z",
-        "imageUrl": "https://s2-ge.glbimg.com/rOL5VIx_Jr_C6YoPuDtBEr8qOPY=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/5/d/uyO5WBRteGP1KvMuz39A/2026-11-27t170756z-679737866-up1embr1bl64q-rtrmadp-3-motor-f1-qatar.jpg"
+        "updatedAt": "2026-11-30T11:00:51.000Z",
+        "imageUrl": "https://s2-ge.glbimg.com/IV20rqjdbkEFI8VPbWsYeHDgrB8=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/o/F/BfyhYlRwWBTNUMathAYg/55653259333-3fd8992504-o.jpg"
       }
     ],
     "entretenimento": [
       {
-        "clusterId": "d5ba3b42d09c0d5a",
+        "clusterId": "cb315e952edd5cbb",
         "slug": "88b504f483ad683a",
         "titulo": "Maria Bethânia se apresenta no festival Clássicos do Brasil no Rio",
         "resumo": "Maria Bethânia se apresentou na quarta edição carioca do festival Clássicos do Brasil, na Marina da Glória, em 28 de novembro de 2026, sob chuva e com reclamações e tensões. A artista cantou canções de Roberto Carlos e fez duetos com Vanessa da Mata. O show contou com o público presente apesar das condições adversas.",
@@ -1252,12 +1191,64 @@
         "category": "entretenimento",
         "sources": [
           {
+            "name": "Veja",
+            "url": "https://veja.abril.com.br/cultura/o-show-de-reclamacoes-de-maria-bethania-som-do-baixo-sem-banco-falha-do-microfone/"
+          },
+          {
             "name": "G1",
             "url": "https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2026/11/29/sob-chuva-reclamacoes-e-tensoes-maria-bethania-se-impoe-em-festival-no-rio-em-show-com-cancoes-de-roberto-carlos-e-duetos-com-vanessa-da-mata.ghtml"
           }
         ],
-        "updatedAt": "2026-11-29T15:01:06.000Z",
-        "imageUrl": "https://s2-g1.glbimg.com/8YzWnYsoG1rBbmzVJDfzqY5mLhU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/4/S/LgdFohREmelj5WFEl2dg/bethaniarodrigo.jpeg"
+        "updatedAt": "2026-11-30T10:00:32.000Z",
+        "imageUrl": "https://veja.abril.com.br/wp-content/uploads/2020/03/maria-bethania-1.jpg"
+      },
+      {
+        "clusterId": "fe4cc126a2a2fe8b",
+        "slug": "e7d2479fb52227f6",
+        "titulo": "Avenida Brasil 2 traz retorno de Carminha e Nina",
+        "resumo": "A nova temporada da novela, intitulada 'Avenida Brasil 2', contará com o retorno de personagens icônicos, como Carminha (Adriana Esteves) e Nina (Débora Falabella). A produção promete novos conflitos de poder, romances e disputas familiares no Divino. A expectativa é alta, já que a série original estreou há quinze anos e permanece na memória do público.",
+        "porQueImporta": "Reintroduz personagens marcantes, reforçando a continuidade da trama e mantendo o interesse dos fãs.",
+        "category": "entretenimento",
+        "sources": [
+          {
+            "name": "G1",
+            "url": "https://g1.globo.com/pop-arte/tv-e-series/noticia/2026/11/30/avenida-brasil-2-fotos-historia-e-elenco-tudo-sobre-a-volta-de-carminha-nina-e-tufao.ghtml"
+          }
+        ],
+        "updatedAt": "2026-11-30T05:00:00.000Z",
+        "imageUrl": "https://s2-g1.glbimg.com/2v2P6YWCWZltYAuoM6nBE8abYLY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/d/G/AXsWXGSVWKBVY9hBZDJA/montagem-horizontal-1200px-5-.jpg"
+      },
+      {
+        "clusterId": "38818ce0097f38cb",
+        "slug": "bcef40918878f97c",
+        "titulo": "Tarcísio do Acordeon grava álbum audiovisual em show no Parque das Palmeiras",
+        "resumo": "O cantor cearense Tarcísio do Acordeon gravou o álbum audiovisual \"O diferente dos iguais\" durante um show no Parque das Palmeiras, em Lagarto, Sergipe, no dia 25 de novembro. O local, conhecido como a Disneylândia da vaquejada, recebeu o artista em apresentação ao vivo. O registro inclui músicas inéditas e a participação de convidados como Henry Freitas e Vitor Fernandes.",
+        "porQueImporta": "A gravação demonstra a expansão da carreira do artista e a valorização cultural de eventos no interior do Sergipe.",
+        "category": "entretenimento",
+        "sources": [
+          {
+            "name": "G1",
+            "url": "https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2026/11/30/tarcisio-do-acordeon-grava-album-na-disneylandia-da-vaquejada-no-sergipe-com-musicas-ineditas-e-convidados-como-henry-freitas-e-vitor-fernandes.ghtml"
+          }
+        ],
+        "updatedAt": "2026-11-30T03:00:01.000Z",
+        "imageUrl": "https://s2-g1.glbimg.com/fjPHfm2bLxfAulJe7d0PNFZffOA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/n/s/ae4EjBQXOpUqPp6CbGlQ/tarcisio-fotokaiocads.jpg"
+      },
+      {
+        "clusterId": "f4c86bd84d367b7b",
+        "slug": "71884a0af6b21d95",
+        "titulo": "Mari Fernandez grava álbum ao vivo em Brasília com feat. Murilo Huff e versão de Beyoncé",
+        "resumo": "A cantora Mari Fernandez registrou o show ‘Desobedeça’ no Ginásio Nilson Nelson, em Brasília, em 28 de novembro. O evento contou com a participação de Murilo Huff e a apresentação de uma versão em português de ‘Halo’, de Beyoncé. O registro audiovisual será lançado como álbum ao vivo. A produção contou com autorização obtida pela artista para a gravação.",
+        "porQueImporta": "O lançamento amplia a presença de Mari Fernandez no cenário musical nacional e traz uma adaptação de um hit internacional para o público brasileiro.",
+        "category": "entretenimento",
+        "sources": [
+          {
+            "name": "G1",
+            "url": "https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2026/11/29/mari-fernandez-grava-album-ao-vivo-em-show-em-brasilia-com-feat-com-murilo-huff-e-versao-de-musica-de-beycone.ghtml"
+          }
+        ],
+        "updatedAt": "2026-11-30T01:14:25.000Z",
+        "imageUrl": "https://s2-g1.glbimg.com/FcSzH86wcjyv4CM8Z2uGc5ctDac=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/8/d/dzSDqpTB6rynBtpcyPXg/maridvd1.jpg"
       },
       {
         "clusterId": "9a923415358b0b3d",
@@ -1308,68 +1299,20 @@
         "imageUrl": "https://s2-g1.glbimg.com/JBeyCvUbkHot9QJQZok7eH-TZUo=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/M/F/gPQePaRzy60911OPYaaw/fotos-g1-1920-x-1080-px-2-.png"
       },
       {
-        "clusterId": "fc38e97987ccfc84",
-        "slug": "05d3206a33561f5a",
-        "titulo": "Joanna e Karen Keldani lançam EP de Natal",
-        "resumo": "A cantora Joanna, conhecida na MPB desde 1979, lançou o EP \"Duas vozes e um só Natal\" em 27 de novembro. O disco reúne repertório natalino e conta com a participação da cantora Karen Keldani, também do cenário musical católico. O projeto marca a primeira colaboração entre as duas artistas e traz um retorno ao tema religioso após 24 anos desde o álbum \"Joanna em oração\".",
-        "porQueImporta": "O lançamento reforça a presença de artistas brasileiros no mercado de música natalina, oferecendo novas opções para o público religioso e de MPB.",
+        "clusterId": "81d7aec05f1bc4bf",
+        "slug": "144a0351c1c988c5",
+        "titulo": "Mike Love, cofundador dos Beach Boys, morre aos 85 anos",
+        "resumo": "Mike Love, cofundador e vocalista principal dos Beach Boys, faleceu aos 85 anos. A morte foi comunicada pela assessora de imprensa Katie Altman, que informou que ele estava cercado pela família. A causa da morte não foi divulgada. Love havia cancelado vários shows do grupo no ano.",
+        "porQueImporta": "A perda de Mike Love representa a morte de um ícone da música pop americana e do movimento do surf rock.",
         "category": "entretenimento",
         "sources": [
           {
             "name": "G1",
-            "url": "https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2026/11/28/joanna-se-une-a-cantora-de-musica-crista-karen-keldani-em-ep-de-natal.ghtml"
+            "url": "https://g1.globo.com/pop-arte/noticia/2026/11/29/mike-love-cofundador-dos-beach-boys-e-vocalista-do-grupo-california-girls-morre-aos-85-anos.ghtml"
           }
         ],
-        "updatedAt": "2026-11-28T19:37:44.000Z",
-        "imageUrl": "https://s2-g1.glbimg.com/gTHWnFLiQxoPM0cDNw_Q9xarSU0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Q/S/BV57KvSm2gaJPrzE9vbg/joannakaren.jpg"
-      },
-      {
-        "clusterId": "7e4cf919a2c08253",
-        "slug": "c8fed7f0304e9889",
-        "titulo": "Martinho da Vila lança álbum 'Criações 88'",
-        "resumo": "O cantor Martinho da Vila lançou o álbum 'Criações 88', contendo músicas inéditas, em 2 de dezembro, coincidentemente Dia Nacional do Samba. O título faz referência à sua idade de 88 anos, ao ano da abolição da escravatura (1888) e à promulgação da constituição brasileira (1988). O disco inclui composições de artistas como Gilberto Gil, Jorge Ben Jor, Pedro Luís e Xande de Pilares.",
-        "porQueImporta": "O lançamento celebra marcos históricos e a trajetória de um ícone do samba.",
-        "category": "entretenimento",
-        "sources": [
-          {
-            "name": "G1",
-            "url": "https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2026/11/28/martinho-da-vila-canta-musicas-de-gilberto-gil-jorge-ben-jor-pedro-luis-e-xande-de-pilares-entre-os-sambas-autorais-do-album-criacoes-88.ghtml"
-          }
-        ],
-        "updatedAt": "2026-11-28T07:00:01.000Z",
-        "imageUrl": "https://s2-g1.glbimg.com/uvTcuXaJEFrXatYHUzZ5RwH9CNA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/F/S/vbVjACSkmSljCdjbjivg/martinhocriacoes88foto.jpg"
-      },
-      {
-        "clusterId": "450537415bf41e59",
-        "slug": "535a87fe535e7dd9",
-        "titulo": "GTA 6 apresenta protagonista feminina, mas ainda enfrenta violência e sexualização",
-        "resumo": "O jogo GTA 6, lançado em 19 de novembro, traz pela primeira vez uma mulher como protagonista principal, oferecendo mais liberdade de ação. No entanto, relatos de violência contra personagens femininas e sua sexualização continuam presentes no universo virtual. Jogadores têm registrado episódios de agressão a mulheres no jogo, refletindo problemas persistentes na franquia.",
-        "porQueImporta": "Mostra avanços e limitações na representação feminina em jogos de grande influência cultural.",
-        "category": "entretenimento",
-        "sources": [
-          {
-            "name": "G1",
-            "url": "https://g1.globo.com/pop-arte/games/noticia/2026/11/28/gta-6-mostra-mulheres-no-comando-mas-ainda-derrapa-na-violencia-contra-elas-o-que-as-jogadoras-acharam.ghtml"
-          }
-        ],
-        "updatedAt": "2026-11-28T07:00:01.000Z",
-        "imageUrl": "https://s2-g1.glbimg.com/B72N7X9FyiXkq1Q6cg3kqBoEslY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/h/h/yMDbTBQ9GB8FkA99zCCw/fotojet-34-.jpg"
-      },
-      {
-        "clusterId": "597be147587cf3a1",
-        "slug": "f24d30852c98050c",
-        "titulo": "Sandra Pêra grava show de Gonzaguinha no Rio",
-        "resumo": "Sandra Pêra gravou em dezembro, no Rio de Janeiro, o show ‘Eu apenas queria que você soubesse’, no qual interpreta 17 músicas do compositor Gonzaguinha. A apresentação será lançada como álbum pela gravadora Biscoito Fino em 2027. A gravação ocorre pouco mais de um ano após a estreia nacional da turnê de Pêra.",
-        "porQueImporta": "O lançamento destaca a preservação da obra de Gonzaguinha e a continuidade da carreira de Sandra Pêra.",
-        "category": "entretenimento",
-        "sources": [
-          {
-            "name": "G1",
-            "url": "https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2026/11/28/sandra-pera-grava-em-dezembro-no-rio-o-show-em-que-canta-musicas-de-gonzaguinha.ghtml"
-          }
-        ],
-        "updatedAt": "2026-11-28T03:02:00.000Z",
-        "imageUrl": "https://s2-g1.glbimg.com/v68fUzyc2IoKW2mSByCjCwHVvo4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/N/i/9mxXqoTJCZaR3BBC2EGg/sandrapera1.jpg.jpeg"
+        "updatedAt": "2026-11-29T05:09:35.000Z",
+        "imageUrl": "https://s2-g1.glbimg.com/gOmFd7z3vwOJnalMSGjtMHIRz4Y=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/X/o/HbAFZ8SaWZFtNkIip7AQ/ap26333170477476.jpg"
       }
     ]
   }
