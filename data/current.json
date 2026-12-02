@@ -1,53 +1,273 @@
 {
-  "date": "2026-12-01",
-  "generatedAt": "2026-12-01T18:55:49.424Z",
+  "date": "2026-12-02",
+  "generatedAt": "2026-12-02T15:32:33.392Z",
   "home": [
     {
-      "clusterId": "7ab9128b7b3c667f",
-      "slug": "ad6bad14645124e7",
-      "titulo": "Michael Caine morre aos 93 anos",
-      "resumo": "Sir Michael Caine, ator britânico vencedor de dois Oscars, faleceu em Londres na manhã de 1º de dezembro, aos 93 anos, em casa, cercado pela família. A causa da morte não foi divulgada. A família informou que ele morreu pacificamente, conforme confirmado pelo site Deadline. Caine teve uma carreira de mais de 160 filmes, incluindo papéis marcantes em \"Alfie\", \"Um Golpe à Italiana\", \"O Homem que Queria Ser Rei\", \"Regras da Vida\" e a série de Batman.",
-      "porQueImporta": "O falecimento encerra a carreira de um dos atores mais reconhecidos do cinema britânico e internacional.",
-      "category": "geral",
+      "clusterId": "d7dce498aa62fa99",
+      "slug": "2c7f7093d7fa3c82",
+      "titulo": "Durigan confirma novo pacote fiscal e atribui queda do PIB aos juros altos",
+      "resumo": "O ministro da Fazenda, Dario Durigan, anunciou que o governo vai discutir um novo pacote fiscal com o futuro ministro Luiz Carlos Trabuco e o presidente Lula antes de apresentar ao Congresso. Ele atribuiu a retração de 0,4% do PIB no terceiro trimestre de 2026 a juros altos e afirmou que a prioridade é criar condições para reduzir a taxa básica de juros. A proposta fiscal deverá ser encaminhada ao Congresso ainda em dezembro e o ministro espera aprovação no mesmo ano. A reunião entre Durigan e Trabuco já ocorreu em São Paulo e será retomada em Brasília.",
+      "porQueImporta": "A decisão sobre o pacote fiscal e a política de juros influencia diretamente a recuperação econômica e o ambiente de investimento no Brasil.",
+      "category": "politica",
       "sources": [
         {
+          "name": "Veja",
+          "url": "https://veja.abril.com.br/economia/durigan-confirma-novo-pacote-fiscal-e-atribui-queda-do-pib-aos-juros-altos/"
+        },
+        {
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/mercados/ibovespa-desempenho-02122026-pregao-pib-e-durigan-e-trabuco-no-radar/"
+        },
+        {
           "name": "Poder360",
-          "url": "https://www.poder360.com.br/poder-cultura/ator-michael-caine-vencedor-de-2-oscars-morre-aos-93-anos/"
+          "url": "https://www.poder360.com.br/poder-economia/durigan-diz-que-juros-altos-provocaram-queda-do-pib-acima-do-esperado/"
+        },
+        {
+          "name": "Metrópoles",
+          "url": "https://www.metropoles.com/brasil/durigan-governo-acredita-em-aprovacao-de-pacote-fiscal-ainda-neste-ano"
         },
         {
           "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/pop/cinema/alfred-guerra-e-oscars-quem-foi-o-ator-britanico-michael-caine/"
-        },
-        {
-          "name": "Veja",
-          "url": "https://veja.abril.com.br/cultura/relembre-5-dos-melhores-filmes-de-michael-caine-astro-vencedor-de-dois-oscars/"
-        },
-        {
-          "name": "Canaltech",
-          "url": "https://canaltech.com.br/entretenimento/morre-michael-caine-da-trilogia-do-batman-aos-93-anos-relembre-trabalhos/"
+          "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/vamos-tratar-da-pec-do-ajuste-fiscal-com-trabuco-diz-durigan/"
         },
         {
           "name": "G1",
-          "url": "https://g1.globo.com/pop-arte/noticia/2026/12/01/fim-de-uma-era-professor-um-dos-melhoresveja-repercussao-da-morte-do-ator-michael-caine.ghtml"
-        },
+          "url": "https://g1.globo.com/economia/noticia/2026/12/02/durigan-diz-que-resultado-do-pib-veio-abaixo-do-previsto-e-que-e-preciso-reduzir-juros-para-retomada-da-economia.ghtml"
+        }
+      ],
+      "updatedAt": "2026-12-02T15:28:16.000Z",
+      "imageUrl": "https://veja.abril.com.br/wp-content/uploads/2026/09/Captura-de-tela-2026-09-25-182714.jpg"
+    },
+    {
+      "clusterId": "50f354ba735cd0ff",
+      "slug": "07433b4dac9424c1",
+      "titulo": "CEO da Nvidia depõe ao Congresso sobre suspeita de espionagem e exportação de chips",
+      "resumo": "Jensen Huang compareceu ao Congresso dos Estados Unidos para responder a questionamentos sobre sua relação com Alice Hueng, acusada de espionagem, e sobre possíveis desvios de chips de IA para a China. Ele negou ter fornecido informações sensíveis e afirmou não acreditar que Hueng fosse espiã. A audiência ocorreu em sessão reservada, enquanto a empresa reforça sua governança ao colocar a direção de conformidade sob seu controle direto.",
+      "porQueImporta": "O caso destaca a preocupação dos EUA com a segurança nacional e o controle de exportações de tecnologia avançada.",
+      "category": "economia",
+      "sources": [
         {
           "name": "Olhar Digital",
-          "url": "https://olhardigital.com.br/2026/12/01/cinema-e-streaming/michael-caine-ator-de-batman-e-vencedor-de-dois-oscars-morre-aos-93-anos/"
+          "url": "https://olhardigital.com.br/2026/12/02/pro/caso-nvidia-depoimento-de-huang-envolve-chips-e-espionagem-na-china/"
         },
         {
           "name": "CartaCapital",
-          "url": "https://www.cartacapital.com.br/mundo/morre-aos-93-anos-o-ator-michael-caine-vencedor-do-oscar/"
+          "url": "https://www.cartacapital.com.br/mundo/ceo-da-nvidia-reconheceu-desvio-de-chips-para-a-china-afirmam-deputados-dos-eua/"
+        },
+        {
+          "name": "Poder360",
+          "url": "https://www.poder360.com.br/poder-internacional/huang-admitiu-desvio-de-chips-da-nvidia-para-china-diz-deputado/"
+        },
+        {
+          "name": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/internacional/depois-de-huang-diretor-da-nvidia-depoe-a-camara-dos-eua-sobre-chips/"
+        },
+        {
+          "name": "G1",
+          "url": "https://g1.globo.com/tecnologia/noticia/2026/12/02/ceo-da-nvidia-admitiu-desvio-de-chips-para-a-china-diz-congressista-dos-eua.ghtml"
+        },
+        {
+          "name": "DW Brasil",
+          "url": "https://www.dw.com/pt-br/ceo-da-nvidia-diz-não-crer-que-tenha-vazado-segredos-a-suposta-espiã/a-80111353?maca=bra-rss-br-all-1030-rdf"
+        }
+      ],
+      "updatedAt": "2026-12-02T14:23:54.000Z",
+      "imageUrl": "https://www.cartacapital.com.br/wp-content/uploads/2026/11/AFP__20261008__2299248530__v1__MidRes__PresidentTrumpSpeaksAtGoldenAgeOfAmericanInno.jpg"
+    },
+    {
+      "clusterId": "2a24434bf5b931a9",
+      "slug": "64938c76b481dca1",
+      "titulo": "Warren Buffett morre aos 96 anos",
+      "resumo": "O investidor americano Warren Buffett faleceu na terça-feira, 1º de dezembro, aos 96 anos. Ele era presidente emérito da Berkshire Hathaway, que transformou de uma fábrica têxtil em um conglomerado avaliado em mais de US$ 1 trilhão. Buffett acumulou cerca de US$ 157,5 bilhões, segundo a Forbes, e deixou 99,5% de seu patrimônio para instituições filantrópicas. Sua morte marca o fim de uma era de liderança e influência no mercado financeiro mundial.",
+      "porQueImporta": "A perda de Buffett representa o fim de um dos maiores legados de investimento e filantropia da história.",
+      "category": "economia",
+      "sources": [
+        {
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/business/a-filosofia-de-warren-buffett-e-5-outros-livros-sobre-o-oraculo-de-omaha/"
+        },
+        {
+          "name": "G1",
+          "url": "https://g1.globo.com/economia/noticia/2026/12/02/de-investidor-a-oraculo-como-warren-buffett-se-tornou-um-dos-nomes-mais-cultuados-do-mercado-financeiro.ghtml"
+        },
+        {
+          "name": "DW Brasil",
+          "url": "https://www.dw.com/pt-br/as-lições-de-warren-buffett-para-investidores-na-era-da-ia/a-80116600?maca=bra-rss-br-all-1030-rdf"
+        },
+        {
+          "name": "BBC Brasil",
+          "url": "https://www.bbc.com/portuguese/articles/c6y4977n4g3lo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/economia/money/mercado/warren-buffett-como-era-o-estilo-do-investidor-que-fez-fortuna-bilionaria/"
+        }
+      ],
+      "updatedAt": "2026-12-02T15:14:16.000Z",
+      "imageUrl": "https://www.infomoney.com.br/wp-content/uploads/2025/05/2025-05-04T095455Z_2030310306_RC26J7A60MXA_RTRMADP_3_BERKSHIRE-BUFFETT-FUTURE.jpg?fit=300%2C200&amp;quality=70&amp;strip=all"
+    },
+    {
+      "clusterId": "decf923844b5f6ad",
+      "slug": "373ad894008c3069",
+      "titulo": "PIB recua 0,4% no terceiro trimestre de 2026",
+      "resumo": "O Produto Interno Bruto do Brasil diminuiu 0,4% no terceiro trimestre, interrompendo 20 trimestres consecutivos de crescimento. A queda foi impulsionada principalmente pelo setor de serviços, enquanto o setor industrial apresentou leve expansão. Apesar da retração, o PIB avançou 1,1% em relação ao mesmo período de 2025 e o acumulado anual até setembro foi de 1,9%. A queda no PIB tem sido citada como alerta para um crescimento mais fraco em 2027.",
+      "porQueImporta": "O resultado indica enfraquecimento da economia e pode influenciar decisões de política monetária e fiscal.",
+      "category": "geral",
+      "sources": [
+        {
+          "name": "Veja",
+          "url": "https://veja.abril.com.br/economia/ibovespa-tem-leve-queda-apos-pib-fraco-acoes-de-bancos-caem/"
+        },
+        {
+          "name": "G1",
+          "url": "https://g1.globo.com/economia/noticia/2026/12/02/pib-economistas.ghtml"
+        },
+        {
+          "name": "CartaCapital",
+          "url": "https://www.cartacapital.com.br/economia/pib-recua-04-no-terceiro-trimestre-e-registra-primeira-queda-em-cinco-anos/"
+        },
+        {
+          "name": "BBC Brasil",
+          "url": "https://www.bbc.com/portuguese/articles/cv8e09792623o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/pib-ibge-terceiro-tirmestre-2026/"
+        }
+      ],
+      "updatedAt": "2026-12-02T14:39:43.000Z",
+      "imageUrl": "https://veja.abril.com.br/wp-content/uploads/2026/11/AE-TELAO-BOLSA-B3-243956.jpg.jpg"
+    },
+    {
+      "clusterId": "059d2bdc321c2eaa",
+      "slug": "bef8bc3fc3312a7a",
+      "titulo": "Senado aprova proibição de ultraprocessados em cantinas escolares",
+      "resumo": "A Comissão de Assuntos Sociais do Senado aprovou, em caráter terminativo, um projeto de lei que proíbe a venda de refrigerantes, salgadinhos e biscoitos recheados em cantinas de escolas públicas e privadas em todo o país. O texto exige que as cantinas ofereçam diariamente pelo menos uma opção de lanche saudável e restringe a publicidade desses produtos nas unidades de educação básica. O projeto ainda precisa ser aprovado pela Câmara dos Deputados para se tornar lei.",
+      "porQueImporta": "A medida visa melhorar a alimentação dos estudantes e reduzir o consumo de alimentos ultraprocessados no ambiente escolar.",
+      "category": "economia",
+      "sources": [
+        {
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/politica/senado-aprova-proibicao-de-refrigerantes-e-salgadinhos-em-cantinas-escolares/"
+        },
+        {
+          "name": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/politica/comissao-do-senado-aprova-veto-a-venda-de-ultraprocessados-nas-escolas/"
+        },
+        {
+          "name": "G1",
+          "url": "https://g1.globo.com/politica/noticia/2026/12/02/comissao-do-senado-aprova-projeto-que-proibe-venda-de-ultraprocessados-em-escolas.ghtml"
         },
         {
           "name": "Exame",
-          "url": "https://exame.com/pop/michael-caine-ator-vencedor-de-dois-oscars-morre-aos-93-anos/"
+          "url": "https://exame.com/brasil/senado-aprova-proibicao-de-ultraprocessados-em-cantinas-de-escolas-publicas-e-privadas/"
         }
       ],
-      "updatedAt": "2026-12-01T18:51:59.000Z",
-      "imageUrl": "https://veja.abril.com.br/wp-content/uploads/2026/12/GettyImages-2250177215.jpg"
+      "updatedAt": "2026-12-02T15:31:14.000Z",
+      "imageUrl": "https://www.infomoney.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-02-at-12.05.01.jpeg?fit=300%2C200&amp;quality=70&amp;strip=all"
     },
     {
-      "clusterId": "0915ff6a789c703c",
+      "clusterId": "bca46dc422a67332",
+      "slug": "baf1ba7907c5278e",
+      "titulo": "Colonos israelenses incendiaram igrejas católicas na Cisjordânia",
+      "resumo": "Em Abud e Taybeh, colonos israelenses atacaram três templos católicos, incendiando uma igreja, danificando o veículo de um sacerdote e tentando atear fogo a outro templo. Câmeras de segurança registraram homens encapuzados realizando os ataques. O Exército israelense e autoridades religiosas condenaram os atos, e o primeiro-ministro Netanyahu criticou a profanação.",
+      "porQueImporta": "Os ataques aumentam a tensão religiosa e política na Cisjordânia, afetando a segurança e a relação entre comunidades.",
+      "category": "mundo",
+      "sources": [
+        {
+          "name": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/internacional/governo-condena-ataques-de-colonos-israelenses-a-igrejas-na-cisjordania/"
+        },
+        {
+          "name": "BBC Brasil",
+          "url": "https://www.bbc.com/portuguese/articles/cmly7knpzv70o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "CartaCapital",
+          "url": "https://www.cartacapital.com.br/mundo/israel-desmantela-seis-postos-de-colonos-apos-ataques-contra-igrejas/"
+        },
+        {
+          "name": "G1",
+          "url": "https://g1.globo.com/mundo/noticia/2026/12/02/vaticano-condena-ataques-de-colonos-israelenses-a-igrejas-na-cisjordania.ghtml"
+        }
+      ],
+      "updatedAt": "2026-12-02T13:59:16.000Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d5f8/live/a33ff2e0-ee44-11f1-99a1-253766e7ad8b.png"
+    },
+    {
+      "clusterId": "061db649d6ed3423",
+      "slug": "3b2170492e89b6f3",
+      "titulo": "Lula decide deixar indicação ao STF para 2027",
+      "resumo": "O presidente Luiz Inácio Lula da Silva informou ao presidente do Senado, Davi Alcolumbre, que a indicação do substituto de Luís Roberto Barroso será adiada para 2027. A decisão foi tomada após considerações sobre o tempo necessário para tramitação e aprovação. A vaga permanece aberta desde a aposentadoria de Barroso em outubro de 2025, sendo a maior vacância no STF desde 2023. Pressões de diferentes grupos, incluindo demandas por uma ministra negra, influenciaram a escolha do calendário.",
+      "porQueImporta": "A escolha do momento da indicação afeta a composição e a agenda do Supremo Tribunal Federal.",
+      "category": "politica",
+      "sources": [
+        {
+          "name": "G1",
+          "url": "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/02/lula-manda-avisar-alcolumbre-e-ministros-do-stf-que-deixara-indicacao-para-o-tribunal-para-2027.ghtml"
+        },
+        {
+          "name": "Metrópoles",
+          "url": "https://www.metropoles.com/colunas/igor-gadelha/lula-avisa-a-alcolumbre-que-deixara-indicacao-ao-stf-para-2027"
+        },
+        {
+          "name": "Veja",
+          "url": "https://veja.abril.com.br/brasil/o-resultado-da-reuniao-de-lula-com-motta-e-alcolumbre-sobre-escolhido-ao-stf/"
+        }
+      ],
+      "updatedAt": "2026-12-02T15:28:20.000Z",
+      "imageUrl": "https://images.metroimg.com/2025/08/13135609/lula-e-alcolumbre.jpeg"
+    },
+    {
+      "clusterId": "e851fd452d543ab7",
+      "slug": "ef1f33c3b6a04023",
+      "titulo": "Leilão de baterias suspenso por dificuldade de acesso",
+      "resumo": "O certame para contratação de baterias foi suspenso temporariamente após relatos de empresas que não conseguiram acessar a plataforma de lances. A CCEE e a Aneel confirmaram a interrupção, mas não divulgaram previsão de retomada nem número exato de participantes afetados. As negociações foram retomadas e os lances já apresentados serão mantidos.",
+      "porQueImporta": "A suspensão pode atrasar a aquisição de baterias essenciais para a rede elétrica.",
+      "category": "geral",
+      "sources": [
+        {
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/brasil/leilao-para-contratacao-de-baterias-tem-negociacoes-retomadas/"
+        },
+        {
+          "name": "Poder360",
+          "url": "https://www.poder360.com.br/poder-energia/leilao-de-baterias-e-suspenso-temporariamente-por-dificuldade-de-acesso/"
+        },
+        {
+          "name": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/infra/leilao-de-baterias-e-suspenso-apos-dificuldade-de-acesso-por-participantes/"
+        }
+      ],
+      "updatedAt": "2026-12-02T15:19:41.000Z",
+      "imageUrl": "https://www.infomoney.com.br/wp-content/uploads/2024/09/closeup-gavel-judgement-concept.jpg?fit=300%2C212&amp;quality=70&amp;strip=all"
+    },
+    {
+      "clusterId": "5bcc390fd58296f2",
+      "slug": "fced35d6a0d27204",
+      "titulo": "Ataque russo deixa seis mortos e 13 feridos em estação de ônibus de Kharkiv",
+      "resumo": "Um bombardeio russo atingiu a estação de ônibus no centro de Kharkiv, resultando em seis mortes e 13 feridos, de acordo com autoridades ucranianas. O presidente Volodymyr Zelensky descreveu o ataque como deliberado, ocorrendo quando muitos civis aguardavam transporte. O prefeito de Kharkiv confirmou a ocorrência e o número de feridos em mensagem no Telegram.",
+      "porQueImporta": "O incidente evidencia a continuidade dos ataques a infraestruturas civis na Ucrânia, aumentando a tensão e a preocupação internacional.",
+      "category": "mundo",
+      "sources": [
+        {
+          "name": "Veja",
+          "url": "https://veja.abril.com.br/mundo/ataque-russo-mata-seis-pessoas-em-estacao-rodoviaria-na-ucrania/"
+        },
+        {
+          "name": "G1",
+          "url": "https://g1.globo.com/mundo/ucrania-russia/noticia/2026/12/02/bombardeio-russo-estacao-onibus-kharkiv-ucrania-mortos-feridos.ghtml"
+        },
+        {
+          "name": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/internacional/ataque-russo-a-terminal-de-onibus-na-ucrania-deixa-mortos-diz-prefeito/"
+        }
+      ],
+      "updatedAt": "2026-12-02T15:11:50.000Z",
+      "imageUrl": "https://veja.abril.com.br/wp-content/uploads/2026/12/AFP__20261202__D997974__v1__HighRes__UkraineRussiaConflictWar.jpg"
+    },
+    {
+      "clusterId": "981607ab28ce9cbf",
       "slug": "dd6477bee21093ab",
       "titulo": "Alckmin será ministro da Segurança Pública e PEC da Segurança será promulgada",
       "resumo": "O presidente Lula anunciou que o vice‑presidente Geraldo Alckmin assumirá o futuro Ministério da Segurança Pública, criado a partir da aprovação da Proposta de Emenda à Constituição (PEC) de Segurança. A promulgação da PEC está marcada para a próxima quinta-feira, conforme comunicado do Senado. Alckmin traz experiência de 14 anos como governador de São Paulo, enfrentando o crime organizado, e a sua nomeação recebeu apoio de aliados, centrões e alguns opositores. O TCU apontou desafios na coordenação da política de segurança, destacando falhas na integração policial e no acompanhamento de metas.",
@@ -56,237 +276,85 @@
       "sources": [
         {
           "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/politica/pec-da-seguranca-publica-sera-promulgada-na-proxima-quinta-feira/"
+          "url": "https://www.cnnbrasil.com.br/politica/lula-e-alckmin-planejam-ida-a-promulgacao-de-pec-da-seguranca-no-congresso/"
         },
         {
           "name": "G1",
           "url": "https://g1.globo.com/politica/noticia/2026/12/01/apos-lula-escolher-alckmin-como-ministro-alcolumbre-marca-promulgacao-da-pec-da-seguranca-publica.ghtml"
         },
         {
-          "name": "Poder360",
-          "url": "https://www.poder360.com.br/poder-seguranca-publica/secretarios-de-seguranca-publica-manifestam-apoio-a-escolha-de-alckmin/"
-        },
-        {
-          "name": "CartaCapital",
-          "url": "https://www.cartacapital.com.br/cartaexpressa/ipsos-seguranca-nova-atribuicao-de-alckmin-e-a-maior-preocupacao-dos-brasileiros/"
-        },
-        {
-          "name": "BBC Brasil",
-          "url": "https://www.bbc.com/portuguese/articles/ckx2701e9jgwo?at_medium=RSS&at_campaign=rss"
-        },
-        {
           "name": "DW Brasil",
           "url": "https://www.dw.com/pt-br/lula-anuncia-alckmin-como-ministro-da-segurança-pública/a-80102543?maca=bra-rss-br-all-1030-rdf"
         }
       ],
-      "updatedAt": "2026-12-01T18:49:36.000Z",
+      "updatedAt": "2026-12-02T15:05:20.000Z",
       "imageUrl": "https://s2-g1.glbimg.com/L4lmWCJFWV-MCuzTYweGsDOSmO4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/v/u/oBD42cTxeND1Cg6GRuWQ/alckmin.jpg"
-    },
-    {
-      "clusterId": "e5c4c3ad12d666f1",
-      "slug": "07433b4dac9424c1",
-      "titulo": "CEO da Nvidia depõe ao Congresso sobre suspeita de espionagem e exportação de chips",
-      "resumo": "Jensen Huang compareceu ao Congresso dos Estados Unidos para responder a questionamentos sobre sua relação com Alice Hueng, acusada de espionagem, e sobre possíveis desvios de chips de IA para a China. Ele negou ter fornecido informações sensíveis e afirmou não acreditar que Hueng fosse espiã. A audiência ocorreu em sessão reservada, enquanto a empresa reforça sua governança ao colocar a direção de conformidade sob seu controle direto.",
-      "porQueImporta": "O caso destaca a preocupação dos EUA com a segurança nacional e o controle de exportações de tecnologia avançada.",
-      "category": "economia",
-      "sources": [
-        {
-          "name": "Veja",
-          "url": "https://veja.abril.com.br/mundo/ceo-da-nvidia-diz-que-affair-com-espia-nao-comprometeu-seguranca-nacional-dos-eua/"
-        },
-        {
-          "name": "CartaCapital",
-          "url": "https://www.cartacapital.com.br/tecnologia/huang-da-nvidia-presta-depoimento-no-congresso-dos-eua-e-nega-irregularidades/"
-        },
-        {
-          "name": "Exame",
-          "url": "https://exame.com/inteligencia-artificial/casa-branca-nao-orienta-ceo-da-nvidia-a-invocar-sigilo-no-congresso/"
-        },
-        {
-          "name": "G1",
-          "url": "https://g1.globo.com/tecnologia/noticia/2026/12/01/eua-china-huang-congresso.ghtml"
-        }
-      ],
-      "updatedAt": "2026-12-01T18:41:38.000Z",
-      "imageUrl": "https://veja.abril.com.br/wp-content/uploads/2026/11/gettyimages-2299714787-594x594-1.jpg"
-    },
-    {
-      "clusterId": "24b0f9c83b3080ec",
-      "slug": "a6d229e951bec3fa",
-      "titulo": "Lula confirma nomeação de Luiz Carlos Trabuco como ministro da Fazenda",
-      "resumo": "O presidente Luiz Inácio Lula da Silva confirmou a escolha de Luiz Carlos Trabuco para o Ministério da Fazenda, destacando o caráter pragmático da decisão. O ex‑presidente do Banco Central, Paulo Guedes, elogiou a escolha, considerando-a um ‘golpe de mestre’ que reduz riscos de medidas econômicas heterodoxas. Trabuco deverá discutir a segunda etapa do ajuste fiscal com a atual equipe econômica, enquanto analistas apontam que o ministro precisará equilibrar novas medidas fiscais.",
-      "porQueImporta": "A nomeação de Trabuco pode influenciar a trajetória do ajuste fiscal e a estabilidade econômica do país.",
-      "category": "politica",
-      "sources": [
-        {
-          "name": "Veja",
-          "url": "https://veja.abril.com.br/economia/escolha-de-lula-por-trabuco-foi-golpe-de-mestre-diz-campos-neto/"
-        },
-        {
-          "name": "Poder360",
-          "url": "https://www.poder360.com.br/poder-economia/galipolo-elogia-escolha-de-trabuco-e-ve-pragmatismo-em-lula/"
-        },
-        {
-          "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/galipolo-diz-que-escolha-de-trabuco-sinaliza-pragmatismo-e-faz-alerta/"
-        },
-        {
-          "name": "G1",
-          "url": "https://g1.globo.com/politica/blog/andreia-sadi/post/2026/11/30/valdemar-costa-neto-entevista-estudioi.ghtml"
-        }
-      ],
-      "updatedAt": "2026-12-01T18:05:17.000Z",
-      "imageUrl": "https://veja.abril.com.br/wp-content/uploads/2025/05/075_thenews2-brazilto240422_npSnq.jpg.jpg"
-    },
-    {
-      "clusterId": "3ded09d348238353",
-      "slug": "97c278c41b4f6733",
-      "titulo": "Venda de ingressos da Copa do Mundo Feminina 2027 esgota rapidamente",
-      "resumo": "A venda de ingressos para a Copa do Mundo Feminina de 2027, que ocorrerá no Brasil entre 24 de junho e 25 de julho, começou em 1º de dezembro e já esgotou 450 mil entradas em menos de 3,5 horas. Todos os pacotes disponíveis para a seleção brasileira foram vendidos em 90 minutos. Apenas pacotes da fase de grupos foram disponibilizados inicialmente, com novas cargas ainda indefinidas.",
-      "porQueImporta": "O rápido esgotamento demonstra alta demanda e interesse pelo torneio.",
-      "category": "esportes",
-      "sources": [
-        {
-          "name": "GE",
-          "url": "https://ge.globo.com/sp/futebol/futebol-feminino/noticia/2026/12/01/copa-do-mundo-feminina-de-2027-tem-450-mil-ingressos-vendidos-no-primeiro-dia.ghtml"
-        },
-        {
-          "name": "Poder360",
-          "url": "https://www.poder360.com.br/poder-sportsmkt/ingressos-para-a-copa-feminina-esgotam-em-menos-de-2-horas/"
-        },
-        {
-          "name": "BBC Brasil",
-          "url": "https://www.bbc.com/portuguese/articles/c3qj5y4nwvpwo?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "updatedAt": "2026-12-01T18:49:48.000Z",
-      "imageUrl": "https://s2-ge.glbimg.com/Jh8PWYSFRaas-vwn2c_KxO5WTxk=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/T/8/TiD6boRTaV7tH6Jcxd0w/whatsapp-image-2026-06-24-at-13.50.16.jpeg"
-    },
-    {
-      "clusterId": "b022ebb8392b8800",
-      "slug": "baf1ba7907c5278e",
-      "titulo": "Colonos israelenses incendiaram igrejas católicas na Cisjordânia",
-      "resumo": "Em Abud e Taybeh, colonos israelenses atacaram três templos católicos, incendiando uma igreja, danificando o veículo de um sacerdote e tentando atear fogo a outro templo. Câmeras de segurança registraram homens encapuzados realizando os ataques. O Exército israelense e autoridades religiosas condenaram os atos, e o primeiro-ministro Netanyahu criticou a profanação.",
-      "porQueImporta": "Os ataques aumentam a tensão religiosa e política na Cisjordânia, afetando a segurança e a relação entre comunidades.",
-      "category": "mundo",
-      "sources": [
-        {
-          "name": "Metrópoles",
-          "url": "https://www.metropoles.com/mundo/colonos-israelenses-incendeiam-igreja-catolica-na-cisjordania"
-        },
-        {
-          "name": "DW Brasil",
-          "url": "https://www.dw.com/pt-br/colonos-israelenses-atacam-igrejas-cristãs-na-cisjordânia-ocupada/a-80110069?maca=bra-rss-br-all-1030-rdf"
-        },
-        {
-          "name": "G1",
-          "url": "https://g1.globo.com/mundo/noticia/2026/12/01/video-mostra-colonos-israelenses-ateando-fogo-a-igreja-catolica-na-cisjordania.ghtml"
-        }
-      ],
-      "updatedAt": "2026-12-01T18:45:24.000Z",
-      "imageUrl": "https://images.metroimg.com/2026/12/metadinha-2x-1796148798732.jpg"
-    },
-    {
-      "clusterId": "936d6844b29742a3",
-      "slug": "8ab855875f9884c1",
-      "titulo": "Anthropic relata potenciais fragilidades em tecnologias de criptografia baseadas em reticulados",
-      "resumo": "A empresa de IA Anthropic informou que seu modelo mais recente identificou possíveis vulnerabilidades em algoritmos de criptografia de reticulados, considerados avançados e amplamente utilizados. A descoberta não representa ameaça imediata aos sistemas de segurança atuais, mas questiona a confiança a longo prazo nesses métodos. Especialistas destacam que, embora não haja risco imediato para consumidores, a revelação pode influenciar futuras pesquisas e desenvolvimentos em segurança digital.",
-      "porQueImporta": "A análise pode impactar a confiança e a evolução das tecnologias que protegem dados na internet.",
-      "category": "mundo",
-      "sources": [
-        {
-          "name": "G1",
-          "url": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/01/as-supostas-fragilidades-na-tecnologia-de-criptografia-que-a-anthropic-diz-ter-descoberto-e-o-que-isso-diz-sobre-o-futuro-da-seguranca-digital.ghtml"
-        },
-        {
-          "name": "BBC Brasil",
-          "url": "https://www.bbc.com/portuguese/articles/cmvg2jw29pgvo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/economia/money/inteligencia-artificial/ia-da-anthropic-encontra-formas-de-atacar-criptografia-de-protecao-de-dados/"
-        }
-      ],
-      "updatedAt": "2026-12-01T18:43:05.000Z",
-      "imageUrl": "https://s2-g1.glbimg.com/O2Mu9N0qYTqO89y4O2p9lAw5V5k=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/U/v/JS0qVyQSWevDYq3ARmkg/2026-11-19t120048z-1-lynxnpemai1a5-rtroptp-4-anthropic-ipo.jpg"
-    },
-    {
-      "clusterId": "052e93b7e06e92e5",
-      "slug": "5b7bca80ac0761b4",
-      "titulo": "Tarcísio nomeia mãe de Isabella Nardoni como secretária dos Direitos da Pessoa com Deficiência",
-      "resumo": "O governador Tarcísio de Freitas anunciou que Ana Carolina Oliveira, mãe de Isabella Nardoni, ocupará o cargo de secretária estadual dos Direitos da Pessoa com Deficiência, substituindo Marcos da Costa. Ana Carolina, eleita deputada federal em 2024, tem atuado na defesa de crianças, mulheres e vítimas de violência desde o assassinato de sua filha em 2008. A nomeação ocorre no contexto de um governo que busca reforçar políticas de inclusão e proteção a grupos vulneráveis.",
-      "porQueImporta": "A escolha destaca a continuidade de políticas de defesa dos direitos das pessoas com deficiência e a influência de casos de violência doméstica na agenda política estadual.",
-      "category": "politica",
-      "sources": [
-        {
-          "name": "Poder360",
-          "url": "https://www.poder360.com.br/poder-brasil/tarcisio-anuncia-mae-de-isabella-nardoni-como-secretaria-no-governo/"
-        },
-        {
-          "name": "G1",
-          "url": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/01/tarcisio-anuncia-mae-de-isabella-nardoni-como-nova-secretaria-dos-direitos-da-pessoa-com-deficiencia-de-sp.ghtml"
-        },
-        {
-          "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/politica/tarcisio-escolhe-mae-de-isabella-nardoni-para-secretaria-em-novo-governo/"
-        }
-      ],
-      "updatedAt": "2026-12-01T18:32:42.000Z",
-      "imageUrl": "https://s2-g1.glbimg.com/ctdP_M20y3uDfg-l3B8NMGSXAas=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Q/S/g04hsuSLiOH5vnrwuXjA/montagem-horizontal-1200px-30-.jpg"
-    },
-    {
-      "clusterId": "214858130dcdd318",
-      "slug": "14bbafe4d08481da",
-      "titulo": "Trump conversa com Gadi Eisenkot enquanto ele avança para formar novo governo em Israel",
-      "resumo": "O ex-chefe militar Gadi Eisenkot, rival de Benjamin Netanyahu, está negociando com blocos de oposição para formar um novo governo em Israel. Ele conversou por telefone com o presidente Donald Trump, que afirmou que ambos compartilham posições semelhantes sobre o Irã. Trump também pediu que Israel espere estabilizar seu governo antes de atacar o Irã. As negociações de Eisenkot avançam enquanto Netanyahu recusa propostas de coalizão.",
-      "porQueImporta": "A mudança de liderança em Israel pode alterar a política regional, especialmente em relação ao Irã.",
-      "category": "mundo",
-      "sources": [
-        {
-          "name": "Metrópoles",
-          "url": "https://www.metropoles.com/mundo/trump-conversou-com-eisenkot-opositor-de-netanyahu-em-israel"
-        },
-        {
-          "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/internacional/trump-diz-que-eisenkot-de-israel-esta-na-mesma-pagina-que-ele-sobre-ira/"
-        },
-        {
-          "name": "G1",
-          "url": "https://g1.globo.com/mundo/noticia/2026/12/01/eisenkot-rival-netanyahu-acordo-blocos-oposicao-novo-governo-israel.ghtml"
-        }
-      ],
-      "updatedAt": "2026-12-01T18:24:22.000Z",
-      "imageUrl": "https://images.metroimg.com/2026/11/gadi-eisenkot.jpg"
-    },
-    {
-      "clusterId": "3b6c313ca7db6137",
-      "slug": "fcef09a911d93228",
-      "titulo": "Futuro ministro da Fazenda Luiz Carlos Trabuco promete cumprir metas fiscais e conter despesas",
-      "resumo": "Durante um almoço organizado pela Febraban, Trabuco, indicado para a Fazenda, afirmou que a responsabilidade fiscal é condição necessária para crescimento sustentável. Ele destacou a importância de cumprir metas fiscais, conter despesas e estabilizar a dívida pública. O ministro também fez um gesto de apoio ao Congresso e ao Judiciário.",
-      "porQueImporta": "Garantir a disciplina fiscal é fundamental para a estabilidade econômica e o crescimento do país.",
-      "category": "geral",
-      "sources": [
-        {
-          "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/trabuco-promete-cumprir-metas-fiscais-conter-despesas-e-estabilizar-divida/"
-        },
-        {
-          "name": "CartaCapital",
-          "url": "https://www.cartacapital.com.br/politica/trabuco-promete-cumprir-metas-fiscais-conter-despesas-e-preservar-politicas-sociais/"
-        },
-        {
-          "name": "G1",
-          "url": "https://g1.globo.com/economia/noticia/2026/12/01/trabuco-evento-febraban.ghtml"
-        }
-      ],
-      "updatedAt": "2026-12-01T17:30:08.000Z",
-      "imageUrl": "https://www.cartacapital.com.br/wp-content/uploads/2026/12/trabuco-e-durigan-foto-febraban.jpg"
     }
   ],
   "categorias": {
     "politica": [
       {
-        "clusterId": "0915ff6a789c703c",
+        "clusterId": "d7dce498aa62fa99",
+        "slug": "2c7f7093d7fa3c82",
+        "titulo": "Durigan confirma novo pacote fiscal e atribui queda do PIB aos juros altos",
+        "resumo": "O ministro da Fazenda, Dario Durigan, anunciou que o governo vai discutir um novo pacote fiscal com o futuro ministro Luiz Carlos Trabuco e o presidente Lula antes de apresentar ao Congresso. Ele atribuiu a retração de 0,4% do PIB no terceiro trimestre de 2026 a juros altos e afirmou que a prioridade é criar condições para reduzir a taxa básica de juros. A proposta fiscal deverá ser encaminhada ao Congresso ainda em dezembro e o ministro espera aprovação no mesmo ano. A reunião entre Durigan e Trabuco já ocorreu em São Paulo e será retomada em Brasília.",
+        "porQueImporta": "A decisão sobre o pacote fiscal e a política de juros influencia diretamente a recuperação econômica e o ambiente de investimento no Brasil.",
+        "category": "politica",
+        "sources": [
+          {
+            "name": "Veja",
+            "url": "https://veja.abril.com.br/economia/durigan-confirma-novo-pacote-fiscal-e-atribui-queda-do-pib-aos-juros-altos/"
+          },
+          {
+            "name": "InfoMoney",
+            "url": "https://www.infomoney.com.br/mercados/ibovespa-desempenho-02122026-pregao-pib-e-durigan-e-trabuco-no-radar/"
+          },
+          {
+            "name": "Poder360",
+            "url": "https://www.poder360.com.br/poder-economia/durigan-diz-que-juros-altos-provocaram-queda-do-pib-acima-do-esperado/"
+          },
+          {
+            "name": "Metrópoles",
+            "url": "https://www.metropoles.com/brasil/durigan-governo-acredita-em-aprovacao-de-pacote-fiscal-ainda-neste-ano"
+          },
+          {
+            "name": "CNN Brasil",
+            "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/vamos-tratar-da-pec-do-ajuste-fiscal-com-trabuco-diz-durigan/"
+          },
+          {
+            "name": "G1",
+            "url": "https://g1.globo.com/economia/noticia/2026/12/02/durigan-diz-que-resultado-do-pib-veio-abaixo-do-previsto-e-que-e-preciso-reduzir-juros-para-retomada-da-economia.ghtml"
+          }
+        ],
+        "updatedAt": "2026-12-02T15:28:16.000Z",
+        "imageUrl": "https://veja.abril.com.br/wp-content/uploads/2026/09/Captura-de-tela-2026-09-25-182714.jpg"
+      },
+      {
+        "clusterId": "061db649d6ed3423",
+        "slug": "3b2170492e89b6f3",
+        "titulo": "Lula decide deixar indicação ao STF para 2027",
+        "resumo": "O presidente Luiz Inácio Lula da Silva informou ao presidente do Senado, Davi Alcolumbre, que a indicação do substituto de Luís Roberto Barroso será adiada para 2027. A decisão foi tomada após considerações sobre o tempo necessário para tramitação e aprovação. A vaga permanece aberta desde a aposentadoria de Barroso em outubro de 2025, sendo a maior vacância no STF desde 2023. Pressões de diferentes grupos, incluindo demandas por uma ministra negra, influenciaram a escolha do calendário.",
+        "porQueImporta": "A escolha do momento da indicação afeta a composição e a agenda do Supremo Tribunal Federal.",
+        "category": "politica",
+        "sources": [
+          {
+            "name": "G1",
+            "url": "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/02/lula-manda-avisar-alcolumbre-e-ministros-do-stf-que-deixara-indicacao-para-o-tribunal-para-2027.ghtml"
+          },
+          {
+            "name": "Metrópoles",
+            "url": "https://www.metropoles.com/colunas/igor-gadelha/lula-avisa-a-alcolumbre-que-deixara-indicacao-ao-stf-para-2027"
+          },
+          {
+            "name": "Veja",
+            "url": "https://veja.abril.com.br/brasil/o-resultado-da-reuniao-de-lula-com-motta-e-alcolumbre-sobre-escolhido-ao-stf/"
+          }
+        ],
+        "updatedAt": "2026-12-02T15:28:20.000Z",
+        "imageUrl": "https://images.metroimg.com/2025/08/13135609/lula-e-alcolumbre.jpeg"
+      },
+      {
+        "clusterId": "981607ab28ce9cbf",
         "slug": "dd6477bee21093ab",
         "titulo": "Alckmin será ministro da Segurança Pública e PEC da Segurança será promulgada",
         "resumo": "O presidente Lula anunciou que o vice‑presidente Geraldo Alckmin assumirá o futuro Ministério da Segurança Pública, criado a partir da aprovação da Proposta de Emenda à Constituição (PEC) de Segurança. A promulgação da PEC está marcada para a próxima quinta-feira, conforme comunicado do Senado. Alckmin traz experiência de 14 anos como governador de São Paulo, enfrentando o crime organizado, e a sua nomeação recebeu apoio de aliados, centrões e alguns opositores. O TCU apontou desafios na coordenação da política de segurança, destacando falhas na integração policial e no acompanhamento de metas.",
@@ -295,191 +363,123 @@
         "sources": [
           {
             "name": "CNN Brasil",
-            "url": "https://www.cnnbrasil.com.br/politica/pec-da-seguranca-publica-sera-promulgada-na-proxima-quinta-feira/"
+            "url": "https://www.cnnbrasil.com.br/politica/lula-e-alckmin-planejam-ida-a-promulgacao-de-pec-da-seguranca-no-congresso/"
           },
           {
             "name": "G1",
             "url": "https://g1.globo.com/politica/noticia/2026/12/01/apos-lula-escolher-alckmin-como-ministro-alcolumbre-marca-promulgacao-da-pec-da-seguranca-publica.ghtml"
           },
           {
-            "name": "Poder360",
-            "url": "https://www.poder360.com.br/poder-seguranca-publica/secretarios-de-seguranca-publica-manifestam-apoio-a-escolha-de-alckmin/"
-          },
-          {
-            "name": "CartaCapital",
-            "url": "https://www.cartacapital.com.br/cartaexpressa/ipsos-seguranca-nova-atribuicao-de-alckmin-e-a-maior-preocupacao-dos-brasileiros/"
-          },
-          {
-            "name": "BBC Brasil",
-            "url": "https://www.bbc.com/portuguese/articles/ckx2701e9jgwo?at_medium=RSS&at_campaign=rss"
-          },
-          {
             "name": "DW Brasil",
             "url": "https://www.dw.com/pt-br/lula-anuncia-alckmin-como-ministro-da-segurança-pública/a-80102543?maca=bra-rss-br-all-1030-rdf"
           }
         ],
-        "updatedAt": "2026-12-01T18:49:36.000Z",
+        "updatedAt": "2026-12-02T15:05:20.000Z",
         "imageUrl": "https://s2-g1.glbimg.com/L4lmWCJFWV-MCuzTYweGsDOSmO4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/v/u/oBD42cTxeND1Cg6GRuWQ/alckmin.jpg"
       },
       {
-        "clusterId": "24b0f9c83b3080ec",
-        "slug": "a6d229e951bec3fa",
-        "titulo": "Lula confirma nomeação de Luiz Carlos Trabuco como ministro da Fazenda",
-        "resumo": "O presidente Luiz Inácio Lula da Silva confirmou a escolha de Luiz Carlos Trabuco para o Ministério da Fazenda, destacando o caráter pragmático da decisão. O ex‑presidente do Banco Central, Paulo Guedes, elogiou a escolha, considerando-a um ‘golpe de mestre’ que reduz riscos de medidas econômicas heterodoxas. Trabuco deverá discutir a segunda etapa do ajuste fiscal com a atual equipe econômica, enquanto analistas apontam que o ministro precisará equilibrar novas medidas fiscais.",
-        "porQueImporta": "A nomeação de Trabuco pode influenciar a trajetória do ajuste fiscal e a estabilidade econômica do país.",
+        "clusterId": "d15e5bac6c0c7968",
+        "slug": "06c1a2e6d6b4996b",
+        "titulo": "Hugo Motta tem 31 projetos de ajuste fiscal prontos e figura em ranking de líderes políticos",
+        "resumo": "O presidente da Câmara, Hugo Motta, dispõe de 31 projetos de ajuste fiscal aguardando sinal de Lula para votação. Em pesquisa da AtlasIntel, Motta compartilha a liderança do ranking de figuras políticas com Tarcísio de Freitas e Jair Bolsonaro, enquanto Lula ocupa a primeira posição. A lista reflete a influência de Motta nas decisões legislativas e a percepção pública de sua liderança.",
+        "porQueImporta": "A prontidão de Motta para legislar e sua posição no ranking indicam seu papel central na política brasileira atual.",
         "category": "politica",
         "sources": [
           {
             "name": "Veja",
-            "url": "https://veja.abril.com.br/economia/escolha-de-lula-por-trabuco-foi-golpe-de-mestre-diz-campos-neto/"
+            "url": "https://veja.abril.com.br/politica/o-que-hugo-motta-tem-na-gaveta-a-espera-de-um-sinal-de-lula/"
           },
           {
-            "name": "Poder360",
-            "url": "https://www.poder360.com.br/poder-economia/galipolo-elogia-escolha-de-trabuco-e-ve-pragmatismo-em-lula/"
-          },
-          {
-            "name": "CNN Brasil",
-            "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/galipolo-diz-que-escolha-de-trabuco-sinaliza-pragmatismo-e-faz-alerta/"
-          },
-          {
-            "name": "G1",
-            "url": "https://g1.globo.com/politica/blog/andreia-sadi/post/2026/11/30/valdemar-costa-neto-entevista-estudioi.ghtml"
+            "name": "CartaCapital",
+            "url": "https://www.cartacapital.com.br/politica/de-lula-a-hugo-motta-a-imagem-dos-lideres-politicos-segundo-nova-atlasintel/"
           }
         ],
-        "updatedAt": "2026-12-01T18:05:17.000Z",
-        "imageUrl": "https://veja.abril.com.br/wp-content/uploads/2025/05/075_thenews2-brazilto240422_npSnq.jpg.jpg"
+        "updatedAt": "2026-12-02T14:56:19.000Z",
+        "imageUrl": "https://veja.abril.com.br/wp-content/uploads/2025/07/54535820373_83547aafb7_o_18385b.webp"
       },
       {
-        "clusterId": "052e93b7e06e92e5",
-        "slug": "5b7bca80ac0761b4",
-        "titulo": "Tarcísio nomeia mãe de Isabella Nardoni como secretária dos Direitos da Pessoa com Deficiência",
-        "resumo": "O governador Tarcísio de Freitas anunciou que Ana Carolina Oliveira, mãe de Isabella Nardoni, ocupará o cargo de secretária estadual dos Direitos da Pessoa com Deficiência, substituindo Marcos da Costa. Ana Carolina, eleita deputada federal em 2024, tem atuado na defesa de crianças, mulheres e vítimas de violência desde o assassinato de sua filha em 2008. A nomeação ocorre no contexto de um governo que busca reforçar políticas de inclusão e proteção a grupos vulneráveis.",
-        "porQueImporta": "A escolha destaca a continuidade de políticas de defesa dos direitos das pessoas com deficiência e a influência de casos de violência doméstica na agenda política estadual.",
+        "clusterId": "fa3524acdd5bbfeb",
+        "slug": "a80987607aa946f5",
+        "titulo": "Senado aprova proposta de cassação de mandato por violência de gênero e raça",
+        "resumo": "A Comissão de Constituição e Justiça (CCJ) do Senado aprovou um projeto de resolução que altera o Código de Ética da Casa, permitindo a suspensão do mandato de um congressista e a cassação em caso de reincidência por violência de gênero e raça. O texto será encaminhado à Comissão Diretora para análise antes de ser levado ao plenário. A medida visa reforçar a responsabilização de parlamentares por condutas discriminatórias.",
+        "porQueImporta": "A proposta amplia mecanismos de controle interno, reforçando a proteção contra violência de gênero e raça no âmbito legislativo.",
         "category": "politica",
         "sources": [
           {
             "name": "Poder360",
-            "url": "https://www.poder360.com.br/poder-brasil/tarcisio-anuncia-mae-de-isabella-nardoni-como-secretaria-no-governo/"
-          },
-          {
-            "name": "G1",
-            "url": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/01/tarcisio-anuncia-mae-de-isabella-nardoni-como-nova-secretaria-dos-direitos-da-pessoa-com-deficiencia-de-sp.ghtml"
+            "url": "https://www.poder360.com.br/poder-congresso/punicao-por-violencia-de-genero-e-raca-no-senado-vai-ao-plenario/"
           },
           {
             "name": "CNN Brasil",
-            "url": "https://www.cnnbrasil.com.br/politica/tarcisio-escolhe-mae-de-isabella-nardoni-para-secretaria-em-novo-governo/"
+            "url": "https://www.cnnbrasil.com.br/politica/ccj-do-senado-aprova-cassacao-de-mandato-por-violencia-de-genero-e-raca/"
           }
         ],
-        "updatedAt": "2026-12-01T18:32:42.000Z",
-        "imageUrl": "https://s2-g1.glbimg.com/ctdP_M20y3uDfg-l3B8NMGSXAas=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Q/S/g04hsuSLiOH5vnrwuXjA/montagem-horizontal-1200px-30-.jpg"
+        "updatedAt": "2026-12-02T14:16:12.000Z"
       },
       {
-        "clusterId": "e8f0ea7861173be7",
-        "slug": "ef93ea296a0108a0",
-        "titulo": "PGR pede complementação de relatórios da PF sobre menções a ministros do STF no caso Master",
-        "resumo": "A Procuradoria-Geral da República solicitou ao presidente do STF, Edson Fachin, que a Polícia Federal complemente os relatórios sobre menções a ministros da Corte encontradas no celular de Daniel Vorcaro. A solicitação foi feita em petições sigilosas e destaca que o material entregue não inclui mídias ou fatos já conhecidos sobre o envolvimento dos magistrados. A medida visa esclarecer o contexto e o significado de cada menção.",
-        "porQueImporta": "A ação pode influenciar a investigação sobre possíveis irregularidades envolvendo ministros do STF.",
+        "clusterId": "00f9266d67821a7c",
+        "slug": "8a2ab8e8e84ebe6f",
+        "titulo": "PIB brasileiro registra queda de 0,4% no terceiro trimestre",
+        "resumo": "O Produto Interno Bruto do Brasil recuou 0,4% no terceiro trimestre em relação ao segundo, marcando a primeira retração em mais de cinco anos. A queda foi considerada esperada pelo presidente Lula e influenciou a escolha de Luiz Carlos Trabuco como ministro da Fazenda. O resultado impacta as projeções de crescimento para 2027 e reforça a necessidade de medidas para equilibrar as contas públicas.",
+        "porQueImporta": "A desaceleração do PIB sinaliza desafios econômicos que podem afetar investimentos e políticas fiscais futuras.",
         "category": "politica",
         "sources": [
           {
-            "name": "CartaCapital",
-            "url": "https://www.cartacapital.com.br/justica/pgr-requer-que-pf-complemente-relatorios-sobre-mencoes-a-ministros-do-stf-no-caso-master/"
-          },
-          {
             "name": "CNN Brasil",
-            "url": "https://www.cnnbrasil.com.br/politica/pgr-pede-complementacao-em-relatorios-de-ministros-citados-no-caso-master/"
+            "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/pib-veio-abaixo-do-esperado-e-afeta-perspectivas-para-2027-diz-fazenda/"
           },
           {
             "name": "G1",
-            "url": "https://g1.globo.com/politica/noticia/2026/12/01/caso-master-pgr-pede-a-fachin-complementacao-de-relatorios-da-pf-sobre-envolvimento-de-ministros.ghtml"
+            "url": "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/02/tombo-do-pib-ja-era-esperado-por-lula-e-levou-a-escolha-de-trabuco-para-fazenda.ghtml"
           }
         ],
-        "updatedAt": "2026-12-01T17:21:32.000Z",
-        "imageUrl": "https://www.cartacapital.com.br/wp-content/uploads/2025/11/Paulo-Gonet-Sabatina-Senado-Foto-Geraldo-Magela-Agencia-Senado-4.jpg"
+        "updatedAt": "2026-12-02T14:14:21.000Z",
+        "imageUrl": "https://s2-g1.glbimg.com/rtR6yby0Npo3oM7WpWeZVResQ0k=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/B/B/4UmzfLQ3GcoxVYlpa3jQ/2026-12-01t143703z-1-lynxmpemb03go-rtroptp-4-brazil-economy-finance-minister.jpg"
       },
       {
-        "clusterId": "b7f8df871bd3a465",
-        "slug": "44e2f8937db82fc6",
-        "titulo": "Cármen Lúcia agenda depoimento de Moro em ação de calúnia contra Gilmar Mendes",
-        "resumo": "A ministra do STF, Cármen Lúcia, intimou o ex-juiz Sergio Moro para depor em processo de calúnia contra o ministro Gilmar Mendes. A audiência será realizada em 15 de dezembro por videoconferência, com o interrogatório de Moro às 12h, após a apresentação de seis testemunhas da defesa. O caso envolve a acusação de que Moro teria feito declarações falsas sobre o ministro Mendes.",
-        "porQueImporta": "O depoimento de Moro pode influenciar a decisão do STF sobre a acusação de calúnia contra um ministro da Corte.",
+        "clusterId": "22cc9d08c834d464",
+        "slug": "8fcfc5355389bbce",
+        "titulo": "Diretor da Anvisa enfrenta medida protetiva por violência doméstica",
+        "resumo": "Daniel Meirelles Fernandes Pereira, diretor da Anvisa, foi alvo de denúncia de agressão física e psicológica contra uma mulher com quem se relacionava. O 2º Juizado de Violência Doméstica e Familiar contra a Mulher de Brasília determinou que ele se afaste de 200 metros da vítima. A medida visa proteger a integridade da mulher e evitar possíveis interferências políticas no caso.",
+        "porQueImporta": "A decisão pode afetar a atuação e a imagem da Anvisa, órgão regulador da saúde no país.",
         "category": "politica",
         "sources": [
-          {
-            "name": "Metrópoles",
-            "url": "https://www.metropoles.com/colunas/grande-angular/carmen-lucia-intima-moro-para-depor-em-acao-por-calunia-contra-gilmar"
-          },
-          {
-            "name": "CartaCapital",
-            "url": "https://www.cartacapital.com.br/politica/por-que-carmen-lucia-rejeitou-a-absolvicao-sumaria-de-sergio-moro-em-processo-no-stf/"
-          }
-        ],
-        "updatedAt": "2026-12-01T18:50:21.000Z",
-        "imageUrl": "https://images.metroimg.com/2026/12/img-005.jpeg"
-      },
-      {
-        "clusterId": "7aafcc27a96ea45f",
-        "slug": "45926272535f3c11",
-        "titulo": "Trabuco afirma relação de confiança com Lula e defende metas fiscais",
-        "resumo": "O executivo do Bradesco, futuro ministro da Fazenda, afirmou ter relação de longa data e confiança mútua com Lula. Ele ressaltou a necessidade de cumprir metas fiscais, estabilizar a dívida pública e manter a harmonia entre políticas fiscal e monetária. Trabuco também elogiou as gestões de Fernando Haddad e Dario Durigan na Fazenda.",
-        "porQueImporta": "A declaração reforça a expectativa de continuidade nas políticas econômicas e a confiança de Lula em seu futuro ministro.",
-        "category": "politica",
-        "sources": [
-          {
-            "name": "Poder360",
-            "url": "https://www.poder360.com.br/poder-governo/tenho-relacao-de-longa-data-e-confianca-mutua-com-lula-diz-trabuco/"
-          },
           {
             "name": "CNN Brasil",
-            "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/tenho-relacao-de-confianca-e-respeito-com-lula-diz-trabuco/"
-          }
-        ],
-        "updatedAt": "2026-12-01T18:20:58.000Z"
-      },
-      {
-        "clusterId": "1821509026ade9fa",
-        "slug": "c1301bb15d199aa2",
-        "titulo": "Chuck Schumer reeleito líder da bancada democrata no Senado",
-        "resumo": "O senador de Nova‑Iorque, Chuck Schumer, venceu a disputa interna contra o progressista Chris Van Hollen e foi reeleito como líder da bancada democrata no Senado dos Estados Unidos. A eleição ocorreu em 1º de maio e marca a continuidade de Schumer em sua função, que já dura 17 anos. Van Hollen, que milita na ala progressista, não conseguiu superar Schumer na votação. A escolha reflete a preferência dos democratas por uma liderança mais moderada no Senado.",
-        "porQueImporta": "A liderança da bancada democrata influencia a agenda legislativa e a estratégia de negociação com o governo republicano.",
-        "category": "politica",
-        "sources": [
-          {
-            "name": "CartaCapital",
-            "url": "https://www.cartacapital.com.br/mundo/chuck-schumer-e-reeleito-lider-democrata-no-senado/"
-          },
-          {
-            "name": "Veja",
-            "url": "https://veja.abril.com.br/mundo/apos-disputa-interna-democratas-reelegem-chuck-schumer-como-lider-do-senado-dos-eua/"
-          }
-        ],
-        "updatedAt": "2026-12-01T18:09:36.000Z",
-        "imageUrl": "https://www.cartacapital.com.br/wp-content/uploads/2026/12/Schumer.jpg"
-      },
-      {
-        "clusterId": "1032f0e2bf669e1c",
-        "slug": "6023cb4e770508b2",
-        "titulo": "Justiça autoriza quebra de sigilo de Paulo Guedes em investigação sobre esquema bilionário de fraude em criptoativos",
-        "resumo": "A Justiça Federal autorizou a quebra de sigilo telefônico e de mensagens de dispositivos do ex‑ministro da Economia Paulo Guedes, bem como o acesso a informações na nuvem vinculadas a ele. A medida faz parte da Operação Iznop, que já executou 65 mandados de busca e apreensão e um de prisão. A investigação, conduzida pela Polícia Federal, aponta suspeitas de fraude e lavagem de dinheiro envolvendo criptoativos.",
-        "porQueImporta": "A decisão demonstra a extensão da investigação a figuras de alto nível e a importância de fiscalizar possíveis esquemas de fraude com criptomoedas.",
-        "category": "politica",
-        "sources": [
-          {
-            "name": "CartaCapital",
-            "url": "https://www.cartacapital.com.br/politica/justica-autoriza-quebra-de-sigilos-de-paulo-guedes-em-investigacao-sobre-possivel-esquema-de-piramide/"
+            "url": "https://www.cnnbrasil.com.br/nacional/diretor-da-anvisa-responde-por-violencia-domestica-e-tem-medida-protetiva/"
           },
           {
             "name": "G1",
-            "url": "https://g1.globo.com/pr/norte-noroeste/noticia/2026/12/01/paulo-guedes-e-alvo-de-quebra-de-sigilo-telefonico.ghtml"
+            "url": "https://g1.globo.com/politica/noticia/2026/12/02/diretor-da-anvisa-responde-a-processo-de-violencia-domestica-e-e-proibido-de-se-aproximar-de-mulher.ghtml"
           }
         ],
-        "updatedAt": "2026-12-01T17:28:25.000Z",
-        "imageUrl": "https://www.cartacapital.com.br/wp-content/uploads/2022/05/Sem-Titulo-23.jpg"
+        "updatedAt": "2026-12-02T12:31:18.000Z",
+        "imageUrl": "https://s2-g1.glbimg.com/0D-R70LmKvogvJmWUIZAipYIbXY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/e/y/61bmfzQ7y0AXaTpGCdqw/foto-daniel-pereira.png"
+      },
+      {
+        "clusterId": "3ede71094ecac6a6",
+        "slug": "b78002b6a3c97c1b",
+        "titulo": "Anvisa e Polícia Federal investigam diretor por suposto esquema de canetas emagrecedoras",
+        "resumo": "A Anvisa iniciou auditoria interna em abril de 2026 para acompanhar atividades relacionadas à manipulação de canetas emagrecedoras. A Polícia Federal abriu investigação após denúncias internas e anônimas sobre o diretor Daniel Meirelles Fernandes Pereira favorecendo empresas na importação de insumos, especialmente tirzepatida. A investigação busca esclarecer se houve favorecimento indevido em processos de importação e manipulação.",
+        "porQueImporta": "A investigação pode revelar irregularidades na regulação de medicamentos que afetam a segurança e a competitividade no mercado farmacêutico.",
+        "category": "politica",
+        "sources": [
+          {
+            "name": "CNN Brasil",
+            "url": "https://www.cnnbrasil.com.br/nacional/brasil/anvisa-apura-atuacao-de-diretoria-em-esquema-de-canetas-emagrecedoras/"
+          },
+          {
+            "name": "G1",
+            "url": "https://g1.globo.com/politica/noticia/2026/12/02/pf-investiga-denuncias-de-que-diretor-da-anvisa-criou-esquema-para-liberar-insumos-de-canetas-emagrecedoras.ghtml"
+          }
+        ],
+        "updatedAt": "2026-12-02T11:44:06.000Z",
+        "imageUrl": "https://s2-g1.glbimg.com/P7Z8bldrRBXab0Ls6TQwCC9QYxs=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/T/i/Vl3xg2RYCEg1qGf6PdXg/11-11-2020-sede-anvisa-4-0.jpg"
       }
     ],
     "economia": [
       {
-        "clusterId": "e5c4c3ad12d666f1",
+        "clusterId": "50f354ba735cd0ff",
         "slug": "07433b4dac9424c1",
         "titulo": "CEO da Nvidia depõe ao Congresso sobre suspeita de espionagem e exportação de chips",
         "resumo": "Jensen Huang compareceu ao Congresso dos Estados Unidos para responder a questionamentos sobre sua relação com Alice Hueng, acusada de espionagem, e sobre possíveis desvios de chips de IA para a China. Ele negou ter fornecido informações sensíveis e afirmou não acreditar que Hueng fosse espiã. A audiência ocorreu em sessão reservada, enquanto a empresa reforça sua governança ao colocar a direção de conformidade sob seu controle direto.",
@@ -487,149 +487,189 @@
         "category": "economia",
         "sources": [
           {
-            "name": "Veja",
-            "url": "https://veja.abril.com.br/mundo/ceo-da-nvidia-diz-que-affair-com-espia-nao-comprometeu-seguranca-nacional-dos-eua/"
+            "name": "Olhar Digital",
+            "url": "https://olhardigital.com.br/2026/12/02/pro/caso-nvidia-depoimento-de-huang-envolve-chips-e-espionagem-na-china/"
           },
           {
             "name": "CartaCapital",
-            "url": "https://www.cartacapital.com.br/tecnologia/huang-da-nvidia-presta-depoimento-no-congresso-dos-eua-e-nega-irregularidades/"
+            "url": "https://www.cartacapital.com.br/mundo/ceo-da-nvidia-reconheceu-desvio-de-chips-para-a-china-afirmam-deputados-dos-eua/"
+          },
+          {
+            "name": "Poder360",
+            "url": "https://www.poder360.com.br/poder-internacional/huang-admitiu-desvio-de-chips-da-nvidia-para-china-diz-deputado/"
+          },
+          {
+            "name": "CNN Brasil",
+            "url": "https://www.cnnbrasil.com.br/internacional/depois-de-huang-diretor-da-nvidia-depoe-a-camara-dos-eua-sobre-chips/"
+          },
+          {
+            "name": "G1",
+            "url": "https://g1.globo.com/tecnologia/noticia/2026/12/02/ceo-da-nvidia-admitiu-desvio-de-chips-para-a-china-diz-congressista-dos-eua.ghtml"
+          },
+          {
+            "name": "DW Brasil",
+            "url": "https://www.dw.com/pt-br/ceo-da-nvidia-diz-não-crer-que-tenha-vazado-segredos-a-suposta-espiã/a-80111353?maca=bra-rss-br-all-1030-rdf"
+          }
+        ],
+        "updatedAt": "2026-12-02T14:23:54.000Z",
+        "imageUrl": "https://www.cartacapital.com.br/wp-content/uploads/2026/11/AFP__20261008__2299248530__v1__MidRes__PresidentTrumpSpeaksAtGoldenAgeOfAmericanInno.jpg"
+      },
+      {
+        "clusterId": "2a24434bf5b931a9",
+        "slug": "64938c76b481dca1",
+        "titulo": "Warren Buffett morre aos 96 anos",
+        "resumo": "O investidor americano Warren Buffett faleceu na terça-feira, 1º de dezembro, aos 96 anos. Ele era presidente emérito da Berkshire Hathaway, que transformou de uma fábrica têxtil em um conglomerado avaliado em mais de US$ 1 trilhão. Buffett acumulou cerca de US$ 157,5 bilhões, segundo a Forbes, e deixou 99,5% de seu patrimônio para instituições filantrópicas. Sua morte marca o fim de uma era de liderança e influência no mercado financeiro mundial.",
+        "porQueImporta": "A perda de Buffett representa o fim de um dos maiores legados de investimento e filantropia da história.",
+        "category": "economia",
+        "sources": [
+          {
+            "name": "InfoMoney",
+            "url": "https://www.infomoney.com.br/business/a-filosofia-de-warren-buffett-e-5-outros-livros-sobre-o-oraculo-de-omaha/"
+          },
+          {
+            "name": "G1",
+            "url": "https://g1.globo.com/economia/noticia/2026/12/02/de-investidor-a-oraculo-como-warren-buffett-se-tornou-um-dos-nomes-mais-cultuados-do-mercado-financeiro.ghtml"
+          },
+          {
+            "name": "DW Brasil",
+            "url": "https://www.dw.com/pt-br/as-lições-de-warren-buffett-para-investidores-na-era-da-ia/a-80116600?maca=bra-rss-br-all-1030-rdf"
+          },
+          {
+            "name": "BBC Brasil",
+            "url": "https://www.bbc.com/portuguese/articles/c6y4977n4g3lo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "name": "CNN Brasil",
+            "url": "https://www.cnnbrasil.com.br/economia/money/mercado/warren-buffett-como-era-o-estilo-do-investidor-que-fez-fortuna-bilionaria/"
+          }
+        ],
+        "updatedAt": "2026-12-02T15:14:16.000Z",
+        "imageUrl": "https://www.infomoney.com.br/wp-content/uploads/2025/05/2025-05-04T095455Z_2030310306_RC26J7A60MXA_RTRMADP_3_BERKSHIRE-BUFFETT-FUTURE.jpg?fit=300%2C200&amp;quality=70&amp;strip=all"
+      },
+      {
+        "clusterId": "059d2bdc321c2eaa",
+        "slug": "bef8bc3fc3312a7a",
+        "titulo": "Senado aprova proibição de ultraprocessados em cantinas escolares",
+        "resumo": "A Comissão de Assuntos Sociais do Senado aprovou, em caráter terminativo, um projeto de lei que proíbe a venda de refrigerantes, salgadinhos e biscoitos recheados em cantinas de escolas públicas e privadas em todo o país. O texto exige que as cantinas ofereçam diariamente pelo menos uma opção de lanche saudável e restringe a publicidade desses produtos nas unidades de educação básica. O projeto ainda precisa ser aprovado pela Câmara dos Deputados para se tornar lei.",
+        "porQueImporta": "A medida visa melhorar a alimentação dos estudantes e reduzir o consumo de alimentos ultraprocessados no ambiente escolar.",
+        "category": "economia",
+        "sources": [
+          {
+            "name": "InfoMoney",
+            "url": "https://www.infomoney.com.br/politica/senado-aprova-proibicao-de-refrigerantes-e-salgadinhos-em-cantinas-escolares/"
+          },
+          {
+            "name": "CNN Brasil",
+            "url": "https://www.cnnbrasil.com.br/politica/comissao-do-senado-aprova-veto-a-venda-de-ultraprocessados-nas-escolas/"
+          },
+          {
+            "name": "G1",
+            "url": "https://g1.globo.com/politica/noticia/2026/12/02/comissao-do-senado-aprova-projeto-que-proibe-venda-de-ultraprocessados-em-escolas.ghtml"
           },
           {
             "name": "Exame",
-            "url": "https://exame.com/inteligencia-artificial/casa-branca-nao-orienta-ceo-da-nvidia-a-invocar-sigilo-no-congresso/"
+            "url": "https://exame.com/brasil/senado-aprova-proibicao-de-ultraprocessados-em-cantinas-de-escolas-publicas-e-privadas/"
+          }
+        ],
+        "updatedAt": "2026-12-02T15:31:14.000Z",
+        "imageUrl": "https://www.infomoney.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-02-at-12.05.01.jpeg?fit=300%2C200&amp;quality=70&amp;strip=all"
+      },
+      {
+        "clusterId": "e28a9194d6cd35ab",
+        "slug": "4152280c076edb71",
+        "titulo": "Ação da Berkshire Hathaway cai levemente após morte de Warren Buffett",
+        "resumo": "A ação da Berkshire Hathaway registrou queda moderada no dia seguinte ao falecimento de Warren Buffett. As discussões nas redes sociais foram dominadas por mensagens de condolências e homenagens ao investidor, em vez de preocupações com vendas em massa de ações. A Berkshire Hathaway, conglomerado de mais de US$ 1 trilhão, controla cerca de 200 empresas e possui participações em gigantes como Apple, Coca‑Cola e Alphabet.",
+        "porQueImporta": "O movimento no preço das ações reflete a reação do mercado ao fim da liderança de Buffett, um dos investidores mais influentes do mundo.",
+        "category": "economia",
+        "sources": [
+          {
+            "name": "InfoMoney",
+            "url": "https://www.infomoney.com.br/mercados/acao-da-berkshire-hathaway-tem-leve-queda-um-dia-apos-morte-de-warren-buffett/"
           },
           {
             "name": "G1",
-            "url": "https://g1.globo.com/tecnologia/noticia/2026/12/01/eua-china-huang-congresso.ghtml"
+            "url": "https://g1.globo.com/economia/noticia/2026/12/01/o-que-e-a-berkshire-hathaway.ghtml"
           }
         ],
-        "updatedAt": "2026-12-01T18:41:38.000Z",
-        "imageUrl": "https://veja.abril.com.br/wp-content/uploads/2026/11/gettyimages-2299714787-594x594-1.jpg"
+        "updatedAt": "2026-12-02T15:00:52.000Z",
+        "imageUrl": "https://www.infomoney.com.br/wp-content/uploads/2024/07/2024-06-24T213205Z_867570538_RC2PV0AFCZST_RTRMADP_3_BERKSHIRE-BUFFETT-WILDFIRE.jpg?fit=300%2C200&amp;quality=70&amp;strip=all"
       },
       {
-        "clusterId": "b22aef58e4993aff",
-        "slug": "cdfcab12ea7809c8",
-        "titulo": "Concurso público no Brasil anuncia vagas em ANPD, Maranhão e IBGE",
-        "resumo": "A ANPD confirmou a realização de seu primeiro concurso, com 50 vagas imediatas, e o edital será publicado ainda neste mês. O governador do Maranhão, Carlos Brandão, divulgou um novo edital estadual com quase 900 vagas para reforçar o quadro de servidores. O IBGE prorrogou o prazo de inscrições para um processo seletivo temporário que oferece 27 mil vagas para o 12º Censo Agropecuário, Florestal e Aquícola de 2027.",
-        "porQueImporta": "Esses concursos ampliam oportunidades de emprego público em diferentes níveis e setores.",
+        "clusterId": "ca48a53e97af1b19",
+        "slug": "26c0bc3ee57885ab",
+        "titulo": "PIB do Brasil recua 0,4% no terceiro trimestre de 2026",
+        "resumo": "O Instituto Brasileiro de Geografia e Estatística (IBGE) divulgou que o Produto Interno Bruto (PIB) do Brasil caiu 0,4% no terceiro trimestre de 2026, interrompendo uma sequência de 20 trimestres consecutivos de crescimento. A queda representa a primeira contração da economia desde o segundo trimestre de 2021, quando o PIB recuou 0,7%. Em valores correntes, a economia acumulou R$ 3,5 trilhões entre julho e setembro.",
+        "porQueImporta": "O recuo indica um possível enfraquecimento da atividade econômica brasileira, afetando expectativas de mercado e decisões de política monetária.",
         "category": "economia",
         "sources": [
           {
-            "name": "Veja",
-            "url": "https://veja.abril.com.br/brasil/anpd-confirma-banca-do-seu-primeiro-concurso-com-50-vagas-imediatas/"
+            "name": "CNN Brasil",
+            "url": "https://www.cnnbrasil.com.br/economia/money/mercado/mercado-financeiro-ibovespa-dolar-2-dezembro-2026/"
           },
           {
             "name": "G1",
-            "url": "https://g1.globo.com/ma/maranhao/concursos-e-emprego/noticia/2026/12/01/concurso-publico-no-ma-oferece-quase-900-vagas-inscricoes-comecam-em-janeiro.ghtml"
+            "url": "https://g1.globo.com/economia/noticia/2026/12/02/pib-3o-trimestre-2026.ghtml"
           }
         ],
-        "updatedAt": "2026-12-01T18:47:25.000Z",
-        "imageUrl": "https://veja.abril.com.br/wp-content/uploads/2024/07/esplanada-ministerios-brasilia-agencia-brasil.jpg"
+        "updatedAt": "2026-12-02T12:37:40.000Z",
+        "imageUrl": "https://s2-g1.glbimg.com/J_71JZkdoLbr-IYW7Cf1jtFPvYo=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2023/C/v/N8IPv7TZOUzcyU25fgcg/0-servicos-centro-sp-f99a3126-fabio-tito.jpg"
       },
       {
-        "clusterId": "bf63b0b9ae936d96",
-        "slug": "21dafcc1da5740f6",
-        "titulo": "Brasil sobe para 83ª posição no ranking de desenvolvimento humano",
-        "resumo": "O Programa das Nações Unidas para o Desenvolvimento (PNUD) divulgou que o Índice de Desenvolvimento Humano (IDH) do Brasil aumentou de 0,796 em 2024 para 0,798 em 2025, elevando o país à 83ª posição no ranking mundial. A melhora reflete avanços nas dimensões de expectativa de vida, educação e renda per capita. O Brasil se aproxima da faixa de países com desenvolvimento humano muito alto, que começa em 0,800. A mudança indica progresso contínuo, embora ainda haja distância para atingir o patamar de desenvolvimento mais avançado.",
-        "porQueImporta": "O avanço no IDH mostra o progresso social e econômico do Brasil, mas destaca a necessidade de continuar investindo em saúde, educação e renda para alcançar níveis mais altos de desenvolvimento humano.",
+        "clusterId": "a0d6fe12d4f50003",
+        "slug": "a886c39f4635de09",
+        "titulo": "Arábia Saudita abre investigação antidumping sobre frango congelado brasileiro",
+        "resumo": "A Autoridade Geral de Comércio Exterior da Arábia Saudita iniciou uma investigação antidumping contra importações de frango congelado do Brasil, França, Rússia e Ucrânia. O Brasil fornece 65,7% do frango congelado importado pela Arábia Saudita, que é o segundo maior comprador do produto nacional. A investigação pode levar à aplicação de tarifas adicionais sobre as exportações brasileiras.",
+        "porQueImporta": "A medida pode afetar significativamente as exportações brasileiras de frango para um mercado importante.",
         "category": "economia",
         "sources": [
           {
-            "name": "CartaCapital",
-            "url": "https://www.cartacapital.com.br/sociedade/brasil-ganha-duas-posicoes-no-ranking-de-desenvolvimento-humano/"
+            "name": "Exame",
+            "url": "https://exame.com/agro/arabia-saudita-coloca-frango-brasileiro-na-mira-e-ameaca-mercado-chave-para-o-agro/"
           },
           {
             "name": "G1",
-            "url": "https://g1.globo.com/economia/noticia/2026/12/01/o-que-falta-para-o-brasil-avancar-no-idh.ghtml"
+            "url": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/02/arabia-saudita-abre-investigacao-contra-frango-do-brasil.ghtml"
           }
         ],
-        "updatedAt": "2026-12-01T15:31:45.000Z",
-        "imageUrl": "https://www.cartacapital.com.br/wp-content/uploads/2026/12/idh.jpeg"
+        "updatedAt": "2026-12-02T12:02:35.000Z",
+        "imageUrl": "https://s2-g1.glbimg.com/N7jPHa7oOC7ZQNhiDLqGM49B4hQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/n/H/6WVTrGTBWVVGPsix2k4g/mapa.png"
       },
       {
-        "clusterId": "7f53bf6444ab5183",
-        "slug": "eb59707c22902693",
-        "titulo": "Dólar sobe após anúncio de nomes da equipe de Trabuco na Febraban",
-        "resumo": "O dólar registrou alta no mercado após a divulgação dos nomes que farão parte da equipe de Trabuco na Febraban. Os investidores reagiram positivamente às informações, impulsionando a cotação da moeda americana. A movimentação reflete a expectativa de fortalecimento das políticas monetárias e de crédito no Brasil.",
-        "porQueImporta": "A valorização do dólar pode afetar importações, inflação e decisões de investimento no país.",
+        "clusterId": "0cec0dc8e2fd6b21",
+        "slug": "4ea8bf26407a6f83",
+        "titulo": "Buffett compartilha erros de investimento e omissões",
+        "resumo": "Warren Buffett divulgou uma lista de seus erros, dividindo-os em decisões equivocadas de investimento e omissões. Ele descreve situações em que tomou decisões erradas, como comprar ações de empresas que não compreendia, e momentos em que deixou de agir, como não vender ações antes de uma queda. A lista serve como lição para investidores, mostrando que até os maiores especialistas cometem falhas. Buffett enfatiza que reconhecer e aprender com esses erros é essencial para melhorar a tomada de decisões.",
+        "porQueImporta": "A experiência de Buffett oferece insights valiosos sobre gestão de riscos e autocontrole no mercado financeiro.",
         "category": "economia",
         "sources": [
           {
             "name": "InfoMoney",
-            "url": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-01122026/"
+            "url": "https://www.infomoney.com.br/onde-investir/na-cartilha-de-buffett-e-possivel-aprender-e-muito-com-os-erros-veja-alguns-casos/"
           }
         ],
-        "updatedAt": "2026-12-01T18:42:34.000Z",
-        "imageUrl": "https://www.infomoney.com.br/wp-content/uploads/2026/08/Captura-de-tela-2026-08-18-125421.png?fit=300%2C201&amp;quality=70&amp;strip=all"
+        "updatedAt": "2026-12-02T15:28:15.000Z",
+        "imageUrl": "https://www.infomoney.com.br/wp-content/uploads/2026/12/Warren-Buffett.jpg?fit=300%2C179&amp;quality=70&amp;strip=all"
       },
       {
-        "clusterId": "012232a58a08d5c5",
-        "slug": "63386a979eecc0a2",
-        "titulo": "Esquema instalou equipamento em banheiro para roubar dados de segurados do INSS",
-        "resumo": "Um dispositivo foi instalado em um banheiro de agência do INSS e conectado à rede interna, permitindo o acesso e a coleta de dados pessoais dos segurados. O equipamento funcionava de forma oculta, sem que os usuários percebesssem. A investigação revelou que o esquema visava extrair informações sensíveis para fins ilícitos.",
-        "porQueImporta": "Protege a privacidade dos segurados e destaca vulnerabilidades de segurança em órgãos públicos.",
+        "clusterId": "3f73101615c92160",
+        "slug": "2f0345d0669d4ab9",
+        "titulo": "ABPA afirma que Brasil não pratica dumping e defenderá setor em investigação saudita",
+        "resumo": "A Associação Brasileira de Produtores de Açúcar (ABPA) declarou que o Brasil não pratica dumping e que o país defenderá o setor na investigação da Autoridade Saudita de Comércio. A entidade também se compromete a liderar a defesa setorial e a auxiliar na defesa individual das empresas exportadoras. A ABPA ressaltou que a investigação visa esclarecer práticas comerciais e proteger os interesses dos produtores brasileiros.",
+        "porQueImporta": "Garantir a competitividade e a integridade das exportações brasileiras no mercado internacional.",
         "category": "economia",
         "sources": [
           {
             "name": "InfoMoney",
-            "url": "https://www.infomoney.com.br/brasil/como-funciona-esquema-instalado-em-banheiro-que-roubava-dados-de-segurados-do-inss/"
+            "url": "https://www.infomoney.com.br/economia/brasil-nao-pratica-dumping-e-defendera-setor-em-investigacao-saudita-diz-abpa/"
           }
         ],
-        "updatedAt": "2026-12-01T18:41:01.000Z",
-        "imageUrl": "https://www.infomoney.com.br/wp-content/uploads/2026/06/policia-federal.jpeg?fit=300%2C225&amp;quality=70&amp;strip=all"
-      },
-      {
-        "clusterId": "4421d81b345e4527",
-        "slug": "3dd96db125441d6f",
-        "titulo": "Deputados estaduais de SP gastaram R$ 28,5 mi com verbas de gabinete e hospedagem",
-        "resumo": "Os deputados estaduais de São Paulo utilizaram R$ 28,5 milhões em verbas de gabinete e hospedagem durante o ano de 2023. O Partido dos Trabalhadores liderou a lista de gastos com auxílios. O valor corresponde a 0,5% do orçamento total da Assembleia Legislativa. Os gastos foram aprovados pelo órgão de controle interno.",
-        "porQueImporta": "A demonstração de despesas públicas destaca a necessidade de transparência e controle dos recursos dos legisladores.",
-        "category": "economia",
-        "sources": [
-          {
-            "name": "InfoMoney",
-            "url": "https://www.infomoney.com.br/politica/deputados-estaduais-de-sp-gastaram-r-285-mi-com-verbas-de-gabinete-e-hospedagem/"
-          }
-        ],
-        "updatedAt": "2026-12-01T18:39:16.000Z",
-        "imageUrl": "https://www.infomoney.com.br/wp-content/uploads/2026/02/ALESP.jpg?fit=300%2C200&amp;quality=70&amp;strip=all"
-      },
-      {
-        "clusterId": "6c9a38e35902051a",
-        "slug": "84eb218583e6a8e2",
-        "titulo": "Vale não trabalha em IPO para Vale Base Metals",
-        "resumo": "O CEO da Vale afirmou que a empresa não está considerando um IPO para a unidade Vale Base Metals. A proposta de abertura de capital já havia sido analisada no passado, mas não há planos atuais para prosseguir. A decisão foi anunciada em comunicado oficial da companhia.",
-        "porQueImporta": "A escolha de não abrir capital afeta investidores e o mercado de commodities, influenciando a captação de recursos da empresa.",
-        "category": "economia",
-        "sources": [
-          {
-            "name": "InfoMoney",
-            "url": "https://www.infomoney.com.br/mercados/vale-nao-trabalha-em-ipo-para-vale-base-metals-diz-ceo/"
-          }
-        ],
-        "updatedAt": "2026-12-01T18:32:26.000Z",
-        "imageUrl": "https://www.infomoney.com.br/wp-content/uploads/2026/12/Midia-91.jpg?fit=300%2C200&amp;quality=70&amp;strip=all"
-      },
-      {
-        "clusterId": "2f36ebe8c9739df6",
-        "slug": "256861863c6fc0df",
-        "titulo": "Preço das passagens aéreas cai no Brasil, mas sobe para viagens internacionais",
-        "resumo": "O preço das passagens aéreas domésticas no Brasil diminuiu, refletindo a queda nas tarifas de companhias nacionais. Em contrapartida, os custos de voos internacionais aumentaram, impactando viajantes que planejam destinos fora do país. A diferença nos preços se deve a fatores como demanda, custos operacionais e políticas tarifárias das companhias aéreas. As variações afetam a decisão de compra e o planejamento de viagens dos consumidores.",
-        "porQueImporta": "Entender essas variações ajuda viajantes a escolher o melhor momento para comprar passagens e planejar viagens com mais economia.",
-        "category": "economia",
-        "sources": [
-          {
-            "name": "InfoMoney",
-            "url": "https://www.infomoney.com.br/consumo/viagens-precos-nacionais-internacionais-2026/"
-          }
-        ],
-        "updatedAt": "2026-12-01T18:32:00.000Z",
-        "imageUrl": "https://www.infomoney.com.br/wp-content/uploads/2026/12/fabio-sasso-q6wJ3pFWN3Y-unsplash.jpg?fit=300%2C200&amp;quality=70&amp;strip=all"
+        "updatedAt": "2026-12-02T15:16:59.000Z",
+        "imageUrl": "https://www.infomoney.com.br/wp-content/uploads/2024/06/2024-06-10T163227Z_1_LYNXMPEK590J1_RTROPTP_3_COMMODS-GRAOS-BRASIL.jpg?fit=300%2C203&amp;quality=70&amp;strip=all"
       }
     ],
     "mundo": [
       {
-        "clusterId": "b022ebb8392b8800",
+        "clusterId": "bca46dc422a67332",
         "slug": "baf1ba7907c5278e",
         "titulo": "Colonos israelenses incendiaram igrejas católicas na Cisjordânia",
         "resumo": "Em Abud e Taybeh, colonos israelenses atacaram três templos católicos, incendiando uma igreja, danificando o veículo de um sacerdote e tentando atear fogo a outro templo. Câmeras de segurança registraram homens encapuzados realizando os ataques. O Exército israelense e autoridades religiosas condenaram os atos, e o primeiro-ministro Netanyahu criticou a profanação.",
@@ -637,438 +677,452 @@
         "category": "mundo",
         "sources": [
           {
-            "name": "Metrópoles",
-            "url": "https://www.metropoles.com/mundo/colonos-israelenses-incendeiam-igreja-catolica-na-cisjordania"
-          },
-          {
-            "name": "DW Brasil",
-            "url": "https://www.dw.com/pt-br/colonos-israelenses-atacam-igrejas-cristãs-na-cisjordânia-ocupada/a-80110069?maca=bra-rss-br-all-1030-rdf"
-          },
-          {
-            "name": "G1",
-            "url": "https://g1.globo.com/mundo/noticia/2026/12/01/video-mostra-colonos-israelenses-ateando-fogo-a-igreja-catolica-na-cisjordania.ghtml"
-          }
-        ],
-        "updatedAt": "2026-12-01T18:45:24.000Z",
-        "imageUrl": "https://images.metroimg.com/2026/12/metadinha-2x-1796148798732.jpg"
-      },
-      {
-        "clusterId": "936d6844b29742a3",
-        "slug": "8ab855875f9884c1",
-        "titulo": "Anthropic relata potenciais fragilidades em tecnologias de criptografia baseadas em reticulados",
-        "resumo": "A empresa de IA Anthropic informou que seu modelo mais recente identificou possíveis vulnerabilidades em algoritmos de criptografia de reticulados, considerados avançados e amplamente utilizados. A descoberta não representa ameaça imediata aos sistemas de segurança atuais, mas questiona a confiança a longo prazo nesses métodos. Especialistas destacam que, embora não haja risco imediato para consumidores, a revelação pode influenciar futuras pesquisas e desenvolvimentos em segurança digital.",
-        "porQueImporta": "A análise pode impactar a confiança e a evolução das tecnologias que protegem dados na internet.",
-        "category": "mundo",
-        "sources": [
-          {
-            "name": "G1",
-            "url": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/01/as-supostas-fragilidades-na-tecnologia-de-criptografia-que-a-anthropic-diz-ter-descoberto-e-o-que-isso-diz-sobre-o-futuro-da-seguranca-digital.ghtml"
+            "name": "CNN Brasil",
+            "url": "https://www.cnnbrasil.com.br/internacional/governo-condena-ataques-de-colonos-israelenses-a-igrejas-na-cisjordania/"
           },
           {
             "name": "BBC Brasil",
-            "url": "https://www.bbc.com/portuguese/articles/cmvg2jw29pgvo?at_medium=RSS&at_campaign=rss"
+            "url": "https://www.bbc.com/portuguese/articles/cmly7knpzv70o?at_medium=RSS&at_campaign=rss"
           },
           {
-            "name": "CNN Brasil",
-            "url": "https://www.cnnbrasil.com.br/economia/money/inteligencia-artificial/ia-da-anthropic-encontra-formas-de-atacar-criptografia-de-protecao-de-dados/"
-          }
-        ],
-        "updatedAt": "2026-12-01T18:43:05.000Z",
-        "imageUrl": "https://s2-g1.glbimg.com/O2Mu9N0qYTqO89y4O2p9lAw5V5k=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/U/v/JS0qVyQSWevDYq3ARmkg/2026-11-19t120048z-1-lynxnpemai1a5-rtroptp-4-anthropic-ipo.jpg"
-      },
-      {
-        "clusterId": "214858130dcdd318",
-        "slug": "14bbafe4d08481da",
-        "titulo": "Trump conversa com Gadi Eisenkot enquanto ele avança para formar novo governo em Israel",
-        "resumo": "O ex-chefe militar Gadi Eisenkot, rival de Benjamin Netanyahu, está negociando com blocos de oposição para formar um novo governo em Israel. Ele conversou por telefone com o presidente Donald Trump, que afirmou que ambos compartilham posições semelhantes sobre o Irã. Trump também pediu que Israel espere estabilizar seu governo antes de atacar o Irã. As negociações de Eisenkot avançam enquanto Netanyahu recusa propostas de coalizão.",
-        "porQueImporta": "A mudança de liderança em Israel pode alterar a política regional, especialmente em relação ao Irã.",
-        "category": "mundo",
-        "sources": [
-          {
-            "name": "Metrópoles",
-            "url": "https://www.metropoles.com/mundo/trump-conversou-com-eisenkot-opositor-de-netanyahu-em-israel"
-          },
-          {
-            "name": "CNN Brasil",
-            "url": "https://www.cnnbrasil.com.br/internacional/trump-diz-que-eisenkot-de-israel-esta-na-mesma-pagina-que-ele-sobre-ira/"
+            "name": "CartaCapital",
+            "url": "https://www.cartacapital.com.br/mundo/israel-desmantela-seis-postos-de-colonos-apos-ataques-contra-igrejas/"
           },
           {
             "name": "G1",
-            "url": "https://g1.globo.com/mundo/noticia/2026/12/01/eisenkot-rival-netanyahu-acordo-blocos-oposicao-novo-governo-israel.ghtml"
+            "url": "https://g1.globo.com/mundo/noticia/2026/12/02/vaticano-condena-ataques-de-colonos-israelenses-a-igrejas-na-cisjordania.ghtml"
           }
         ],
-        "updatedAt": "2026-12-01T18:24:22.000Z",
-        "imageUrl": "https://images.metroimg.com/2026/11/gadi-eisenkot.jpg"
+        "updatedAt": "2026-12-02T13:59:16.000Z",
+        "imageUrl": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d5f8/live/a33ff2e0-ee44-11f1-99a1-253766e7ad8b.png"
       },
       {
-        "clusterId": "12a9f749e1ca6dc9",
-        "slug": "8f76bc331b4c44c6",
-        "titulo": "Juiz dos EUA suspende execução de Nidal Hasan",
-        "resumo": "Um juiz federal dos Estados Unidos suspendeu temporariamente a execução de Nidal Hasan, ex-major do Exército condenado pelo massacre de 2009 na base de Fort Hood. A suspensão foi concedida após Hasan solicitar mais tempo para contestar judicialmente a pena. A execução, prevista para ser realizada por pelotão de fuzilamento, estava marcada para o dia 3 de maio.",
-        "porQueImporta": "A decisão pode alterar o processo de execução de condenados por crimes militares graves nos EUA.",
+        "clusterId": "5bcc390fd58296f2",
+        "slug": "fced35d6a0d27204",
+        "titulo": "Ataque russo deixa seis mortos e 13 feridos em estação de ônibus de Kharkiv",
+        "resumo": "Um bombardeio russo atingiu a estação de ônibus no centro de Kharkiv, resultando em seis mortes e 13 feridos, de acordo com autoridades ucranianas. O presidente Volodymyr Zelensky descreveu o ataque como deliberado, ocorrendo quando muitos civis aguardavam transporte. O prefeito de Kharkiv confirmou a ocorrência e o número de feridos em mensagem no Telegram.",
+        "porQueImporta": "O incidente evidencia a continuidade dos ataques a infraestruturas civis na Ucrânia, aumentando a tensão e a preocupação internacional.",
+        "category": "mundo",
+        "sources": [
+          {
+            "name": "Veja",
+            "url": "https://veja.abril.com.br/mundo/ataque-russo-mata-seis-pessoas-em-estacao-rodoviaria-na-ucrania/"
+          },
+          {
+            "name": "G1",
+            "url": "https://g1.globo.com/mundo/ucrania-russia/noticia/2026/12/02/bombardeio-russo-estacao-onibus-kharkiv-ucrania-mortos-feridos.ghtml"
+          },
+          {
+            "name": "CNN Brasil",
+            "url": "https://www.cnnbrasil.com.br/internacional/ataque-russo-a-terminal-de-onibus-na-ucrania-deixa-mortos-diz-prefeito/"
+          }
+        ],
+        "updatedAt": "2026-12-02T15:11:50.000Z",
+        "imageUrl": "https://veja.abril.com.br/wp-content/uploads/2026/12/AFP__20261202__D997974__v1__HighRes__UkraineRussiaConflictWar.jpg"
+      },
+      {
+        "clusterId": "46fca4ea9b284f6d",
+        "slug": "b2e7e2012b99200a",
+        "titulo": "Eisenkot busca apoio de ultraortodoxos para formar novo governo em Israel",
+        "resumo": "O ex-chefe do Estado-Maior, Gadi Eisenkot, líder do partido Yashar, iniciou negociações com partidos ultraortodoxos na tentativa de montar uma coalizão minoritária que possa substituir Benjamin Netanyahu. Ele afirmou que já concluiu acordos com parceiros de coalizão e que pretende apresentar o gabinete ao Parlamento. Apesar de ter tentado um acordo de unidade com o Likud, as negociações foram rompidas, levando Eisenkot a buscar apoio fora do partido de Netanyahu.",
+        "porQueImporta": "A formação de um novo governo pode alterar a política interna e externa de Israel, especialmente em relação a questões de segurança e relações com os EUA.",
+        "category": "mundo",
+        "sources": [
+          {
+            "name": "Veja",
+            "url": "https://veja.abril.com.br/mundo/eisenkot-negocia-com-ultraortodoxos-para-tentar-tirar-netanyahu-do-poder-em-israel/"
+          },
+          {
+            "name": "G1",
+            "url": "https://g1.globo.com/mundo/noticia/2026/12/02/eisenkot-avanca-negociacoes-ultraortodoxos-governo-israel.ghtml"
+          },
+          {
+            "name": "CartaCapital",
+            "url": "https://www.cartacapital.com.br/mundo/eisenkot-busca-acordo-com-partido-ultraortodoxo-para-anunciar-formacao-de-governo-em-israel/"
+          }
+        ],
+        "updatedAt": "2026-12-02T14:46:38.000Z",
+        "imageUrl": "https://veja.abril.com.br/wp-content/uploads/2026/10/gettyimages-2301609797-594x594-1.jpg"
+      },
+      {
+        "clusterId": "2823652c0a6eaa70",
+        "slug": "fb53278d7248d31a",
+        "titulo": "Cúpula do Mercosul em Montevidéu reúne Lula e Milei para discutir acordo UE e futuro do bloco",
+        "resumo": "A cúpula do Mercosul, que começa em Montevidéu, tem como foco principal o avanço do acordo com a União Europeia e a avaliação dos primeiros resultados do tratado. O encontro também marca a transferência da presidência rotativa do bloco do Uruguai para a Argentina, com o presidente Javier Milei defendendo uma visão mais agressiva de inserção nos mercados globais. Tensões entre os presidentes Lula e Milei, além de divergências comerciais internas, colocam em evidência desafios à coesão do bloco.",
+        "porQueImporta": "O resultado das negociações pode definir a posição do Mercosul no comércio internacional e a dinâmica política entre Brasil e Argentina.",
+        "category": "mundo",
+        "sources": [
+          {
+            "name": "Exame",
+            "url": "https://exame.com/mundo/cupula-do-mercosul-saiba-quais-sao-os-5-pontos-que-devem-dominar-as-negociacoes-no-uruguai/"
+          },
+          {
+            "name": "G1",
+            "url": "https://g1.globo.com/mundo/noticia/2026/12/02/acordo-com-ue-avanca-mas-tensoes-entre-lula-e-milei-desafiam-mercosul.ghtml"
+          },
+          {
+            "name": "DW Brasil",
+            "url": "https://www.dw.com/pt-br/acordo-com-ue-avança-mas-tensões-entre-lula-e-milei-desafiam-mercosul/a-80104866?maca=bra-rss-br-all-1030-rdf"
+          }
+        ],
+        "updatedAt": "2026-12-02T11:10:47.000Z",
+        "imageUrl": "https://s2-g1.glbimg.com/1ZdkM2vVBAoIpGtPvWrfTUiw9yE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/6/M/fSArM6RiuaF6rZGwXmNA/photo-collage.png-1-.png"
+      },
+      {
+        "clusterId": "9f406a0864aa9a87",
+        "slug": "0df3ca144d3fa152",
+        "titulo": "Governo Lula altera projeto de lei para regular big techs e IA",
+        "resumo": "O relator do projeto de lei que regula as big techs alterou o texto para ampliar seu apoio, visando contornar questões que afastavam setores. O governo espera que o PL seja votado nesta quarta-feira (2). Dois projetos de lei têm como objetivo coibir práticas anticompetitivas e regular a inteligência artificial.",
+        "porQueImporta": "A medida busca equilibrar a regulação de gigantes tecnológicas e proteger a concorrência no mercado digital.",
+        "category": "mundo",
+        "sources": [
+          {
+            "name": "CNN Brasil",
+            "url": "https://www.cnnbrasil.com.br/politica/relator-altera-pl-das-big-techs-para-ampliar-apoio-ao-texto/"
+          },
+          {
+            "name": "DW Brasil",
+            "url": "https://www.dw.com/pt-br/como-o-governo-lula-pretende-regular-as-big-techs/a-80108053?maca=bra-rss-br-all-1030-rdf"
+          }
+        ],
+        "updatedAt": "2026-12-02T13:05:00.000Z"
+      },
+      {
+        "clusterId": "3a36be42fef962d3",
+        "slug": "52c0cf7b3ee11a06",
+        "titulo": "China testa arma espacial em órbita terrestre baixa",
+        "resumo": "O Pentágono confirmou que a China realizou um teste de arma espacial em outubro, em órbita terrestre baixa, com capacidade de atacar outro satélite. Pequim afirmou que se opõe à militarização do espaço e à corrida armamentista. Os Estados Unidos também reconhecem que possuem armamentos no espaço e continuam a testar tecnologias semelhantes. O episódio destaca a crescente competição militar no domínio espacial.",
+        "porQueImporta": "Revela a intensificação da corrida armamentista no espaço, com implicações para a segurança global.",
         "category": "mundo",
         "sources": [
           {
             "name": "DW Brasil",
-            "url": "https://www.dw.com/pt-br/juiz-dos-eua-suspende-execução-de-ex-militar-condenado-por-matar-13-em-base-do-exército/a-80105955?maca=bra-rss-br-all-1030-rdf"
+            "url": "https://www.dw.com/pt-br/pentágono-diz-que-a-china-testou-arma-espacial/a-80117071?maca=bra-rss-br-all-1030-rdf"
           },
           {
             "name": "G1",
-            "url": "https://g1.globo.com/mundo/noticia/2026/11/30/juiz-dos-eua-suspende-execucao-por-fuzilamento-de-militar-condenado-por-massacre.ghtml"
+            "url": "https://g1.globo.com/mundo/noticia/2026/12/02/china-diz-se-opor-a-corrida-armamentista-militarizacao-espaco-sideral.ghtml"
           }
         ],
-        "updatedAt": "2026-12-01T12:52:00.000Z",
-        "imageUrl": "https://s2-g1.glbimg.com/OEMHf7VNMkiaTl1w5sKmWOMre7I=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/S/6/wbnptaTH2IwkLKWNmdsQ/2013-639684210-20130823144504620rts.jpg-20130823.jpg"
+        "updatedAt": "2026-12-02T12:46:00.000Z",
+        "imageUrl": "https://s2-g1.glbimg.com/WfifRPrzaUfE6H060YGUgrzI1xw=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/f/U/ULFWr2S4mFTvlp7U9CbQ/universo.webp"
       },
       {
-        "clusterId": "2a7ff4b4bec6b420",
-        "slug": "9db8e1afb2773d64",
-        "titulo": "Kim Jong-un visita China e filha escia em resort de luxo",
-        "resumo": "O líder norte-coreano Kim Jong-un chegou a Pequim para uma visita de Estado, a primeira em mais de quatro décadas, e se encontrou com o presidente chinês Xi Jinping para discutir a cooperação bilateral. Enquanto isso, a filha adolescente Kim Ju Ae foi vista esquiando em um centro de esqui em construção, vestindo equipamentos de alto padrão que refletem os privilégios da família real. A viagem ocorre em meio a uma aproximação entre China, Rússia e Estados Unidos, e destaca a importância estratégica da relação entre Pyongyang e Pequim.",
-        "porQueImporta": "A visita reforça os laços entre os dois países e evidencia a desigualdade interna na Coreia do Norte.",
+        "clusterId": "38359dbd30268b5e",
+        "slug": "e2f993d029b1827c",
+        "titulo": "El Salvador inicia julgamento coletivo de mais de 560 acusados da gangue Barrio 18",
+        "resumo": "A Justiça de El Salvador iniciou, em 1º de dezembro de 2026, um julgamento coletivo contra mais de 560 supostos membros da gangue Barrio 18, incluindo líderes das facções Sureños e Revolucionarios. O Ministério Público pede prisão perpétua para os principais líderes, alegando que o grupo teria cometido mais de 14 mil crimes desde 2012, entre homicídios e extorsões. A audiência foi realizada por videoconferência no Centro de Confinamento do Terrorismo (CECOT) em Tecoluca. Organizações de direitos humanos criticam o procedimento como violação de garantias processuais.",
+        "porQueImporta": "O julgamento em massa pode influenciar a segurança pública e os direitos humanos no país.",
         "category": "mundo",
         "sources": [
           {
             "name": "G1",
-            "url": "https://g1.globo.com/mundo/noticia/2026/12/01/filha-de-kim-esquia-em-meio-ao-luxo-e-expoe-as-desigualdades-na-coreia-do-norte.ghtml"
+            "url": "https://g1.globo.com/mundo/noticia/2026/12/02/as-imagens-do-julgamento-em-massa-de-mais-de-560-acusados-de-participar-de-gangue-em-el-salvador.ghtml"
+          },
+          {
+            "name": "BBC Brasil",
+            "url": "https://www.bbc.com/portuguese/articles/cq20xkk1468do?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "updatedAt": "2026-12-02T10:11:41.000Z",
+        "imageUrl": "https://s2-g1.glbimg.com/cTvacPJ1VilCW0mP99vJ7-GY1Ag=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/V/5/FeRm7qS0mfDBzTX9aH7w/2026-12-01t202305z-162295-rc23zoaf5zjb-rtrmadp-3-el-salvador-crime.jpg"
+      },
+      {
+        "clusterId": "b9c818e7a8209163",
+        "slug": "b598aea28b4acdd4",
+        "titulo": "Kim Jong-un visita China para fortalecer laços bilaterais",
+        "resumo": "O líder norte-coreano Kim Jong-un chegou a Pequim em uma viagem de trem blindado para uma visita de Estado, a primeira de um líder norte-coreano à China em mais de 40 anos. Ele se encontrou com o presidente Xi Jinping, reforçando a parceria estratégica entre os dois países. Durante a visita, Kim enfatizou que a principal tarefa de Pyongyang é fortalecer e desenvolver os laços com a China. A viagem ocorre em meio a uma aproximação mais ampla entre Pequim, Moscou e Washington.",
+        "porQueImporta": "A visita sinaliza um reforço da aliança norte-coreana com a China, influenciando dinâmicas geopolíticas na região.",
+        "category": "mundo",
+        "sources": [
+          {
+            "name": "G1",
+            "url": "https://g1.globo.com/mundo/noticia/2026/12/02/kim-jong-un-diz-a-xi-jinping-que-a-principal-tarefa-estrategica-da-coreia-do-norte-e-fortalecer-seus-lacos.ghtml"
           },
           {
             "name": "DW Brasil",
             "url": "https://www.dw.com/pt-br/kim-jong-un-chega-a-pequim-para-visita-de-estado-e-reforça-aproximação-entre-china-e-coreia-do-norte/a-80103919?maca=bra-rss-br-all-1030-rdf"
           }
         ],
-        "updatedAt": "2026-12-01T11:49:21.000Z",
-        "imageUrl": "https://s2-g1.glbimg.com/twonK1A3qjd9sUmsPDGCMr01Ozk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/X/l/UIkOyOQm2p7VkycBtifA/2026-11-16t223515z-1587382887-rc29poa3nggw-rtrmadp-3-northkorea-politics.jpg"
-      },
-      {
-        "clusterId": "90196d0824032aac",
-        "slug": "b9b4f57335564ca2",
-        "titulo": "Vox propõe remigração como política de imigração na Espanha",
-        "resumo": "O partido Vox incluiu a remigração em seu programa eleitoral, definindo-a como a facilitação do retorno de estrangeiros que não contribuem ou dependem de benefícios públicos. A proposta visa reduzir a presença de imigrantes considerados não produtivos. A remigração tem ganhado apoio entre movimentos de direita radical em toda a Europa.",
-        "porQueImporta": "A medida reflete a crescente influência de políticas de imigração restritivas na política europeia.",
-        "category": "mundo",
-        "sources": [
-          {
-            "name": "G1",
-            "url": "https://g1.globo.com/mundo/noticia/2026/12/01/o-que-e-a-remigracao-polemica-proposta-de-partido-de-direita-radical-na-espanha-que-avanca-na-europa.ghtml"
-          },
-          {
-            "name": "BBC Brasil",
-            "url": "https://www.bbc.com/portuguese/articles/cr78218w1d95o?at_medium=RSS&at_campaign=rss"
-          }
-        ],
-        "updatedAt": "2026-12-01T11:43:59.000Z",
-        "imageUrl": "https://s2-g1.glbimg.com/0llcjA6COWgPI__2SK3fPLWM8QE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/A/s/s357ZdRPCOMiVbVC0EZQ/f0e21c30-ecd7-11f1-9bde-a990e3a760d4.jpg-redimensionado-para-1200x675.jpeg"
-      },
-      {
-        "clusterId": "290404fa92959add",
-        "slug": "1e2106b49f0a2307",
-        "titulo": "Brasileiros lideram aquisição de cidadania luxemburguesa entre 2020 e 2025",
-        "resumo": "O pequeno país europeu Luxemburgo tem atraído brasileiros que obtêm a cidadania por descendência. Em 2020-2025, brasileiros foram o grupo estrangeiro mais numeroso a adquirir a nacionalidade luxemburguesa. Casos como o de Marlon Scherer, que descobriu a cidadania de Luxemburgo na árvore genealógica familiar, ilustram a prática. A cidadania oferece benefícios como acesso a educação e oportunidades no mercado europeu.",
-        "porQueImporta": "Permite aos brasileiros acesso a direitos e oportunidades na União Europeia.",
-        "category": "mundo",
-        "sources": [
-          {
-            "name": "G1",
-            "url": "https://g1.globo.com/mundo/noticia/2026/12/01/o-pequeno-e-rico-pais-europeu-que-atrai-onda-de-brasileiros-com-cidadania-herdada-mudou-minha-vida.ghtml"
-          },
-          {
-            "name": "BBC Brasil",
-            "url": "https://www.bbc.com/portuguese/articles/cmze7ljkw45do?at_medium=RSS&at_campaign=rss"
-          }
-        ],
-        "updatedAt": "2026-12-01T10:15:29.000Z",
-        "imageUrl": "https://s2-g1.glbimg.com/jO-Fi-zvWqtNOj4UNErrWm8kdmw=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/S/d/gBjyi1RIGm8xMUkVquRg/design-sem-nome-2026-12-01t071410.835.jpg"
-      },
-      {
-        "clusterId": "f79a259a976bc915",
-        "slug": "4a0eff51d72c30df",
-        "titulo": "Jogadora brasileira Letícia Villar detida na Rússia por tráfico de drogas",
-        "resumo": "Letícia Villar, atleta de futebol de areia, está presa na Rússia desde julho de 2023 após condenação por transportar seis gramas de haxixe. Em carta ao presidente Lula, ela descreve a rotina prisional das 6h às 21h e relata trabalhos forçados em condições extremas. A detenção ocorreu em colônia penal, onde a atleta afirma sofrer condições adversas.",
-        "porQueImporta": "A situação destaca a vulnerabilidade de atletas em situações de conflito internacional e a necessidade de atenção diplomática.",
-        "category": "mundo",
-        "sources": [
-          {
-            "name": "G1",
-            "url": "https://g1.globo.com/fantastico/noticia/2026/12/01/fome-frio-e-ratos-na-cela-familia-de-brasileira-presa-na-russia-relata-condicoes-de-prisao.ghtml"
-          },
-          {
-            "name": "DW Brasil",
-            "url": "https://www.dw.com/pt-br/o-que-se-sabe-sobre-a-jogadora-brasileira-presa-na-rússia/a-80098709?maca=bra-rss-br-all-1030-rdf"
-          }
-        ],
-        "updatedAt": "2026-12-01T09:22:54.000Z",
-        "imageUrl": "https://s2-g1.glbimg.com/jDoGmHOUcsylo_0QPSH7RLWYBgg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Q/o/AZLnLBTReuEfjgkAZRwg/captura-de-tela-2026-11-29-224912.png"
+        "updatedAt": "2026-12-02T07:19:17.000Z",
+        "imageUrl": "https://s2-g1.glbimg.com/9uuyfHOf0Q99TxQ0QRc22sgrmqU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/e/p/jBD64wTPONneCZqgPm6A/2026-11-30t030523z-787967576-rc22yoairbzx-rtrmadp-3-china-northkorea.jpg"
       }
     ],
     "tecnologia": [
       {
-        "clusterId": "75f38c63fa9a8ecd",
-        "slug": "5fc8b72d06d134fd",
-        "titulo": "YouTube e YouTube Music lançam retrospectivas 2026 com quiz, histórico de seis anos e IA",
-        "resumo": "O YouTube e o YouTube Music disponibilizaram em 1º de março as retrospectivas 2026, chamadas Recap, que incluem um quiz personalizado sobre vídeos assistidos, uma linha do tempo dos últimos seis anos e uma inteligência artificial que responde perguntas sobre hábitos musicais. A ferramenta de IA também permite resumir transmissões ao vivo enquanto acontecem, como anunciado pelo CEO Neal Mohan. As novidades estão disponíveis no Brasil sem necessidade de assinatura Premium.",
-        "porQueImporta": "Essas funcionalidades ampliam a personalização e o engajamento dos usuários nas plataformas de vídeo e música.",
+        "clusterId": "0af1d0d63e5ee511",
+        "slug": "886d7d7d75af9a46",
+        "titulo": "BYD e Chevrolet anunciam novos modelos para 2027",
+        "resumo": "A BYD confirmou a estreia da picape intermediária Mako e do hatch híbrido Dolphin GT, ambos com produção prevista em Camaçari, Bahia, onde serão investidos cerca de R$ 3 bilhões. O nome Mako faz referência a um tubarão da costa brasileira e a picape será construída sobre a plataforma Song Pro. Em paralelo, a Chevrolet do Brasil anunciou o hatch elétrico Joy EV, que competirá com o BYD Dolphin Mini e o Geely EX2, e será fabricado nacionalmente.",
+        "porQueImporta": "Esses lançamentos ampliam a oferta de veículos híbridos e elétricos no mercado brasileiro, refletindo a crescente competição entre montadoras chinesas e americanas.",
+        "category": "tecnologia",
+        "sources": [
+          {
+            "name": "Olhar Digital",
+            "url": "https://olhardigital.com.br/2026/12/02/carros-e-tecnologia/byd-mostra-dois-novos-modelos-picape-mako-e-o-hatch-dolphin-gt/"
+          },
+          {
+            "name": "Canaltech",
+            "url": "https://canaltech.com.br/carros/byd-confirma-os-primeiros-lancamentos-para-2027-veja-detalhes/"
+          },
+          {
+            "name": "G1",
+            "url": "https://g1.globo.com/carros/noticia/2026/12/02/chevrolet-hatch-eletrico.ghtml"
+          }
+        ],
+        "updatedAt": "2026-12-02T14:38:14.000Z",
+        "imageUrl": "https://tl.ctcdn.com.br/HNfNdeXTPC1VyhM2SZ6TZy7u-tY=/1200x675/smart/filters:format(webp):quality(85)/13631bd3-30ae-497e-87bd-be9bd6ac75d8.jpg"
+      },
+      {
+        "clusterId": "76ae6bb5b36ede86",
+        "slug": "3be848580a426d84",
+        "titulo": "Spotify lança Wrapped 2026 com retrospectiva detalhada e pacotes de figurinhas",
+        "resumo": "O Spotify disponibilizou o Wrapped 2026, que reúne artistas, músicas, podcasts e gêneros mais ouvidos no ano, além de criar playlists personalizadas. A experiência inclui dados como número de reproduções, primeira música do ano e perfis musicais semelhantes. Usuários podem acessar a retrospectiva na aba \"Retrospectiva\" do app atualizado. O recurso também oferece pacotes de figurinhas colecionáveis e acesso a retrospectivas anteriores.",
+        "porQueImporta": "Permite aos usuários conhecerem suas preferências musicais e compartilhar resultados nas redes sociais.",
         "category": "tecnologia",
         "sources": [
           {
             "name": "Canaltech",
-            "url": "https://canaltech.com.br/apps/youtube-e-youtube-music-liberam-retrospectiva-de-2026-veja-como-acessar/"
+            "url": "https://canaltech.com.br/apps/spotify-wrapped-2026-como-fazer-a-retrospectiva-e-compartilhar-nas-redes-sociais/"
           },
-          {
-            "name": "Olhar Digital",
-            "url": "https://olhardigital.com.br/2026/12/01/internet-e-redes-sociais/retrospectiva-do-youtube-chega-com-quiz-e-historico-de-seis-anos/"
-          }
-        ],
-        "updatedAt": "2026-12-01T17:50:04.000Z",
-        "imageUrl": "https://tl.ctcdn.com.br/T3ZoV2nSU5X0h5k_iOcwLCb01TI=/1200x675/smart/filters:format(webp):quality(85)/db899aa5-6afe-4d6b-9c0c-f2fda21a60b1.png"
-      },
-      {
-        "clusterId": "37342aee170b5555",
-        "slug": "1ea0b5f938273216",
-        "titulo": "Spotify anuncia Wrapped 2026 e antecipa artistas mais ouvidos",
-        "resumo": "O Spotify divulgou que a retrospectiva anual Wrapped 2026 será lançada em breve, com pistas sobre artistas que podem dominar a plataforma, como Charli XCX, Olivia Rodrigo, Drake e BTS. A empresa já começou a criar expectativa nas redes sociais, postando mensagens e imagens que geraram mais de três milhões de visualizações no X. A iniciativa segue a tradição de celebrar o fim do ano com a retrospectiva, que já se tornou um marco cultural.",
-        "porQueImporta": "O Wrapped oferece insights sobre tendências musicais e o comportamento de consumo dos usuários.",
-        "category": "tecnologia",
-        "sources": [
           {
             "name": "CNN Brasil",
-            "url": "https://www.cnnbrasil.com.br/pop/musica/spotify-wrapped-2026-plataforma-antecipa-possiveis-artistas-mais-ouvidos/"
+            "url": "https://www.cnnbrasil.com.br/pop/musica/spotify-wrapped-app-divulga-lista-de-musicas-e-artistas-mais-ouvidos/"
           },
           {
-            "name": "Canaltech",
-            "url": "https://canaltech.com.br/apps/prepare-os-prints-spotify-comeca-a-aquecer-lancamento-do-wrapped-2026/"
+            "name": "G1",
+            "url": "https://g1.globo.com/tecnologia/noticia/2026/12/02/como-fazer-retrospectiva-spotify-2026.ghtml"
           }
         ],
-        "updatedAt": "2026-12-01T16:14:32.000Z",
-        "imageUrl": "https://tl.ctcdn.com.br/Vru5KDM-UJm80vTvh2cyKsT6uc4=/1200x675/smart/filters:format(webp):quality(85)/d6a0586e-9c2b-4c83-94f8-34a3eb54e1bc.png"
+        "updatedAt": "2026-12-02T14:35:06.000Z",
+        "imageUrl": "https://tl.ctcdn.com.br/mjP8ZuSweYE8R1zXfN9SFuaUNpE=/1200x675/smart/filters:format(webp):quality(85)/ab4abdc8-b209-4534-9972-a14e4a1c7c1c.jpg"
       },
       {
-        "clusterId": "b674a8ed935de4c8",
-        "slug": "dcf90724ec8103a1",
-        "titulo": "Xiaomi lança duas novas luminárias inteligentes na China",
-        "resumo": "A Xiaomi disponibilizou na China duas luminárias inteligentes da linha Mijia: a Mijia Floor Lamp, luminária de piso com iluminação colorida e controle independente de duas fontes de luz, e a Mijia Diffuse Reflection Pendant Light, luminária pendente que utiliza luz difusa para reduzir sombras e melhorar o conforto visual. A Floor Lamp oferece 16 milhões de cores e diversos efeitos de iluminação, enquanto a pendente foca na distribuição uniforme da luz.",
-        "porQueImporta": "Esses lançamentos ampliam a oferta de dispositivos de iluminação inteligente da Xiaomi, reforçando sua presença no mercado de IoT doméstico.",
+        "clusterId": "bb6fa3d9ec64622b",
+        "slug": "9250d20ef344e2fa",
+        "titulo": "AMD lança sete novos processadores Ryzen 8000G e F para placas‑mãe AM5",
+        "resumo": "A AMD divulgou sete novos SKUs da série Ryzen 8000G, variando do Ryzen 3 ao Ryzen 7, todos com sufixo \"95\". Os chips mantêm a arquitetura Zen 4 e gráficos integrados RDNA 3, semelhantes aos modelos anteriores. A novidade vem enquanto o mercado aguarda os futuros Ryzen baseados em Zen 6 e novas APUs RDNA 4.",
+        "porQueImporta": "A atualização amplia opções de processadores para usuários de placas‑mãe AM5, mantendo compatibilidade e desempenho atualizados.",
         "category": "tecnologia",
         "sources": [
           {
             "name": "Canaltech",
-            "url": "https://canaltech.com.br/eletro/xiaomi-lanca-2-novas-luminarias-veja-o-que-elas-tem-de-diferente/"
+            "url": "https://canaltech.com.br/hardware/amd-lanca-7-novos-processadores-ryzen-8000g-e-f-para-placas-mae-am5/"
           }
         ],
-        "updatedAt": "2026-12-01T18:29:56.000Z",
-        "imageUrl": "https://tl.ctcdn.com.br/7ruGNUH-bayyyJOH_-a1H4Yh0fY=/1200x675/smart/filters:format(webp):quality(85)/5dd7de95-dff0-4d55-86f3-0661a675da5f.jpg"
+        "updatedAt": "2026-12-02T15:11:00.000Z",
+        "imageUrl": "https://tl.ctcdn.com.br/yccXSHPrWZytq5l4MOniQJixXck=/1200x675/smart/filters:format(webp):quality(85)/884135bc-e2f9-4143-97a4-67c3c2734429.jpg"
       },
       {
-        "clusterId": "0720c27ebf300c06",
-        "slug": "e5f13c31f4deb805",
-        "titulo": "BYD registra SUV de luxo Yangwang U8 no Brasil",
-        "resumo": "A fabricante chinesa BYD registrou oficialmente o SUV de alto luxo Yangwang U8 junto ao Instituto Nacional da Propriedade Industrial. O registro indica que a marca planeja lançar a linha de superluxo no país em 2027, com rede própria de concessionárias. O modelo pretende competir com marcas como Rolls‑Royce e Bentley, posicionando-se acima da Denza.",
-        "porQueImporta": "A entrada de um SUV de superluxo no mercado brasileiro pode ampliar a oferta de veículos de alto padrão e aumentar a concorrência no segmento de luxo.",
+        "clusterId": "160d76f2838fdb3a",
+        "slug": "80018a7d13aa8b52",
+        "titulo": "Desenvolvedor brasileiro cria sistema operacional para modernizar iPod classic de 160 GB",
+        "resumo": "Tiago Meiga desenvolveu o wheelsOS, um sistema operacional que atualiza o iPod classic de 160 GB, oferecendo interface reformulada, suporte a novos formatos de áudio e um aplicativo para substituir o iTunes. O projeto foi anunciado no Reddit em 22 de novembro e o beta foi aberto em 30 de novembro. O software será gratuito e não exigirá criação de conta.",
+        "porQueImporta": "Permite que usuários de um dispositivo antigo tenham acesso a recursos modernos sem precisar de hardware novo.",
         "category": "tecnologia",
         "sources": [
           {
             "name": "Canaltech",
-            "url": "https://canaltech.com.br/carros/suv-de-luxo-da-byd-que-encara-ate-enchente-acaba-de-ser-registrado-no-brasil/"
+            "url": "https://canaltech.com.br/software/brasileiro-cria-sistema-operacional-que-moderniza-o-classico-ipod-de-160-gb/"
           }
         ],
-        "updatedAt": "2026-12-01T18:27:50.000Z",
-        "imageUrl": "https://tl.ctcdn.com.br/CRwVDn83UhtK116zKpkA-Gq4dZM=/1200x675/smart/filters:format(webp):quality(85)/fc507b1d-9349-483f-816c-d1b5d7da8f62.png"
+        "updatedAt": "2026-12-02T15:02:00.000Z",
+        "imageUrl": "https://tl.ctcdn.com.br/RojP5OtFiJBqipy4UOmq2BA4pyc=/1200x675/smart/filters:format(webp):quality(85)/7f42d4eb-7cef-4a2e-9c3d-7c9261f148da.png"
       },
       {
-        "clusterId": "53cf12cc0e0a875e",
-        "slug": "a97594fbac9a68eb",
-        "titulo": "Xbox oferece seleção de jogos para todos os perfis",
-        "resumo": "O catálogo do Xbox inclui títulos variados, desde aventura de mundo aberto até survival horror e shooters clássicos. A Amazon disponibiliza esses jogos com entrega rápida e confiável. A seleção destacada inclui jogos como Resident Evil e Halo, recomendados antes que esgotem.",
-        "porQueImporta": "Ajuda os consumidores a escolherem jogos disponíveis e acessíveis na plataforma.",
+        "clusterId": "59d469f150eb9677",
+        "slug": "8f4e0e5aa468f73d",
+        "titulo": "Monster Hunter Wilds chega ao Nintendo Switch 2 com boa adaptação",
+        "resumo": "O jogo Monster Hunter Wilds foi portado para o Nintendo Switch 2 com ajustes gráficos que mantêm a qualidade visual. A performance permanece estável, evitando quedas de FPS. A jogabilidade foi bem recebida, mantendo a experiência original. A versão para o console híbrido demonstra que a Capcom conseguiu otimizar o título para o hardware mais recente.",
+        "porQueImporta": "A portabilidade confirma a viabilidade de jogos de alto desempenho no Switch 2, ampliando opções para os jogadores.",
         "category": "tecnologia",
         "sources": [
           {
             "name": "Olhar Digital",
-            "url": "https://olhardigital.com.br/2026/12/01/reviews/resident-evil-halo-e-mais-selecao-de-jogos-xbox-que-vale-a-pena-conferir/"
+            "url": "https://olhardigital.com.br/2026/12/02/games-e-consoles/review-monster-hunter-wilds-nintendo-switch-2/"
           }
         ],
-        "updatedAt": "2026-12-01T18:11:16.000Z"
+        "updatedAt": "2026-12-02T15:00:00.000Z"
       },
       {
-        "clusterId": "77fd22adf904ed58",
-        "slug": "aae7d507ac03bfb5",
-        "titulo": "Placas de vídeo Gigabyte apresentam travamentos por causa do software de controle RGB",
-        "resumo": "Usuários de placas de vídeo Gigabyte relatam engasgos em jogos quando o software de controle de LED RGB envia comandos de iluminação. A investigação, iniciada após relatos de um canal chinês, aponta que o software pode causar quedas de desempenho. O problema não está no hardware, mas no software que controla a iluminação das placas.",
-        "porQueImporta": "Afeta a experiência de jogadores que utilizam placas Gigabyte com iluminação RGB.",
-        "category": "tecnologia",
-        "sources": [
-          {
-            "name": "Canaltech",
-            "url": "https://canaltech.com.br/hardware/placas-de-video-da-gigabyte-estao-travando-por-causa-das-luzes-rgb/"
-          }
-        ],
-        "updatedAt": "2026-12-01T18:08:00.000Z",
-        "imageUrl": "https://tl.ctcdn.com.br/cFAy03FDPnWCS7BJyscHIWtNjwU=/1200x675/smart/filters:format(webp):quality(85)/594964b2-021a-407c-934c-a3652bf37619.jpg"
-      },
-      {
-        "clusterId": "f426e9949dc3be8e",
-        "slug": "5a466184c8ea2936",
-        "titulo": "Calendário astronômico de dezembro inclui chuva de meteoros, solstício e maior Lua cheia do ano",
-        "resumo": "O calendário astronômico de dezembro traz a chuva de meteoros de Gêmeos, o solstício de inverno e a maior Lua cheia do ano. Também destaca encontros aparentes entre astros e diferentes fases da Lua ao longo do mês. Os eventos são observáveis a partir de várias regiões do planeta.",
-        "porQueImporta": "Esses fenômenos oferecem oportunidades de observação astronômica e marcam marcos importantes no ciclo lunar e solar.",
+        "clusterId": "bfb3df07054de891",
+        "slug": "c5516ef0c68da8d3",
+        "titulo": "Amazon oferece promoções em notebooks gamer e iPhones",
+        "resumo": "A Amazon disponibiliza descontos em notebooks gamer, destacando modelos Lenovo LOQ e ASUS TUF com telas de 144 Hz, placas RTX 3050 e processadores Intel, adequados para jogos e produções pesadas. Paralelamente, a loja também apresenta ofertas em iPhones, incluindo o iPhone 15 com melhorias de câmera e desempenho e o iPhone 16e, lançado em 2026 com suporte ao Apple Intelligence. Ambas as promoções visam atender consumidores que buscam tecnologia de ponta a preços atrativos.",
+        "porQueImporta": "Essas promoções permitem que consumidores atualizem equipamentos de alto desempenho sem comprometer o orçamento.",
         "category": "tecnologia",
         "sources": [
           {
             "name": "Olhar Digital",
-            "url": "https://olhardigital.com.br/2026/12/01/ciencia-e-espaco/calendario-astronomico-dezembro-tem-chuva-de-meteoros-solsticio-e-maior-lua-cheia-do-ano/"
+            "url": "https://olhardigital.com.br/2026/12/02/reviews/notebooks-gamer-em-promocao-lenovo-loq-e-asus-tuf-estao-com-otimas-opcoes-na-amazon/"
           }
         ],
-        "updatedAt": "2026-12-01T18:06:59.000Z"
+        "updatedAt": "2026-12-02T14:58:37.000Z"
       },
       {
-        "clusterId": "976fb51ca70002e9",
-        "slug": "a53855b12ce674ae",
-        "titulo": "Subnautica 2 recebe primeira grande atualização com novo traje mecânico e mudanças nos Leviatãs",
-        "resumo": "A atualização, batizada de Tar Trek, amplia o conteúdo do jogo de sobrevivência submarina, introduzindo um novo traje mecânico e modificações nos Leviatãs. O foco é criar uma atmosfera mais sombria e ameaçadora. A expansão traz novos recursos e desafios para os jogadores.",
-        "porQueImporta": "Atualizações significativas mantêm o interesse dos jogadores e ampliam a experiência de jogo.",
+        "clusterId": "73df3ab12585ca2f",
+        "slug": "5f313ae05823806a",
+        "titulo": "Novo mapa da Via Láctea revela buraco negro a 650 anos-luz",
+        "resumo": "A missão Gaia produziu um mapa detalhado da Via Láctea, identificando um buraco negro localizado a apenas 650 anos-luz da Terra. O estudo utilizou medições de bilhões de objetos, permitindo analisar estrelas, exoplanetas, matéria escura e fusões galácticas antigas. O buraco negro foi detectado graças à precisão das observações de Gaia, que registrou variações de brilho e movimento de estrelas próximas.",
+        "porQueImporta": "Descobrir um buraco negro tão próximo amplia o entendimento sobre a estrutura e evolução da nossa galáxia.",
         "category": "tecnologia",
         "sources": [
           {
             "name": "Olhar Digital",
-            "url": "https://olhardigital.com.br/2026/12/01/games-e-consoles/subnautica-2-atualizacao-tar-trek-novidades-leviatan/"
+            "url": "https://olhardigital.com.br/2026/12/02/ciencia-e-espaco/novo-mapa-da-via-lactea-revela-buraco-negro-a-so-650-anos-luz/"
           }
         ],
-        "updatedAt": "2026-12-01T18:00:00.000Z"
+        "updatedAt": "2026-12-02T14:58:02.000Z"
+      },
+      {
+        "clusterId": "c0170dbb7d2ebc1a",
+        "slug": "655087822fe02b20",
+        "titulo": "JBL Tour Pro 3 e Sony WF-1000XM5: comparação de fones Bluetooth premium",
+        "resumo": "Os dois modelos apresentam excelente qualidade sonora e recursos avançados. O JBL Tour Pro 3 destaca-se pelo design robusto e bateria de longa duração, enquanto o Sony WF-1000XM5 oferece cancelamento de ruído superior e integração com assistente de voz. Ambos têm preços competitivos e atendem a perfis de usuários que buscam alto desempenho sem comprometer conforto.",
+        "porQueImporta": "Escolher o fone certo pode melhorar a experiência auditiva diária e otimizar o investimento em tecnologia de áudio.",
+        "category": "tecnologia",
+        "sources": [
+          {
+            "name": "Olhar Digital",
+            "url": "https://olhardigital.com.br/2026/12/02/reviews/jbl-tour-pro-3-vs-sony-wf-1000xm5-qual-e-o-melhor-fone-bluetooth-premium/"
+          }
+        ],
+        "updatedAt": "2026-12-02T14:52:43.000Z"
       }
     ],
     "ciencia": [
       {
-        "clusterId": "02696237afe31a3c",
-        "slug": "c386a030f41d1986",
-        "titulo": "Exposição celebra 20 anos do curso de Design da USP",
-        "resumo": "A exposição, realizada no Centro Universitário Maria Antonia, reúne projetos que demonstram a evolução do curso de Design da USP ao longo de duas décadas. A curadoria colaborativa destaca temas como inovação, sustentabilidade e impacto social. O evento reúne estudantes e profissionais que apresentam trabalhos que refletem a trajetória e os valores do curso.",
-        "porQueImporta": "Reforça a importância do Design como ferramenta de transformação social e inovação no contexto universitário.",
+        "clusterId": "d53ca1c82f42ff96",
+        "slug": "4a653add007e77f1",
+        "titulo": "Uso crescente de dispositivos inteligentes para monitorar sono pode provocar ansiedade e depressão",
+        "resumo": "O uso de dispositivos eletrônicos para monitorar o sono tem aumentado, mas pode levar a sintomas de ansiedade, insônia e depressão, segundo especialistas. A prática excessiva de monitoramento pode gerar efeitos psicológicos negativos. A preocupação cresce à medida que mais pessoas adotam tecnologias de rastreamento do sono.",
+        "porQueImporta": "Entender os riscos ajuda a orientar o uso consciente de tecnologias de saúde.",
         "category": "ciencia",
         "sources": [
           {
             "name": "Jornal da USP",
-            "url": "https://jornal.usp.br/universidade/exposicao-celebra-duas-decadas-de-criacao-do-curso-de-design-da-usp/"
+            "url": "https://jornal.usp.br/campus-ribeirao-preto/ortossonia-busca-pelo-sono-perfeito-cresce-com-o-uso-de-dispositivos-inteligentes/"
           }
         ],
-        "updatedAt": "2026-12-01T18:39:40.000Z",
-        "imageUrl": "https://jornal.usp.br/wp-content/uploads/2026/12/20261130_curso_design_20_anos_fau_usp-1024x538.jpg"
+        "updatedAt": "2026-12-02T14:16:14.000Z",
+        "imageUrl": "https://jornal.usp.br/wp-content/uploads/2026/12/20261202_smartwatch-1024x538.jpg"
       },
       {
-        "clusterId": "8bbde16678e767d1",
-        "slug": "4b7bd91c0cf5b1d2",
-        "titulo": "Professoras da USP em Bauru são eleitas destaques nacionais do ano na Fonoaudiologia",
-        "resumo": "Duas professoras da Universidade de São Paulo, campus de Bauru, foram reconhecidas como destaques nacionais pelo ano na área de fonoaudiologia. A eleição ocorreu por meio de votação da Sociedade Brasileira de Fonoaudiologia, nas áreas de Disfagia, Voz e Fala. O reconhecimento reflete a contribuição acadêmica e profissional das docentes para o campo da fonoaudiologia no Brasil.",
-        "porQueImporta": "O prêmio destaca a excelência acadêmica e prática das professoras, reforçando a reputação da USP em Bauru no cenário nacional da fonoaudiologia.",
-        "category": "ciencia",
-        "sources": [
-          {
-            "name": "Jornal da USP",
-            "url": "https://jornal.usp.br/universidade/professoras-da-usp-em-bauru-sao-eleitas-destaques-nacionais-do-ano-na-fonoaudiologia/"
-          }
-        ],
-        "updatedAt": "2026-12-01T18:26:32.000Z",
-        "imageUrl": "https://jornal.usp.br/wp-content/uploads/2026/12/20261201_Premio-Fonoaudiologia1.jpg"
-      },
-      {
-        "clusterId": "615d769a0ba39d52",
-        "slug": "bd2342197d512f61",
-        "titulo": "El Niño gera efeitos opostos no Brasil",
-        "resumo": "O fenômeno El Niño está provocando seca e queimadas na região Norte, enquanto a circulação atmosférica alterada favorece chuvas intensas no Sul. A diferença nos padrões climáticos reflete a complexa interação entre as ondas de calor e as massas de ar úmido. Os impactos variam de escassez de água a alagamentos, exigindo respostas regionais distintas.",
-        "porQueImporta": "O fenômeno influencia diretamente a disponibilidade de recursos hídricos e a segurança alimentar em diferentes partes do país.",
-        "category": "ciencia",
-        "sources": [
-          {
-            "name": "Jornal da USP",
-            "url": "https://jornal.usp.br/radio-usp/el-nino-provoca-efeitos-opostos-nas-regioes-brasileiras/"
-          }
-        ],
-        "updatedAt": "2026-12-01T17:39:47.000Z",
-        "imageUrl": "https://jornal.usp.br/wp-content/uploads/2026/12/20210513_00_clima_mudancas_climaticas_cidade.jpg"
-      },
-      {
-        "clusterId": "e0f86048b8cd660a",
-        "slug": "15b94bb45a63df20",
-        "titulo": "Cepeusp anuncia férias de verão 2027 com 29 modalidades esportivas e de lazer",
-        "resumo": "O Centro de Educação Física da USP (Cepeusp) disponibiliza 29 atividades entre janeiro e fevereiro de 2027, incluindo musculação, pilates, canoagem e caminhadas ecológicas. As inscrições online começam em 15 de dezembro e são abertas à comunidade USP e ao público externo. O programa visa promover saúde e bem‑estar durante o período de férias.",
-        "porQueImporta": "Oferece opções de lazer e saúde para a comunidade universitária e a população em geral durante o verão.",
-        "category": "ciencia",
-        "sources": [
-          {
-            "name": "Jornal da USP",
-            "url": "https://jornal.usp.br/universidade/ferias-de-verao-2027-cepeusp-oferece-opcoes-de-esporte-e-lazer-em-29-modalidades/"
-          }
-        ],
-        "updatedAt": "2026-12-01T17:04:31.000Z",
-        "imageUrl": "https://jornal.usp.br/wp-content/uploads/2026/12/CEPEUSP_-Raia_-Foto-Marcos-Santos-049-1.jpg"
-      },
-      {
-        "clusterId": "5ad85ab3ca7dc76c",
-        "slug": "955971e90b3dec05",
-        "titulo": "Satélites geoestacionários mantêm posição fixa graças à velocidade orbital e gravidade",
-        "resumo": "Satélites geoestacionários orbitam a 35.786 km acima do equador com velocidade orbital igual à rotação da Terra, permanecendo sobre o mesmo ponto. A combinação da velocidade orbital e da atração gravitacional impede que caiam ou escapem. Assim, eles permanecem em uma posição fixa em relação à superfície terrestre.",
-        "porQueImporta": "Esses satélites são essenciais para comunicação e previsão do tempo, servindo como pontos de referência estáveis na órbita terrestre.",
+        "clusterId": "8c67d18e73b73039",
+        "slug": "596623c62c653e18",
+        "titulo": "Diferenças de tamanho entre machos e fêmeas em espécies animais",
+        "resumo": "Em diversas espécies, os machos apresentam tamanhos muito maiores que as fêmeas, como no caso de alguns insetos e répteis. Em outras, as fêmeas são maiores, exemplificado por algumas espécies de peixes e aves. A variação de tamanho está relacionada a estratégias reprodutivas e de competição. Esses padrões de dimorfismo sexual variam amplamente entre os grupos biológicos.",
+        "porQueImporta": "Entender essas diferenças ajuda a compreender estratégias evolutivas e comportamentais das espécies.",
         "category": "ciencia",
         "sources": [
           {
             "name": "Super Interessante",
-            "url": "https://super.abril.com.br/coluna/oraculo/como-os-satelites-geoestacionarios-se-mantem-em-uma-posicao-fixa-sem-cairem-na-terra-ou-escaparem-para-o-universo/"
+            "url": "https://super.abril.com.br/coluna/oraculo/quais-especies-animais-tem-maior-diferenca-entre-o-macho-e-a-femea/"
           }
         ],
-        "updatedAt": "2026-12-01T17:00:46.000Z",
-        "imageUrl": "https://super.abril.com.br/wp-content/uploads/2026/11/SI_493_Oraculo_Satelites_geoestacionarios.jpg"
+        "updatedAt": "2026-12-02T14:00:17.000Z",
+        "imageUrl": "https://super.abril.com.br/wp-content/uploads/2026/11/SI_493_Oraculo_Dimorfismo_sexual.jpg"
       },
       {
-        "clusterId": "fda56d7ec2bd80ec",
-        "slug": "372c813a26473f88",
-        "titulo": "Desafio do Ministério do Idoso: integrar serviços públicos oferecidos para 34 milhões de brasileiros",
-        "resumo": "O Ministério do Idoso enfrenta dificuldade em integrar serviços públicos destinados a 34 milhões de brasileiros idosos. Embora existam iniciativas em diferentes áreas do governo, a falta de coordenação impede a criação de uma rede de atendimento eficaz. A integração entre serviços é essencial para garantir acesso e qualidade nos benefícios oferecidos.",
-        "porQueImporta": "A falta de integração prejudica a efetividade dos programas de apoio ao idoso, impactando diretamente a qualidade de vida desse grupo.",
+        "clusterId": "76fc6ab3b04e1634",
+        "slug": "cc54972a4b9ad424",
+        "titulo": "Guia da OMS sobre obesidade infantil recomenda cuidado integrado",
+        "resumo": "O guia mundial da Organização Mundial da Saúde sobre obesidade infantil destaca a necessidade de tratamentos multimodais, envolvendo equipes multidisciplinares. Ele reforça a importância da prevenção como estratégia principal. A abordagem integrada visa melhorar a eficácia do acompanhamento clínico.",
+        "porQueImporta": "Essas recomendações orientam políticas de saúde pública e práticas clínicas para combater a obesidade infantil.",
         "category": "ciencia",
         "sources": [
           {
             "name": "Jornal da USP",
-            "url": "https://jornal.usp.br/atualidades/desafio-do-ministerio-do-idoso-integrar-servicos-publicos-oferecidos-para-34-milhoes-de-brasileiros/"
+            "url": "https://jornal.usp.br/atualidades/guia-mundial-sobre-obesidade-infantil-da-oms-propoe-cuidado-integrado-e-reforca-papel-da-prevencao/"
           }
         ],
-        "updatedAt": "2026-12-01T15:02:20.000Z",
-        "imageUrl": "https://jornal.usp.br/wp-content/uploads/2026/04/20260416_idoso-1024x538.jpg"
+        "updatedAt": "2026-12-02T13:25:03.000Z",
+        "imageUrl": "https://jornal.usp.br/wp-content/uploads/2026/11/20261125_obesidade-1024x538.jpg"
       },
       {
-        "clusterId": "692d2db85b4b4229",
-        "slug": "29b30c695f93c495",
-        "titulo": "Verão e festas de final de ano exigem atenção redobrada com hidratação de idosos",
-        "resumo": "A desidratação crônica pode afetar até 40% dos adultos com mais de 65 anos em algumas populações. O calor intenso e a celebração de festas de fim de ano aumentam o risco de desidratação em idosos. Profissionais de saúde recomendam monitorar a ingestão de líquidos e observar sinais de sede excessiva. A prevenção é essencial para evitar complicações graves.",
-        "porQueImporta": "Manter a hidratação adequada protege a saúde dos idosos durante períodos de calor e celebrações.",
+        "clusterId": "0bf51df139c31f04",
+        "slug": "c72823b6b1c03ab3",
+        "titulo": "Exportações paulistas de ovos aumentam de 1,6 mil a 9,2 mil toneladas em dez anos",
+        "resumo": "Em 2015, as exportações de ovos produzidos em São Paulo eram de 1,6 mil toneladas. Em 2025, esse volume subiu para 9,2 mil toneladas, representando um crescimento de mais de 500 %. O aumento reforça a posição do estado como um dos principais produtores de ovos no Brasil. O crescimento ocorreu em um contexto de expansão da produção e de maior demanda internacional.",
+        "porQueImporta": "O crescimento das exportações demonstra a importância econômica de São Paulo no mercado global de ovos.",
         "category": "ciencia",
         "sources": [
           {
             "name": "Jornal da USP",
-            "url": "https://jornal.usp.br/atualidades/verao-e-festas-de-final-de-ano-exigem-dos-idosos-atencao-redobrada-com-a-hidratacao/"
+            "url": "https://jornal.usp.br/atualidades/exportacoes-paulistas-de-ovos-crescem-em-dez-anos/"
           }
         ],
-        "updatedAt": "2026-12-01T14:50:15.000Z",
-        "imageUrl": "https://jornal.usp.br/wp-content/uploads/2023/10/20231009_idosos_alcool-1024x538.jpg"
+        "updatedAt": "2026-12-02T13:23:19.000Z",
+        "imageUrl": "https://jornal.usp.br/wp-content/uploads/2020/01/20200121_granja_ovos_fzea1.jpg"
       },
       {
-        "clusterId": "f1b43d0e808a1b12",
-        "slug": "bde7da2930cd7795",
-        "titulo": "Mercados emergentes da biodiversidade valorizam animais de estimação e fauna urbana",
-        "resumo": "A reportagem analisa como encontros com animais silvestres em áreas urbanas e rurais têm impulsionado a criação de mercados para a compra e venda de animais de estimação, bem como a comercialização de espécies que vivem em ambientes urbanos. O texto destaca a necessidade de incluir a coexistência humano-fauna no planejamento territorial, apontando riscos e oportunidades econômicas. A discussão envolve a valorização de espécies que, antes, eram consideradas apenas como fauna de risco, agora ganhando papel no comércio e na cultura local.",
-        "porQueImporta": "Entender esses mercados ajuda a planejar melhor a convivência entre humanos e animais, evitando conflitos e promovendo a conservação.",
+        "clusterId": "5f722f70dda7086d",
+        "slug": "dbfcb750a6e216cb",
+        "titulo": "Encontro na USP discute influência das condições de vida na saúde",
+        "resumo": "No dia 9 de dezembro, o campus da USP sediará um encontro que abordará como fatores como moradia, educação e alimentação afetam a saúde. A discussão será guiada pela Carta de Ottawa, documento que estabelece a relação entre saúde e condições sociais. Participantes incluirão acadêmicos e especialistas que analisarão estratégias de promoção da saúde. O evento visa ampliar a compreensão sobre determinantes sociais da saúde.",
+        "porQueImporta": "O encontro destaca a importância de considerar fatores sociais na promoção da saúde pública.",
         "category": "ciencia",
         "sources": [
           {
-            "name": "Super Interessante",
-            "url": "https://super.abril.com.br/sociedade/quanto-vale-uma-onca-no-quintal-entenda-os-mercados-emergentes-da-biodiversidade/"
+            "name": "Jornal da USP",
+            "url": "https://jornal.usp.br/campus-ribeirao-preto/encontro-em-ribeirao-preto-discute-como-as-condicoes-de-vida-influenciam-a-saude/"
           }
         ],
-        "updatedAt": "2026-12-01T14:00:57.000Z",
-        "imageUrl": "https://super.abril.com.br/wp-content/uploads/2025/04/28004-Onca-layout_site.jpg"
+        "updatedAt": "2026-12-02T13:21:40.000Z",
+        "imageUrl": "https://jornal.usp.br/wp-content/uploads/2023/12/20231206_direitos_politicassociais_1200x630-1024x538.jpg"
+      },
+      {
+        "clusterId": "6a1efd57d27ee4c2",
+        "slug": "a650cfc5809dd355",
+        "titulo": "Migração de venezuelanos no Brasil deve ser vista sob novo conceito de estudos em mobilização humana",
+        "resumo": "A migração venezuelana para o Brasil não deve ser entendida apenas como deslocamento entre países, mas também como ruptura de modos de vida e transformações nas relações sociais. O estudo destaca que o fenômeno envolve processos internos de adaptação e redes de apoio. A análise propõe uma abordagem mais ampla que considera os impactos culturais e sociais da mobilização humana.",
+        "porQueImporta": "Entender a migração de forma mais completa ajuda a formular políticas públicas mais eficazes e inclusivas.",
+        "category": "ciencia",
+        "sources": [
+          {
+            "name": "Jornal da USP",
+            "url": "https://jornal.usp.br/diversidade/migracao-de-venezuelanos-no-brasil-deve-ser-vista-sob-novo-conceito-de-estudos-em-mobilizacao-humana/"
+          }
+        ],
+        "updatedAt": "2026-12-02T13:13:29.000Z",
+        "imageUrl": "https://jornal.usp.br/wp-content/uploads/2026/12/20261201_venezuelanos-1024x538.jpg"
+      },
+      {
+        "clusterId": "296fb3aaec14a303",
+        "slug": "e3ac2e3500d2594d",
+        "titulo": "Coletânea de contos de estudantes de Direito do século 19 será lançada em Ribeirão Preto",
+        "resumo": "A Editora da USP lançará a coletânea de Natália Gonçalves de Souza Santos em 5 de dezembro, em Ribeirão Preto. O livro reúne contos de estudantes de Direito do século XIX. A obra será apresentada em evento com conversa com a autora.",
+        "porQueImporta": "Preserva e divulga narrativas históricas de estudantes jurídicos, enriquecendo a literatura acadêmica e cultural.",
+        "category": "ciencia",
+        "sources": [
+          {
+            "name": "Jornal da USP",
+            "url": "https://jornal.usp.br/campus-ribeirao-preto/livro-resgata-contos-de-estudantes-de-direito-do-seculo-19/"
+          }
+        ],
+        "updatedAt": "2026-12-02T13:00:51.000Z",
+        "imageUrl": "https://jornal.usp.br/wp-content/uploads/2026/11/20261126_livroromantismopaulista-1024x538.jpeg"
+      },
+      {
+        "clusterId": "aef6b87416f13e38",
+        "slug": "796f9fdbe01fd80b",
+        "titulo": "Molécula L-BAIBA produzida pelo músculo potencializa efeitos do treino",
+        "resumo": "Um estudo publicado na Nature Communications identificou que a molécula L-BAIBA, liberada pelos músculos durante o exercício, favorece a resistência muscular, melhora o metabolismo energético e promove adaptações fisiológicas induzidas pela atividade física. Os pesquisadores demonstraram que L-BAIBA atua em vias metabólicas que aumentam a eficiência energética e a capacidade de recuperação muscular. A pesquisa destaca o papel de metabólitos musculares como moduladores do desempenho atlético e da saúde metabólica.",
+        "porQueImporta": "Entender como L-BAIBA funciona pode levar ao desenvolvimento de estratégias terapêuticas para melhorar a resistência e tratar distúrbios metabólicos.",
+        "category": "ciencia",
+        "sources": [
+          {
+            "name": "Jornal da USP",
+            "url": "https://jornal.usp.br/ciencias/l-baiba-a-substancia-produzida-pelo-musculo-que-potencializa-os-efeitos-do-treino/"
+          }
+        ],
+        "updatedAt": "2026-12-02T12:56:10.000Z",
+        "imageUrl": "https://jornal.usp.br/wp-content/uploads/2026/12/20261202_corrida-pista-1024x538.jpg"
       }
     ],
     "saude": [
       {
-        "clusterId": "104089aa0ad34ee3",
+        "clusterId": "03a45f24b7ce692a",
         "slug": "9f103c014de1ef66",
         "titulo": "1 em cada 4 pessoas desenvolve doença inflamatória intestinal na infância ou adolescência",
         "resumo": "Estudos mostram que 25% das pessoas com doença inflamatória intestinal (DII) apresentam a condição durante a infância ou adolescência. Nessa faixa etária, a doença tende a ser mais grave e de curso mais prolongado do que em adultos. O diagnóstico precoce e o acompanhamento especializado são essenciais para melhorar o prognóstico.",
@@ -1076,18 +1130,53 @@
         "category": "saude",
         "sources": [
           {
+            "name": "G1",
+            "url": "https://g1.globo.com/saude/noticia/2026/12/02/consumo-de-salgadinhos-na-adolescencia-pode-aumentar-risco-de-doencas-intestinais-entenda.ghtml"
+          },
+          {
             "name": "Drauzio Varella",
             "url": "https://drauziovarella.uol.com.br/gastroenterologia/doencas-inflamatorias-intestinais-1-em-cada-4-pessoas-desenvolve-o-problema-na-infancia-ou-adolescencia/"
           }
         ],
-        "updatedAt": "2026-12-01T18:00:00.000Z"
+        "updatedAt": "2026-12-02T14:27:18.000Z",
+        "imageUrl": "https://s2-g1.glbimg.com/2dYd6yzQhxMsw9kpG2liVsZH8kE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/6/B/W9fbS4SEWtNSQJg1c9LQ/2148582652.jpg"
+      },
+      {
+        "clusterId": "4bb442c468347f66",
+        "slug": "b41423715ae498fd",
+        "titulo": "DrauzioCast discute diagnóstico, prevenção e preconceito no HIV",
+        "resumo": "No episódio do DrauzioCast, o médico Drauzio Varella recebe o ator Cauã Reymond e o ativista Lucas Raniel para falar sobre os estigmas que cercam pessoas vivendo com HIV. O programa aborda a importância do diagnóstico precoce, estratégias de prevenção e os desafios do preconceito social. Os convidados compartilham experiências pessoais e esclarecem mitos sobre a doença.",
+        "porQueImporta": "A discussão ajuda a reduzir o estigma e a promover a conscientização sobre o HIV.",
+        "category": "saude",
+        "sources": [
+          {
+            "name": "Drauzio Varella",
+            "url": "https://drauziovarella.uol.com.br/podcasts/drauziocast/viver-com-hiv-diagnostico-prevencao-e-preconceito-drauziocast-276/"
+          }
+        ],
+        "updatedAt": "2026-12-01T21:31:00.000Z"
+      },
+      {
+        "clusterId": "e28700f6fc13f2b1",
+        "slug": "8c309d746e457bb7",
+        "titulo": "Ultrassom focalizado amplia opções de tratamento para parte dos homens com câncer de próstata",
+        "resumo": "O HIFU, regulado pelo CFM em 2026, utiliza ondas de ultrassom para destruir apenas a área do tumor. Essa técnica pode preservar a continência urinária e a função sexual em casos selecionados. O método oferece uma alternativa menos invasiva em comparação com tratamentos tradicionais.",
+        "porQueImporta": "Permite tratamentos mais conservadores para homens com câncer de próstata.",
+        "category": "saude",
+        "sources": [
+          {
+            "name": "Drauzio Varella",
+            "url": "https://drauziovarella.uol.com.br/oncologia/ultrassom-focalizado-amplia-as-opcoes-de-tratamento-para-parte-dos-homens-com-cancer-de-prostata/"
+          }
+        ],
+        "updatedAt": "2026-12-01T20:00:00.000Z"
       },
       {
         "clusterId": "d152fb97a19423b2",
         "slug": "79aac3e4ac15bf11",
-        "titulo": "Biomarcadores revelam saúde cardiovascular",
-        "resumo": "O acompanhamento de biomarcadores relacionados ao funcionamento cardiovascular ajuda a monitorar a saúde do coração. Indicadores como níveis de colesterol, pressão arterial e marcadores de inflamação são fundamentais para avaliação e prevenção de doenças cardíacas. O monitoramento regular permite intervenções precoces e ajustes no estilo de vida ou tratamento farmacológico.",
-        "porQueImporta": "Permite identificar riscos e agir preventivamente, reduzindo complicações cardíacas.",
+        "titulo": "Biomarcadores revelam estado do coração",
+        "resumo": "Estudos indicam que a medição de biomarcadores como colesterol, triglicerídeos, glicemia e marcadores inflamatórios auxilia na avaliação da saúde cardiovascular. Esses indicadores permitem identificar riscos precocemente e orientar intervenções. A monitorização regular pode reduzir complicações cardíacas.",
+        "porQueImporta": "Permite prevenção precoce de doenças cardiovasculares",
         "category": "saude",
         "sources": [
           {
@@ -1101,8 +1190,8 @@
         "clusterId": "e8ea91d4eddab368",
         "slug": "72f679270dbbad77",
         "titulo": "Banho quente pode prejudicar a pele",
-        "resumo": "Banhos com água muito quente removem a barreira protetora da pele, levando ao ressecamento e coceira. A exposição prolongada a temperaturas elevadas pode comprometer a hidratação natural da pele. É recomendável usar água morna para preservar a saúde cutânea.",
-        "porQueImporta": "Manter a barreira cutânea é essencial para evitar irritações e problemas dermatológicos.",
+        "resumo": "Banhos com água muito quente removem a barreira protetora da pele, levando ao ressecamento e à coceira. A exposição prolongada a temperaturas elevadas pode comprometer a hidratação natural da pele. É recomendável usar água morna ou levemente quente para evitar esses efeitos.",
+        "porQueImporta": "Manter a barreira cutânea saudável é essencial para prevenir irritações e problemas dermatológicos.",
         "category": "saude",
         "sources": [
           {
@@ -1115,163 +1204,247 @@
     ],
     "esportes": [
       {
-        "clusterId": "3ded09d348238353",
-        "slug": "97c278c41b4f6733",
-        "titulo": "Venda de ingressos da Copa do Mundo Feminina 2027 esgota rapidamente",
-        "resumo": "A venda de ingressos para a Copa do Mundo Feminina de 2027, que ocorrerá no Brasil entre 24 de junho e 25 de julho, começou em 1º de dezembro e já esgotou 450 mil entradas em menos de 3,5 horas. Todos os pacotes disponíveis para a seleção brasileira foram vendidos em 90 minutos. Apenas pacotes da fase de grupos foram disponibilizados inicialmente, com novas cargas ainda indefinidas.",
-        "porQueImporta": "O rápido esgotamento demonstra alta demanda e interesse pelo torneio.",
-        "category": "esportes",
-        "sources": [
-          {
-            "name": "GE",
-            "url": "https://ge.globo.com/sp/futebol/futebol-feminino/noticia/2026/12/01/copa-do-mundo-feminina-de-2027-tem-450-mil-ingressos-vendidos-no-primeiro-dia.ghtml"
-          },
-          {
-            "name": "Poder360",
-            "url": "https://www.poder360.com.br/poder-sportsmkt/ingressos-para-a-copa-feminina-esgotam-em-menos-de-2-horas/"
-          },
-          {
-            "name": "BBC Brasil",
-            "url": "https://www.bbc.com/portuguese/articles/c3qj5y4nwvpwo?at_medium=RSS&at_campaign=rss"
-          }
-        ],
-        "updatedAt": "2026-12-01T18:49:48.000Z",
-        "imageUrl": "https://s2-ge.glbimg.com/Jh8PWYSFRaas-vwn2c_KxO5WTxk=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/T/8/TiD6boRTaV7tH6Jcxd0w/whatsapp-image-2026-06-24-at-13.50.16.jpeg"
-      },
-      {
-        "clusterId": "c0d7d7c994d67176",
-        "slug": "2b1f0dd5de2d308e",
-        "titulo": "Neymar critica Ancelotti por falta de comunicação sobre convocação para a Copa",
-        "resumo": "O atacante afirmou que não recebeu aviso prévio de que seria convocado para a Copa do Mundo de 2026, o que teria prejudicado sua preparação. Ele apontou que tanto o técnico italiano Carlo Ancelotti quanto o diretor Rodrigo Caetano não demonstraram o apoio esperado. Neymar destacou que a falta de informação teria tornado o período antes do Mundial mais conturbado. O jogador ressaltou que, se soubesse de sua convocação, teria treinado de forma mais leve e segura.",
-        "porQueImporta": "A crítica revela possíveis falhas na gestão da seleção, afetando a confiança e desempenho dos atletas.",
+        "clusterId": "22b8dce4bff0de2c",
+        "slug": "a1441927ff3850ca",
+        "titulo": "Vasco encerra Brasileirão contra Vitória com objetivo de classificação à Libertadores",
+        "resumo": "O Vasco enfrenta o Vitória na última rodada do Brasileirão, em São Januário, com a necessidade de vencer para ter chance de se classificar à fase preliminar da Libertadores. A equipe de Pedro Emanuel precisa de resultados favoráveis de outros confrontos, como a derrota ou empate do Atlético-MG, para garantir a vaga. A partida tem impacto direto na temporada 2027 do clube, que busca evitar a zona de rebaixamento e alcançar a fase final da competição continental.",
+        "porQueImporta": "A classificação à Libertadores pode definir a trajetória do clube na temporada seguinte e influenciar sua posição no campeonato.",
         "category": "esportes",
         "sources": [
           {
             "name": "CNN Brasil",
-            "url": "https://www.cnnbrasil.com.br/esportes/futebol/selecao-brasileira/neymar-critica-ancelotti-por-falta-de-aviso-sobre-copa-faltou-carinho/"
+            "url": "https://www.cnnbrasil.com.br/esportes/brasileirao/sonhando-com-libertadores-vasco-encerra-o-brasileiro-contra-o-vitoria/"
           },
           {
             "name": "GE",
-            "url": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/01/neymar-diz-que-nao-sabia-que-seria-convocado-por-ancelotti-para-a-copa-faltou-conversa-sincera.ghtml"
+            "url": "https://ge.globo.com/futebol/times/vasco/noticia/2026/12/02/como-possivel-classificacao-para-a-libertadores-pode-influenciar-o-2027-do-vasco.ghtml"
           }
         ],
-        "updatedAt": "2026-12-01T18:49:23.000Z",
-        "imageUrl": "https://s2-ge.glbimg.com/J97D1VoWLLSG624DhAluTK7jza4=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/t/I/NVJ2HJRs2tmvhalg5Z0g/afp-20260624-b88m3bm-v1-highres-fblwc2026match49scobra.jpg"
+        "updatedAt": "2026-12-02T13:49:42.000Z",
+        "imageUrl": "https://s2-ge.glbimg.com/G_qeklNnVnyXGIrw3c8lT7NKEsw=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/2/N/6WAW4MRhCccoPXhIC4cg/saveclip.app-864936819-18020504582944656-6720664967379909406-n.jpg"
       },
       {
-        "clusterId": "4a07dc022074d6fa",
-        "slug": "a296332fa0b3f6e2",
-        "titulo": "Corinthians deve R$206.161,10 por transporte de luxo de Memphis e tem três desfalques na última partida",
-        "resumo": "O Corinthians deixou de pagar os últimos dias do serviço de transporte blindado prestado ao atacante Memphis Depay, gerando cobrança judicial no valor de R$206.161,10. A empresa responsável iniciou ação na Justiça de São Paulo. Além disso, o técnico Clarence Seedorf confirmou que Memphis, Jesse Lingard e Fabrício Angileri ficarão fora do jogo contra o Remo, a última rodada do Brasileirão.",
-        "porQueImporta": "O caso destaca a gestão financeira do clube e o impacto de desfalques em partidas decisivas.",
+        "clusterId": "b38aa662409d5d0c",
+        "slug": "4b6ab4e1b5085d13",
+        "titulo": "Botafogo perde recurso e Marçal não pode enfrentar Santos",
+        "resumo": "O Botafogo teve o recurso contra a suspensão de Marçal negado pelo STJD, mantendo a pena de dois jogos. O lateral não poderá jogar na partida decisiva contra o Santos na 38ª rodada do Brasileirão. A decisão foi tomada em sessão do Pleno do STJD, com a relatora Antonieta da Silva Pinto votando pela manutenção da condenação.",
+        "porQueImporta": "A ausência de Marçal pode afetar a defesa do Botafogo em jogo que decide seu destino no campeonato.",
         "category": "esportes",
         "sources": [
           {
             "name": "GE",
-            "url": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/01/corinthians-da-calote-de-r-200-mil-em-transporte-de-luxo-para-memphis-e-e-cobrado-na-justica.ghtml"
+            "url": "https://ge.globo.com/futebol/times/botafogo/noticia/2026/12/02/botafogo-tem-recurso-negado-no-stjd-e-marcal-nao-podera-enfrentar-o-santos.ghtml"
           },
           {
-            "name": "CNN Brasil",
-            "url": "https://www.cnnbrasil.com.br/esportes/brasileirao/corinthians-seedorf-revela-situacao-de-memphis-para-jogo-contra-remo/"
+            "name": "CartaCapital",
+            "url": "https://www.cartacapital.com.br/esporte/gabigol-e-tite-se-reencontram-em-decisao-entre-santos-e-botafogo-apos-historico-de-atritos/"
           }
         ],
-        "updatedAt": "2026-12-01T18:48:11.000Z",
-        "imageUrl": "https://s2-ge.glbimg.com/Suqr4_G97VtIJUkPT12qV-ydiRo=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/6/A/fF7XSOSYWEqJq7Pia3Bw/agif26092021500218.jpg"
+        "updatedAt": "2026-12-02T12:41:29.000Z",
+        "imageUrl": "https://s2-ge.glbimg.com/CcqelBOjsB4YdM_MZte3DCtzouk=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/m/n/Q3povmR0mmEW4eHREQAw/55670575144-acb112ddb7-k.jpg"
       },
       {
-        "clusterId": "94cc95db16433781",
-        "slug": "a45a658c756f2b7c",
-        "titulo": "Corinthians recebe seis transfer bans da FIFA por dívidas com comissão técnica e empresário",
-        "resumo": "O clube recebeu seis novas sanções da FIFA, totalizando oito punições, devido a dívidas com o técnico Vítor Pereira, membros da comissão técnica e o empresário do meia André Carrillo. O valor total da dívida é de US$ 1,5 milhão (aproximadamente R$ 5,57 milhões). Se a dívida não for quitada até 31 de dezembro, o Timão pode sofrer sanções esportivas, incluindo perda de pontos na tabela do Campeonato Brasileiro.",
-        "porQueImporta": "As sanções podem afetar a posição do Corinthians na competição e a capacidade de transferir jogadores.",
-        "category": "esportes",
-        "sources": [
-          {
-            "name": "CNN Brasil",
-            "url": "https://www.cnnbrasil.com.br/esportes/futebol/corinthians/corinthians-sofre-seis-novos-transfer-bans-da-fifa-entenda/"
-          },
-          {
-            "name": "GE",
-            "url": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/01/corinthians-sofre-mais-seis-transfer-bans-da-fifa-e-chega-a-oito-punicoes.ghtml"
-          }
-        ],
-        "updatedAt": "2026-12-01T18:30:54.000Z",
-        "imageUrl": "https://s2-ge.glbimg.com/uwToS8wmyzTts0EMsWC7ZPbNnZc=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2022/f/d/hRP4gfT6mtiDfkeMwgAg/rib2091-2.jpg"
-      },
-      {
-        "clusterId": "82edb73492281080",
-        "slug": "6a6b21152415b80e",
-        "titulo": "Neymar relata atrito com Mbappé no PSG após chegada de Messi",
-        "resumo": "O atacante do Santos revelou que a relação com Kylian Mbappé piorou depois da chegada de Lionel Messi ao Paris Saint-Germain. Ele afirmou que o conflito contribuiu para sua decisão de deixar o clube francês. Neymar também comentou que quase se transferiu para o Manchester City, mas acabou permanecendo no Brasil. O jogador destacou que o atrito foi um dos fatores que influenciaram sua saída do PSG.",
-        "porQueImporta": "A declaração de Neymar esclarece dinâmicas internas do PSG e seu impacto nas escolhas de carreira de jogadores de elite.",
-        "category": "esportes",
-        "sources": [
-          {
-            "name": "CNN Brasil",
-            "url": "https://www.cnnbrasil.com.br/esportes/futebol/neymar-conta-bastidores-de-atrito-com-mbappe-uma-das-tristezas-que-tenho/"
-          },
-          {
-            "name": "GE",
-            "url": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/01/neymar-do-santos-revela-que-quase-foi-para-o-manchester-city-e-admite-atrito-com-mbappe-no-psg.ghtml"
-          }
-        ],
-        "updatedAt": "2026-12-01T17:37:40.000Z",
-        "imageUrl": "https://s2-ge.glbimg.com/ZFcfH2Khh6eJZQo6vLfWo7PUlsY=/s.glbimg.com/es/ge/f/original/2019/12/21/000_1n926y.jpg"
-      },
-      {
-        "clusterId": "50ef51c13dd04b9a",
-        "slug": "3b2c1dcb58e9a064",
-        "titulo": "Bahia confirma saída de Everton Ribeiro e organiza despedida na Fonte Nova",
-        "resumo": "O meia Everton Ribeiro encerra sua passagem pelo Bahia, que contou com duas temporadas e três títulos. O clube convocou a torcida para a despedida na Arena Fonte Nova, marcada para o jogo contra o Atlético-MG. Ribeiro tem contrato até 2026, mas não continuará na equipe na próxima temporada.",
-        "porQueImporta": "A saída de um jogador chave marca fim de uma era e impacta a composição do elenco do Bahia.",
-        "category": "esportes",
-        "sources": [
-          {
-            "name": "CNN Brasil",
-            "url": "https://www.cnnbrasil.com.br/esportes/futebol/bahia/bahia-confirma-saida-de-everton-ribeiro-e-organiza-despedida-na-fonte-nova/"
-          },
-          {
-            "name": "GE",
-            "url": "https://ge.globo.com/ba/futebol/times/bahia/noticia/2026/12/01/bahia-confirma-despedida-de-everton-ribeiro-contra-o-atletico-mg.ghtml"
-          }
-        ],
-        "updatedAt": "2026-12-01T16:03:32.000Z",
-        "imageUrl": "https://s2-ge.glbimg.com/v4qlNpNGqhEJN4X5Od-0TW2PbvY=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/c/5/qvDPYdSwmdlRovePU0cg/hydusc9woaafbd-.jfif"
-      },
-      {
-        "clusterId": "91e38fc3adb351a3",
-        "slug": "d713bc0c0ba8a6e9",
-        "titulo": "John Kennedy avança na recuperação e Fluminense discute mudanças no plano de sócios",
-        "resumo": "O atacante John Kennedy do Fluminense deu um passo na recuperação do ligamento cruzado anterior do joelho direito, iniciando corridas em esteira antigravitacional. O clube também está em fase de discussão de alterações no plano de sócio-torcedor para 2027, visando priorizar sócios frequentes e de longa data na compra de ingressos. As propostas ainda não foram finalizadas, mas incluem ajustes na pontuação de prioridade por plano. Ambas as iniciativas refletem esforços do clube para melhorar a performance dos atletas e a experiência dos torcedores.",
-        "porQueImporta": "Essas mudanças impactam a saúde dos jogadores e a relação entre clube e torcedores, influenciando desempenho e receita.",
+        "clusterId": "87108653d620d25e",
+        "slug": "46978945c7c79b20",
+        "titulo": "Barra anuncia Gustavo Busatto e completa trio de goleiros para 2027",
+        "resumo": "O Barra contratou o goleiro Gustavo Busatto, ex-Cuiabá, para a temporada de 2027, completando o trio de goleiros junto a Emerson Júnior e Guilherme Lopes. Busatto tem 36 anos e já atuou em clubes como ASA, Icasa, América-RN, Atlético-GO, Aparecidense, Sampaio Corrêa, Podbeskidzie, Náutico, Ituano e Caxias, além de ter mais passagens no CSKA Sofia. A contratação faz parte da reformulação do elenco do clube para a próxima temporada.",
+        "porQueImporta": "A reforço de goleiros fortalece a defesa do Barra na busca por melhores resultados em 2027.",
         "category": "esportes",
         "sources": [
           {
             "name": "GE",
-            "url": "https://ge.globo.com/futebol/times/fluminense/noticia/2026/12/01/john-kennedy-do-fluminense-avanca-em-recuperacao-e-faz-trabalho-em-esteira-antigravitacional.ghtml"
+            "url": "https://ge.globo.com/sc/futebol/times/barra-sc/noticia/2026/12/02/barra-anuncia-gustavo-busatto-ex-cuiaba-e-fecha-trio-de-goleiros-para-2027.ghtml"
           }
         ],
-        "updatedAt": "2026-12-01T18:52:06.000Z",
-        "imageUrl": "https://s2-ge.glbimg.com/oMgvMEz8I2BJT1jxCCsIVQyI35Q=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/f/A/k2rt3SSaKuQxNgm1ONkw/55445587394-aecad4fa8d-k.jpg"
+        "updatedAt": "2026-12-02T15:22:22.000Z",
+        "imageUrl": "https://s2-ge.glbimg.com/KIsSJW45ptluVE_aFE5MI6u5FXs=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/f/5/BYWnJHT8mX46pdwk8vvg/55534806103-977c4f5948-o.jpg"
       },
       {
-        "clusterId": "84b63171e41ffe9b",
-        "slug": "9d8e3dca5d2901bd",
-        "titulo": "Camila Ferezin eleita treinadora do ano pelo Prêmio Sou do Esporte",
-        "resumo": "Camila Ferezin, treinadora da Seleção Brasileira de Ginástica Rítmica de Conjunto, foi eleita treinadora do ano no Prêmio Sou do Esporte. O reconhecimento segue um ano de conquistas, com a equipe vencendo todas as competições disputadas, incluindo o Campeonato Mundial de Frankfurt. A seleção também foi campeã Pan-Americana e Sul-Americana.",
-        "porQueImporta": "O prêmio destaca a excelência da equipe brasileira em ginástica rítmica e a liderança de Ferezin.",
+        "clusterId": "9c2d64896e8bf97c",
+        "slug": "74b19dfbe1c02ec9",
+        "titulo": "Vila Nova planeja ampliar OBA para atender requisitos da Série A",
+        "resumo": "O clube Vila Nova, após garantir acesso à Série A do Campeonato Brasileiro em 2027, pretende ampliar o Estádio Olímpico de Goiânia (OBA) para 14 mil lugares, superando o limite mínimo de 12 mil exigido pela CBF. A diretoria já identificou a necessidade de expansão, mas a decisão final ainda não foi tomada. O governador de Goiás, Daniel Vilela, está disposto a ceder área da Saneago para facilitar o projeto.",
+        "porQueImporta": "A ampliação do estádio é essencial para que o Vila Nova possa sediar jogos na primeira divisão do futebol brasileiro.",
         "category": "esportes",
         "sources": [
           {
             "name": "GE",
-            "url": "https://ge.globo.com/se/noticia/2026/12/01/camila-ferezin-e-eleita-treinadora-do-ano-pelo-premio-sou-do-esporte.ghtml"
+            "url": "https://ge.globo.com/go/futebol/times/vila-nova/noticia/2026/12/02/vila-nova-projeta-ampliacao-do-oba-e-deve-iniciar-serie-a-no-estadio-olimpico.ghtml"
           }
         ],
-        "updatedAt": "2026-12-01T18:44:57.000Z",
-        "imageUrl": "https://s2-ge.glbimg.com/Q3wlWdLBxBQ88DU2uNZ5QZYAIhA=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/R/b/cHvE5cSImAHvNAbldLZQ/saveclip.app-940931675-18656620261004574-4516733546039075869-n.jpg"
+        "updatedAt": "2026-12-02T15:20:08.000Z",
+        "imageUrl": "https://s2-ge.glbimg.com/Z6NfgC2YhHVezfZ9TuDFfkcIn5s=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/G/v/ltgt1SSZiWQwHFuyO1Jg/55520734692-c57bde2034-k.jpg"
+      },
+      {
+        "clusterId": "b343ba337a15c17c",
+        "slug": "55789934f7c004fd",
+        "titulo": "Vitória pode sofrer Transfer Ban por dívida de R$ 570 mil com o Cuiabá",
+        "resumo": "O Cuiabá acionou o Vitória na ANRESF para cobrar a última parcela da venda do lateral Mateus Silva, cujo valor estimado é de R$ 570 mil. A dívida pode levar o clube a sofrer um Transfer Ban, impedindo a contratação de novos jogadores. O clube baiano recebeu um prazo de 10 dias para regularizar a situação.",
+        "porQueImporta": "A medida pode limitar a capacidade de contratação do Vitória, afetando sua competitividade na temporada.",
+        "category": "esportes",
+        "sources": [
+          {
+            "name": "GE",
+            "url": "https://ge.globo.com/mt/futebol/times/cuiaba/noticia/2026/12/02/vitoria-pode-sofrer-transfer-ban-por-divida-de-r-570-mil-com-o-cuiaba.ghtml"
+          }
+        ],
+        "updatedAt": "2026-12-02T15:20:07.000Z",
+        "imageUrl": "https://s2-ge.glbimg.com/g97ITcgs9zsbSgniILFgxOivcqc=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/f/z/y3TzYFRASZ9KxbFBbxhA/mateusinho-silva-vitoria.jpg"
+      },
+      {
+        "clusterId": "ef4e8440291f1661",
+        "slug": "4bdc14873835aec7",
+        "titulo": "Bruninho deixa Central e Petrolina reformula elenco",
+        "resumo": "O atacante Bruninho, destaque do Turno Forró do Campeonato Pernambucano, não permanecerá no Central na temporada 2027 e se transferirá para um clube acreano, onde deverá estrear em breve. O Petrolina, que contou com a presença de Bruninho, terá que reconstruir grande parte de seu elenco, perdendo cerca de 60% dos jogadores que atuaram no turno. A saída de Bruninho faz parte de uma tendência de movimentação de atletas que já tinham pré-contratos com outros clubes. A mudança de jogadores e a reestruturação do Petrolina afetam diretamente a competitividade do time na Série A do campeonato estadual.",
+        "porQueImporta": "A transferência de um jogador chave e a perda de maioria do elenco alteram o panorama competitivo do futebol pernambucano para 2027.",
+        "category": "esportes",
+        "sources": [
+          {
+            "name": "GE",
+            "url": "https://ge.globo.com/pe/caruaru-regiao/futebol/times/central/noticia/2026/12/02/destaque-no-turno-forro-do-pernambucano-bruninho-deixa-o-central.ghtml"
+          }
+        ],
+        "updatedAt": "2026-12-02T15:19:43.000Z",
+        "imageUrl": "https://s2-ge.glbimg.com/GE9pIAlFumWdGy2ITTS2L3JgSSQ=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/x/v/kTXiR6RpSMv7kWOuImaw/55674026424-67c691b70b-o.jpg"
+      },
+      {
+        "clusterId": "16e72254a72aeb92",
+        "slug": "4ad4f2baee60fab0",
+        "titulo": "Juventude Futsal inicia fase final no Pará e CBFS anuncia datas da final brasileira",
+        "resumo": "O Juventude Futsal inicia nesta quarta-feira a fase final do Campeonato Paraense de Futsal Adulto 2026, enfrentando o ECT Tailândia às 20h40 no Ginásio Werner Kronbauer. A equipe desembarcou em Tailândia no dia 1º e treinou na quadra antes da partida. A Confederação Brasileira de Futsal divulgou as datas da final do Campeonato Brasileiro de Futsal 2026, que será entre Atlético-PI e Traipu, com a partida de ida em 6 de dezembro, às 19h, em Arapiraca, e a grande decisão em 12 de dezembro, em Teresina.",
+        "porQueImporta": "Esses eventos destacam a importância do futsal regional e nacional, mostrando a preparação das equipes e os marcos decisivos da temporada.",
+        "category": "esportes",
+        "sources": [
+          {
+            "name": "GE",
+            "url": "https://ge.globo.com/pa/santarem-regiao/futsal/noticia/2026/12/02/juventude-estreia-nesta-quarta-2-na-fase-final-do-paraense-de-futsal-adulto-pulga-desiste-da-competicao.ghtml"
+          }
+        ],
+        "updatedAt": "2026-12-02T15:18:58.000Z",
+        "imageUrl": "https://s2-ge.glbimg.com/DyOBpikYUJpF0cf533cUgi4Ucos=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/r/J/MOzxC5TViBnHfMB8dgcg/07eed95d-9a40-4f62-bc33-dd3836d75c81.webp"
+      },
+      {
+        "clusterId": "92fbcd4599f38620",
+        "slug": "62323e211cabed09",
+        "titulo": "Max Verstappen confirmado para as 24 Horas de Daytona 2027",
+        "resumo": "O tetracampeão da Fórmula 1, Max Verstappen, foi confirmado para competir nas 24 Horas de Daytona, que ocorrerá entre 28 e 31 de janeiro de 2027. Ele fará parte da equipe junto aos pilotos Daniel Juncadella e Jules Gounon, que têm experiência em corridas de endurance. A participação de Verstappen abre a temporada do IMSA SportsCar Championship nos Estados Unidos.",
+        "porQueImporta": "A presença de um piloto de elite da F1 em uma corrida de endurance americana destaca a crescente interconexão entre diferentes categorias de automobilismo.",
+        "category": "esportes",
+        "sources": [
+          {
+            "name": "GE",
+            "url": "https://ge.globo.com/motor/noticia/2026/12/02/max-verstappen-confirma-que-disputara-as-24-horas-de-daytona-nos-eua-em-2027.ghtml"
+          }
+        ],
+        "updatedAt": "2026-12-02T15:10:27.000Z",
+        "imageUrl": "https://s2-ge.glbimg.com/zHP3ocIYQ3NlvYtnaPxLHTdqMaU=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/0/w/5Vdm4dQzWWcCiYAMPZBA/max-verstappen-red-bull-nurburgring-germany-2026.avif"
       }
     ],
     "entretenimento": [
+      {
+        "clusterId": "a999bceb830e594a",
+        "slug": "f432060242a1fdbc",
+        "titulo": "Michael Caine morre aos 93 anos",
+        "resumo": "Sir Michael Caine, ator britânico vencedor de dois Oscars, faleceu em Londres na manhã de terça-feira, cercado pela família. A carreira de mais de 70 anos incluiu mais de 160 filmes, com papéis marcantes em \"Alfie\", \"Um Golpe à Italiana\", \"O Homem que Queria Ser Rei\" e a trilogia de Batman de Christopher Nolan. Ele foi indicado ao Oscar seis vezes, vencendo em 1986 e 1999. A morte marca o fim de uma era no cinema internacional.",
+        "porQueImporta": "Ele foi um dos atores mais reconhecidos e influentes do cinema britânico e mundial.",
+        "category": "entretenimento",
+        "sources": [
+          {
+            "name": "DW Brasil",
+            "url": "https://www.dw.com/pt-br/morre-michael-caine-o-cockney-que-virou-ícone-do-cinema-britânico-e-internacional/a-80110795?maca=bra-rss-br-all-1030-rdf"
+          },
+          {
+            "name": "Canaltech",
+            "url": "https://canaltech.com.br/entretenimento/morre-michael-caine-da-trilogia-do-batman-aos-93-anos-relembre-trabalhos/"
+          },
+          {
+            "name": "G1",
+            "url": "https://g1.globo.com/pop-arte/noticia/2026/12/01/morre-michael-caine-relembre-cena-final-do-ator-em-batman-que-virou-meme.ghtml"
+          }
+        ],
+        "updatedAt": "2026-12-01T20:43:00.000Z",
+        "imageUrl": "https://tl.ctcdn.com.br/PlHRyXKbhbQJmMPjqVh2WFT4kEI=/1200x675/smart/filters:format(webp):quality(85)/9e433aa7-122d-4053-824c-6d3310f2b056.jpg"
+      },
+      {
+        "clusterId": "4fe651f5e205a16c",
+        "slug": "2b4c76b9df536c35",
+        "titulo": "Ferrugem grava álbum ao vivo com repertório de Alcione",
+        "resumo": "O grupo Ferrugem lançou um álbum ao vivo que apresenta 13 músicas do repertório da cantora Alcione. A produção destaca a qualidade musical da artista, mas oferece apenas uma visão limitada de seu legado. O álbum foi gravado em um evento promovido pela CS Eventos e divulgado pela Rômulo Guimarães.",
+        "porQueImporta": "Mostra a continuidade e valorização da música popular brasileira através de novas interpretações.",
+        "category": "entretenimento",
+        "sources": [
+          {
+            "name": "G1",
+            "url": "https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2026/12/02/ferrugem-canta-bem-o-repertorio-de-alcione-mas-oferece-visao-reduzida-do-legado-da-cantora-em-album-ao-vivo.ghtml"
+          }
+        ],
+        "updatedAt": "2026-12-02T13:26:58.000Z",
+        "imageUrl": "https://s2-g1.glbimg.com/qXGOKbvDpYs0ljHyMmC9nlzDga4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/9/0/JYgfRTSkiXAnBuKiwCzg/ferrugemlegadoalcione.jpeg"
+      },
+      {
+        "clusterId": "36d2dd48b6c0af0a",
+        "slug": "3d79b45382fc7b27",
+        "titulo": "Bruna Marquezine e Shawn Mendes recebem bênção do Papa no Vaticano",
+        "resumo": "Bruna Marquezine e Shawn Mendes compareceram à Audiência Geral no Vaticano e receberam a bênção do Papa Leão XIV. O casal foi visto conversando com o pontífice, enquanto Mendes registrava o momento com uma câmera. A visita ocorreu em 2 de abril de 2026, após rumores de namoro que surgiram em novembro de 2025.",
+        "porQueImporta": "A cerimônia demonstra a atenção da Igreja a figuras públicas e pode influenciar a percepção pública do casal.",
+        "category": "entretenimento",
+        "sources": [
+          {
+            "name": "G1",
+            "url": "https://g1.globo.com/pop-arte/noticia/2026/12/02/bruna-marquezine-e-shawn-mendes-recebem-bencao-do-papa-no-vaticano.ghtml"
+          }
+        ],
+        "updatedAt": "2026-12-02T13:23:40.000Z",
+        "imageUrl": "https://s2-g1.glbimg.com/vwxvrUTYrUvEVihezaPnCqTRIgw=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/G/3/IqhBM8TvGtwDkjhz4YgA/imagem-cortada-4-.jpg"
+      },
+      {
+        "clusterId": "76a2667cafaaa52c",
+        "slug": "58aad5b5e77a842c",
+        "titulo": "Sandy e Junior anunciam retorno aos palcos em 2027",
+        "resumo": "Sandy e Junior anunciaram seis shows em São Paulo para 2027, marcando o retorno da dupla após anos de trajetórias individuais. Em entrevista ao Fantástico, os irmãos destacaram que a nova fase traz mudanças na forma de cantar, dançar e se apresentar. O reencontro será considerado um show mais completo do que os realizados anteriormente.",
+        "porQueImporta": "O retorno da dupla sinaliza uma nova etapa na carreira musical brasileira e pode influenciar tendências de performances ao vivo.",
+        "category": "entretenimento",
+        "sources": [
+          {
+            "name": "G1",
+            "url": "https://g1.globo.com/fantastico/noticia/2026/12/02/aromaterapia-viagens-e-ceramica-sandy-fala-sobre-hobbies-durante-periodo-longe-dos-palcos.ghtml"
+          }
+        ],
+        "updatedAt": "2026-12-02T07:00:00.000Z",
+        "imageUrl": "https://s2-g1.glbimg.com/8dZz7y9NzDbHSdrkT0bEIprzPzo=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/z/B/vQG75WTfqdvgLeOQ0ArA/captura-de-tela-2026-11-29-221502.png"
+      },
+      {
+        "clusterId": "2acdcc2759fff927",
+        "slug": "ef1ab11ce8f82a72",
+        "titulo": "Flor lança EP 'Amor fati' em inglês",
+        "resumo": "A cantora Flor, filha de Seu Jorge, lançou o EP 'Amor fati', composto por quatro músicas autorais em inglês. Ela tem 24 anos e vive em São Paulo, embora tenha morado em Los Angeles entre 10 e 23 anos. O trabalho não reflete sua recente volta ao Brasil, mas continua seguindo sua busca por identidade musical entre pop, rap e eletrônica.",
+        "porQueImporta": "O lançamento demonstra a evolução artística de uma artista emergente ligada a um nome reconhecido no cenário musical brasileiro.",
+        "category": "entretenimento",
+        "sources": [
+          {
+            "name": "G1",
+            "url": "https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2026/12/02/aos-24-anos-flor-busca-o-proprio-caminho-e-identidade-entre-o-pop-o-rap-e-a-eletronica-do-ep-em-ingles-amor-fati-sem-se-escorar-no-pai-seu-jorge.ghtml"
+          }
+        ],
+        "updatedAt": "2026-12-02T03:00:00.000Z",
+        "imageUrl": "https://s2-g1.glbimg.com/USqZ-fzgwIIIBRaWPenZuCZqXm4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/u/u/AeZwPhTUmlPbNwJx81qQ/capa-amor-fati.jpg"
+      },
+      {
+        "clusterId": "50f062c30dc8393c",
+        "slug": "6b11fe47b100b30d",
+        "titulo": "Ludmilla anuncia lançamento do EP 'Fervo da Lud' em 7 de janeiro",
+        "resumo": "A cantora Ludmilla confirmou que o EP 'Fervo da Lud' será lançado em 7 de janeiro, após o single 'Bi festinha' ter sido divulgado em 5 de novembro. O disco contará com oito colaborações, incluindo artistas como Dennis DJ, Mariana Fagundes, MC GW, MC JVila e O Kannalha, além de produtores Hitmaker e Puterrier. A lista de participações foi divulgada em vídeo nas redes sociais da artista.",
+        "porQueImporta": "O lançamento traz novidades no cenário do funk e reforça a presença de Ludmilla no mercado musical.",
+        "category": "entretenimento",
+        "sources": [
+          {
+            "name": "G1",
+            "url": "https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2026/12/01/ludmilla-reune-psirico-o-kannalha-mc-jvila-mariana-fagundes-dennis-e-mc-gw-no-ep-que-programou-para-janeiro.ghtml"
+          }
+        ],
+        "updatedAt": "2026-12-01T19:47:34.000Z",
+        "imageUrl": "https://s2-g1.glbimg.com/JjJEpzyBYs04caWWXr-BJ0nbZQU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/E/C/JqQhEtTRSBPNBQhg2BHw/ludmillafervo1.png"
+      },
       {
         "clusterId": "444c59802bf00393",
         "slug": "b10989fd8a62e030",
@@ -1303,102 +1476,6 @@
         ],
         "updatedAt": "2026-12-01T13:48:08.000Z",
         "imageUrl": "https://s2-g1.glbimg.com/NDMgHpop2p8WSauaT5x_F-Kxp9c=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/t/K/Loa1A6RmmPf4lB6k8caw/fotojet-36-.jpg"
-      },
-      {
-        "clusterId": "7e47c88cebf23182",
-        "slug": "823ab89dcd8b0ee5",
-        "titulo": "Comediante dinamarquês Rasmus Wallbridge enganado por reality show de câmeras escondidas",
-        "resumo": "Rasmus Wallbridge, comediante dinamarquês, acreditou por quatro meses que estava produzindo um longa‑métragem com seu parceiro criativo. Em vez disso, foi enganado por uma equipe de quase 150 pessoas que filmaram um reality show com câmeras escondidas, apresentando-o como protagonista. O episódio ocorreu quando ele entrou em uma sala de cinema para assistir ao que pensava ser o trailer de seu filme, mas viu cenas do reality show. O caso gerou repercussão pela forma invasiva e irresponsável da produção.",
-        "porQueImporta": "Ilustra práticas antiéticas em produções de mídia que manipulam participantes sem consentimento informado.",
-        "category": "entretenimento",
-        "sources": [
-          {
-            "name": "G1",
-            "url": "https://g1.globo.com/pop-arte/noticia/2026/12/01/pesado-invasivo-irresponsavel-a-serie-de-tv-que-chocou-a-dinamarca-ao-enganar-seu-protagonista.ghtml"
-          }
-        ],
-        "updatedAt": "2026-12-01T12:55:26.000Z",
-        "imageUrl": "https://s2-g1.glbimg.com/VQFoX7dweeYvO3BHBsHN7F5CRAg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/1/A/ChF79VQnyo29b6KbYlxw/montagem-horizontal-1200px-5-.jpg"
-      },
-      {
-        "clusterId": "90ac0b1eadeb69d5",
-        "slug": "4eed0573cbe80980",
-        "titulo": "Alaíde Costa lança álbum \"Meu vício na dor de amar demais\"",
-        "resumo": "A cantora Alaíde Costa lançou o álbum \"Meu vício na dor de amar demais\", encerrando uma trilogia fonográfica iniciada em 2022. O trabalho foi produzido pela dupla Emicida e Marcus Preto, com colaboração de Pupillo. O álbum aborda temas de desamor e tristeza, refletindo a trajetória emocional da artista.",
-        "porQueImporta": "O lançamento reforça a presença de Alaíde Costa no cenário musical brasileiro e conclui uma série de projetos que destacam sua relevância artística.",
-        "category": "entretenimento",
-        "sources": [
-          {
-            "name": "G1",
-            "url": "https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2026/12/01/alaide-costa-idealiza-album-em-tributo-a-angela-maria-para-2027.ghtml"
-          }
-        ],
-        "updatedAt": "2026-12-01T12:53:05.000Z",
-        "imageUrl": "https://s2-g1.glbimg.com/l-iatoV3SQFWXfmUt3KQRzkpYu4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/M/S/vDr24UQ0ySNEHxAt6S8A/alaidecostafabioaudi.jpg"
-      },
-      {
-        "clusterId": "baec81a0d5e8edd1",
-        "slug": "b043ce26c776211a",
-        "titulo": "Bon Jovi confirmado para show único no The Town 2027 em São Paulo",
-        "resumo": "A banda norte‑americana Bon Jovi será a única a se apresentar no The Town 2027, em 5 de setembro, no Palco Skyline do Autódromo de Interlagos. O festival ocorrerá nos dias 4, 5, 6, 11 e 12 de setembro de 2027. A venda dos ingressos inicia em 15 de dezembro via Tickemaster Brasil.",
-        "porQueImporta": "É a primeira e única apresentação da banda no Brasil, atraindo atenção de fãs e mídia.",
-        "category": "entretenimento",
-        "sources": [
-          {
-            "name": "G1",
-            "url": "https://g1.globo.com/pop-arte/musica/the-town/noticia/2026/12/01/the-town-2027-anuncia-jon-bon-jovi.ghtml"
-          }
-        ],
-        "updatedAt": "2026-12-01T11:30:54.000Z",
-        "imageUrl": "https://s2-g1.glbimg.com/zGGW3lJBIXvJubPI_JjyTcy-lEk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2019/d/2/J9fxyISBaZdv8YTJhcUA/dsc-3098-bon-jovi-alexandre-durao.jpg"
-      },
-      {
-        "clusterId": "1e552441abb45355",
-        "slug": "58aad5b5e77a842c",
-        "titulo": "Sandy e Junior anunciam retorno aos palcos em 2027",
-        "resumo": "Sandy e Junior anunciaram seis shows em São Paulo para 2027, marcando o retorno da dupla após anos de trajetórias individuais. Em entrevista ao Fantástico, os irmãos destacaram que a nova fase traz mudanças na forma de cantar, dançar e se apresentar. O reencontro será considerado um show mais completo do que os realizados anteriormente.",
-        "porQueImporta": "O retorno da dupla sinaliza uma nova etapa na carreira musical brasileira e pode influenciar tendências de performances ao vivo.",
-        "category": "entretenimento",
-        "sources": [
-          {
-            "name": "G1",
-            "url": "https://g1.globo.com/fantastico/noticia/2026/12/01/estamos-em-outra-fase-da-vida-sandy-e-junior-comparam-retorno-aos-palcos-com-inicio-da-carreira.ghtml"
-          }
-        ],
-        "updatedAt": "2026-12-01T09:33:28.000Z",
-        "imageUrl": "https://s2-g1.glbimg.com/8dZz7y9NzDbHSdrkT0bEIprzPzo=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/z/B/vQG75WTfqdvgLeOQ0ArA/captura-de-tela-2026-11-29-221502.png"
-      },
-      {
-        "clusterId": "9c63112b9c46ce1c",
-        "slug": "b047e2a8aa2f7cf8",
-        "titulo": "Paulo Vieira anuncia nova temporada de \"Pablo e Luisão\" no Globoplay",
-        "resumo": "Paulo Vieira revelou que a série \"Pablo e Luisão\" terá uma segunda temporada com dez episódios, que será lançada no Globoplay na quinta-feira (3). A produção, baseada em fatos reais da família do ator, contará com participações de Walderez de Barros, Debora Bloch, Taís Araujo, Neusa Borges, Fafá de Belém, Milhem Cortaz, Fabio Porchat e Evelyn Castro. O elenco principal permanece com Otavio Muller como Pablo e Aílton Graça como Luisão, pai de Paulo, enquanto Dira Paes continua no papel de Conceição.",
-        "porQueImporta": "A nova temporada reforça o sucesso da série e amplia a oferta de conteúdo original no Globoplay.",
-        "category": "entretenimento",
-        "sources": [
-          {
-            "name": "G1",
-            "url": "https://g1.globo.com/pop-arte/tv-e-series/noticia/2026/12/01/paulo-vieira-diz-que-pablo-e-luisao-e-sua-realizacao-do-desejo-neurotico-de-controle.ghtml"
-          }
-        ],
-        "updatedAt": "2026-12-01T05:00:00.000Z",
-        "imageUrl": "https://s2-g1.glbimg.com/ddunUA63jxUOGDMFrwMEqV5LDfU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/t/Q/vnAr0fQj652G7dhRcFkg/287601ff87e1420bac9c7faab51538fc-paulo-vieira-pablo-luisao-credito-angelica-goudinho.jpg"
-      },
-      {
-        "clusterId": "75bee79ff09b7f6e",
-        "slug": "aaf80c5315b72f9f",
-        "titulo": "GTA VI arrecada R$ 22,5 bilhões em 24 horas e recebe críticas positivas",
-        "resumo": "O lançamento de GTA VI, em 19 de novembro de 2026, gerou cerca de R$ 22,5 bilhões em vendas nas primeiras 24 horas, com 39 milhões de jogadores únicos no PlayStation 5 e 683 milhões de horas jogadas em quatro dias. O jogo obteve média de 99 pontos no Metacritic entre críticos especializados, embora a recepção do público geral tenha sido mais variada. A obra mantém seu DNA caótico e transgressor, adaptando-se a demandas da militância sem perder identidade.",
-        "porQueImporta": "O sucesso comercial e crítico de GTA VI demonstra a influência cultural e econômica dos jogos eletrônicos no cenário de entretenimento contemporâneo.",
-        "category": "entretenimento",
-        "sources": [
-          {
-            "name": "G1",
-            "url": "https://g1.globo.com/pop-arte/noticia/2026/12/01/gta-vi-se-rendeu-a-militancia-entenda-como-jogo-se-adaptou-sem-perder-dna-caotico-e-transgressor.ghtml"
-          }
-        ],
-        "updatedAt": "2026-12-01T05:00:00.000Z",
-        "imageUrl": "https://s2-g1.glbimg.com/SVCooh-3xiSJgqtgjA5bhVGx13g=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/i/2/lCg38NSyOVjiEYujP0sQ/fotos-g1-1920-x-1080-px-3-.png"
       }
     ]
   }
