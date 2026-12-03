@@ -1,10 +1,11 @@
 {
-  "ranAt": "2026-12-02T15:32:33.392Z",
-  "editionDate": "2026-12-02",
-  "hourUtc": 15,
-  "outcome": "generated",
-  "reason": "\"Pacote fiscal, segurança pública e tensões globais marcam o dia\" (3 parágrafos)",
+  "ranAt": "2026-12-03T17:57:58.433Z",
+  "editionDate": "2026-12-03",
+  "hourUtc": 17,
+  "outcome": "not-generated",
+  "reason": "IA fora ou validação reprovou",
   "attempts": [
-    "ok"
+    "erro — sem cota (429)",
+    "erro — Error: cerebras 402: {\"message\":\"Payment required to access this resource. Visit your billing tab.\",\"type\":\"payment_requ"
   ]
 }
