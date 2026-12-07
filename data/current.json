@@ -1,38 +1,66 @@
 {
-  "date": "2026-12-06",
-  "generatedAt": "2026-12-07T01:47:40.064Z",
+  "date": "2026-12-07",
+  "generatedAt": "2026-12-07T11:12:26.109Z",
   "home": [
     {
-      "clusterId": "78a9143dafb93949",
+      "clusterId": "cdc27f323dcc0276",
+      "slug": "5753cef5e17bafa9",
+      "titulo": "LG Energy Solution retoma produção em sete fábricas após ataque hacker",
+      "resumo": "A LG Energy Solution suspendeu a produção em todas as suas 15 fábricas globais após detectar um ataque cibernético em seus sistemas. Até as 15h do dia 7, sete unidades já concluíram inspeções de segurança e retomaram as atividades. As demais fábricas continuarão a operar gradualmente após verificações adicionais. A empresa afirmou que não há confirmação de vazamento de dados.",
+      "porQueImporta": "O incidente pode afetar a cadeia de suprimentos de baterias para montadoras como Tesla e General Motors.",
+      "category": "geral",
+      "sources": [
+        {
+          "name": "Veja",
+          "url": "https://veja.abril.com.br/economia/ataque-hacker-faz-lg-suspender-producao-global-de-baterias/"
+        },
+        {
+          "name": "Poder360",
+          "url": "https://www.poder360.com.br/poder-tech/lg-energy-solution-retoma-producao-em-7-fabricas-apos-ataque-hacker/"
+        },
+        {
+          "name": "Olhar Digital",
+          "url": "https://olhardigital.com.br/2026/12/07/seguranca/apos-ataque-hacker-lg-retoma-parte-da-producao-global-de-baterias/"
+        },
+        {
+          "name": "G1",
+          "url": "https://g1.globo.com/tecnologia/noticia/2026/12/07/lg-retoma-producao-apos-ataque-cibernetico.ghtml"
+        },
+        {
+          "name": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/economia/money/mercado/ataque-hacker-interrompe-producao-da-lg-em-fabricas-na-asia-e-no-mundo/"
+        },
+        {
+          "name": "Exame",
+          "url": "https://exame.com/tecnologia/ataque-hacker-lg-energy-baterias/"
+        }
+      ],
+      "updatedAt": "2026-12-07T11:08:55.000Z",
+      "imageUrl": "https://veja.abril.com.br/wp-content/uploads/2016/05/alx_tecnologia-lg-tela-dobravel-20151125-001_original1.jpeg"
+    },
+    {
+      "clusterId": "e5e898c118acacd8",
       "slug": "c49ffe77cc402988",
       "titulo": "Gadi Eisenkot anuncia formação de coalizão que pode substituir Netanyahu",
       "resumo": "O ex-chefe do Estado-Maior das Forças Armadas, Gadi Eisenkot, informou ao presidente Isaac Herzog que conseguiu apoio suficiente para formar um governo de minoria. A proposta depende de uma votação de confiança no Knesset, que pode levar à destituição de Benjamin Netanyahu após 18 anos no cargo. O apoio de partidos árabes é considerado crucial para a maioria parlamentar. Netanyahu já criticou a iniciativa, alegando que seria controlada por inimigos do Estado.",
       "porQueImporta": "A mudança de liderança pode alterar a política interna e externa de Israel.",
-      "category": "geral",
+      "category": "mundo",
       "sources": [
         {
-          "name": "G1",
-          "url": "https://g1.globo.com/mundo/noticia/2026/12/06/6-fatos-sobre-gadi-eisenkot-ex-general-que-pode-tirar-netanyahu-do-poder-em-israel.ghtml"
-        },
-        {
-          "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/internacional/netanyahu-diz-que-governo-de-eisenkot-e-controlado-por-inimigos-do-estado/"
-        },
-        {
-          "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/mundo/netanyahu-ameaca-derrubar-eventual-governo-liderado-por-eisenkot/"
+          "name": "DW Brasil",
+          "url": "https://www.dw.com/pt-br/quem-é-o-ex-general-que-pode-se-tornar-o-novo-premiê-de-israel/a-80155719?maca=bra-rss-br-all-1030-rdf"
         },
         {
           "name": "BBC Brasil",
-          "url": "https://www.bbc.com/portuguese/articles/ck7v2qev3jvpo?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.com/portuguese/articles/cxe8r9gmj699o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "name": "DW Brasil",
-          "url": "https://www.dw.com/pt-br/oposicionista-anuncia-acordo-para-formar-governo-minoritário-em-israel/a-80154110?maca=bra-rss-br-all-1030-rdf"
+          "name": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/internacional/quem-e-gadi-eisenkot-o-general-que-tenta-tirar-netanyahu-do-poder/"
         },
         {
-          "name": "Veja",
-          "url": "https://veja.abril.com.br/mundo/opositor-de-netanyahu-diz-ter-acordo-para-formar-governo-de-emergencia-em-israel/"
+          "name": "G1",
+          "url": "https://g1.globo.com/mundo/noticia/2026/12/07/netanyahu-critica-coalizao-eisenkot-acusa-se-unir-a-inimigos-de-israel.ghtml"
         },
         {
           "name": "CartaCapital",
@@ -43,28 +71,20 @@
           "url": "https://exame.com/mundo/eisenkot-anuncia-que-tem-votos-para-formar-novo-governo-em-israel/"
         }
       ],
-      "updatedAt": "2026-12-06T23:40:22.000Z",
-      "imageUrl": "https://s2-g1.glbimg.com/d2cTS2sTYgXYXkNYS3-UkV6rnlo=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/8/b/RgvbzCSoedNd42lW4zEA/2026-11-07t195302z-326741202-rc2zboa2w47e-rtrmadp-3-israel-election.jpg"
+      "updatedAt": "2026-12-07T10:22:00.000Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f5eb/live/f8c86150-db59-11f1-a701-fddedf244c16.png"
     },
     {
-      "clusterId": "f8e06f5bd3192cdd",
-      "slug": "2b1943fe51587b75",
-      "titulo": "Palmeiras vence Grêmio por 2 a 1 e conquista pentacampeonato da Copa do Brasil",
-      "resumo": "O Palmeiras venceu o Grêmio por 2 a 1 no Estádio Mané Garrincha, em Brasília, garantindo seu quinto título na competição. Os gols foram marcados por Flaco López e Jhon Arias, enquanto Wallace descontou para o Grêmio. A final, realizada em 6 de dezembro de 2026, contou com mais de 67 mil torcedores, quebrando recorde de público. O clube paulista receberá R$ 78 milhões em premiação pelo título, enquanto o Grêmio ficará com R$ 34 milhões pelo vice-campeonato.",
-      "porQueImporta": "A vitória consolida o Palmeiras como um dos maiores clubes da Copa do Brasil, enquanto o resultado influencia a classificação e a renda dos clubes envolvidos.",
+      "clusterId": "fd6bc259173e446f",
+      "slug": "fa4254849a47a8cd",
+      "titulo": "Palmeiras conquista pentacampeonato da Copa do Brasil ao vencer Grêmio por 2 a 1",
+      "resumo": "O Palmeiras venceu o Grêmio por 2 a 1 na final de 2026, realizada no Estádio Mané Garrincha, em Brasília, garantindo o quinto título da competição. Os gols foram marcados por Flaco López e John Arias, enquanto Wallace descontou para o Grêmio no segundo tempo. O triunfo assegura ao Verdão a posição de segundo maior campeão da história da Copa, atrás apenas do Cruzeiro. O Grêmio, apesar da derrota, permanece na Série A e recebe R$ 34 milhões em premiação por ser vice-campeão.",
+      "porQueImporta": "O resultado define o histórico de títulos do Palmeiras e mantém o Grêmio na elite do futebol brasileiro.",
       "category": "esportes",
       "sources": [
         {
-          "name": "Poder360",
-          "url": "https://www.poder360.com.br/poder-sportsmkt/palmeiras-vence-copa-do-brasil-e-leva-premio-milionario/"
-        },
-        {
-          "name": "Metrópoles",
-          "url": "https://www.metropoles.com/esportes/gremio-x-palmeiras-bate-recorde-de-publico-da-copa-do-brasil-em-2026"
-        },
-        {
           "name": "GE",
-          "url": "https://ge.globo.com/blogs/painel-tatico/post/2026/12/06/entenda-como-marlon-freitas-destravou-o-ferrolho-do-gremio-no-penta-do-palmeiras.ghtml"
+          "url": "https://ge.globo.com/rs/futebol/times/gremio/noticia/2026/12/07/vibracao-e-corneta-como-a-torcida-do-gremio-viveu-derrota-para-o-palmeiras-na-copa-do-brasil.ghtml"
         },
         {
           "name": "CNN Brasil",
@@ -75,32 +95,144 @@
           "url": "https://www.cartacapital.com.br/esporte/palmeiras-derrota-o-gremio-e-e-pentacampeao-da-copa-do-brasil/"
         },
         {
-          "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/esportes/palmeiras-decide-no-1o-tempo-vence-gremio-e-e-pentacampeao-da-copa-do-brasil/"
-        },
-        {
           "name": "Exame",
           "url": "https://exame.com/esporte/palmeiras-vence-o-gremio-e-e-pentacampeao-da-copa-do-brasil/"
         }
       ],
-      "updatedAt": "2026-12-07T01:16:08.000Z",
-      "imageUrl": "https://images.metroimg.com/2026/12/gremio-e-palmeiras-final-da-copa-do-brasil-metropoles-esportes-15-scaled.jpg"
+      "updatedAt": "2026-12-07T09:00:01.000Z",
+      "imageUrl": "https://s2-ge.glbimg.com/fDbUQF52JjvEFEi1lDOhB2UT22k=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/y/o/B98Uh9TjGK8rdtlVqnKA/rib5504.jpg"
     },
     {
-      "clusterId": "c6b1404c483f7870",
+      "clusterId": "cf8ba195ab4be3fd",
+      "slug": "f08fc1710c07031b",
+      "titulo": "Palmeiras fretou Boeing 777-200LR para viagem ao Catar",
+      "resumo": "O Palmeiras contratou um Boeing 777-200LR da Qatar Airways, com 272 assentos, dos quais 42 são executiva, para transportar a delegação de Brasília a Doha, onde disputará a Copa Intercontinental contra o Toluca. A aeronave está programada para decolar às 13h (horário de Brasília) na segunda-feira. O voo segue após a conquista da Copa do Brasil no domingo.",
+      "porQueImporta": "A viagem demonstra a logística e preparação do clube para competições internacionais de alto nível.",
+      "category": "esportes",
+      "sources": [
+        {
+          "name": "GE",
+          "url": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/07/aviao-que-leva-palmeiras-ao-catar-para-o-intercontinental-tem-272-lugares-e-assentos-que-viram-cama.ghtml"
+        },
+        {
+          "name": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/esportes/futebol/palmeiras/leila-pereira-revela-detalhes-de-aviao-de-luxo-fretado-para-o-palmeiras/"
+        },
+        {
+          "name": "CartaCapital",
+          "url": "https://www.cartacapital.com.br/esporte/leila-detalha-sobre-a-viagem-de-aviao-para-o-catar-eles-merecem-tudo/"
+        }
+      ],
+      "updatedAt": "2026-12-07T11:00:02.000Z",
+      "imageUrl": "https://s2-ge.glbimg.com/MtqDvfUssKTr8NuYesYDjh97lHg=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/Y/B/DBnaWBQBqSXrplBBhOoQ/629178-latest-qr-winter-frequencies-2025-cb3816-original-1763885990.jpg"
+    },
+    {
+      "clusterId": "a8ac45360ecdf9b0",
+      "slug": "295e54ca33d356e6",
+      "titulo": "FIFA apresenta mascote da Copa do Mundo Feminina de 2027",
+      "resumo": "A FIFA revelou a arara Zanara como mascote oficial da Copa do Mundo Feminina de 2027, que será sediada no Brasil entre junho e julho de 2028. A apresentação ocorreu no Estádio Mané Garrincha, em Brasília, durante a final da Copa do Brasil. Zanara, típica da Mata Atlântica, será usada em campanhas de engajamento e em jogos digitais. O torneio já vendeu mais de 518 mil ingressos em 24 horas.",
+      "porQueImporta": "A escolha da mascote reforça a identidade cultural brasileira e amplia o engajamento do público no maior evento feminino de futebol.",
+      "category": "politica",
+      "sources": [
+        {
+          "name": "Poder360",
+          "url": "https://www.poder360.com.br/poder-sportsmkt/fifa-anuncia-arara-zanara-como-mascote-da-copa-feminina-de-2027/"
+        },
+        {
+          "name": "CartaCapital",
+          "url": "https://www.cartacapital.com.br/esporte/fifa-revela-zanara-mascote-da-copa-do-mundo-feminina-de-2027/"
+        },
+        {
+          "name": "Exame",
+          "url": "https://exame.com/esporte/apresentada-por-marta-arara-zanara-e-a-mascote-da-copa-do-mundo-feminina-de-2027/"
+        }
+      ],
+      "updatedAt": "2026-12-07T10:39:33.000Z",
+      "imageUrl": "https://www.cartacapital.com.br/wp-content/uploads/2026/12/zanara-1024x576.jpg"
+    },
+    {
+      "clusterId": "ab3fc80aee920e3f",
+      "slug": "995dc10627eea244",
+      "titulo": "Aposta simples de Brejo Santo, Ceará, ganha R$ 128 milhões na Mega-Sena",
+      "resumo": "Uma aposta de R$ 6 feita em Brejo Santo, Ceará, acertou as seis dezenas do concurso 3.095 da Mega-Sena, recebendo o prêmio de R$ 128.180.747,88. O sorteio ocorreu em São Paulo e o valor acumulado após dez concursos sem ganhador foi pago ao vencedor. A cidade tem 51.090 habitantes, o que equivaleria a cerca de R$ 2.508 por morador se o prêmio fosse dividido igualmente.",
+      "porQueImporta": "Ilustra o impacto econômico de um prêmio de loteria em uma comunidade pequena.",
+      "category": "economia",
+      "sources": [
+        {
+          "name": "G1",
+          "url": "https://g1.globo.com/ce/ceara/noticia/2026/12/07/premio-de-r-128-milhoes-da-mega-sena-daria-r-25-mil-para-cada-morador-da-cidade-do-apostador.ghtml"
+        },
+        {
+          "name": "Veja",
+          "url": "https://veja.abril.com.br/brasil/resultado-da-mega-sena-confira-os-numeros-sorteados-no-concurso-3095/"
+        },
+        {
+          "name": "Exame",
+          "url": "https://exame.com/invest/minhas-financas/aposta-de-r-6-no-interior-do-ceara-leva-sozinha-r-128-milhoes-da-mega-sena/"
+        }
+      ],
+      "updatedAt": "2026-12-07T10:28:36.000Z",
+      "imageUrl": "https://s2-g1.glbimg.com/qy4fKjxagQL_B-wFUYEdO2hUGeg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2022/j/P/SWmVpCSYe2ZiGlHFWwmQ/mega.jpeg"
+    },
+    {
+      "clusterId": "a8898538221690cd",
+      "slug": "e5f03c4d882762e6",
+      "titulo": "Palmeiras conquista a Copa do Brasil e mira Copa Intercontinental",
+      "resumo": "O Palmeiras venceu o Grêmio por 2 a 1, garantindo o 13º título da Copa do Brasil. O atacante colombiano Jhon Arias marcou um dos gols decisivos e descreveu a temporada como ainda não concluída. O técnico Abel Ferreira destacou que o maior desafio agora é pensar em uma eventual saída do clube. O clube aproveitou a vitória para provocar rivais e celebrar a conquista.",
+      "porQueImporta": "O título reforça a posição do Palmeiras como potência do futebol brasileiro e abre caminho para a disputa da Copa Intercontinental.",
+      "category": "esportes",
+      "sources": [
+        {
+          "name": "Metrópoles",
+          "url": "https://www.metropoles.com/esportes/copa-do-brasil-arias-avalia-ano-do-palmeiras-como-positivo-apos-titulo"
+        },
+        {
+          "name": "GE",
+          "url": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/06/palmeiras-provoca-flamengo-e-ironiza-renato-gaucho-depois-do-titulo-da-copa-do-brasil.ghtml"
+        },
+        {
+          "name": "CartaCapital",
+          "url": "https://www.cartacapital.com.br/esporte/arias-celebra-titulo-da-copa-do-brasil-e-afirma-temporada-ainda-nao-acabou/"
+        }
+      ],
+      "updatedAt": "2026-12-07T10:25:15.000Z",
+      "imageUrl": "https://images.metroimg.com/2026/12/jhon-arias-palmeiras-copa-do-brasil.jpeg"
+    },
+    {
+      "clusterId": "d0dac17c37a7c8f6",
+      "slug": "b4293315d6a09afb",
+      "titulo": "Malásia retoma buscas por voo MH370",
+      "resumo": "O governo da Malásia reativou a operação de busca pelo avião MH370, que desapareceu em 2014 com 239 passageiros a bordo. A missão será conduzida pela empresa Ocean Infinity em águas profundas do sul do Oceano Índico, ao longo de 60 dias. A área de busca corresponde à região de maior probabilidade de localização da aeronave, segundo o Ministério dos Transportes.",
+      "porQueImporta": "A retomada das buscas pode trazer respostas sobre um dos maiores mistérios da aviação moderna.",
+      "category": "politica",
+      "sources": [
+        {
+          "name": "CartaCapital",
+          "url": "https://www.cartacapital.com.br/mundo/malasia-retoma-buscas-por-voo-desaparecido-em-2014/"
+        },
+        {
+          "name": "G1",
+          "url": "https://g1.globo.com/mundo/noticia/2026/12/07/malasia-confirma-retomada-buscas-voo-mh370.ghtml"
+        },
+        {
+          "name": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/internacional/voo-mh370-malasia-retoma-buscas-por-aviao-desaparecido-ha-12-anos/"
+        }
+      ],
+      "updatedAt": "2026-12-07T09:43:29.000Z",
+      "imageUrl": "https://www.cartacapital.com.br/wp-content/uploads/2026/12/AFP__20261207__D9P87G3__v2__MidRes__FilesMalaysiaAviationMh370.jpg"
+    },
+    {
+      "clusterId": "a06895f7da579f6c",
       "slug": "a336d75829fd3f60",
       "titulo": "Chefe da CIA comenta suspeitas de espionagem envolvendo ex-parceira de CEO da Nvidia",
       "resumo": "John Ratcliffe, diretor da CIA, afirmou que cidadãos chineses são obrigados por lei a colaborar com os serviços de inteligência do país. Ele não confirmou que Alice Huang tenha repassado informações da Nvidia a Pequim, mas mencionou a possibilidade de vínculo com a espionagem chinesa. A declaração foi feita durante o Fórum de Defesa Nacional Reagan, após questionamentos sobre o caso. A situação envolve a ex-parceira de Jensen Huang, que teria ligações com a Megaspeed e com autoridades americanas.",
       "porQueImporta": "A alegação pode afetar a reputação da Nvidia e levantar questões de segurança nacional nos EUA.",
-      "category": "geral",
+      "category": "mundo",
       "sources": [
         {
           "name": "Olhar Digital",
           "url": "https://olhardigital.com.br/2026/12/06/pro/quem-e-kang-wei-marido-de-alice-huang-e-peca-central-do-escandalo-da-nvidia/"
-        },
-        {
-          "name": "Exame",
-          "url": "https://exame.com/mundo/cia-indica-que-alice-huang-amante-de-ceo-da-nvidia-repassa-dados-a-china/"
         },
         {
           "name": "G1",
@@ -115,521 +247,411 @@
       "imageUrl": "https://s2-g1.glbimg.com/6nmHijKmc_bUSOO-Cylf5VvUvx4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/r/D/oR21DxRBunT0TO42aHYQ/fotojet-44-.jpg"
     },
     {
-      "clusterId": "a88d97d9b68454da",
-      "slug": "295e54ca33d356e6",
-      "titulo": "FIFA apresenta mascote da Copa do Mundo Feminina de 2027",
-      "resumo": "A FIFA revelou a arara Zanara como mascote oficial da Copa do Mundo Feminina de 2027, que será sediada no Brasil entre junho e julho de 2028. A apresentação ocorreu no Estádio Mané Garrincha, em Brasília, durante a final da Copa do Brasil. Zanara, típica da Mata Atlântica, será usada em campanhas de engajamento e em jogos digitais. O torneio já vendeu mais de 518 mil ingressos em 24 horas.",
-      "porQueImporta": "A escolha da mascote reforça a identidade cultural brasileira e amplia o engajamento do público no maior evento feminino de futebol.",
+      "clusterId": "1d63de70c7fa1d06",
+      "slug": "2ce82e039763f07f",
+      "titulo": "Feriado de Imaculada Conceição altera horários de serviços e comércio",
+      "resumo": "No feriado de Nossa Senhora da Imaculada Conceição, que ocorre na terça-feira (8 de dezembro), serviços públicos terão horários diferenciados em cidades como Belo Horizonte e Campinas. Em Belo Horizonte, ônibus funcionarão com tarifa zero. Em Campinas, o comércio e espaços de lazer também sofrerão ajustes de funcionamento.",
+      "porQueImporta": "Essas mudanças afetam a rotina dos moradores e visitantes durante o feriado.",
       "category": "geral",
       "sources": [
         {
-          "name": "CartaCapital",
-          "url": "https://www.cartacapital.com.br/esporte/fifa-revela-zanara-mascote-da-copa-do-mundo-feminina-de-2027/"
-        },
-        {
-          "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/esportes/futebol/copa-do-mundo/fifa-apresenta-zanara-mascote-da-copa-do-mundo-feminina-2027/"
-        },
-        {
-          "name": "GE",
-          "url": "https://ge.globo.com/futebol/copa-do-mundo-feminina/noticia/2026/12/06/fifa-revela-mascote-da-copa-do-mundo-feminina-de-2027-conheca-a-arara-azul-zanara.ghtml"
-        },
-        {
-          "name": "Exame",
-          "url": "https://exame.com/esporte/apresentada-por-marta-arara-zanara-e-a-mascote-da-copa-do-mundo-feminina-de-2027/"
-        }
-      ],
-      "updatedAt": "2026-12-06T19:33:58.000Z",
-      "imageUrl": "https://www.cartacapital.com.br/wp-content/uploads/2026/12/zanara-1024x576.jpg"
-    },
-    {
-      "clusterId": "7a8ef68b85be551b",
-      "slug": "a621fb601459619f",
-      "titulo": "STF valida Lei da Dosimetria que pode reduzir pena de Bolsonaro",
-      "resumo": "O Supremo Tribunal Federal formou maioria de votos para declarar constitucional a Lei da Dosimetria, que altera o cálculo das penas e facilita a progressão de regime para os condenados pelos atos de 8 de janeiro. A decisão foi tomada com 6 votos a favor e 0 contra, incluindo o voto de Flávio Dino, que expressou algumas ressalvas. A norma pode beneficiar o ex‑presidente Jair Bolsonaro e 454 outros condenados.",
-      "porQueImporta": "A aprovação da lei pode reduzir as penas de Bolsonaro e de outros condenados, alterando o cenário jurídico e político do país.",
-      "category": "geral",
-      "sources": [
-        {
-          "name": "DW Brasil",
-          "url": "https://www.dw.com/pt-br/stf-tem-maioria-a-favor-de-lei-que-pode-reduzir-pena-de-bolsonaro/a-80127433?maca=bra-rss-br-all-1030-rdf"
+          "name": "Metrópoles",
+          "url": "https://www.metropoles.com/minas-gerais/feriado-de-imaculada-conceicao-veja-o-que-abre-e-fecha-em-bh"
         },
         {
           "name": "G1",
-          "url": "https://g1.globo.com/politica/noticia/2026/12/06/stf-maioria-lei-dosimetria.ghtml"
-        },
-        {
-          "name": "Exame",
-          "url": "https://exame.com/brasil/pt-diz-que-validacao-da-lei-da-dosimetria-e-retrocesso/"
-        },
-        {
-          "name": "BBC Brasil",
-          "url": "https://www.bbc.com/portuguese/articles/cm782v0qwyd4o?at_medium=RSS&at_campaign=rss"
+          "url": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/07/dia-de-nossa-senhora-da-imaculada-conceicao-veja-o-que-abre-e-fecha-em-campinas.ghtml"
         }
       ],
-      "updatedAt": "2026-12-06T15:09:00.000Z",
-      "imageUrl": "https://s2-g1.glbimg.com/RYgiOgj7p8h3Uzw-zpcqun1aj2o=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/e/N/E5A2pOSNmoQKmacsQNug/2.180802.jpg"
-    },
-    {
-      "clusterId": "1f6fcc8747381695",
-      "slug": "fb051acde2d31f26",
-      "titulo": "Caça F-16 dos EUA derrubado no Irã por fogo amigo",
-      "resumo": "Um caça F-16 dos Estados Unidos caiu perto da costa de Omã, em região próxima ao Estreito de Ormuz, na sexta-feira (4). O piloto abandonou o avião em pleno voo e foi resgatado. Investigação preliminar confirma que o avião foi atingido por engano por outra aeronave americana, em ambiente de operação dinâmico.",
-      "porQueImporta": "O incidente destaca riscos de fogo amigo em operações militares na região.",
-      "category": "geral",
-      "sources": [
-        {
-          "name": "Metrópoles",
-          "url": "https://www.metropoles.com/mundo/caca-dos-eua-derrubado-no-ira-foi-alvo-por-engano-de-outro-aviao-americano"
-        },
-        {
-          "name": "Veja",
-          "url": "https://veja.abril.com.br/mundo/aviao-dos-eua-derrubado-no-ira-foi-atingido-por-engano-por-outra-aeronave-americana/"
-        },
-        {
-          "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/internacional/investigacao-confirma-fogo-amigo-em-incidente-com-caca-f-16-dos-eua-no-ira/"
-        }
-      ],
-      "updatedAt": "2026-12-07T00:41:02.000Z",
-      "imageUrl": "https://images.metroimg.com/2024/06/16184048/caca-americano-F-16-FAB.jpeg"
-    },
-    {
-      "clusterId": "7ab0386d546c5318",
-      "slug": "720b5c2d35ff2a75",
-      "titulo": "Palmeiras conquista pentacampeonato da Copa do Brasil 2026",
-      "resumo": "O Palmeiras venceu o Grêmio por 2 a 1 na final da Copa do Brasil, realizada no Estádio Mané Garrincha, em Brasília, garantindo o seu quinto título na competição. O técnico Abel Ferreira alcançou seu 13º título pelo clube, enquanto o presidente Leila Pereira destacou que o sucesso não é fase, mas anos de trabalho. A vitória assegura ao clube uma premiação de R$ 78 milhões, totalizando quase R$ 100 milhões na campanha. O deputado federal Janones comemorou o triunfo junto ao clube.",
-      "porQueImporta": "O título reforça a posição dominante do Palmeiras no futebol brasileiro e gera considerável receita financeira para o clube.",
-      "category": "esportes",
-      "sources": [
-        {
-          "name": "Metrópoles",
-          "url": "https://www.metropoles.com/colunas/matheus-leitao/copa-do-brasil-janones-comemora-titulo-de-palmeiras-com-leila"
-        },
-        {
-          "name": "GE",
-          "url": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/06/palmeiras-provoca-flamengo-e-ironiza-renato-gaucho-depois-do-titulo-da-copa-do-brasil.ghtml"
-        },
-        {
-          "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/esportes/futebol/copa-do-brasil/palmeiras-de-abel-repete-campanha-vitoriosa-do-primeiro-ano-do-tecnico/"
-        }
-      ],
-      "updatedAt": "2026-12-06T23:34:45.000Z",
-      "imageUrl": "https://images.metroimg.com/2026/12/deputado-federal-do-brasil-andre-janones-metropoles-2-scaled.jpg"
-    },
-    {
-      "clusterId": "85ebc7851048acbb",
-      "slug": "36c0648bc0d3e672",
-      "titulo": "Renato Gaúcho confirma diálogo com Grêmio sobre renovação para 2027",
-      "resumo": "O técnico Renato Portaluppi afirmou que já está em conversa com a diretoria do Grêmio, incluindo o presidente Odorico Roman, sobre a possibilidade de renovar o contrato até 2027. Ele disse que pretende descansar antes de tomar uma decisão final. Apesar de ter chegado à vice-campeonato na Copa do Brasil, o treinador pediu desculpas à torcida por não ter conquistado o título. Em entrevista, Renato brincou que agora só quer relaxar e aproveitar a temporada.",
-      "porQueImporta": "A decisão de Renato pode afetar a continuidade e a estratégia do Grêmio na temporada seguinte.",
-      "category": "esportes",
-      "sources": [
-        {
-          "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/esportes/futebol/gremio/renato-gaucho-apos-vice-da-copa-do-brasil-quero-jogar-meu-futevolei/"
-        },
-        {
-          "name": "Metrópoles",
-          "url": "https://www.metropoles.com/esportes/renato-gaucho-abre-o-jogo-sobre-renovacao-apos-vice-na-copa-do-brasil"
-        },
-        {
-          "name": "GE",
-          "url": "https://ge.globo.com/rs/futebol/times/gremio/noticia/2026/12/06/fica-ou-nao-renato-comenta-chance-de-renovacao-com-o-gremio.ghtml"
-        }
-      ],
-      "updatedAt": "2026-12-06T23:16:40.000Z",
-      "imageUrl": "https://images.metroimg.com/2026/11/renato-gaucho-gremio-1.jpg"
-    },
-    {
-      "clusterId": "141e37e025703fe4",
-      "slug": "623aa703bb785ec7",
-      "titulo": "Leila Pereira comemora 10 títulos no Palmeiras e mira Copa Intercontinental",
-      "resumo": "A presidente do Palmeiras, Leila Pereira, celebrou a conquista da Copa do Brasil, que marcou seu décimo título no clube, e já direcionou o foco para a Copa Intercontinental no Catar. Ela destacou a importância da gestão feminina em um ambiente machista e enfatizou a ambição de conquistar um bi mundial. A presidente também descreveu detalhes da viagem de avião para o Catar e reafirmou que o objetivo principal é voltar com mais uma taça.",
-      "porQueImporta": "O sucesso da gestão feminina de Leila Pereira reforça a presença de mulheres em cargos de liderança no futebol brasileiro.",
-      "category": "geral",
-      "sources": [
-        {
-          "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/esportes/futebol/palmeiras/leila-chega-a-10-titulos-no-palmeiras-e-mira-taca-no-catar-nosso-bi/"
-        },
-        {
-          "name": "CartaCapital",
-          "url": "https://www.cartacapital.com.br/esporte/leila-detalha-sobre-a-viagem-de-aviao-para-o-catar-eles-merecem-tudo/"
-        },
-        {
-          "name": "GE",
-          "url": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/06/leila-chega-a-dez-titulos-no-palmeiras-e-mira-taca-no-catar-eu-quero-o-nosso-bi-mundial.ghtml"
-        }
-      ],
-      "updatedAt": "2026-12-06T22:41:30.000Z",
-      "imageUrl": "https://www.cartacapital.com.br/wp-content/uploads/2026/12/53468247101_b6aa18993b_o-1024x576.jpg"
-    },
-    {
-      "clusterId": "300ccb63f90def6b",
-      "slug": "a3463478dc7d934a",
-      "titulo": "Le Pen propõe aliança entre França, Itália e Espanha para reformar a UE",
-      "resumo": "Marine Le Pen, líder do RN, discursou em Roma e sugeriu que França, Itália e Espanha formem uma aliança para promover uma ampla reforma na União Europeia. Ela descreveu o bloco como ‘tecnocrático’ e pediu uma mudança em sua orientação política. O discurso ocorreu durante o festival político Atreju, organizado pelo partido governista Irmãos da Itália.",
-      "porQueImporta": "A proposta pode influenciar a dinâmica política e a estrutura da UE, afetando decisões de integração e governança europeias.",
-      "category": "mundo",
-      "sources": [
-        {
-          "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/internacional/le-pen-defende-alianca-entre-franca-italia-e-espanha-para-reforma-na-ue/"
-        },
-        {
-          "name": "Veja",
-          "url": "https://veja.abril.com.br/mundo/le-pen-propoe-alianca-com-italia-e-espanha-para-reformar-a-uniao-europeia/"
-        },
-        {
-          "name": "G1",
-          "url": "https://g1.globo.com/mundo/noticia/2026/12/06/lider-da-extrema-direita-francesa-defende-alianca-com-italia-e-espanha-para-reformar-uniao-europeia.ghtml"
-        }
-      ],
-      "updatedAt": "2026-12-06T18:49:39.000Z",
-      "imageUrl": "https://veja.abril.com.br/wp-content/uploads/2026/12/Design-sem-nome-20-1.jpg"
+      "updatedAt": "2026-12-07T11:11:22.000Z",
+      "imageUrl": "https://images.metroimg.com/2024/10/01215521/Belo-Horizonte-Eleicoes-2024.jpg"
     }
   ],
   "categorias": {
     "politica": [
       {
-        "clusterId": "b743c6679eba7066",
-        "slug": "6bb33a258ff329e4",
-        "titulo": "Lula relata cirurgia de remoção de manchas e afirma estar livre de câncer de pele",
-        "resumo": "O presidente Luiz Inácio Lula da Silva passou por blefaroplastia e remoção de cinco manchas de pele, incluindo uma lesão no braço, na véspera da transmissão ao vivo. Ele usou óculos escuros e chapéu branco durante a live, afirmando estar livre de câncer de pele. Lula também anunciou que conversará com partidos aliados para formar o governo.",
-        "porQueImporta": "A saúde do presidente e a confirmação de que ele não tem câncer de pele têm impacto direto na percepção pública e na estabilidade política.",
+        "clusterId": "a8ac45360ecdf9b0",
+        "slug": "295e54ca33d356e6",
+        "titulo": "FIFA apresenta mascote da Copa do Mundo Feminina de 2027",
+        "resumo": "A FIFA revelou a arara Zanara como mascote oficial da Copa do Mundo Feminina de 2027, que será sediada no Brasil entre junho e julho de 2028. A apresentação ocorreu no Estádio Mané Garrincha, em Brasília, durante a final da Copa do Brasil. Zanara, típica da Mata Atlântica, será usada em campanhas de engajamento e em jogos digitais. O torneio já vendeu mais de 518 mil ingressos em 24 horas.",
+        "porQueImporta": "A escolha da mascote reforça a identidade cultural brasileira e amplia o engajamento do público no maior evento feminino de futebol.",
         "category": "politica",
         "sources": [
           {
-            "name": "Veja",
-            "url": "https://veja.abril.com.br/brasil/em-live-com-janones-lula-oculos-escuros-apos-plastica-e-se-diz-livre-do-cancer-de-pele/"
+            "name": "Poder360",
+            "url": "https://www.poder360.com.br/poder-sportsmkt/fifa-anuncia-arara-zanara-como-mascote-da-copa-feminina-de-2027/"
+          },
+          {
+            "name": "CartaCapital",
+            "url": "https://www.cartacapital.com.br/esporte/fifa-revela-zanara-mascote-da-copa-do-mundo-feminina-de-2027/"
+          },
+          {
+            "name": "Exame",
+            "url": "https://exame.com/esporte/apresentada-por-marta-arara-zanara-e-a-mascote-da-copa-do-mundo-feminina-de-2027/"
+          }
+        ],
+        "updatedAt": "2026-12-07T10:39:33.000Z",
+        "imageUrl": "https://www.cartacapital.com.br/wp-content/uploads/2026/12/zanara-1024x576.jpg"
+      },
+      {
+        "clusterId": "d0dac17c37a7c8f6",
+        "slug": "b4293315d6a09afb",
+        "titulo": "Malásia retoma buscas por voo MH370",
+        "resumo": "O governo da Malásia reativou a operação de busca pelo avião MH370, que desapareceu em 2014 com 239 passageiros a bordo. A missão será conduzida pela empresa Ocean Infinity em águas profundas do sul do Oceano Índico, ao longo de 60 dias. A área de busca corresponde à região de maior probabilidade de localização da aeronave, segundo o Ministério dos Transportes.",
+        "porQueImporta": "A retomada das buscas pode trazer respostas sobre um dos maiores mistérios da aviação moderna.",
+        "category": "politica",
+        "sources": [
+          {
+            "name": "CartaCapital",
+            "url": "https://www.cartacapital.com.br/mundo/malasia-retoma-buscas-por-voo-desaparecido-em-2014/"
           },
           {
             "name": "G1",
-            "url": "https://g1.globo.com/politica/noticia/2026/12/06/de-oculos-escuros-lula-diz-que-tirou-cinco-manchas-no-corpo-e-que-esta-livre-de-cancer-de-pele.ghtml"
-          }
-        ],
-        "updatedAt": "2026-12-06T18:15:03.000Z",
-        "imageUrl": "https://veja.abril.com.br/wp-content/uploads/2026/12/Design-sem-nome-83.jpg"
-      },
-      {
-        "clusterId": "3e18c9e962d5c8b4",
-        "slug": "22cfffc795965ed5",
-        "titulo": "Lula critica Macron e Trump em live sobre carne brasileira e Mercosul",
-        "resumo": "Durante uma transmissão ao vivo com o deputado André Janones, o presidente Lula descreveu a fala de Emmanuel Macron sobre carne brasileira como \"asneira\" e criticou a postura de Donald Trump em relação ao comércio com as Filipinas. Ele também acusou os Estados Unidos de \"lambe-botas\" no Mercosul e expressou preocupação com a resistência dos países do bloco em negociar como grupo. Lula ressaltou a parceria histórica entre Brasil e França e afirmou que a crítica de Macron foi motivada pela eleição francesa.",
-        "porQueImporta": "O discurso destaca tensões diplomáticas e a posição do Brasil em relação a negociações internacionais.",
-        "category": "politica",
-        "sources": [
-          {
-            "name": "CartaCapital",
-            "url": "https://www.cartacapital.com.br/politica/lula-chama-de-asneira-fala-de-macron-sobre-carne-brasileira-e-critica-lambe-botas-dos-eua-no-mercosul/"
+            "url": "https://g1.globo.com/mundo/noticia/2026/12/07/malasia-confirma-retomada-buscas-voo-mh370.ghtml"
           },
           {
-            "name": "G1",
-            "url": "https://g1.globo.com/politica/noticia/2026/12/06/lula-mercosul-trump-macron-live.ghtml"
+            "name": "CNN Brasil",
+            "url": "https://www.cnnbrasil.com.br/internacional/voo-mh370-malasia-retoma-buscas-por-aviao-desaparecido-ha-12-anos/"
           }
         ],
-        "updatedAt": "2026-12-06T16:26:29.000Z",
-        "imageUrl": "https://www.cartacapital.com.br/wp-content/uploads/2026/12/captura-de-tela-2026-12-06-114623.png.jpg"
+        "updatedAt": "2026-12-07T09:43:29.000Z",
+        "imageUrl": "https://www.cartacapital.com.br/wp-content/uploads/2026/12/AFP__20261207__D9P87G3__v2__MidRes__FilesMalaysiaAviationMh370.jpg"
       },
       {
-        "clusterId": "dd95093d37ae7f1e",
-        "slug": "0c90fd2be72facb9",
-        "titulo": "Pan Am busca autorização para voos fretados em 2027",
-        "resumo": "A companhia aérea Pan Am, que encerrou suas atividades há 35 anos, solicitou ao governo dos EUA permissão para operar voos fretados domésticos e internacionais. O plano prevê o retorno em 2027 com apenas um avião em operação. A empresa pretende usar o serviço de fretamento como forma de reintroduzir a marca no mercado. A autorização ainda está em análise pelas autoridades americanas.",
-        "porQueImporta": "Reabre a possibilidade de retorno de uma marca histórica ao setor aéreo americano.",
+        "clusterId": "13773be36b720711",
+        "slug": "fd58d80a6b531bfb",
+        "titulo": "Congresso aprova R$ 360 milhões para Defesa Civil",
+        "resumo": "O Congresso aprovou um crédito de R$ 360 milhões destinado à Defesa Civil, conforme proposta do governo. O montante será usado para fortalecer a capacidade de resposta a desastres naturais. A expectativa é que o investimento beneficie até três milhões de pessoas.",
+        "porQueImporta": "A medida amplia recursos para prevenção e mitigação de riscos naturais no país.",
         "category": "politica",
         "sources": [
           {
             "name": "Poder360",
-            "url": "https://www.poder360.com.br/poder-infra/pan-am-planeja-voltar-a-operar-em-2027-com-so-um-aviao-e-voos-fretados/"
+            "url": "https://www.poder360.com.br/poder-congresso/congresso-promulga-credito-de-r-360-mi-para-defesa-civil/"
           }
         ],
-        "updatedAt": "2026-12-07T00:00:37.000Z"
+        "updatedAt": "2026-12-07T11:11:50.000Z"
       },
       {
-        "clusterId": "c379c3f31be9c717",
-        "slug": "b657c3e8064e559d",
-        "titulo": "Prefeitura de São Luís pede extinção de ação contra estátua da Havan",
-        "resumo": "A prefeitura de São Luís solicitou a extinção de uma ação judicial que questionava a instalação de uma estátua da Havan na cidade. O pedido foi motivado pelo apoio do governador eleito do Maranhão, Eduardo Braide, que defendeu a empresa após um empresário anunciar o fechamento de uma loja na capital. A medida visa proteger a imagem e os interesses da Havan na região.",
-        "porQueImporta": "A decisão pode influenciar a relação entre o poder público e grandes empresas no estado.",
+        "clusterId": "718821187a1032bf",
+        "slug": "4e35dfd99f637828",
+        "titulo": "Ministro do Centrão não terá \"vida própria\", diz Teresa Leitão",
+        "resumo": "Teresa Leitão, líder do governo no Senado, afirmou que os ministros escolhidos para a Esplanada não terão autonomia individual, mas devem seguir o programa de Lula. Ela destacou que o compromisso dos cargos será alinhado ao projeto do presidente. A declaração reforça a expectativa de coesão entre o Executivo e o Senado.",
+        "porQueImporta": "A posição indica a intenção de manter controle centralizado sobre a composição do governo.",
         "category": "politica",
         "sources": [
           {
             "name": "Poder360",
-            "url": "https://www.poder360.com.br/poder-justica/prefeitura-de-sao-luis-pede-extincao-de-acao-contra-estatua-da-havan/"
+            "url": "https://www.poder360.com.br/poder-congresso/ministro-do-centrao-nao-tera-vida-propria-diz-teresa-leitao/"
           }
         ],
-        "updatedAt": "2026-12-06T23:49:05.000Z"
+        "updatedAt": "2026-12-07T10:52:56.000Z"
       },
       {
-        "clusterId": "e41b7c9733731423",
-        "slug": "d5101dd970ba449b",
-        "titulo": "Abel Ferreira destaca importância de todos no clube e afirma ser competidor",
-        "resumo": "O técnico Abel Ferreira ressaltou a relevância de cada membro do clube, desde jogadores até a diretoria, enfatizando a estrutura e a mentalidade competitiva do time. Ele destacou que todos contribuem para o sucesso e que a equipe busca constantemente a vitória. A mensagem reforça a união e o comprometimento dentro da organização.",
-        "porQueImporta": "O comentário reforça a cultura de equipe e a busca por resultados, fatores críticos para o desempenho do clube.",
+        "clusterId": "73e743c03969933a",
+        "slug": "2fd2afc27c152ce5",
+        "titulo": "Zelensky confirma encontro com Putin se Lula organizar reunião",
+        "resumo": "O presidente ucraniano Volodymyr Zelensky afirmou que participará de um encontro com o presidente russo Vladimir Putin caso o presidente brasileiro Lula promova uma reunião entre os dois. Zelensky ressaltou a importância da influência do Brasil na diplomacia internacional e exigiu que Moscou respeite a soberania ucraniana, recusando a ideia de ceder território. Ele também pediu que o Brasil exerça pressão sobre a Rússia para garantir a paz na região.",
+        "porQueImporta": "O acordo pode influenciar a dinâmica de negociações de paz entre Ucrânia e Rússia.",
+        "category": "politica",
+        "sources": [
+          {
+            "name": "Poder360",
+            "url": "https://www.poder360.com.br/poder-internacional/zelensky-diz-que-ira-a-encontro-com-putin-se-lula-organizar-reuniao/"
+          }
+        ],
+        "updatedAt": "2026-12-07T10:37:42.000Z"
+      },
+      {
+        "clusterId": "f9482de377037f05",
+        "slug": "5997d149b129ae47",
+        "titulo": "Bolo de brigadeiro como sobremesa para festas de fim de ano",
+        "resumo": "O bolo de brigadeiro é apresentado como uma sobremesa que agrada a todas as idades, com textura macia e úmida e cobertura cremosa e granulado. A receita é indicada para encerrar a ceia das festas de fim de ano. A postagem oferece instruções para preparar o bolo, destacando sua popularidade e facilidade de preparo.",
+        "porQueImporta": "É uma opção prática e apreciada para quem busca sobremesas festivas.",
         "category": "politica",
         "sources": [
           {
             "name": "CartaCapital",
-            "url": "https://www.cartacapital.com.br/esporte/abel-ferreira-lembra-da-importancia-de-todos-no-clube-e-diz-que-e-competidor/"
+            "url": "https://www.cartacapital.com.br/receitas/bolo-de-brigadeiro-aprenda-a-preparar-essa-sobremesa-para-as-festas-de-fim-de-ano/"
           }
         ],
-        "updatedAt": "2026-12-06T22:55:36.000Z",
-        "imageUrl": "https://www.cartacapital.com.br/wp-content/uploads/2026/12/04102026_cg_palmeiras_3243_14-aspect-ratio-512-320-1.jpeg"
+        "updatedAt": "2026-12-07T10:03:01.000Z"
       },
       {
-        "clusterId": "0474ce47093f8bc5",
-        "slug": "f6d0094aaa5b0f3d",
-        "titulo": "Aumento de preço do cigarro pode favorecer produto clandestino",
-        "resumo": "O Ministério Público defendeu no STF a rejeição de ação do PRD que questiona a política de preços mínimos do tabaco no Brasil. A defesa argumenta que o aumento de preço pode incentivar o mercado clandestino. O caso envolve a atuação da AGU e a discussão sobre a eficácia da política de preços mínimos.",
-        "porQueImporta": "O resultado pode afetar a arrecadação de impostos e a saúde pública no país.",
-        "category": "politica",
-        "sources": [
-          {
-            "name": "Poder360",
-            "url": "https://www.poder360.com.br/poder-justica/aumento-de-preco-do-cigarro-pode-favorecer-produto-clandestino-diz-agu/"
-          }
-        ],
-        "updatedAt": "2026-12-06T22:41:10.000Z"
-      },
-      {
-        "clusterId": "365ba4fccc43b661",
-        "slug": "64639ea00590777c",
-        "titulo": "Lula, 81 anos, enfrenta problemas de saúde",
-        "resumo": "O presidente Lula, de 81 anos, é o mais velho a ocupar o Planalto. Ele retirou uma lesão no braço e realizou cirurgia nas pálpebras. Seu histórico inclui câncer e infecção por covid-19.",
-        "porQueImporta": "A saúde do chefe de Estado pode afetar a estabilidade política e a continuidade das políticas públicas.",
-        "category": "politica",
-        "sources": [
-          {
-            "name": "Poder360",
-            "url": "https://www.poder360.com.br/poder-governo/conheca-os-problemas-de-saude-enfrentados-por-lula-de-81-anos/"
-          }
-        ],
-        "updatedAt": "2026-12-06T22:38:16.000Z"
-      },
-      {
-        "clusterId": "7d644f5f48e492b1",
-        "slug": "2c2349f5675ac300",
-        "titulo": "Arthur comemora título do Palmeiras e destaca importância da base",
-        "resumo": "Arthur, lateral esquerdo do Palmeiras, comemorou o título da Copa do Brasil e ressaltou que foi o jogador mais jovem da partida. Ele destacou o trabalho do clube com a base como fundamental para a formação de jogadores. O atleta enfatizou que o investimento na base traz resultados concretos no campo.",
-        "porQueImporta": "O comentário reforça a importância do desenvolvimento de talentos internos para o sucesso do clube.",
+        "clusterId": "9758d7f5ae6adb4d",
+        "slug": "00d3120d8fe76d73",
+        "titulo": "Tarot e horóscopo de segunda-feira 07/12/2026",
+        "resumo": "Segundo o tarot, a segunda-feira traz renovação de expectativas, surgimento de oportunidades e necessidade de direcionar esforços conscientemente, com cartas que favorecem criatividade e novos projetos. O horóscopo indica que o movimento dos astros favorecerá troca de ideias e resolução de pendências, mas pode gerar inquietação mental e dificuldade em lidar com opiniões divergentes. Ambas as previsões apontam para um dia de potencial de crescimento, mas exigindo atenção à gestão emocional.",
+        "porQueImporta": "Essas previsões podem influenciar decisões pessoais e profissionais dos leitores.",
         "category": "politica",
         "sources": [
           {
             "name": "CartaCapital",
-            "url": "https://www.cartacapital.com.br/esporte/arthur-comemora-titulo-do-palmeiras-e-destaca-importancia-da-base-na-formacao-de-jogadores/"
+            "url": "https://www.cartacapital.com.br/astrologia/tarot-do-dia-previsao-para-os-12-signos-em-07-12-2026/"
           }
         ],
-        "updatedAt": "2026-12-06T22:07:57.000Z",
-        "imageUrl": "https://www.cartacapital.com.br/wp-content/uploads/2026/12/a28ef46c-634c-471f-bd59-9e7d9e2a4366-1024x684.jpeg"
+        "updatedAt": "2026-12-07T10:02:54.000Z",
+        "imageUrl": "https://www.cartacapital.com.br/wp-content/uploads/2026/12/aries-51-1024x683.png"
+      },
+      {
+        "clusterId": "7c6bec54b5dc0543",
+        "slug": "92ff0d4028081516",
+        "titulo": "Governador renuncia para assumir cadeira no TCE",
+        "resumo": "O governador deixou o cargo para que o presidente da Assembleia, na linha de sucessão, o indicasse a uma vaga vitalícia no Tribunal de Contas. O partido PSDB pretende recorrer ao STF para impedir a nomeação.",
+        "porQueImporta": "A decisão pode alterar a composição do tribunal e gerar disputa partidária.",
+        "category": "politica",
+        "sources": [
+          {
+            "name": "CartaCapital",
+            "url": "https://www.cartacapital.com.br/politica/governador-de-al-renuncia-para-assumir-cadeira-no-tce-psdb-vai-ao-stf-para-barrar-nomeacao/"
+          }
+        ],
+        "updatedAt": "2026-12-07T09:51:10.000Z",
+        "imageUrl": "https://www.cartacapital.com.br/wp-content/uploads/2026/12/166548625963454db383bcb_1665486259_3x2_md.jpg"
       }
     ],
     "economia": [
       {
-        "clusterId": "38c68d9a587ee193",
-        "slug": "f4001b3e14c32b7e",
-        "titulo": "Milei critica Lula e acusa política protecionista do Brasil",
-        "resumo": "O presidente argentino Javier Milei voltou a criticar o presidente brasileiro Lula em suas redes sociais, alegando que a política de Lula é protecionista e prejudica o Mercosul em favor de aliados. Milei afirmou que o Brasil pretende impor medidas que afetam negativamente o bloco. A crítica faz parte de uma série de tensões diplomáticas entre os dois países desde julho.",
-        "porQueImporta": "A postura de Milei pode intensificar a tensão entre Argentina e Brasil, afetando relações comerciais e políticas no Mercosul.",
+        "clusterId": "ab3fc80aee920e3f",
+        "slug": "995dc10627eea244",
+        "titulo": "Aposta simples de Brejo Santo, Ceará, ganha R$ 128 milhões na Mega-Sena",
+        "resumo": "Uma aposta de R$ 6 feita em Brejo Santo, Ceará, acertou as seis dezenas do concurso 3.095 da Mega-Sena, recebendo o prêmio de R$ 128.180.747,88. O sorteio ocorreu em São Paulo e o valor acumulado após dez concursos sem ganhador foi pago ao vencedor. A cidade tem 51.090 habitantes, o que equivaleria a cerca de R$ 2.508 por morador se o prêmio fosse dividido igualmente.",
+        "porQueImporta": "Ilustra o impacto econômico de um prêmio de loteria em uma comunidade pequena.",
         "category": "economia",
         "sources": [
           {
-            "name": "InfoMoney",
-            "url": "https://www.infomoney.com.br/mundo/milei-volta-a-criticar-lula-em-suas-redes-sociais/"
+            "name": "G1",
+            "url": "https://g1.globo.com/ce/ceara/noticia/2026/12/07/premio-de-r-128-milhoes-da-mega-sena-daria-r-25-mil-para-cada-morador-da-cidade-do-apostador.ghtml"
           },
           {
-            "name": "Exame",
-            "url": "https://exame.com/mundo/milei-volta-a-criticar-lula-e-diz-que-politica-do-brasil-e-protecionista-e-prejudica-mercosul/"
-          }
-        ],
-        "updatedAt": "2026-12-06T22:33:00.000Z",
-        "imageUrl": "https://www.infomoney.com.br/wp-content/uploads/2026/09/2026-09-23T153541Z_807038525_RC23PNANFL5E_RTRMADP_3_UN-ASSEMBLY.jpg?fit=300%2C200&amp;quality=70&amp;strip=all"
-      },
-      {
-        "clusterId": "dae42c34d547f593",
-        "slug": "995dc10627eea244",
-        "titulo": "Mega-Sena 3095 pode pagar R$ 130 milhões neste domingo",
-        "resumo": "O concurso 3.095 da Mega-Sena, que será realizado às 11h de domingo em São Paulo, pode render um prêmio de R$ 130 milhões para quem acertar as seis dezenas. O valor acumulou após o concurso anterior, em que não houve ganhador na faixa principal. Apostadores devem registrar suas apostas até às 20h do mesmo dia. O sorteio será transmitido ao vivo pelo canal do g1 no YouTube e no site da Caixa.",
-        "porQueImporta": "O valor acumulado representa uma oportunidade significativa para os apostadores e reflete a popularidade contínua da Mega-Sena.",
-        "category": "economia",
-        "sources": [
+            "name": "Veja",
+            "url": "https://veja.abril.com.br/brasil/resultado-da-mega-sena-confira-os-numeros-sorteados-no-concurso-3095/"
+          },
           {
             "name": "Exame",
             "url": "https://exame.com/invest/minhas-financas/aposta-de-r-6-no-interior-do-ceara-leva-sozinha-r-128-milhoes-da-mega-sena/"
-          },
-          {
-            "name": "G1",
-            "url": "https://g1.globo.com/loterias/mega-sena/noticia/2026/12/06/mega-sena-3095-confira-os-numeros-sorteados.ghtml"
           }
         ],
-        "updatedAt": "2026-12-06T18:26:56.000Z",
+        "updatedAt": "2026-12-07T10:28:36.000Z",
         "imageUrl": "https://s2-g1.glbimg.com/qy4fKjxagQL_B-wFUYEdO2hUGeg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2022/j/P/SWmVpCSYe2ZiGlHFWwmQ/mega.jpeg"
       },
       {
-        "clusterId": "ce0c54d951e83410",
-        "slug": "7b67ed07ebb9178a",
-        "titulo": "Lula planeja anunciar novos ministros nesta semana",
-        "resumo": "O presidente Luiz Inácio Lula da Silva informou que iniciará a formação da nova Esplanada dos Ministérios nesta semana, após conversar com partidos aliados e o PT. Ele já indicou Geraldo Alckmin para o Ministério da Segurança e Luiz Carlos Trabuco para o Ministério da Fazenda. O objetivo é concluir as mudanças antes do final do ano, mantendo o compromisso de não cortar investimentos em Saúde e Educação.",
-        "porQueImporta": "A composição do governo influencia diretamente nas políticas públicas e na estabilidade institucional.",
+        "clusterId": "9c4a41627b36ba79",
+        "slug": "a1780d8fffeac2ae",
+        "titulo": "Novo pacote fiscal, Focus e PIB europeu movimentam mercado",
+        "resumo": "O governo deve enviar ao Senado uma nova etapa do ajuste fiscal, enquanto o Boletim Focus apresenta projeções de mercado que antecedem a decisão do Copom. O pacote fiscal inclui medidas para equilibrar as contas públicas. O PIB europeu mostrou variações que influenciam a percepção de crescimento global.",
+        "porQueImporta": "Esses indicadores orientam decisões de investimento e políticas monetárias.",
         "category": "economia",
         "sources": [
           {
             "name": "InfoMoney",
-            "url": "https://www.infomoney.com.br/politica/lula-diz-que-nao-havera-cortes-na-saude-e-na-educacao-as-vesperas-de-ajuste-fiscal/"
+            "url": "https://www.infomoney.com.br/mercados/novo-pacote-fiscal-focus-pib-europa-071222026/"
           },
           {
             "name": "Exame",
-            "url": "https://exame.com/brasil/lula-quer-taxa-de-investimento-de-21-do-pib-e-diz-que-anunciara-ministros-nesta-semana/"
+            "url": "https://exame.com/invest/mercados/ibovespa-hoje-07-12-2026/"
           }
         ],
-        "updatedAt": "2026-12-06T18:11:41.000Z",
-        "imageUrl": "https://www.infomoney.com.br/wp-content/uploads/2026/11/475236747.jpg?fit=300%2C200&amp;quality=70&amp;strip=all"
+        "updatedAt": "2026-12-07T08:55:59.000Z",
+        "imageUrl": "https://www.infomoney.com.br/wp-content/uploads/2025/12/2025-12-19T194841Z_1_LYNXMPELBI18L_RTROPTP_4_BRAZIL.jpg?fit=300%2C208&amp;quality=70&amp;strip=all"
       },
       {
-        "clusterId": "ab960d452538ac21",
-        "slug": "f4eb461b12bc0ce0",
-        "titulo": "Governo leva Força Nacional do SUS a 86 aldeias e amplia combate ao fogo no Pará",
-        "resumo": "O governo mobilizou brigadistas, aviões-tanque, cestas de alimentos e reforço policial em 86 aldeias do Pará para combater incêndios. Sete ministérios se reuniram em Santarém para definir as próximas etapas da operação. A ação visa proteger comunidades e ecossistemas da região.",
-        "porQueImporta": "A iniciativa fortalece a resposta a incêndios e a assistência às populações rurais, mitigando riscos ambientais e sociais.",
-        "category": "economia",
-        "sources": [
-          {
-            "name": "Exame",
-            "url": "https://exame.com/esg/governo-leva-forca-nacional-do-sus-a-86-aldeias-e-amplia-combate-ao-fogo-no-para/"
-          }
-        ],
-        "updatedAt": "2026-12-06T20:09:27.000Z"
-      },
-      {
-        "clusterId": "d14adb678f27c1b2",
-        "slug": "7b000569f1ebaf8d",
-        "titulo": "Calendário econômico destaca decisões de juros no Brasil e nos EUA",
-        "resumo": "A semana apresenta decisões de juros como foco principal, com o Banco Central do Brasil e o Federal Reserve programados para anunciar suas políticas monetárias. Os investidores devem observar as expectativas de aumento ou manutenção das taxas, que influenciarão os mercados de renda fixa e cambial. Além disso, outras decisões de bancos centrais globais podem impactar a volatilidade do mercado.",
-        "porQueImporta": "Decisões de juros moldam a direção dos mercados financeiros e afetam o custo de crédito e a inflação.",
+        "clusterId": "f2e40a80a411a26b",
+        "slug": "ab1a4fc788971c0f",
+        "titulo": "Neoenergia vence três projetos em leilão de baterias",
+        "resumo": "A Neoenergia obteve três novos projetos no leilão de baterias realizado na última sexta-feira. Os contratos aumentam a capacidade de armazenamento de energia da empresa, contribuindo para a diversificação de sua matriz elétrica. O resultado demonstra a competitividade da companhia no mercado de soluções de armazenamento.",
+        "porQueImporta": "A conquista reforça a posição da Neoenergia como player relevante na transição energética e na expansão de infraestrutura de armazenamento no Brasil.",
         "category": "economia",
         "sources": [
           {
             "name": "InfoMoney",
-            "url": "https://www.infomoney.com.br/mercados/calendario-economico-decisao-de-juros-no-brasil-e-nos-eua-e-destaque-da-semana/"
+            "url": "https://www.infomoney.com.br/mercados/neoenergia-conquista-3-projetos-em-leiloes-de-baterias/"
           }
         ],
-        "updatedAt": "2026-12-06T20:00:00.000Z",
-        "imageUrl": "https://www.infomoney.com.br/wp-content/uploads/2026/09/Federal-Reserve.jpg?fit=300%2C193&amp;quality=70&amp;strip=all"
+        "updatedAt": "2026-12-07T11:11:11.000Z",
+        "imageUrl": "https://www.infomoney.com.br/wp-content/uploads/2025/06/Neoenergia_Chafariz_Aerogeradores_Foto-Neoenergia.jpg?fit=300%2C225&amp;quality=70&amp;strip=all"
       },
       {
-        "clusterId": "099c4ffea299717c",
-        "slug": "c614cde8c8771014",
-        "titulo": "Filhos de Bolsonaro criticam aliados após Nikolas deixar de segui-los nas redes",
-        "resumo": "Os filhos de Jair Bolsonaro, Carlos, Eduardo e Flávio, publicaram nas redes sociais críticas a políticos de direita que, segundo eles, tentam se desvincular do legado do ex-presidente. A crítica surgiu depois que Nikolas Bolsonaro deixou de seguir esses políticos em suas contas digitais. A mensagem foi direcionada a figuras que, na visão dos filhos, mantêm posições alinhadas ao legado bolsonarista.",
-        "porQueImporta": "Mostra a tensão interna dentro do grupo político de Bolsonaro e a preocupação em manter a identidade ideológica.",
+        "clusterId": "d5e129d04ac2a70a",
+        "slug": "389921488357d927",
+        "titulo": "Ibovespa hoje: índices futuros dos EUA operam mistos enquanto dólar e juros se movimentam",
+        "resumo": "O Ibovespa registrou variação moderada, refletindo a volatilidade dos mercados globais. Os índices futuros dos Estados Unidos apresentaram desempenho misto, com ganhos em alguns setores e perdas em outros. O dólar continuou em leve alta, influenciado por expectativas de política monetária. As taxas de juros no Brasil também tiveram impacto, com ajustes recentes no cenário de crédito.",
+        "porQueImporta": "O comportamento desses indicadores afeta decisões de investimento e a economia brasileira.",
         "category": "economia",
         "sources": [
           {
             "name": "InfoMoney",
-            "url": "https://www.infomoney.com.br/politica/filhos-bolsonaro-criticas-aliados-atritos-nikolas-ferreira/"
+            "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-07122026/"
           }
         ],
-        "updatedAt": "2026-12-06T19:47:28.000Z",
-        "imageUrl": "https://www.infomoney.com.br/wp-content/uploads/2026/10/Bolsonaros-1024x614-1.webp?fit=300%2C180&amp;quality=70&amp;strip=all"
+        "updatedAt": "2026-12-07T10:57:40.000Z",
+        "imageUrl": "https://www.infomoney.com.br/wp-content/uploads/2026/11/Ibovespa-ao-vivo-28.jpeg?fit=300%2C200&amp;quality=70&amp;strip=all"
       },
       {
-        "clusterId": "8224be23a4c3f03b",
-        "slug": "d90ae2b9c5b3bf63",
-        "titulo": "Fundos buscam proteção de longo prazo em meio à turbulência nas ações de IA",
-        "resumo": "Gestores de fundos estão recorrendo a opções com vencimentos mais longos para proteger seus portfólios diante da volatilidade nas ações de inteligência artificial. A incerteza em torno da Nvidia, das relações entre Estados Unidos e China e dos investimentos em IA tem impulsionado essa estratégia. A escolha por prazos mais extensos visa reduzir a exposição a oscilações de curto prazo.",
-        "porQueImporta": "A estratégia reflete a preocupação dos investidores com a estabilidade de ativos de IA em um cenário geopolítico e tecnológico incerto.",
+        "clusterId": "daf7cf36684bedf6",
+        "slug": "1bb4ced11c3d805d",
+        "titulo": "Iguatemi capta R$640 milhões via CRI",
+        "resumo": "A empresa Iguatemi (IGTI11) levantou R$640 milhões por meio de um Certificado de Recebíveis Imobiliários (CRI). O valor será destinado ao custeio de despesas imobiliárias futuras, tanto diretas quanto indiretas, relacionadas ao desenvolvimento de seus projetos. A operação representa uma forma de financiamento estruturado para a companhia.",
+        "porQueImporta": "A captação amplia recursos para a expansão e manutenção das atividades imobiliárias da Iguatemi, fortalecendo sua posição no mercado.",
         "category": "economia",
         "sources": [
           {
             "name": "InfoMoney",
-            "url": "https://www.infomoney.com.br/mercados/hedge-funds-volatilidade-acoes-ia-2027/"
+            "url": "https://www.infomoney.com.br/mercados/iguatemi-igti11-capta-r-640-milhoes-via-cri/"
           }
         ],
-        "updatedAt": "2026-12-06T19:21:59.000Z",
-        "imageUrl": "https://www.infomoney.com.br/wp-content/uploads/2026/12/Volatilidade-Digital-em-Neon.jpg?fit=300%2C169&amp;quality=70&amp;strip=all"
+        "updatedAt": "2026-12-07T10:36:05.000Z",
+        "imageUrl": "https://www.infomoney.com.br/wp-content/uploads/2024/06/shopping-jkiguatemi-2.jpg?fit=300%2C225&amp;quality=70&amp;strip=all"
       },
       {
-        "clusterId": "1413c721ee6c3518",
-        "slug": "495d4823f8c9be4a",
-        "titulo": "CCXP busca recuperar público e atingir R$ 1 bilhão de receita até 2030",
-        "resumo": "O festival CCXP recuperou a presença de público após a pandemia e mantém a meta de gerar R$ 1 bilhão em receita até 2030. O diretor de produto afirmou que a venda do evento não está nos planos, mas a organização continua em diálogo com parceiros globais. A empresa permanece atenta às tendências do mercado para garantir o crescimento sustentável.",
-        "porQueImporta": "O sucesso financeiro e a expansão internacional do CCXP refletem a importância da cultura geek como motor econômico no Brasil.",
+        "clusterId": "a7e1ca22318bac1a",
+        "slug": "a59732a57d0610f9",
+        "titulo": "Camil cancela ações em tesouraria e aprova novo programa de recompra",
+        "resumo": "A companhia Camil (CAML3) aprovou a cancelamento de 8,9 milhões de ações ordinárias que estavam em tesouraria. O cancelamento reduz o número de ações em circulação. Em seguida, a empresa aprovou um novo programa de recompra de ações. O programa visa fortalecer a estrutura de capital da companhia.",
+        "porQueImporta": "A redução de ações em circulação pode aumentar o lucro por ação e sinalizar confiança na valorização da empresa.",
         "category": "economia",
         "sources": [
           {
-            "name": "Exame",
-            "url": "https://exame.com/pop/ccxp26-festival-recupera-publico-mira-r-1-bilhao-e-esta-atento-ao-mercado/"
+            "name": "InfoMoney",
+            "url": "https://www.infomoney.com.br/mercados/camil-caml3-cancela-acoes-em-tesouraria-e-aprova-novo-programa-de-recompra/"
           }
         ],
-        "updatedAt": "2026-12-06T19:12:02.000Z"
+        "updatedAt": "2026-12-07T10:16:05.000Z",
+        "imageUrl": "https://www.infomoney.com.br/wp-content/uploads/2024/05/Captura-de-tela-2024-05-17-192339.png?fit=300%2C173&amp;quality=70&amp;strip=all"
+      },
+      {
+        "clusterId": "53d9a9b1caa5273b",
+        "slug": "4eb0047bbd858183",
+        "titulo": "Dólar sustenta alta e mira 5.800 pontos",
+        "resumo": "O contrato minidólar avançou 0,69% no último pregão, permanecendo acima das principais médias móveis. Para manter a tendência de alta, o dólar precisa superar barreiras próximas aos 5.800 pontos. A análise destaca que a alta atual está sustentada, mas a resistência ainda é um fator crítico.",
+        "porQueImporta": "O desempenho do minidólar influencia diretamente as operações de câmbio e os custos de importação no Brasil.",
+        "category": "economia",
+        "sources": [
+          {
+            "name": "InfoMoney",
+            "url": "https://www.infomoney.com.br/mercados/minidolar-hoje-futuro-do-dolar-wdof27-07122026/"
+          }
+        ],
+        "updatedAt": "2026-12-07T10:07:00.000Z",
+        "imageUrl": "https://www.infomoney.com.br/wp-content/uploads/2026/12/Grafico-de-15-min-do-MINIDOLAR-04.12.2026.jpeg?fit=300%2C152&amp;quality=70&amp;strip=all"
+      },
+      {
+        "clusterId": "c7b7c4f5cd0b13e3",
+        "slug": "b2682b4d628ff916",
+        "titulo": "Mini-índice WINZ26 pode abrir caminho para mais quedas após perda de 170 mil pontos",
+        "resumo": "O mini-índice WINZ26 permanece lateralizado depois de uma sequência de quedas, mas continua sob pressão vendedora no curto prazo devido a médias móveis descendentes. A perda de 170 mil pontos pode sinalizar a abertura de um caminho para novas baixas. Os analistas observam que o índice pode continuar a oscilar em torno de níveis de suporte e resistência próximos.",
+        "porQueImporta": "A evolução do mini-índice influencia decisões de traders e pode afetar o mercado de futuros de índices.",
+        "category": "economia",
+        "sources": [
+          {
+            "name": "InfoMoney",
+            "url": "https://www.infomoney.com.br/mercados/mini-indice-hoje-futuro-ibovespa-winz26-07122026/"
+          }
+        ],
+        "updatedAt": "2026-12-07T10:05:00.000Z",
+        "imageUrl": "https://www.infomoney.com.br/wp-content/uploads/2026/12/Grafico-de-15-min-do-MINI-INDICE-04.12.2026.jpeg?fit=300%2C151&amp;quality=70&amp;strip=all"
       }
     ],
     "mundo": [
       {
-        "clusterId": "300ccb63f90def6b",
-        "slug": "a3463478dc7d934a",
-        "titulo": "Le Pen propõe aliança entre França, Itália e Espanha para reformar a UE",
-        "resumo": "Marine Le Pen, líder do RN, discursou em Roma e sugeriu que França, Itália e Espanha formem uma aliança para promover uma ampla reforma na União Europeia. Ela descreveu o bloco como ‘tecnocrático’ e pediu uma mudança em sua orientação política. O discurso ocorreu durante o festival político Atreju, organizado pelo partido governista Irmãos da Itália.",
-        "porQueImporta": "A proposta pode influenciar a dinâmica política e a estrutura da UE, afetando decisões de integração e governança europeias.",
+        "clusterId": "e5e898c118acacd8",
+        "slug": "c49ffe77cc402988",
+        "titulo": "Gadi Eisenkot anuncia formação de coalizão que pode substituir Netanyahu",
+        "resumo": "O ex-chefe do Estado-Maior das Forças Armadas, Gadi Eisenkot, informou ao presidente Isaac Herzog que conseguiu apoio suficiente para formar um governo de minoria. A proposta depende de uma votação de confiança no Knesset, que pode levar à destituição de Benjamin Netanyahu após 18 anos no cargo. O apoio de partidos árabes é considerado crucial para a maioria parlamentar. Netanyahu já criticou a iniciativa, alegando que seria controlada por inimigos do Estado.",
+        "porQueImporta": "A mudança de liderança pode alterar a política interna e externa de Israel.",
         "category": "mundo",
         "sources": [
+          {
+            "name": "DW Brasil",
+            "url": "https://www.dw.com/pt-br/quem-é-o-ex-general-que-pode-se-tornar-o-novo-premiê-de-israel/a-80155719?maca=bra-rss-br-all-1030-rdf"
+          },
+          {
+            "name": "BBC Brasil",
+            "url": "https://www.bbc.com/portuguese/articles/cxe8r9gmj699o?at_medium=RSS&at_campaign=rss"
+          },
           {
             "name": "CNN Brasil",
-            "url": "https://www.cnnbrasil.com.br/internacional/le-pen-defende-alianca-entre-franca-italia-e-espanha-para-reforma-na-ue/"
-          },
-          {
-            "name": "Veja",
-            "url": "https://veja.abril.com.br/mundo/le-pen-propoe-alianca-com-italia-e-espanha-para-reformar-a-uniao-europeia/"
+            "url": "https://www.cnnbrasil.com.br/internacional/quem-e-gadi-eisenkot-o-general-que-tenta-tirar-netanyahu-do-poder/"
           },
           {
             "name": "G1",
-            "url": "https://g1.globo.com/mundo/noticia/2026/12/06/lider-da-extrema-direita-francesa-defende-alianca-com-italia-e-espanha-para-reformar-uniao-europeia.ghtml"
+            "url": "https://g1.globo.com/mundo/noticia/2026/12/07/netanyahu-critica-coalizao-eisenkot-acusa-se-unir-a-inimigos-de-israel.ghtml"
+          },
+          {
+            "name": "CartaCapital",
+            "url": "https://www.cartacapital.com.br/mundo/eisenkot-anuncia-governo-de-emergencia-e-vai-ao-parlamento-para-substituir-netanyahu-em-israel/"
+          },
+          {
+            "name": "Exame",
+            "url": "https://exame.com/mundo/eisenkot-anuncia-que-tem-votos-para-formar-novo-governo-em-israel/"
           }
         ],
-        "updatedAt": "2026-12-06T18:49:39.000Z",
-        "imageUrl": "https://veja.abril.com.br/wp-content/uploads/2026/12/Design-sem-nome-20-1.jpg"
+        "updatedAt": "2026-12-07T10:22:00.000Z",
+        "imageUrl": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f5eb/live/f8c86150-db59-11f1-a701-fddedf244c16.png"
       },
       {
-        "clusterId": "1e5876b269e6d050",
-        "slug": "c350be884feffaa1",
-        "titulo": "Educação, trabalho e circulação: relembre como o Talibã restringiu a vida das mulheres no Afeganistão",
-        "resumo": "Afeganistão: o que se sabe sobre a suposta substituição de nomes de mulheres afegãs Meninas foram proibidas de frequentar escolas e universidades, mulheres perderam o direito de trabalhar em diversas áreas e até atividades cotidianas, como ir a parques, academias e salões de beleza, passaram a ser proibidas no Afeganistão. Desde que o Talibã retomou o poder, em agosto de 2021, o grupo fundamentalista impôs uma série de decretos que restringiram a presença feminina na sociedade e reduziram a autonomia das mulheres em praticamente todas as esferas da vida. (Veja mais abaixo) ✅ Siga o canal de…",
-        "porQueImporta": "",
+        "clusterId": "a06895f7da579f6c",
+        "slug": "a336d75829fd3f60",
+        "titulo": "Chefe da CIA comenta suspeitas de espionagem envolvendo ex-parceira de CEO da Nvidia",
+        "resumo": "John Ratcliffe, diretor da CIA, afirmou que cidadãos chineses são obrigados por lei a colaborar com os serviços de inteligência do país. Ele não confirmou que Alice Huang tenha repassado informações da Nvidia a Pequim, mas mencionou a possibilidade de vínculo com a espionagem chinesa. A declaração foi feita durante o Fórum de Defesa Nacional Reagan, após questionamentos sobre o caso. A situação envolve a ex-parceira de Jensen Huang, que teria ligações com a Megaspeed e com autoridades americanas.",
+        "porQueImporta": "A alegação pode afetar a reputação da Nvidia e levantar questões de segurança nacional nos EUA.",
         "category": "mundo",
         "sources": [
           {
-            "name": "CNN Brasil",
-            "url": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/ativistas-afegas-protestam-em-sao-paulo-contra-apartheid-de-genero/"
+            "name": "Olhar Digital",
+            "url": "https://olhardigital.com.br/2026/12/06/pro/quem-e-kang-wei-marido-de-alice-huang-e-peca-central-do-escandalo-da-nvidia/"
           },
           {
             "name": "G1",
-            "url": "https://g1.globo.com/mundo/noticia/2026/12/05/educacao-trabalho-e-circulacao-relembre-como-o-taliba-restringiu-a-vida-das-mulheres-no-afeganistao.ghtml"
+            "url": "https://g1.globo.com/mundo/noticia/2026/12/06/nvidia-alice-huang-chefe-da-cia.ghtml"
+          },
+          {
+            "name": "BBC Brasil",
+            "url": "https://www.bbc.com/portuguese/articles/cmlywdjn8j5wo?at_medium=RSS&at_campaign=rss"
           }
         ],
-        "updatedAt": "2026-12-07T01:12:35.000Z",
-        "imageUrl": "https://s2-g1.glbimg.com/Bm8XyXmul1xk6lK7QdYrRywbPZM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/u/v/1POG1ATPCyYFwzHNAjQw/fotojet-2026-12-01t163757.410.jpg"
+        "updatedAt": "2026-12-06T20:59:53.000Z",
+        "imageUrl": "https://s2-g1.glbimg.com/6nmHijKmc_bUSOO-Cylf5VvUvx4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/r/D/oR21DxRBunT0TO42aHYQ/fotojet-44-.jpg"
       },
       {
-        "clusterId": "40b1046009ccd33d",
-        "slug": "adaba23102eee16c",
-        "titulo": "Houthis atacam arranha-céu Al Faisaliah em Riad",
-        "resumo": "No domingo, um drone do grupo rebelde Houthi atingiu o arranha-céu Al Faisaliah, em Riad, capital da Arábia Saudita. O ataque não causou vítimas, segundo a defesa civil. Os Houthis, financiados pelo Irã, reivindicam o ataque como retaliação à ofensiva saudita em depósitos de combustível no Iêmen.",
-        "porQueImporta": "O incidente demonstra a extensão das hostilidades entre a Arábia Saudita e os Houthis, aumentando a tensão regional.",
+        "clusterId": "f55a3f3d1f2023eb",
+        "slug": "2d868b21d392bf99",
+        "titulo": "Lula anuncia slogan de posse e confirma presença de Roger Waters",
+        "resumo": "O presidente Lula divulgou o slogan de sua posse em 2027 e orientou os apoiadores sobre caravanas, hospedagem e acampamentos em Brasília. O governo federal anunciou que Roger Waters, fundador do Pink Floyd, tocará gratuitamente na cerimônia. A Confederação Israelita do Brasil expressou preocupação com a escolha do artista, que já foi acusado de antissemitismo. O evento reúne aspectos logísticos e culturais da cerimônia presidencial.",
+        "porQueImporta": "Reflete a preparação oficial e a controvérsia cultural envolvendo a posse presidencial.",
         "category": "mundo",
         "sources": [
           {
-            "name": "Veja",
-            "url": "https://veja.abril.com.br/mundo/aliados-do-ira-rebeldes-houthis-atacam-arranha-ceu-iconico-na-arabia-saudita/"
+            "name": "Metrópoles",
+            "url": "https://www.metropoles.com/colunas/milena-teixeira/o-slogan-da-posse-de-lula"
           },
           {
-            "name": "G1",
-            "url": "https://g1.globo.com/mundo/noticia/2026/12/06/torre-faisaliah-riad-explosao.ghtml"
+            "name": "DW Brasil",
+            "url": "https://www.dw.com/pt-br/planalto-anuncia-roger-waters-na-posse-de-lula/a-80150170?maca=bra-rss-br-all-1030-rdf"
           }
         ],
-        "updatedAt": "2026-12-06T22:44:33.000Z",
-        "imageUrl": "https://veja.abril.com.br/wp-content/uploads/2026/12/arabia-saudita-predio-houthis-1.jpeg"
+        "updatedAt": "2026-12-07T10:43:48.000Z",
+        "imageUrl": "https://images.metroimg.com/2026/12/lula-tetra.jpg"
+      },
+      {
+        "clusterId": "cf5252d1900a1f2d",
+        "slug": "5554e62c502cf5b4",
+        "titulo": "Irã autoriza mulheres a obter habilitação para motocicletas",
+        "resumo": "O Irã aprovou a emissão de carteira de habilitação para motocicletas a mulheres, encerrando anos de incerteza jurídica. A nova regra exige o uso obrigatório do hijab e limita a cilindrada dos veículos. As mulheres já conduzem motocicletas informalmente, mas agora têm permissão formal para fazê-lo.",
+        "porQueImporta": "Permite maior mobilidade e inclusão das mulheres no transporte terrestre.",
+        "category": "mundo",
+        "sources": [
+          {
+            "name": "Metrópoles",
+            "url": "https://www.metropoles.com/mundo/ira-autoriza-mulheres-a-obter-habilitacao-para-motocicletas-mas-usando-veu"
+          },
+          {
+            "name": "DW Brasil",
+            "url": "https://www.dw.com/pt-br/irã-permite-às-mulheres-obter-habilitação-para-motocicletas/a-80154013?maca=bra-rss-br-all-1030-rdf"
+          }
+        ],
+        "updatedAt": "2026-12-07T10:02:31.000Z",
+        "imageUrl": "https://images.metroimg.com/2026/12/mulheres-moto-ira.jpeg"
       },
       {
         "clusterId": "f9d7e7acb340149c",
@@ -652,235 +674,210 @@
         "imageUrl": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9235/live/1fda6ea0-ef5a-11f1-8981-7532b4bad465.jpg"
       },
       {
-        "clusterId": "09865823f893b8ab",
-        "slug": "52e3216832acb0d9",
-        "titulo": "Estônia realiza exercício militar surpresa com reservistas amid tensions with Russia",
-        "resumo": "A Estônia conduziu o exercício SNAPEX Okas 26-1 entre 3 e 7 de dezembro, convocando reservistas da Bateria de Defesa Antiaérea de Curto Alcance da Divisão e da Base Aérea Amari. O treinamento, não ofensivo, visou testar procedimentos de guerra e de emergência em caso de ameaças ao espaço aéreo da OTAN. A operação ocorreu em meio a uma escalada de tensões sem precedentes com a Rússia.",
-        "porQueImporta": "Reforça a prontidão militar estoniana diante de possíveis ameaças russas.",
+        "clusterId": "8c46f900cac59dff",
+        "slug": "1e789e9c27af50c8",
+        "titulo": "China apresenta aviões furtivos em feira aeroespacial",
+        "resumo": "Na maior feira aeroespacial da China, o país exibiu drones e caças furtivos, destacando avanços em tecnologia militar. O evento foi descrito como demonstração da capacidade de proteger a soberania nacional, não como ameaça. A apresentação ocorre em meio a observação dos EUA sobre testes de armas espaciais chinesas.",
+        "porQueImporta": "Ilustra o aumento da capacidade militar chinesa e a atenção internacional sobre suas tecnologias de defesa.",
         "category": "mundo",
         "sources": [
           {
-            "name": "CNN Brasil",
-            "url": "https://www.cnnbrasil.com.br/internacional/estonia-realiza-exercicio-militar-surpresa-em-meio-a-tensao-com-a-russia/"
-          },
-          {
             "name": "G1",
-            "url": "https://g1.globo.com/mundo/noticia/2026/12/06/estonia-exercicio-militar-surpresa-reservistas-tensoes-russia-video.ghtml"
+            "url": "https://g1.globo.com/mundo/noticia/2026/12/07/com-eua-de-olho-china-exibe-avioes-de-guerra-nova-era-capacidade-militar.ghtml"
           }
         ],
-        "updatedAt": "2026-12-06T19:06:54.000Z",
-        "imageUrl": "https://s2-g1.glbimg.com/La9jk8xFakzoXF1zLjm7Glv1o7A=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/m/S/YfqGNvQ5yQOWvYNsOJWg/design-sem-nome-2026-12-06t113302.510.jpg"
+        "updatedAt": "2026-12-07T11:09:46.000Z"
       },
       {
-        "clusterId": "adccbae5ef4f18db",
-        "slug": "4a2269681673c1c3",
-        "titulo": "Papai Noel e São Nicolau celebrados em cidades europeias",
-        "resumo": "Em 6 de dezembro, dia de São Nicolau, Papais Noéis invadiram cidades da Europa, como Liverpool e Monheim, participando de eventos como a Santa Dash e atividades de stand up paddle. A celebração homenageia o bispo que inspirou a lenda do Papai Noel, trazendo presentes e chocolate para quem se comportou bem. A tradição reúne pessoas de todas as idades, inclusive animais, em atividades lúdicas e culturais.",
-        "porQueImporta": "Mostra como a figura do Papai Noel continua a ser celebrada e adaptada em diferentes contextos culturais na Europa.",
+        "clusterId": "0056269d93eeebf0",
+        "slug": "043ea13fc312b6ad",
+        "titulo": "Pai de jovem morta por Champinha se opõe à criminalização de jovens como adultos",
+        "resumo": "Ari Friedenbach, ex-vereador do PSOL, que já defendeu a redução da maioridade penal, agora se posiciona contra a criminalização de jovens como adultos. Ele expressa preocupação com a aplicação de penas adultas a menores, especialmente em casos de violência. O comentário surge após a morte de uma jovem em Champinha, que gerou debate sobre políticas de justiça juvenil.",
+        "porQueImporta": "O posicionamento do ex-vereador destaca a tensão entre medidas de segurança e direitos juvenis no contexto de violência urbana.",
         "category": "mundo",
         "sources": [
-          {
-            "name": "G1",
-            "url": "https://g1.globo.com/mundo/noticia/2026/12/06/imagens-papais-noeis-invadem-cidades-na-europa-em-homenagem-a-sao-nicolau.ghtml"
-          },
-          {
-            "name": "DW Brasil",
-            "url": "https://www.dw.com/pt-br/são-nicolau-é-o-bispo-da-antiguidade-que-inspirou-o-papai-noel/a-2262339?maca=bra-rss-br-all-1030-rdf"
-          }
-        ],
-        "updatedAt": "2026-12-06T14:40:15.000Z",
-        "imageUrl": "https://s2-g1.glbimg.com/qg-W1SABSlRQVAYQpVaGrM2ASeM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Y/H/rAnrejSpGeqKjmS4FzWw/2026-12-06t135456z-79962920-rc292padcv6q-rtrmadp-3-christmas-season-britain.jpg"
-      },
-      {
-        "clusterId": "420b03510ca99c37",
-        "slug": "d73a6a17d3f1ab2f",
-        "titulo": "Israel mata chefe militar do Hamas em Gaza",
-        "resumo": "O exército israelense informou que matou Nafez Sobahe, chefe das Brigadas Al‑Qassam, em um bombardeio noturno na cidade de Gaza. Sobahe assumiu o comando em maio e liderava o braço armado do Hamas. A morte foi confirmada por fontes oficiais de Israel e pelo ministro da Defesa. O ataque ocorreu em um prédio de apartamentos na Faixa de Gaza.",
-        "porQueImporta": "A eliminação de um líder militar do Hamas pode alterar a dinâmica de combate e as estratégias de segurança na região.",
-        "category": "mundo",
-        "sources": [
-          {
-            "name": "DW Brasil",
-            "url": "https://www.dw.com/pt-br/ataque-israelense-mata-chefe-militar-do-hamas-em-gaza/a-80152855?maca=bra-rss-br-all-1030-rdf"
-          },
-          {
-            "name": "G1",
-            "url": "https://g1.globo.com/mundo/noticia/2026/12/06/israel-diz-ter-matado-chefe-militar-hamas-gaza.ghtml"
-          }
-        ],
-        "updatedAt": "2026-12-06T13:32:00.000Z",
-        "imageUrl": "https://s2-g1.glbimg.com/KOniRVAAUf-ifq_LfGWuUC3ze6s=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/P/x/SHv3r5RbOigcWdz4B0TQ/2026-12-06t064727z-718040176-rc252pah4o63-rtrmadp-3-israel-palestinians-gaza.jpg"
-      },
-      {
-        "clusterId": "034213d0555b8629",
-        "slug": "4589ce81ba62a7c5",
-        "titulo": "China fortalece laços econômicos na América Latina",
-        "resumo": "A China continua a expandir sua influência na América Latina, consolidando parcerias comerciais e políticas com países como Equador, Argentina e México. O Equador tem acelerado o comércio com Pequim, enquanto a Argentina renovou um acordo cambial de US$ 19 bilhões. A China também planeja construir um data center no Brasil, e a presidente mexicana, Claudia Sheinbaum, descreveu a relação como entrando em uma nova era. Os Estados Unidos tentam limitar a presença chinesa, mas Pequim mantém uma presença marcante, muitas vezes de forma discreta.",
-        "porQueImporta": "A expansão chinesa na região pode alterar o equilíbrio geopolítico e econômico da América Latina.",
-        "category": "mundo",
-        "sources": [
-          {
-            "name": "G1",
-            "url": "https://g1.globo.com/mundo/noticia/2026/12/06/como-a-china-mantem-sua-influencia-na-america-latina-em-plena-disputa-geopolitica-com-os-eua.ghtml"
-          },
           {
             "name": "BBC Brasil",
-            "url": "https://www.bbc.com/portuguese/articles/c6rrgqner9zpo?at_medium=RSS&at_campaign=rss"
+            "url": "https://www.bbc.com/portuguese/articles/cq702r7rd11eo?at_medium=RSS&at_campaign=rss"
           }
         ],
-        "updatedAt": "2026-12-06T12:45:06.000Z",
-        "imageUrl": "https://s2-g1.glbimg.com/Gye3_pRlzvKhhqPRsmN6mIGr3-I=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/9/j/lz5S2ORvGqYfhr8VVEhQ/design-sem-nome-2026-12-06t094300.275.jpg"
+        "updatedAt": "2026-12-07T11:07:41.000Z",
+        "imageUrl": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7edb/live/771cb5e0-e903-11f1-b9b5-17bef7133655.png"
+      },
+      {
+        "clusterId": "b1b8cc2f0f11aa41",
+        "slug": "8009cfad76569522",
+        "titulo": "Piloto canadense desaparece após sobrevoar Havana com panfletos",
+        "resumo": "O piloto Steven Edwin Mylrea, de 37 anos, sobrevoou Havana na sexta-feira lançando panfletos que pediam eleições livres e liberdade de expressão. Ele retornou ao aeroporto de Summerland, na Flórida, onde foi detido pela alfândega. No domingo, ao decolar novamente, caiu nos Everglades e desapareceu. A polícia da Flórida confirma o desaparecimento e a investigação está em andamento.",
+        "porQueImporta": "O caso destaca a tensão entre Cuba e a comunidade internacional e a preocupação com a segurança de voos não autorizados sobre território cubano.",
+        "category": "mundo",
+        "sources": [
+          {
+            "name": "G1",
+            "url": "https://g1.globo.com/mundo/noticia/2026/12/07/piloto-que-sobrevoou-cuba-panfletos-desaparece-acidente.ghtml"
+          }
+        ],
+        "updatedAt": "2026-12-07T10:42:21.000Z",
+        "imageUrl": "https://s2-g1.glbimg.com/ATloGSIZKgulg-mhsfibndKCuL8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/J/G/WUHktqQkC9hhpYEa6X8Q/foto-1200x800-preta.png"
       }
     ],
     "tecnologia": [
       {
-        "clusterId": "3e433548742416f1",
-        "slug": "ee92a4aecba75447",
-        "titulo": "Meta remove mais de 1,5 milhão de contas de menores na Austrália",
-        "resumo": "A Meta anunciou que bloqueou o acesso a mais de 1,5 milhão de contas de adolescentes na Austrália desde a entrada em vigor, em dezembro de 2025, da idade mínima de 16 anos para uso de redes sociais. O bloqueio foi realizado após a implementação de uma política de verificação de idade reforçada com inteligência artificial. A Austrália foi o primeiro país a adotar essa medida. A iniciativa faz parte de um esforço global para proteger menores de conteúdo inadequado nas redes sociais.",
-        "porQueImporta": "A ação demonstra a crescente pressão internacional sobre plataformas digitais para garantir a proteção de menores online.",
-        "category": "tecnologia",
-        "sources": [
-          {
-            "name": "Olhar Digital",
-            "url": "https://olhardigital.com.br/2026/12/06/internet-e-redes-sociais/meta-remove-1-5-milhao-de-contas-de-adolescentes-na-australia-apos-proibicao/"
-          },
-          {
-            "name": "G1",
-            "url": "https://g1.globo.com/tecnologia/noticia/2026/12/06/meta-remove-mais-de-15-milhao-de-contas-de-menores-na-australia-apos-proibicao-de-redes-sociais.ghtml"
-          }
-        ],
-        "updatedAt": "2026-12-06T19:13:27.000Z",
-        "imageUrl": "https://s2-g1.glbimg.com/JM-TLRBgLGmOhkR2GP-EEcllA3A=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/T/j/ib6mAdRpGV20EtBUDYjQ/celular.jpg"
-      },
-      {
-        "clusterId": "3227597877141b13",
-        "slug": "f7aed6422ada9769",
-        "titulo": "Promoções de smartwatches e tablets na Amazon",
-        "resumo": "A Amazon oferece promoções em smartwatches, destacando modelos compactos da Samsung e relógios com bateria de longa duração. Também há ofertas em tablets, com opções compactas, robustas e com caneta stylus. Os posts foram publicados no Olhar Digital.",
-        "porQueImporta": "Essas promoções permitem que consumidores atualizem dispositivos com descontos atrativos.",
-        "category": "tecnologia",
-        "sources": [
-          {
-            "name": "Olhar Digital",
-            "url": "https://olhardigital.com.br/2026/12/06/reviews/hora-de-colocar-um-smartwatch-no-pulso-veja-as-melhores-opcoes-em-promocao-4/"
-          }
-        ],
-        "updatedAt": "2026-12-06T20:00:18.000Z"
-      },
-      {
-        "clusterId": "41808e905fbe4b1c",
-        "slug": "2067598b3e693d0f",
-        "titulo": "Grupo extremista desenvolveu unidades de IA para apoiar operações terroristas",
-        "resumo": "Uma pesquisa revelou que um grupo extremista criou unidades de inteligência artificial para apoiar suas operações terroristas. Os relatos apontam o uso de chatbots em atividades militares e tentativas de contornar mecanismos de segurança. A investigação destaca a crescente integração de tecnologias de IA em atividades ilícitas.",
-        "porQueImporta": "O uso de IA em atividades terroristas aumenta o risco de ataques automatizados e dificulta a detecção e prevenção por parte das autoridades.",
-        "category": "tecnologia",
-        "sources": [
-          {
-            "name": "Olhar Digital",
-            "url": "https://olhardigital.com.br/2026/12/06/inteligencia-artificial/grupo-extremista-criou-unidades-de-ia-para-apoiar-operacoes-terroristas-revela-pesquisa/"
-          }
-        ],
-        "updatedAt": "2026-12-06T19:51:46.000Z"
-      },
-      {
-        "clusterId": "ed5e36799ce32129",
-        "slug": "4aa5e0c85387e18b",
-        "titulo": "GTA VI e outros jogos em destaque nas plataformas Xbox e PS5",
-        "resumo": "O catálogo do Xbox Series X/S recebeu novos títulos em 2026, incluindo a Ultimate Edition de Grand Theft Auto VI, enquanto o PlayStation 5 apresenta promoções em jogos como Marvel’s Spider-Man 2 e GTA VI. Ambas as plataformas oferecem opções de compra na Amazon, destacando lançamentos esperados e edições exclusivas. Os consumidores podem ampliar suas bibliotecas com esses jogos de forma prática e econômica.",
-        "porQueImporta": "Esses lançamentos e promoções ampliam o acesso a títulos populares, beneficiando jogadores que buscam novidades em suas plataformas.",
-        "category": "tecnologia",
-        "sources": [
-          {
-            "name": "Olhar Digital",
-            "url": "https://olhardigital.com.br/2026/12/06/reviews/gta-vi-chegou-e-tem-mais-veja-uma-selecao-de-jogos-xbox-que-vale-a-pena-conferir/"
-          }
-        ],
-        "updatedAt": "2026-12-06T19:35:18.000Z"
-      },
-      {
-        "clusterId": "dac32280965626a8",
-        "slug": "f5d77e23c031548c",
-        "titulo": "Tumbas maias intactas revelam conexões com antiga cidade do México",
-        "resumo": "Na Guatemala, arqueólogos encontraram sepultamentos de elite maia, objetos cerimoniais e evidências de contato com Teotihuacán. As tumbas permanecem intactas, oferecendo dados inéditos sobre a elite maia e suas relações externas. A descoberta destaca a importância de Teotihuacán como centro de influência cultural na região.",
-        "porQueImporta": "A descoberta amplia o entendimento das interações culturais entre civilizações mesoamericanas.",
-        "category": "tecnologia",
-        "sources": [
-          {
-            "name": "Olhar Digital",
-            "url": "https://olhardigital.com.br/2026/12/06/ciencia-e-espaco/tumbas-reais-maias-intactas-revelam-conexoes-com-antiga-cidade-do-mexico/"
-          }
-        ],
-        "updatedAt": "2026-12-06T18:43:06.000Z"
-      },
-      {
-        "clusterId": "d100f07f7e5c7004",
-        "slug": "8339c9e14c9bb770",
-        "titulo": "Amazon oferece promoções em caixas de som Bluetooth portáteis",
-        "resumo": "A Amazon disponibiliza descontos em caixas de som Bluetooth portáteis, destacando modelos com resistência à água, longa autonomia de bateria e conectividade prática. A seleção inclui opções que combinam qualidade sonora com portabilidade, atendendo a usuários que desejam levar música para diferentes ambientes. Os produtos são apresentados como alternativas econômicas para quem busca som portátil sem comprometer a performance.",
-        "porQueImporta": "Essas promoções facilitam o acesso a dispositivos de áudio portátil, atendendo a consumidores que valorizam mobilidade e qualidade sonora.",
-        "category": "tecnologia",
-        "sources": [
-          {
-            "name": "Olhar Digital",
-            "url": "https://olhardigital.com.br/2026/12/06/reviews/musica-em-qualquer-lugar-caixas-de-som-bluetooth-portateis-em-promocao-na-amazon/"
-          }
-        ],
-        "updatedAt": "2026-12-06T18:20:18.000Z"
-      },
-      {
-        "clusterId": "fbbfb8fc9ac6646e",
-        "slug": "55595253dd571a7f",
-        "titulo": "Apagão elétrico: falta de oficinas especializadas impede expansão de veículos elétricos",
-        "resumo": "A adoção de carros elétricos e híbridos no Brasil cresce, mas apenas 16% das oficinas atendem a esses veículos, segundo o Grupo Oficina Brasil. A escassez de mecânicos treinados e de infraestrutura de recarga dificulta a manutenção desses automóveis. O déficit de serviços especializados pode atrasar a consolidação do mercado elétrico no país.",
-        "porQueImporta": "A falta de oficinas especializadas limita a adoção de veículos elétricos, afetando a transição para mobilidade sustentável.",
+        "clusterId": "7c45ac2a83ffa5a6",
+        "slug": "efbd69e3457efc2a",
+        "titulo": "Xiaomi 18 terá preço mais alto devido a aumento de 400% nos chips de memória",
+        "resumo": "O Xiaomi 18 será lançado com custo mais elevado que seus antecessores, pois o preço dos chips de memória subiu mais de 400%. O presidente Lu Weibing confirmou que a pressão sobre os preços dos celulares deve continuar nos próximos meses. O aparelho será apresentado oficialmente na China na quinta-feira (10).",
+        "porQueImporta": "A alta nos custos de componentes pode afetar a competitividade dos smartphones no mercado.",
         "category": "tecnologia",
         "sources": [
           {
             "name": "Canaltech",
-            "url": "https://canaltech.com.br/carros/apagao-eletrico-entenda-a-dor-de-cabeca-que-afeta-oficinas-no-brasil/"
+            "url": "https://canaltech.com.br/smartphone/xiaomi-18-vai-ficar-mais-caro-apos-aumento-de-400-no-preco-de-memorias/"
           }
         ],
-        "updatedAt": "2026-12-06T16:04:00.000Z",
-        "imageUrl": "https://tl.ctcdn.com.br/inLnfRF1O9gjYy3jeNdAGRDm-YE=/1200x675/smart/filters:format(webp):quality(85)/fd307491-59d3-4e38-9682-967a5bc34639.jpeg"
+        "updatedAt": "2026-12-07T10:56:40.000Z",
+        "imageUrl": "https://tl.ctcdn.com.br/XIdgoZS7UUdERnMKDwocRvW4Mbw=/1200x675/smart/filters:format(webp):quality(85)/1b248566-21c5-411d-ac6b-54e590f22b60.png"
       },
       {
-        "clusterId": "3327cb776a92046e",
-        "slug": "0616703431f402fc",
-        "titulo": "Smartphones Apple e Samsung permitem atender e filtrar chamadas automaticamente",
-        "resumo": "Os dispositivos Apple com iOS 27 e os Samsung Galaxy compatíveis com Galaxy AI usam inteligência artificial para atender chamadas de números desconhecidos sem que o usuário precise tocar no telefone. O recurso filtra ligações suspeitas, reduzindo chamadas de golpe e enganos. A funcionalidade está disponível apenas nos modelos mais recentes da Apple e da Samsung.",
-        "porQueImporta": "Facilita a segurança e a conveniência ao reduzir chamadas indesejadas.",
+        "clusterId": "6bd85f0a02acab25",
+        "slug": "2afe95e9f4eac705",
+        "titulo": "Polícia prende motorista após encontrar 56 iPhones em compartimento falso do carro",
+        "resumo": "Um motorista de 38 anos foi preso na BR-277, em Guarapuava, depois que a Polícia Rodoviária Federal descobriu 56 iPhones escondidos em um compartimento falso no teto do veículo. A prisão ocorreu após o condutor fornecer informações contraditórias sobre a viagem, o que motivou uma fiscalização mais detalhada. Durante a vistoria, os policiais confirmaram a presença dos dispositivos e detiveram o motorista.",
+        "porQueImporta": "O caso destaca a atuação policial em operações de fiscalização de veículos e a importância de investigar suspeitas de contrabando de dispositivos eletrônicos.",
         "category": "tecnologia",
         "sources": [
           {
-            "name": "G1",
-            "url": "https://g1.globo.com/guia/guia-de-compras/tecnologia/celulares/cansado-de-robos-te-ligando-saiba-como-fazer-seu-celular-atender-sozinho-e-filtrar-chamadas.ghtml"
+            "name": "Canaltech",
+            "url": "https://canaltech.com.br/smartphone/carro-recheado-de-iphones-e-parado-pela-policia-no-parana-motorista-vai-preso/"
           }
         ],
-        "updatedAt": "2026-12-06T06:00:01.000Z",
-        "imageUrl": "https://s2-g1.glbimg.com/RPbQIOHM8vRo8r5J3GcgKeKlN50=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/j/u/ILQHDaTV6cCNlYiqbDuQ/image.jpg"
+        "updatedAt": "2026-12-07T10:14:41.000Z",
+        "imageUrl": "https://tl.ctcdn.com.br/flfPlrCBDlirh1KVHj-PDoTU2SY=/1200x675/smart/filters:format(webp):quality(85)/7beb637c-882d-4584-bd0e-62ce87403509.jpg"
+      },
+      {
+        "clusterId": "6bfa6691141e94c6",
+        "slug": "9e8f8bcc135e3eac",
+        "titulo": "BYD mantém liderança e Geely volta ao pódio nos elétricos mais vendidos em novembro",
+        "resumo": "Em novembro de 2026, os modelos BYD Dolphin Mini e Dolphin continuaram na primeira e segunda posições, respectivamente. O Geely EX2 recuperou a terceira colocação, vendendo 2.589 unidades, deslocando o GWM Ora 05 para o quarto lugar. O Chevrolet Spark EUV ocupou a quinta posição, completando o top 5.",
+        "porQueImporta": "Reflete a consolidação da BYD como líder de mercado e a retomada de posição do Geely no segmento de veículos elétricos no Brasil.",
+        "category": "tecnologia",
+        "sources": [
+          {
+            "name": "Canaltech",
+            "url": "https://canaltech.com.br/carros/eletricos-mais-vendidos-byd-lidera-e-geely-volta-ao-podio-em-novembro/"
+          }
+        ],
+        "updatedAt": "2026-12-07T10:02:00.000Z",
+        "imageUrl": "https://tl.ctcdn.com.br/AsL6owlbtWqELfkUcSj0h14TPh8=/1200x675/smart/filters:format(webp):quality(85)/827b6265-e0df-4255-8e48-e1aa7ac5ab4c.jpeg"
+      },
+      {
+        "clusterId": "42b83f38f059c70c",
+        "slug": "a29bcc81b76f2a6f",
+        "titulo": "IAs revelam vulnerabilidades em sistemas de segurança da web",
+        "resumo": "Inteligências artificiais ainda não lançadas identificaram falhas nas defesas digitais atuais da internet. Empresas de tecnologia já planejam atualizar suas proteções para mitigar esses riscos. A descoberta destaca a necessidade de reforçar a segurança cibernética em ambientes online.",
+        "porQueImporta": "A vulnerabilidade pode expor dados sensíveis e comprometer a confiança nas plataformas digitais.",
+        "category": "tecnologia",
+        "sources": [
+          {
+            "name": "Olhar Digital",
+            "url": "https://olhardigital.com.br/2026/12/07/pro/resumo-do-od-telescopio-roman-abre-os-olhos-robos-vao-tomar-dubai-alerta-na-internet/"
+          }
+        ],
+        "updatedAt": "2026-12-07T09:40:00.000Z"
+      },
+      {
+        "clusterId": "0134c178c4193c03",
+        "slug": "7e21ad0970393882",
+        "titulo": "Lançamentos semanais nas plataformas HBO Max, Disney+ e Netflix",
+        "resumo": "Na HBO Max, a semana destaca o filme de terror O Assobiador e o episódio final da segunda temporada de Cidade de Deus: A Luta Não Para. No Disney+, Only Murders apresenta novos episódios ambientados em Londres, enquanto Percy Jackson e os Olimpianos conclui sua terceira temporada. A Netflix lança a série nacional Rauls e o filme Dia Ruim.",
+        "porQueImporta": "Esses lançamentos refletem a diversidade de conteúdo disponível nas principais plataformas de streaming no Brasil.",
+        "category": "tecnologia",
+        "sources": [
+          {
+            "name": "Olhar Digital",
+            "url": "https://olhardigital.com.br/2026/12/07/cinema-e-streaming/hbo-max-lancamentos-da-semana-7-a-13-de-dezembro/"
+          }
+        ],
+        "updatedAt": "2026-12-07T08:40:00.000Z"
+      },
+      {
+        "clusterId": "0d9b2cbeb49901ae",
+        "slug": "3923f6b0034edc4d",
+        "titulo": "Prime Video traz novos lançamentos na semana de 7 a 13 de dezembro",
+        "resumo": "Na semana de 7 a 13 de dezembro, o Amazon Prime Video disponibiliza novos títulos, incluindo o filme \"Dia D\" de Steven Spielberg e \"Cara de Barro\", da DC. A plataforma oferece uma variedade de opções de entretenimento para assinantes durante esse período.",
+        "porQueImporta": "Esses lançamentos ampliam o catálogo da plataforma, oferecendo conteúdo relevante para os usuários.",
+        "category": "tecnologia",
+        "sources": [
+          {
+            "name": "Olhar Digital",
+            "url": "https://olhardigital.com.br/2026/12/07/cinema-e-streaming/amazon-prime-video-lancamentos-da-semana-7-a-13-de-dezembro/"
+          }
+        ],
+        "updatedAt": "2026-12-07T08:02:00.000Z"
+      },
+      {
+        "clusterId": "5392b0aecd9d248d",
+        "slug": "7cc35ceb06112fed",
+        "titulo": "GITEX Global 2026 abre em Dubai",
+        "resumo": "A 46ª edição da GITEX Global iniciou em 7 de outubro em Dubai, consolidando-se como um dos maiores eventos de tecnologia do mundo. O encontro reúne empresas, startups e especialistas para apresentar inovações e discutir tendências digitais. O evento atrai participantes de diversos setores, incluindo finanças, saúde e entretenimento, refletindo a importância da tecnologia na economia global.",
+        "porQueImporta": "O GITEX 2026 destaca avanços tecnológicos que influenciam mercados e políticas globais.",
+        "category": "tecnologia",
+        "sources": [
+          {
+            "name": "Olhar Digital",
+            "url": "https://olhardigital.com.br/2026/12/07/pro/nesta-semana-o-futuro-esta-em-dubai-gitex-2026/"
+          }
+        ],
+        "updatedAt": "2026-12-07T06:56:44.000Z"
+      },
+      {
+        "clusterId": "a65f682f662931d8",
+        "slug": "cf238b68a4cd9d7a",
+        "titulo": "Bombardier Global 8000 registra recordes de velocidade e alcance sem escalas",
+        "resumo": "O jato executivo Global 8000 da Bombardier entrou no Guinness World Records com dois recordes de velocidade, incluindo a superação da barreira do som. Ele pode percorrer até 14.816 km sem escalas, demonstrando alta performance e autonomia. O modelo representa avanço tecnológico em aviação executiva. A aeronave já foi testada em voos de alta velocidade e longa distância.",
+        "porQueImporta": "O desempenho do Global 8000 destaca a evolução da aviação executiva e a capacidade de transportar passageiros em longas distâncias com rapidez e eficiência.",
+        "category": "tecnologia",
+        "sources": [
+          {
+            "name": "Olhar Digital",
+            "url": "https://olhardigital.com.br/2026/12/06/carros-e-tecnologia/conheca-o-jato-executivo-mais-rapido-do-mundo-que-ja-ultrapassou-a-barreira-do-som/"
+          }
+        ],
+        "updatedAt": "2026-12-06T20:28:59.000Z"
       }
     ],
     "ciencia": [
       {
-        "clusterId": "ed034502ce77e7b2",
-        "slug": "a09b45b1997c62c7",
-        "titulo": "Estudo demonstra que batatas podem crescer em solo semelhante ao lunar",
-        "resumo": "Pesquisadores da Universidade Estadual do Oregon cultivaram batatas em cinco tipos de material que imita o regolito lunar. O crescimento completo da planta foi viabilizado pela adição de adubo orgânico, fornecendo matéria orgânica e nutrientes essenciais. O experimento, publicado na revista npj Microgravity, indica que a batata é segura para consumo quando cultivada em solo lunar simulado.",
-        "porQueImporta": "Esses resultados sugerem que alimentos podem ser cultivados em missões espaciais de longa duração, reduzindo a dependência de suprimentos terrestres.",
+        "clusterId": "eae89f368e3a6336",
+        "slug": "2c298ee20ca416d9",
+        "titulo": "Brasil ocupa quarto lugar global em consumo digital, mas uso de celular pode aumentar o tédio",
+        "resumo": "O Brasil é o quarto maior consumidor de conteúdo digital no mundo, mas isso não se traduz em maior entretenimento. Estudos mostram que o uso prolongado de celular pode ampliar o tédio, pois a exposição constante a telas reduz a capacidade de atenção e estimula a busca por estímulos mais intensos. A pesquisa destaca que o consumo digital não garante qualidade de experiência, podendo levar a efeitos negativos na saúde mental.",
+        "porQueImporta": "Entender a diferença entre consumo digital e bem‑estar ajuda a orientar políticas de saúde pública e práticas de uso consciente.",
         "category": "ciencia",
         "sources": [
           {
-            "name": "CNN Brasil",
-            "url": "https://www.cnnbrasil.com.br/ciencia/batata-na-lua-estudo-revela-que-alimento-cultivado-em-solo-parecido-com-o-lunar-e-seguro-para-consumo/"
-          },
-          {
-            "name": "G1",
-            "url": "https://g1.globo.com/ciencia/noticia/2026/12/06/estudo-mostra-que-batatas-podem-crescer-em-solo-parecido-com-o-da-lua.ghtml"
+            "name": "Super Interessante",
+            "url": "https://super.abril.com.br/comportamento/o-paradoxo-do-tempo-de-tela-por-que-o-uso-de-celular-amplia-o-tedio/"
           }
         ],
-        "updatedAt": "2026-12-06T18:51:10.000Z",
-        "imageUrl": "https://s2-g1.glbimg.com/DplCTm9qXG8j3dtUqwXwjlvNotI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/b/s/QxmQn5Qfa9vBdaf3iDqA/55258362670-c622580086-k.jpg"
+        "updatedAt": "2026-12-07T10:00:36.000Z",
+        "imageUrl": "https://super.abril.com.br/wp-content/uploads/2026/01/1501-celular-layout_site.jpg"
+      },
+      {
+        "clusterId": "4e7cc18af410d495",
+        "slug": "1e7001004bcdaca6",
+        "titulo": "Hábitos do pai antes da concepção podem afetar os filhos",
+        "resumo": "Um estudo revisado indica que fatores relacionados ao pai antes da concepção, como dieta, tabagismo e exposição a toxinas, podem alterar marcas epigenéticas nos espermatozoides. Essas modificações podem influenciar o desenvolvimento fetal e a saúde da criança. A pesquisa destaca a importância de considerar o estilo de vida paternal na prevenção de doenças futuras.",
+        "porQueImporta": "Os resultados sugerem que a saúde e os hábitos do pai têm impacto direto no bem‑estar dos descendentes.",
+        "category": "ciencia",
+        "sources": [
+          {
+            "name": "Super Interessante",
+            "url": "https://super.abril.com.br/saude/habitos-do-pai-antes-da-concepcao-podem-afetar-os-filhos-sugere-estudo/"
+          }
+        ],
+        "updatedAt": "2026-12-07T09:00:33.000Z",
+        "imageUrl": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_habitos-pai-estudo_site.jpg"
       },
       {
         "clusterId": "83c6827bd5cc998a",
@@ -964,9 +961,9 @@
       {
         "clusterId": "72c95dcea7001b96",
         "slug": "c8934ce40e204feb",
-        "titulo": "FAPESP anuncia resultados de desafio de pesquisa em máquina",
-        "resumo": "A Fundação de Amparo à Pesquisa do Estado de São Paulo divulgou os resultados do desafio de pesquisa em máquinas. O estudo avaliou diferentes abordagens e apresentou a solução mais eficiente. Os vencedores receberam reconhecimento e apoio para continuidade do projeto.",
-        "porQueImporta": "Os resultados podem impulsionar avanços tecnológicos e fortalecer a pesquisa no estado.",
+        "titulo": "FAPESP anuncia resultados de desafio de inteligência artificial",
+        "resumo": "A Fundação de Amparo à Pesquisa do Estado de São Paulo divulgou os resultados do desafio de inteligência artificial, destacando o desempenho de diversas equipes. O concurso avaliou algoritmos em tarefas de processamento de linguagem e visão computacional, com foco em eficiência e precisão. Os vencedores receberam prêmios e oportunidades de colaboração com a academia e a indústria.",
+        "porQueImporta": "Os resultados demonstram avanços significativos na IA e incentivam a inovação tecnológica no estado.",
         "category": "ciencia",
         "sources": [
           {
@@ -975,45 +972,21 @@
           }
         ],
         "updatedAt": "2026-12-06T09:37:29.000Z"
-      },
-      {
-        "clusterId": "b619872155c340a9",
-        "slug": "a65832c8c7b2df87",
-        "titulo": "Centro de Pesquisa sobre Amizade da UCLA investiga como as pessoas formam e mantêm amizades",
-        "resumo": "A Universidade da Califórnia em Los Angeles criou um Centro de Pesquisa sobre Amizade que reúne psicologia social, neurociência, estudos de redes e outras áreas para analisar como as pessoas encontram, fazem e mantêm amigos. O centro busca aplicar a ciência para promover amizades duradouras e satisfatórias. A diretora Jaimie Krems destaca que a pesquisa pode oferecer insights práticos sobre a construção de relações sociais.",
-        "porQueImporta": "Entender os mecanismos da amizade pode melhorar a qualidade de vida e o bem‑estar social.",
-        "category": "ciencia",
-        "sources": [
-          {
-            "name": "G1",
-            "url": "https://g1.globo.com/bemestar/blog/longevidade-modo-de-usar/post/2026/12/06/centro-de-pesquisa-se-dedica-a-estudar-o-poder-da-amizade.ghtml"
-          }
-        ],
-        "updatedAt": "2026-12-06T07:00:00.000Z",
-        "imageUrl": "https://s2-g1.glbimg.com/a1POIcaUupmkuL7aU2M7Ss_bmtg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/F/I/QHiY2wQHOkROau6po1Kw/amizadejaimiekrems2horizontal.jpg"
       }
     ],
     "saude": [],
     "esportes": [
       {
-        "clusterId": "f8e06f5bd3192cdd",
-        "slug": "2b1943fe51587b75",
-        "titulo": "Palmeiras vence Grêmio por 2 a 1 e conquista pentacampeonato da Copa do Brasil",
-        "resumo": "O Palmeiras venceu o Grêmio por 2 a 1 no Estádio Mané Garrincha, em Brasília, garantindo seu quinto título na competição. Os gols foram marcados por Flaco López e Jhon Arias, enquanto Wallace descontou para o Grêmio. A final, realizada em 6 de dezembro de 2026, contou com mais de 67 mil torcedores, quebrando recorde de público. O clube paulista receberá R$ 78 milhões em premiação pelo título, enquanto o Grêmio ficará com R$ 34 milhões pelo vice-campeonato.",
-        "porQueImporta": "A vitória consolida o Palmeiras como um dos maiores clubes da Copa do Brasil, enquanto o resultado influencia a classificação e a renda dos clubes envolvidos.",
+        "clusterId": "fd6bc259173e446f",
+        "slug": "fa4254849a47a8cd",
+        "titulo": "Palmeiras conquista pentacampeonato da Copa do Brasil ao vencer Grêmio por 2 a 1",
+        "resumo": "O Palmeiras venceu o Grêmio por 2 a 1 na final de 2026, realizada no Estádio Mané Garrincha, em Brasília, garantindo o quinto título da competição. Os gols foram marcados por Flaco López e John Arias, enquanto Wallace descontou para o Grêmio no segundo tempo. O triunfo assegura ao Verdão a posição de segundo maior campeão da história da Copa, atrás apenas do Cruzeiro. O Grêmio, apesar da derrota, permanece na Série A e recebe R$ 34 milhões em premiação por ser vice-campeão.",
+        "porQueImporta": "O resultado define o histórico de títulos do Palmeiras e mantém o Grêmio na elite do futebol brasileiro.",
         "category": "esportes",
         "sources": [
           {
-            "name": "Poder360",
-            "url": "https://www.poder360.com.br/poder-sportsmkt/palmeiras-vence-copa-do-brasil-e-leva-premio-milionario/"
-          },
-          {
-            "name": "Metrópoles",
-            "url": "https://www.metropoles.com/esportes/gremio-x-palmeiras-bate-recorde-de-publico-da-copa-do-brasil-em-2026"
-          },
-          {
             "name": "GE",
-            "url": "https://ge.globo.com/blogs/painel-tatico/post/2026/12/06/entenda-como-marlon-freitas-destravou-o-ferrolho-do-gremio-no-penta-do-palmeiras.ghtml"
+            "url": "https://ge.globo.com/rs/futebol/times/gremio/noticia/2026/12/07/vibracao-e-corneta-como-a-torcida-do-gremio-viveu-derrota-para-o-palmeiras-na-copa-do-brasil.ghtml"
           },
           {
             "name": "CNN Brasil",
@@ -1024,143 +997,80 @@
             "url": "https://www.cartacapital.com.br/esporte/palmeiras-derrota-o-gremio-e-e-pentacampeao-da-copa-do-brasil/"
           },
           {
-            "name": "InfoMoney",
-            "url": "https://www.infomoney.com.br/esportes/palmeiras-decide-no-1o-tempo-vence-gremio-e-e-pentacampeao-da-copa-do-brasil/"
-          },
-          {
             "name": "Exame",
             "url": "https://exame.com/esporte/palmeiras-vence-o-gremio-e-e-pentacampeao-da-copa-do-brasil/"
           }
         ],
-        "updatedAt": "2026-12-07T01:16:08.000Z",
-        "imageUrl": "https://images.metroimg.com/2026/12/gremio-e-palmeiras-final-da-copa-do-brasil-metropoles-esportes-15-scaled.jpg"
+        "updatedAt": "2026-12-07T09:00:01.000Z",
+        "imageUrl": "https://s2-ge.glbimg.com/fDbUQF52JjvEFEi1lDOhB2UT22k=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/y/o/B98Uh9TjGK8rdtlVqnKA/rib5504.jpg"
       },
       {
-        "clusterId": "7ab0386d546c5318",
-        "slug": "720b5c2d35ff2a75",
-        "titulo": "Palmeiras conquista pentacampeonato da Copa do Brasil 2026",
-        "resumo": "O Palmeiras venceu o Grêmio por 2 a 1 na final da Copa do Brasil, realizada no Estádio Mané Garrincha, em Brasília, garantindo o seu quinto título na competição. O técnico Abel Ferreira alcançou seu 13º título pelo clube, enquanto o presidente Leila Pereira destacou que o sucesso não é fase, mas anos de trabalho. A vitória assegura ao clube uma premiação de R$ 78 milhões, totalizando quase R$ 100 milhões na campanha. O deputado federal Janones comemorou o triunfo junto ao clube.",
-        "porQueImporta": "O título reforça a posição dominante do Palmeiras no futebol brasileiro e gera considerável receita financeira para o clube.",
+        "clusterId": "cf8ba195ab4be3fd",
+        "slug": "f08fc1710c07031b",
+        "titulo": "Palmeiras fretou Boeing 777-200LR para viagem ao Catar",
+        "resumo": "O Palmeiras contratou um Boeing 777-200LR da Qatar Airways, com 272 assentos, dos quais 42 são executiva, para transportar a delegação de Brasília a Doha, onde disputará a Copa Intercontinental contra o Toluca. A aeronave está programada para decolar às 13h (horário de Brasília) na segunda-feira. O voo segue após a conquista da Copa do Brasil no domingo.",
+        "porQueImporta": "A viagem demonstra a logística e preparação do clube para competições internacionais de alto nível.",
+        "category": "esportes",
+        "sources": [
+          {
+            "name": "GE",
+            "url": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/07/aviao-que-leva-palmeiras-ao-catar-para-o-intercontinental-tem-272-lugares-e-assentos-que-viram-cama.ghtml"
+          },
+          {
+            "name": "CNN Brasil",
+            "url": "https://www.cnnbrasil.com.br/esportes/futebol/palmeiras/leila-pereira-revela-detalhes-de-aviao-de-luxo-fretado-para-o-palmeiras/"
+          },
+          {
+            "name": "CartaCapital",
+            "url": "https://www.cartacapital.com.br/esporte/leila-detalha-sobre-a-viagem-de-aviao-para-o-catar-eles-merecem-tudo/"
+          }
+        ],
+        "updatedAt": "2026-12-07T11:00:02.000Z",
+        "imageUrl": "https://s2-ge.glbimg.com/MtqDvfUssKTr8NuYesYDjh97lHg=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/Y/B/DBnaWBQBqSXrplBBhOoQ/629178-latest-qr-winter-frequencies-2025-cb3816-original-1763885990.jpg"
+      },
+      {
+        "clusterId": "a8898538221690cd",
+        "slug": "e5f03c4d882762e6",
+        "titulo": "Palmeiras conquista a Copa do Brasil e mira Copa Intercontinental",
+        "resumo": "O Palmeiras venceu o Grêmio por 2 a 1, garantindo o 13º título da Copa do Brasil. O atacante colombiano Jhon Arias marcou um dos gols decisivos e descreveu a temporada como ainda não concluída. O técnico Abel Ferreira destacou que o maior desafio agora é pensar em uma eventual saída do clube. O clube aproveitou a vitória para provocar rivais e celebrar a conquista.",
+        "porQueImporta": "O título reforça a posição do Palmeiras como potência do futebol brasileiro e abre caminho para a disputa da Copa Intercontinental.",
         "category": "esportes",
         "sources": [
           {
             "name": "Metrópoles",
-            "url": "https://www.metropoles.com/colunas/matheus-leitao/copa-do-brasil-janones-comemora-titulo-de-palmeiras-com-leila"
+            "url": "https://www.metropoles.com/esportes/copa-do-brasil-arias-avalia-ano-do-palmeiras-como-positivo-apos-titulo"
           },
           {
             "name": "GE",
             "url": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/06/palmeiras-provoca-flamengo-e-ironiza-renato-gaucho-depois-do-titulo-da-copa-do-brasil.ghtml"
           },
           {
-            "name": "CNN Brasil",
-            "url": "https://www.cnnbrasil.com.br/esportes/futebol/copa-do-brasil/palmeiras-de-abel-repete-campanha-vitoriosa-do-primeiro-ano-do-tecnico/"
+            "name": "CartaCapital",
+            "url": "https://www.cartacapital.com.br/esporte/arias-celebra-titulo-da-copa-do-brasil-e-afirma-temporada-ainda-nao-acabou/"
           }
         ],
-        "updatedAt": "2026-12-06T23:34:45.000Z",
-        "imageUrl": "https://images.metroimg.com/2026/12/deputado-federal-do-brasil-andre-janones-metropoles-2-scaled.jpg"
+        "updatedAt": "2026-12-07T10:25:15.000Z",
+        "imageUrl": "https://images.metroimg.com/2026/12/jhon-arias-palmeiras-copa-do-brasil.jpeg"
       },
       {
-        "clusterId": "85ebc7851048acbb",
-        "slug": "36c0648bc0d3e672",
-        "titulo": "Renato Gaúcho confirma diálogo com Grêmio sobre renovação para 2027",
-        "resumo": "O técnico Renato Portaluppi afirmou que já está em conversa com a diretoria do Grêmio, incluindo o presidente Odorico Roman, sobre a possibilidade de renovar o contrato até 2027. Ele disse que pretende descansar antes de tomar uma decisão final. Apesar de ter chegado à vice-campeonato na Copa do Brasil, o treinador pediu desculpas à torcida por não ter conquistado o título. Em entrevista, Renato brincou que agora só quer relaxar e aproveitar a temporada.",
-        "porQueImporta": "A decisão de Renato pode afetar a continuidade e a estratégia do Grêmio na temporada seguinte.",
+        "clusterId": "4ff76d6cc5b2ff4d",
+        "slug": "623aa703bb785ec7",
+        "titulo": "Leila Pereira comemora 10 títulos no Palmeiras e mira Copa Intercontinental",
+        "resumo": "A presidente do Palmeiras, Leila Pereira, celebrou a conquista da Copa do Brasil, que marcou seu décimo título no clube, e já direcionou o foco para a Copa Intercontinental no Catar. Ela destacou a importância da gestão feminina em um ambiente machista e enfatizou a ambição de conquistar um bi mundial. A presidente também descreveu detalhes da viagem de avião para o Catar e reafirmou que o objetivo principal é voltar com mais uma taça.",
+        "porQueImporta": "O sucesso da gestão feminina de Leila Pereira reforça a presença de mulheres em cargos de liderança no futebol brasileiro.",
         "category": "esportes",
         "sources": [
           {
             "name": "CNN Brasil",
-            "url": "https://www.cnnbrasil.com.br/esportes/futebol/gremio/renato-gaucho-apos-vice-da-copa-do-brasil-quero-jogar-meu-futevolei/"
-          },
-          {
-            "name": "Metrópoles",
-            "url": "https://www.metropoles.com/esportes/renato-gaucho-abre-o-jogo-sobre-renovacao-apos-vice-na-copa-do-brasil"
+            "url": "https://www.cnnbrasil.com.br/esportes/futebol/palmeiras/leila-chega-a-10-titulos-no-palmeiras-e-mira-taca-no-catar-nosso-bi/"
           },
           {
             "name": "GE",
-            "url": "https://ge.globo.com/rs/futebol/times/gremio/noticia/2026/12/06/fica-ou-nao-renato-comenta-chance-de-renovacao-com-o-gremio.ghtml"
+            "url": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/06/leila-chega-a-dez-titulos-no-palmeiras-e-mira-taca-no-catar-eu-quero-o-nosso-bi-mundial.ghtml"
           }
         ],
-        "updatedAt": "2026-12-06T23:16:40.000Z",
-        "imageUrl": "https://images.metroimg.com/2026/11/renato-gaucho-gremio-1.jpg"
-      },
-      {
-        "clusterId": "3ba25b370feae073",
-        "slug": "691a6aec60607140",
-        "titulo": "Treze conquista bicampeonato da Copa Paraíba e garante vaga na Copa do Brasil 2027",
-        "resumo": "Treze venceu o Serra Branca no agregado, com 2 a 0 na ida e 1 a 0 na volta, conquistando seu segundo título da Copa Paraíba em 17 anos. O triunfo assegura a vaga do clube na Copa do Brasil 2027. A vitória foi confirmada no Estádio Amigão, com transmissão pelo Metrópoles Esportes. O título também reforça a presença do Treze como um dos três representantes da Paraíba na competição nacional.",
-        "porQueImporta": "O resultado determina a participação do Treze na Copa do Brasil, aumentando sua visibilidade e competitividade nacional.",
-        "category": "esportes",
-        "sources": [
-          {
-            "name": "Metrópoles",
-            "url": "https://www.metropoles.com/esportes/treze-vence-final-no-agregado-e-conquista-o-bicampeonato-da-copa-paraiba"
-          },
-          {
-            "name": "GE",
-            "url": "https://ge.globo.com/pb/futebol/copa-do-brasil/noticia/2026/12/06/treze-fecha-lista-de-classificados-para-a-copa-do-brasil-2027-veja-os-128-clubes.ghtml"
-          }
-        ],
-        "updatedAt": "2026-12-07T00:35:23.000Z",
-        "imageUrl": "https://images.metroimg.com/2026/12/treze-pb.jpg"
-      },
-      {
-        "clusterId": "6f43fa954cd845ab",
-        "slug": "8bfb1120ef82c646",
-        "titulo": "Paulinho Massariol morre aos 68 anos",
-        "resumo": "O ex-atacante Paulinho Massariol, artilheiro do Brasileirão de 1978 pelo Vasco, faleceu em Piracicaba, interior de São Paulo, onde estava internado. Ele teve passagens por clubes como Palmeiras, Grêmio, Cruzeiro, Ponte Preta e XV de Piracicaba, e também atuou na seleção brasileira em 1979. A morte ocorreu em 6 de dezembro de 2023.",
-        "porQueImporta": "O falecimento de Paulinho marca a perda de um ícone do futebol brasileiro da década de 1970.",
-        "category": "esportes",
-        "sources": [
-          {
-            "name": "CNN Brasil",
-            "url": "https://www.cnnbrasil.com.br/esportes/futebol/palmeiras/paulinho-do-palmeiras-confirma-que-esta-fora-da-copa-intercontinental/"
-          },
-          {
-            "name": "GE",
-            "url": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/06/paulinho-esta-fora-do-intercontinental-e-avisa-que-so-volta-a-jogar-pelo-palmeiras-em-2027.ghtml"
-          }
-        ],
-        "updatedAt": "2026-12-07T00:32:12.000Z",
-        "imageUrl": "https://s2-ge.glbimg.com/DhFnmXZt-Tu9z-eKV1ecC8OFa4g=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/y/L/DrsLWdSziherGhM72BDw/hy4hpoxwqaatzua.jpg"
-      },
-      {
-        "clusterId": "0a3e38d387f67d87",
-        "slug": "695df59c2792e8a9",
-        "titulo": "River Plate goleia Independiente e garante vaga na final do Clausura",
-        "resumo": "O River Plate venceu o Independiente por 6 a 1 no Monumental de Núñez, garantindo a vaga na final do Torneio Clausura do Campeonato Argentino. O técnico Leonardo Ponzio comandou o time que marcou seis gols, incluindo quatro do tricampeão mundial Ángel Correa. O jogo foi decisivo para a classificação do clube na final, que enfrentará o vencedor da partida entre Rosario Central e Boca Juniors.",
-        "porQueImporta": "A vitória assegura ao River Plate a oportunidade de disputar a final do campeonato e potencialmente garantir uma vaga na Copa Libertadores de 2027.",
-        "category": "esportes",
-        "sources": [
-          {
-            "name": "CNN Brasil",
-            "url": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/river-plate-goleia-o-independiente-por-6-a-1-e-vai-a-final-do-argentino/"
-          },
-          {
-            "name": "GE",
-            "url": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/06/campeao-mundial-faz-quatro-gols-e-da-ao-river-plate-ultima-chance-de-vaga-na-libertadores.ghtml"
-          }
-        ],
-        "updatedAt": "2026-12-07T00:17:21.000Z",
-        "imageUrl": "https://s2-ge.glbimg.com/6jN2BxSWkFK7xCZRGH1DWX32vlg=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/e/2/aEVfqIRL2hBClisSVrWw/afp-20261206-d9nv6nu-v1-highres-fblargrosarioboca.jpg"
-      },
-      {
-        "clusterId": "b887fd79044d1525",
-        "slug": "6dc5ddac7b7e6603",
-        "titulo": "Real Madrid empata com Bilbao em LaLiga",
-        "resumo": "O Real Madrid, com um jogador a menos, empata com o Athletic Bilbao, mantendo a segunda posição na tabela com 37 pontos. O empate deixa o clube a oito pontos do líder Barcelona, que possui 45 pontos. O jogo foi marcado por várias faltas e cartões, incluindo um cartão vermelho para Tchouaméni no primeiro tempo.",
-        "porQueImporta": "O resultado mantém o Real Madrid próximo ao título, enquanto o Barcelona amplia a vantagem na corrida pelo campeonato.",
-        "category": "esportes",
-        "sources": [
-          {
-            "name": "GE",
-            "url": "https://ge.globo.com/futebol/futebol-internacional/futebol-espanhol/jogo/06-12-2026/Athleticbilbao-realmadrid.ghtml"
-          },
-          {
-            "name": "CNN Brasil",
-            "url": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/futebol-espanhol/com-um-a-menos-real-madrid-busca-empate-com-o-bilbao-em-laliga/"
-          }
-        ],
-        "updatedAt": "2026-12-06T22:37:36.000Z"
+        "updatedAt": "2026-12-06T22:41:30.000Z",
+        "imageUrl": "https://s2-ge.glbimg.com/I_QC42_ndvNuBLy23gQCoAK5lNE=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/T/1/exV7cAQX2FeeRi4pWZlA/rib6267.jpg"
       },
       {
         "clusterId": "57eed6b651e14279",
@@ -1181,28 +1091,112 @@
         ],
         "updatedAt": "2026-12-06T22:28:30.000Z",
         "imageUrl": "https://s2-ge.glbimg.com/LRu8AoWm33j_twew17Iuefs3myE=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/W/U/s5EMpCRjysTujAySStYw/afp-20261206-d9nv6lv-v1-highres-fblespligaatleticorealbetis.jpg"
+      },
+      {
+        "clusterId": "01ff0d91fb7c9d81",
+        "slug": "4bea5dd7f28af39f",
+        "titulo": "Flamengo e Palmeiras se enfrentarão na Supercopa do Brasil 2027",
+        "resumo": "O confronto entre Flamengo e Palmeiras está marcado para 24 de janeiro de 2027, em jogo único. A partida será a terceira entre os clubes na decisão da Supercopa. O local ainda não foi confirmado, mas a CBF indicou que pode ser na capital federal. O duelo se repetirá após as Supercopas de 2021 e 2023, disputadas no Estádio Mané Garrincha.",
+        "porQueImporta": "É o encontro entre os principais clubes do Brasil em um torneio que reúne campeões nacionais.",
+        "category": "esportes",
+        "sources": [
+          {
+            "name": "CNN Brasil",
+            "url": "https://www.cnnbrasil.com.br/esportes/futebol/supercopa-do-brasil/flamengo-x-palmeiras-veja-onde-cbf-quer-realizar-a-supercopa-2027/"
+          },
+          {
+            "name": "GE",
+            "url": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/06/palmeiras-e-flamengo-se-enfrentam-na-supercopa-do-brasil-em-2027.ghtml"
+          }
+        ],
+        "updatedAt": "2026-12-06T22:21:10.000Z",
+        "imageUrl": "https://s2-ge.glbimg.com/8KY041ww6P7YFhXPubii8jkBL48=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/L/b/AYAvjGTq64BcoiKe4BWg/agif26120616480897.jpg"
+      },
+      {
+        "clusterId": "0d225f142777eab9",
+        "slug": "a91ed26847a34ff8",
+        "titulo": "Flamengo avalia desempenho de jogadores na temporada 2026",
+        "resumo": "O GE analisou as médias de atuação dos jogadores do Flamengo que participaram de mais de 10 partidas na temporada 2026, destacando quem teve bom desempenho e quem não atendeu às expectativas. O clube terminou a temporada como campeão do Carioca e do Brasileirão, entrando de férias com duas taças adicionais. A avaliação foi feita após o fim do Brasileirão, com foco em desempenho individual.",
+        "porQueImporta": "Permite ao clube identificar pontos fortes e áreas de melhoria para a próxima temporada.",
+        "category": "esportes",
+        "sources": [
+          {
+            "name": "GE",
+            "url": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/07/atuacoes-do-flamengo-veja-quem-foi-bem-e-quem-foi-mal-na-temporada-2026.ghtml"
+          }
+        ],
+        "updatedAt": "2026-12-07T11:00:00.000Z",
+        "imageUrl": "https://s2-ge.glbimg.com/i2v-pCaCbsOn8qJESUUZbwYiUI8=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/P/m/TSbdm6SgOf686uW5PEfg/rib8117.jpg"
+      },
+      {
+        "clusterId": "faf98067124b0e33",
+        "slug": "768c965d00216a39",
+        "titulo": "Grêmio pretende renovar Renato Portaluppi até 2027",
+        "resumo": "O Grêmio planeja firmar a renovação de Renato Portaluppi até 2027, com a direção agendando reunião na semana. O treinador já confirmou que as negociações estão em andamento, mas prefere descansar no Rio de Janeiro. Renato expressou desejo de continuar no clube e pediu desculpas à torcida por não ter conquistado a Copa do Brasil.",
+        "porQueImporta": "A renovação de um técnico ídolo afeta a continuidade e a estratégia do clube.",
+        "category": "esportes",
+        "sources": [
+          {
+            "name": "GE",
+            "url": "https://ge.globo.com/rs/futebol/times/gremio/noticia/2026/12/07/como-o-gremio-trabalha-a-renovacao-de-renato-para-2027.ghtml"
+          }
+        ],
+        "updatedAt": "2026-12-07T11:00:00.000Z",
+        "imageUrl": "https://s2-ge.glbimg.com/g4pkEIY0P5ofL1TcdYiG26zh4e0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/u/S/XOV8gMRkaDJ6leDaHFaA/rib6185.jpg"
       }
     ],
     "entretenimento": [
       {
-        "clusterId": "36d0812265ff85af",
-        "slug": "f8624ad7534125c9",
-        "titulo": "Primavera Sound São Paulo 2026 abre em Interlagos com Strokes e Gorillaz",
-        "resumo": "O festival retornou em São Paulo após dois anos de pausa, com shows no Autódromo de Interlagos nos dias 5 e 6 de junho. O primeiro dia contou com The Strokes como headliner, enquanto o segundo apresentou Gorillaz, além de artistas como Yung Lean, Arca, Lily Allen, FKA Twigs e CMAT. O evento mistura gêneros como pop, rock alternativo, eletrônica e MPB, atraindo um público diversificado.",
-        "porQueImporta": "Revela a retomada de um importante festival internacional na capital, destacando a diversidade musical e o impacto cultural na cena brasileira.",
+        "clusterId": "93d62f0be9008282",
+        "slug": "1dd9789e587d3cb8",
+        "titulo": "Primavera Sound São Paulo encerra com Gorillaz, Yung Lean e Arca",
+        "resumo": "O festival de dois dias no Autódromo de Interlagos terminou no domingo (6) com o show de Gorillaz, que apresentou o álbum 'The Mountain'. Yung Lean e Arca também se apresentaram, enquanto a chuva não impediu o público de assistir. O primeiro dia contou com Strokes, Lily Allen e FKA Twigs.",
+        "porQueImporta": "Reafirma a retomada do festival após dois anos de pausa, destacando a presença de artistas de destaque internacional.",
         "category": "entretenimento",
         "sources": [
           {
-            "name": "Veja",
-            "url": "https://veja.abril.com.br/cultura/gorillaz-arca-yung-lean-e-mais-os-destaques-do-primavera-sound-neste-domingo/"
+            "name": "G1",
+            "url": "https://g1.globo.com/pop-arte/musica/noticia/2026/12/07/primavera-sound-sp-fecha-com-gorillaz-hipnotico-estreia-de-yung-lean-e-festa-sob-forte-chuva.ghtml"
           },
           {
-            "name": "G1",
-            "url": "https://g1.globo.com/pop-arte/musica/noticia/2026/12/06/primavera-sound-sp-2026-1o-dia-tem-strokes-em-boa-forma-lily-allen-teatral-e-fka-twigs-alucinante.ghtml"
+            "name": "Exame",
+            "url": "https://exame.com/pop/gorillaz-yung-lean-e-underscores-como-foi-o-segundo-dia-de-primavera-sound/"
           }
         ],
-        "updatedAt": "2026-12-06T21:03:40.000Z",
-        "imageUrl": "https://veja.abril.com.br/wp-content/uploads/2026/05/IMG_8013.jpeg"
+        "updatedAt": "2026-12-07T05:02:46.000Z",
+        "imageUrl": "https://s2-g1.glbimg.com/ddGrw5etWrLB_FuuF1AFHc0-YJg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/W/r/aL4JeERT68p0DVYPyB8A/gorillaz-the-mountain-press-image-800x450.jpg"
+      },
+      {
+        "clusterId": "4715ed797f5e55f3",
+        "slug": "7129f038ccf2b57b",
+        "titulo": "Martinho da Vila lança álbum “Criações 88” em homenagem à Lei Áurea e à Constituição",
+        "resumo": "O cantor de 88 anos lançou o disco “Criações 88” no Dia Nacional do Samba, em 2 de dezembro. O título faz referência ao ano da Lei Áurea (1888), à Constituição Federal de 1988 e à idade do artista. O álbum mistura composições próprias com músicas escritas por artistas como Gilberto Gil, Jorge Ben Jor, Xande de Pilares, Nei Lopes, Pedro Luís e Geraldinho Carneiro.",
+        "porQueImporta": "O lançamento celebra marcos históricos da luta contra o racismo no Brasil e reforça a importância da música como meio de memória coletiva.",
+        "category": "entretenimento",
+        "sources": [
+          {
+            "name": "G1",
+            "url": "https://g1.globo.com/pop-arte/musica/noticia/2026/12/07/martinho-da-vila-a-tentativa-de-mudar-a-nossa-historia-e-mais-uma-forma-de-racismo.ghtml"
+          }
+        ],
+        "updatedAt": "2026-12-07T07:00:00.000Z",
+        "imageUrl": "https://s2-g1.glbimg.com/7QfkKK5b6du9kug1cylAGZqUpZY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/V/y/n2GjAZRnSAi7BMOMVEUg/fotos-g1-1920-x-1080-px-9-.png"
+      },
+      {
+        "clusterId": "1e04d6c1741c574a",
+        "slug": "9a40b0f19d757ec8",
+        "titulo": "Hyldon grava álbum ao vivo no Teatro João Caetano RJ",
+        "resumo": "O cantor Hyldon, referência do soul brasileiro, lançou em dezembro o álbum ‘Ao vivo no Teatro João Caetano RJ’, que contém 13 faixas gravadas durante um show no Rio de Janeiro. O disco foi gravado no teatro mais antigo da cidade e inclui trechos que já apareceram em seu documentário ‘As dores’. O lançamento segue apenas quatro meses após o álbum ‘Festa na aldeia’, que traz músicas inéditas apresentadas em singles nos últimos anos.",
+        "porQueImporta": "O álbum reforça a presença contínua de Hyldon na cena musical brasileira e destaca a importância do Teatro João Caetano como palco histórico.",
+        "category": "entretenimento",
+        "sources": [
+          {
+            "name": "G1",
+            "url": "https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2026/12/06/hyldon-recicla-grooves-e-hits-entre-o-soul-e-o-samba-rock-em-album-gravado-ao-vivo-em-show-no-rio-de-janeiro.ghtml"
+          }
+        ],
+        "updatedAt": "2026-12-06T19:35:19.000Z",
+        "imageUrl": "https://s2-g1.glbimg.com/v4BfLWK7t_eyLhx48nifs61wQEg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/6/r/HBEuaWQLySErbJqIzSSA/hyldonaovivocaparj.jpg"
       },
       {
         "clusterId": "53c043365c3e2dbe",
@@ -1237,11 +1231,27 @@
         "imageUrl": "https://s2-g1.glbimg.com/j9Rv9AZbtSDSfzM_JxwQFfikX1g=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/S/B/3jwGBdRnykSqcRdwB7DA/emilio80anos.jpg"
       },
       {
+        "clusterId": "86dd007108b165cf",
+        "slug": "d4ff1183ff229419",
+        "titulo": "Marlyne Barrett, atriz de Chicago Med, morre aos 48 anos",
+        "resumo": "A atriz Marlyne Barrett, conhecida por interpretar Maggie Lockwood na série americana Chicago Med, faleceu aos 48 anos. A NBC, Universal Television e Wolf Entertainment lamentaram a perda e destacaram sua contribuição para a série. A causa da morte não foi divulgada oficialmente, mas um representante afirmou que ela morreu após uma doença recém-diagnosticada.",
+        "porQueImporta": "A morte de Barrett representa a perda de uma artista reconhecida no cenário televisivo internacional.",
+        "category": "entretenimento",
+        "sources": [
+          {
+            "name": "G1",
+            "url": "https://g1.globo.com/pop-arte/noticia/2026/12/05/marlyne-barrett-estrela-de-chicago-med-morre-aos-48-anos.ghtml"
+          }
+        ],
+        "updatedAt": "2026-12-05T22:08:23.000Z",
+        "imageUrl": "https://s2-g1.glbimg.com/3xATcFUY57QVkWb3f7zCtU8BgPI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/4/J/Y0Mx0ISa2NHGLeHzubbw/captura-de-tela-2026-12-05-190554.png"
+      },
+      {
         "clusterId": "caf8ba11edc44946",
         "slug": "179ebd50e691cf2e",
-        "titulo": "Sandra Fidalgo lança sexto álbum \"Raízes\" com influências lusas e africanas",
-        "resumo": "A cantora portuguesa Sandra Fidalgo, de ascendência angolana, lançou em 20 anos de carreira o álbum \"Raízes\", que reúne 13 faixas majoritariamente autorais. O trabalho destaca a herança lusitana e africana, incorporando elementos de jazz. Colaborações incluem Bruna Black e Mônica Salmaso. O álbum reflete a identidade e a negritude da artista.",
-        "porQueImporta": "O lançamento reforça a valorização da cultura lusofona e africana no cenário musical contemporâneo.",
+        "titulo": "Sandra Fidalgo lança sexto álbum \"Raízes\" com influências jazz e ancestralidade lusitana e africana",
+        "resumo": "A cantora portuguesa Sandra Fidalgo, nascida em Lisboa e residente no Brasil desde 2014, lançou seu sexto álbum, \"Raízes\", em 20 anos de carreira. O disco apresenta 13 faixas majoritariamente autorais, com participação de Bruna Black e Mônica Salmaso, e explora suas raízes lusitas e herança africana. A produção incorpora elementos de jazz e reflete a identidade e a negritude da artista.",
+        "porQueImporta": "O álbum destaca a valorização da identidade cultural e a influência da música jazz na cena contemporânea.",
         "category": "entretenimento",
         "sources": [
           {
@@ -1267,38 +1277,6 @@
         ],
         "updatedAt": "2026-12-05T18:44:24.000Z",
         "imageUrl": "https://s2-g1.glbimg.com/mUr8yK0Ir1TCtqEzmPsBta86Nno=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/8/1/AcGkGfTfeNMAtYraBtug/montagem-horizontal-1280x720px.jpg"
-      },
-      {
-        "clusterId": "927f03247bc5df82",
-        "slug": "62ecc3e04413d6ea",
-        "titulo": "Guilherme Arantes apresenta show da turnê '50 anos-luz' na Brava Arena Jockey",
-        "resumo": "Guilherme Arantes realizou a apresentação da turnê '50 anos-luz' na Brava Arena Jockey, em 4 de dezembro de 2026. O artista cantou clássicos como \"Planeta água\" e interagiu com a plateia, que assistiu ao show em um ambiente de café. A performance incluiu referências à sua carreira de 45 anos, destacando momentos marcantes de sua obra. O evento foi bem recebido, com avaliação positiva do público.",
-        "porQueImporta": "O show reforça a relevância cultural de Guilherme Arantes e celebra sua carreira de meio século no cenário musical brasileiro.",
-        "category": "entretenimento",
-        "sources": [
-          {
-            "name": "G1",
-            "url": "https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2026/12/05/entre-cafes-guilherme-arantes-revolve-memorias-e-cancoes-da-luminosa-obra-em-show-em-arena-do-rio-de-janeiro.ghtml"
-          }
-        ],
-        "updatedAt": "2026-12-05T13:46:08.000Z",
-        "imageUrl": "https://s2-g1.glbimg.com/N0NJbtzc0PchwVjKF2xr79oXHUk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/y/k/qB5QTPTOuJikzVbMVA5Q/arantes2.jpeg"
-      },
-      {
-        "clusterId": "4eb797a46f8da42a",
-        "slug": "4d709fe6fb08a13f",
-        "titulo": "Sylvester Stallone recebe Globo de Ouro Cecil B. DeMille",
-        "resumo": "O ator Sylvester Stallone será homenageado com o prêmio Cecil B. DeMille no Globo de Ouro de 2027, em reconhecimento à sua carreira. A entrega ocorrerá no evento “Golden Eve”, transmitido pela CBS e pelo streaming Paramount+. A premiação destaca a trajetória de Stallone como ator, roteirista e produtor, e seu impacto no cinema mundial.",
-        "porQueImporta": "O reconhecimento reforça a importância de Stallone como ícone do entretenimento internacional.",
-        "category": "entretenimento",
-        "sources": [
-          {
-            "name": "G1",
-            "url": "https://g1.globo.com/pop-arte/noticia/2026/12/05/sylvester-stallone-recebera-globo-de-ouro-especial-em-homenagem-a-sua-carreira.ghtml"
-          }
-        ],
-        "updatedAt": "2026-12-05T13:06:18.000Z",
-        "imageUrl": "https://s2-g1.glbimg.com/nCv_hA4vcoBvjF5jlFK9K9dossI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2017/B/r/X1BWm5SxyWTlT2Mh1H7w/sylvester-stallone-creed.jpg"
       }
     ]
   }
