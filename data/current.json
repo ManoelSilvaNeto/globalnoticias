@@ -1,45 +1,133 @@
 {
-  "date": "2026-12-07",
-  "generatedAt": "2026-12-08T01:38:06.103Z",
+  "date": "2026-12-08",
+  "generatedAt": "2026-12-08T12:58:17.445Z",
   "home": [
     {
-      "clusterId": "ade8a2b04f6f47e2",
-      "slug": "c88e646c92f4eace",
-      "titulo": "Governo anuncia novo pacote de ajuste fiscal com esforço de R$100,4 bilhões em 2027",
-      "resumo": "O governo federal apresentou uma nova etapa do pacote de ajuste fiscal, que prevê um esforço de R$100,4 bilhões em 2027, composto por R$78,4 bilhões em cortes de despesas e R$22 bilhões em aumento de arrecadação. Entre as medidas estão a limitação do crescimento real dos gastos em 2%, corte de 30% nas emendas parlamentares e aumento de impostos, incluindo a tributação de big techs. O pacote também propõe proibição de novas vinculações de receitas e revisão de benefícios públicos. As propostas devem ser aprovadas pelo Congresso antes de entrarem em vigor.",
-      "porQueImporta": "O ajuste fiscal visa reequilibrar as contas públicas e reduzir a dívida, impactando a estabilidade econômica e a confiança dos investidores.",
-      "category": "geral",
+      "clusterId": "7cfba5b925e78a65",
+      "slug": "a082d3fe32f0b2ce",
+      "titulo": "Ulrich Siegmund eleito governador da Saxônia-Anhalt",
+      "resumo": "Ulrich Siegmund, candidato da AfD, foi eleito governador da Saxônia-Anhalt após duas rodadas de votação, tornando-se o primeiro chefe de governo estadual de extrema direita na Alemanha desde o fim do nazismo. O resultado foi alcançado com apoio de parlamentares de outros partidos, apesar da AfD não possuir maioria absoluta no parlamento estadual. A eleição representa um marco histórico para o partido e para a política alemã.",
+      "porQueImporta": "A vitória sinaliza a ascensão da extrema direita na política alemã e pode influenciar a abordagem do país em relação à memória do nazismo.",
+      "category": "mundo",
       "sources": [
         {
-          "name": "G1",
-          "url": "https://g1.globo.com/jornal-nacional/noticia/2026/12/07/novo-pacote-de-ajuste-fiscal-do-governo-preve-esforco-de-r-100-bilhoes-em-2027-com-aumento-na-arrecadacao-e-cortes-nas-despesas.ghtml"
+          "name": "Veja",
+          "url": "https://veja.abril.com.br/mundo/extrema-direita-assume-poder-na-alemanha-pela-primeira-vez-desde-o-fim-do-nazismo/"
         },
         {
           "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/onde-investir/onde-investir-2027-economia-selic-inflacao/"
-        },
-        {
-          "name": "Veja",
-          "url": "https://veja.abril.com.br/economia/ibovespa-desvaloriza-083-com-apresentacao-de-novo-pacote-de-ajuste-fiscal/"
-        },
-        {
-          "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/governo-propoe-novo-ajuste-fiscal-com-impacto-de-r-1004-bi-veja-medidas/"
+          "url": "https://www.infomoney.com.br/mundo/alemanha-tera-primeiro-governador-de-extrema-direita-desde-o-fim-do-nazismo/"
         },
         {
           "name": "DW Brasil",
-          "url": "https://www.dw.com/pt-br/governo-lula-apresenta-novo-pacote-para-ajuste-fiscal-de-r-100-bilhões/a-80163215?maca=bra-rss-br-all-1030-rdf"
+          "url": "https://www.dw.com/pt-br/ultradireita-governará-estado-na-alemanha-pela-1ª-vez-desde-1945/live-80164836?maca=bra-rss-br-all-1030-rdf"
+        },
+        {
+          "name": "G1",
+          "url": "https://g1.globo.com/mundo/noticia/2026/12/08/quem-e-ulrich-siegmund-novo-governador-saxonia-anhalt-alemanha.ghtml"
+        },
+        {
+          "name": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/internacional/na-alemanha-afd-tenta-chegar-ao-governo-estadual-com-agenda-anti-imigracao/"
         },
         {
           "name": "Exame",
-          "url": "https://exame.com/economia/ajuste-fiscal-governo-propoe-divulgacao-de-supersalarios-de-agentes-publicos/"
+          "url": "https://exame.com/mundo/alemanha-pode-eleger-seu-primeiro-governador-do-partido-extremista-afd-nesta-terca-feira/"
         }
       ],
-      "updatedAt": "2026-12-08T00:14:09.000Z",
-      "imageUrl": "https://s2-g1.glbimg.com/e2fDUzxWZjNM0fHYCWl_Pfkt8jI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/B/R/ErRBdGQVSDwhg1dksHkQ/videoframe-5410772.png"
+      "updatedAt": "2026-12-08T12:43:15.000Z",
+      "imageUrl": "https://veja.abril.com.br/wp-content/uploads/2026/09/AFP__20260906__C7HJ38M__v6__HighRes__TopshotGermanyPoliticsVoteStateSaxonyAnhalt.jpg"
     },
     {
-      "clusterId": "bb4f1785d0f4d30d",
+      "clusterId": "6bfb3f7dba479a44",
+      "slug": "74ad8c65dfa9d7f1",
+      "titulo": "New York Times processa SpaceX por uso de artigos para treinar IA",
+      "resumo": "O jornal New York Times entrou com ação contra a SpaceX, alegando que a empresa utilizou milhões de textos sem autorização para treinar seu chatbot Grok. O processo, ajuizado em São Francisco, pede indenização bilionária e a destruição dos modelos treinados com o conteúdo do NYT. A SpaceX nega as acusações e contestará o pedido em tribunal.",
+      "porQueImporta": "A decisão pode definir limites legais para o uso de conteúdo jornalístico em sistemas de inteligência artificial.",
+      "category": "tecnologia",
+      "sources": [
+        {
+          "name": "Poder360",
+          "url": "https://www.poder360.com.br/poder-midia/new-york-times-processa-empresa-de-musk-por-uso-de-reportagens-em-ia/"
+        },
+        {
+          "name": "Olhar Digital",
+          "url": "https://olhardigital.com.br/2026/12/08/inteligencia-artificial/jornal-acusa-empresa-de-musk-de-copiar-milhoes-de-artigos-para-ia/"
+        },
+        {
+          "name": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/economia/money/tecnologia/new-york-times-processa-empresa-de-musk-por-uso-de-artigos-no-grok/"
+        },
+        {
+          "name": "G1",
+          "url": "https://g1.globo.com/tecnologia/noticia/2026/12/08/new-york-times-processa-spacex-de-elon-musk-por-copiar-artigos-para-treinar-ia.ghtml"
+        },
+        {
+          "name": "Canaltech",
+          "url": "https://canaltech.com.br/mercado/new-york-times-fecha-acordo-para-comprar-letterboxd-por-us-330-milhoes/"
+        }
+      ],
+      "updatedAt": "2026-12-08T12:44:08.000Z",
+      "imageUrl": "https://s2-g1.glbimg.com/Y5X2CZ-gjtmzR9d-jyPO1oEKxuw=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/r/W/QrP7EnQYO7UqbMcLAokA/design-sem-nome-42-.png"
+    },
+    {
+      "clusterId": "7c12f15532187421",
+      "slug": "c7a7d9203c9c868d",
+      "titulo": "Vendas no varejo sobem 0,1% em outubro e 1,7% em 12 meses",
+      "resumo": "O IBGE registrou aumento de 0,1% nas vendas do varejo em outubro, comparado ao mês anterior, e crescimento de 1,7% em relação ao mesmo período do ano anterior. O setor de varejo ampliado apresentou queda de 0,8% em relação a setembro. Setores como hipermercados, supermercados, alimentos, bebidas e tabaco foram responsáveis pela maior parte do crescimento, enquanto sete dos oito setores pesquisados registraram queda.",
+      "porQueImporta": "A evolução das vendas no varejo reflete a saúde da economia e o comportamento do consumo no Brasil.",
+      "category": "geral",
+      "sources": [
+        {
+          "name": "Metrópoles",
+          "url": "https://www.metropoles.com/brasil/vendas-no-varejo-variam-01-em-outubro-e-17-em-12-meses-diz-ibge"
+        },
+        {
+          "name": "Poder360",
+          "url": "https://www.poder360.com.br/poder-economia/vendas-do-varejo-sobem-01-em-outubro-diz-ibge/"
+        },
+        {
+          "name": "Veja",
+          "url": "https://veja.abril.com.br/economia/vendas-no-varejo-ficam-praticamente-estagnadas-em-outubro-aponta-ibge/"
+        },
+        {
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/economia/vendas-no-varejo-do-brasil-outubro-2026-ibge/"
+        }
+      ],
+      "updatedAt": "2026-12-08T12:57:33.000Z",
+      "imageUrl": "https://images.metroimg.com/2026/12/movimentacao-em-shopping.jpg"
+    },
+    {
+      "clusterId": "c4335f6a7f2658a9",
+      "slug": "144785d6f33e099f",
+      "titulo": "Polícia Civil realiza operação contra esquema de manipulação de resultados de jogos de futebol no Rio de Janeiro e São Paulo",
+      "resumo": "A Polícia Civil do Rio de Janeiro deflagrou uma operação que investigou um esquema de manipulação de resultados de partidas de futebol do Campeonato Carioca, envolvendo milicianos, dirigentes de clubes, membros de comissão técnica e apostadores. Foram cumpridos 25 mandados de busca e apreensão em cidades dos estados do Rio de Janeiro e de São Paulo, e um ex-policial militar foi preso em flagrante com arma de fogo. Quatro jogadores também foram alvo de buscas.",
+      "porQueImporta": "O caso evidencia a influência de grupos criminosos no esporte e a necessidade de controle e transparência nas competições.",
+      "category": "esportes",
+      "sources": [
+        {
+          "name": "GE",
+          "url": "https://ge.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/08/policia-faz-operacao-contra-esquema-de-manipulacao-de-resultados-que-envolve-clube-do-rj.ghtml"
+        },
+        {
+          "name": "Veja",
+          "url": "https://veja.abril.com.br/brasil/operacao-mira-esquema-de-manipulacao-de-resultados-de-jogos-de-futebol-por-milicianos/"
+        },
+        {
+          "name": "G1",
+          "url": "https://g1.globo.com/rj/rio-de-janeiro/bom-dia-rio/noticia/2026/12/08/operacao-contra-manipulacao-de-resultados-de-jogos-de-futebol-no-rj.ghtml"
+        },
+        {
+          "name": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/operacao-mira-esquema-de-manipulacao-no-futebol-envolvendo-milicianos/"
+        }
+      ],
+      "updatedAt": "2026-12-08T12:49:58.000Z",
+      "imageUrl": "https://s2-ge.glbimg.com/qt7NG1eU76vI-Rh19qShxs_CKzE=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2025/I/O/1SJRfmQWKQHmLrKpzPqw/whatsapp-image-2025-10-30-at-15.39.00.jpeg"
+    },
+    {
+      "clusterId": "b75aefabb605b65e",
       "slug": "ea22e82af09e07cb",
       "titulo": "Duna: Parte 3 recebe única indicação ao Globo de Ouro",
       "resumo": "O filme Duna: Parte 3, dirigido por Denis Villeneuve, foi indicado apenas na categoria de Melhor Trilha Sonora na 84ª edição do Globo de Ouro. Ele não apareceu em nenhuma das principais categorias de cinema, apesar de ter sido esperado para competir. A ausência de outras indicações reflete a percepção de que o filme não atingiu o mesmo nível de reconhecimento que outros títulos da temporada.",
@@ -47,8 +135,8 @@
       "category": "entretenimento",
       "sources": [
         {
-          "name": "Exame",
-          "url": "https://exame.com/pop/por-que-duna-parte-3-ficou-de-fora-de-quase-todas-as-categorias-do-globo-de-ouro/"
+          "name": "Super Interessante",
+          "url": "https://super.abril.com.br/cultura/conheca-os-brasileiros-que-ja-foram-indicados-ao-globo-de-ouro/"
         },
         {
           "name": "BBC Brasil",
@@ -63,131 +151,11 @@
           "url": "https://canaltech.com.br/entretenimento/a-odisseia-lidera-indicacoes-ao-globo-de-ouro-2027-veja-lista-completa/"
         }
       ],
-      "updatedAt": "2026-12-07T20:56:47.000Z",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c6d5/live/6cec5660-f241-11f1-9dd6-fbf6818d6ef3.jpg"
+      "updatedAt": "2026-12-08T09:00:14.000Z",
+      "imageUrl": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_brasileiros-globo-de-ouro_site.jpg"
     },
     {
-      "clusterId": "ffdd66191264d216",
-      "slug": "aa703ed20c9155a1",
-      "titulo": "Governo Lula anuncia novo pacote fiscal para conter gastos públicos",
-      "resumo": "O governo Lula divulgou um pacote fiscal que inclui medidas de controle de gastos e ajustes na legislação tributária. O futuro ministro da Fazenda, Luiz Carlos Trabuco, afirmou que as ações visam fortalecer o arcabouço fiscal e garantir credibilidade de governança, embora não sejam solução definitiva. Economistas divergiram: um os descreve como repetição de fracasso, enquanto outro destaca a necessidade de medidas complexas em tempos difíceis.",
-      "porQueImporta": "O pacote pode influenciar a estabilidade econômica e a confiança dos investidores no Brasil.",
-      "category": "politica",
-      "sources": [
-        {
-          "name": "Veja",
-          "url": "https://veja.abril.com.br/economia/novo-pacote-e-mais-uma-copia-do-fracasso-do-arcabouco-fiscal-diz-economista/"
-        },
-        {
-          "name": "CartaCapital",
-          "url": "https://www.cartacapital.com.br/economia/trabuco-diz-que-pacote-fiscal-fortalece-arcabouco-mas-nao-e-bala-de-prata/"
-        },
-        {
-          "name": "G1",
-          "url": "https://g1.globo.com/economia/noticia/2026/12/07/tempos-dificeis-requerem-medidas-complexas-diz-trabuco-sobre-novo-pacote-fiscal.ghtml"
-        }
-      ],
-      "updatedAt": "2026-12-08T01:21:58.000Z",
-      "imageUrl": "https://veja.abril.com.br/wp-content/uploads/2026/09/55695949981_52b08f1864_k.jpg"
-    },
-    {
-      "clusterId": "1709899b8c82f874",
-      "slug": "63849eef6424d130",
-      "titulo": "Flamengo lidera Ranking Nacional de Clubes da CBF, Palmeiras ocupa segunda posição",
-      "resumo": "O Flamengo mantém a liderança do Ranking Nacional de Clubes da CBF, enquanto o Palmeiras assume o segundo lugar e o Vasco entra no Top‑5. No Ranking Nacional das Federações, São Paulo permanece na frente com 100.837 pontos, seguido pelo Rio de Janeiro e Minas Gerais. Na região Nordeste, o Bahia é o melhor clube estadual, ocupando a primeira posição, e o Fortaleza mantém a segunda colocação.",
-      "porQueImporta": "Esses rankings refletem a performance e influência dos clubes e federações no cenário do futebol brasileiro.",
-      "category": "esportes",
-      "sources": [
-        {
-          "name": "Metrópoles",
-          "url": "https://www.metropoles.com/esportes/flamengo-mantem-lideranca-do-ranking-nacional-de-clubes-veja-posicoes"
-        },
-        {
-          "name": "GE",
-          "url": "https://ge.globo.com/rn/noticia/2026/12/07/veja-como-ficou-o-ranking-nacional-das-federacoes-2027.ghtml"
-        },
-        {
-          "name": "Exame",
-          "url": "https://exame.com/esporte/palmeiras-amplia-lideranca-de-titulos-nacionais-apos-penta-da-copa-do-brasil-veja-o-ranking/"
-        }
-      ],
-      "updatedAt": "2026-12-08T00:11:58.000Z",
-      "imageUrl": "https://images.metroimg.com/2026/12/gettyimages-2307390280.jpg"
-    },
-    {
-      "clusterId": "0add095fb57c3bf3",
-      "slug": "1ae0d4c611951742",
-      "titulo": "STF valida Lei da Dosimetria que pode reduzir penas de Bolsonaro",
-      "resumo": "O Supremo Tribunal Federal aprovou a Lei da Dosimetria, permitindo a redução de penas de ex-presidente Jair Bolsonaro e de 454 outros condenados pelos ataques de 8 de janeiro. A decisão foi tomada por 6 votos a 0, com o ministro Flávio Dino votando a favor, embora com ressalvas. A lei altera o cálculo das sanções e pode facilitar a transição para regimes menos rigorosos.",
-      "porQueImporta": "A aprovação pode diminuir a inelegibilidade de Bolsonaro e de outros condenados.",
-      "category": "geral",
-      "sources": [
-        {
-          "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/brasil/lei-de-dosimetria-pode-reduzir-inelegibilidade-de-bolsonaro/"
-        },
-        {
-          "name": "DW Brasil",
-          "url": "https://www.dw.com/pt-br/stf-tem-maioria-a-favor-de-lei-que-pode-reduzir-pena-de-bolsonaro/a-80127433?maca=bra-rss-br-all-1030-rdf"
-        },
-        {
-          "name": "G1",
-          "url": "https://g1.globo.com/politica/noticia/2026/12/06/stf-maioria-lei-dosimetria.ghtml"
-        }
-      ],
-      "updatedAt": "2026-12-08T00:09:18.000Z",
-      "imageUrl": "https://www.infomoney.com.br/wp-content/uploads/2025/09/2025-09-12T152748Z_1_LYNXNPEL8B0PZ_RTROPTP_4_POLITICA-BOLSONARO-CONDENADO-SAIBAMAIS.jpg?fit=300%2C200&amp;quality=70&amp;strip=all"
-    },
-    {
-      "clusterId": "a020b3b8b37debc2",
-      "slug": "ce7656a22b50be52",
-      "titulo": "Nestlé investiga possível ataque hacker",
-      "resumo": "A Nestlé informou que está investigando indícios de um ataque cibernético, mas não identificou impactos nas operações, que continuam funcionando normalmente. A empresa acionou especialistas externos para ajudar na investigação e afirmou que tomará as medidas necessárias à medida que o caso avança.",
-      "porQueImporta": "A investigação demonstra a vulnerabilidade de grandes corporações a ataques cibernéticos em escala global.",
-      "category": "geral",
-      "sources": [
-        {
-          "name": "Olhar Digital",
-          "url": "https://olhardigital.com.br/2026/12/07/seguranca/nestle-investiga-possivel-ataque-hacker-em-meio-a-onda-de-invasoes/"
-        },
-        {
-          "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/economia/money/tecnologia/nestle-investiga-possivel-ataque-hacker-apos-onda-de-incidentes-pelo-mundo/"
-        },
-        {
-          "name": "G1",
-          "url": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/07/nestle-investiga-suspeita-de-ataque-hacker.ghtml"
-        }
-      ],
-      "updatedAt": "2026-12-07T22:56:12.000Z",
-      "imageUrl": "https://s2-g1.glbimg.com/wHW9-W1afcXm9mbGZtMlRK7M38Y=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/X/W/dN7rsvRp6hkVvZMUwoXg/2026-02-19t091741z-885484640-rc2wojac1722-rtrmadp-3-nestle-results.jpg"
-    },
-    {
-      "clusterId": "e6040e4866c92410",
-      "slug": "e88f8a4b78bf2581",
-      "titulo": "Botafogo anuncia saída de Tite e de sua comissão técnica",
-      "resumo": "O clube carioca confirmou a demissão de Tite, que assumiu o cargo em setembro de 2026 e não conseguiu evitar o rebaixamento à Série B. O técnico, ex-seleção brasileira, havia firmado contrato até 2028, mas se despede em comum acordo. O Botafogo registrou 11 partidas sob sua liderança, com duas vitórias, dois empates e sete derrotas.",
-      "porQueImporta": "A saída de Tite marca a continuidade de instabilidade no Botafogo e pode impactar a estratégia de contratação para a temporada seguinte.",
-      "category": "geral",
-      "sources": [
-        {
-          "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/esportes/futebol/botafogo/botafogo-oficializa-saida-de-tite-e-de-sua-comissao-tecnica/"
-        },
-        {
-          "name": "GE",
-          "url": "https://ge.globo.com/futebol/times/botafogo/noticia/2026/12/07/botafogo-anuncia-a-demissao-de-tite.ghtml"
-        },
-        {
-          "name": "Exame",
-          "url": "https://exame.com/esporte/botafogo-anuncia-demissao-do-tecnico-tite/"
-        }
-      ],
-      "updatedAt": "2026-12-07T20:19:15.000Z",
-      "imageUrl": "https://s2-ge.glbimg.com/ppopl1MSsnWDOdRASbfVkGx58JA=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/B/D/8v3JqARqyRJZpcmlvZKQ/agif2611182141461.jpg"
-    },
-    {
-      "clusterId": "3cf339a775bdc455",
+      "clusterId": "a12e3913c45c1bb6",
       "slug": "a65242cfcb48e8ca",
       "titulo": "Tesla e SpaceX encerram negociações de fusão",
       "resumo": "As empresas de Elon Musk, Tesla e SpaceX, ambas avaliadas em mais de US$ 1 trilhão, abandonaram a proposta de fusão após não conseguirem chegar a um acordo sobre os termos e valores. Os comitês especiais das companhias encerraram as negociações e a Tesla dissolveu o comitê responsável pela avaliação. A decisão foi motivada por divergências nas condições do acordo.",
@@ -199,6 +167,10 @@
           "url": "https://www.bbc.com/portuguese/articles/ck8dvl5g3j7yo?at_medium=RSS&at_campaign=rss"
         },
         {
+          "name": "CartaCapital",
+          "url": "https://www.cartacapital.com.br/mundo/negociacoes-para-fusao-entre-spacex-e-tesla-fracassam/"
+        },
+        {
           "name": "DW Brasil",
           "url": "https://www.dw.com/pt-br/tesla-e-spacex-abandonam-plano-de-megafusão-trilionária/a-80162036?maca=bra-rss-br-all-1030-rdf"
         },
@@ -207,150 +179,158 @@
           "url": "https://g1.globo.com/economia/negocios/noticia/2026/12/07/tesla-spacex-fusao.ghtml"
         }
       ],
-      "updatedAt": "2026-12-07T17:58:33.000Z",
+      "updatedAt": "2026-12-08T07:50:14.000Z",
       "imageUrl": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0ad9/live/b9373db0-f240-11f1-a094-5fdc692f3e33.jpg"
     },
     {
-      "clusterId": "2341a2af0b3024e7",
-      "slug": "56c74422b96776db",
-      "titulo": "Ricardinho assume cargo de executivo de futebol do Corinthians",
-      "resumo": "O ex-meio-campista Ricardinho, campeão mundial em 2002, foi contratado como executivo de futebol do Corinthians, atuando na gestão do presidente eleito Sérgio Janikian. Ele já iniciou a montagem do elenco e assumirá oficialmente o cargo em 4 de janeiro de 2027. Ricardinho deixou a bancada da Globo para assumir a função. A contratação foi confirmada pelo presidente eleito e comunicada à torcida.",
-      "porQueImporta": "A nomeação de Ricardinho reforça a estratégia do clube em fortalecer o departamento de futebol com experiência de alto nível.",
-      "category": "esportes",
+      "clusterId": "2f3152a2ae775f2e",
+      "slug": "69b0e68eba24197c",
+      "titulo": "Comissão da Câmara vota proposta de reduzir maioridade penal para 16 anos",
+      "resumo": "A Comissão Especial da Câmara se reúne para votar uma proposta que propõe reduzir a maioridade penal de 18 para 16 anos. Caso aprovada, o texto seguirá ao plenário, onde precisará de dois turnos de votação antes de ir ao Senado. O governo Lula defende a redução apenas para crimes hediondos, enquanto a oposição apoia a medida para todos os crimes. A proposta enfrenta resistência de governistas e pode ser analisada ainda nesta semana.",
+      "porQueImporta": "A mudança pode alterar a forma como o sistema penal trata jovens infratores.",
+      "category": "politica",
       "sources": [
         {
-          "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/esportes/futebol/corinthians/ex-jogador-ricardinho-e-o-novo-executivo-de-futebol-do-corinthians/"
+          "name": "G1",
+          "url": "https://g1.globo.com/politica/ao-vivo/camara-votacao-reducao-maioridade-penal.ghtml"
         },
         {
-          "name": "GE",
-          "url": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/07/ricardinho-novo-executivo-do-corinthians-envia-mensagem-a-torcida-aceitei-com-muito-prazer.ghtml"
+          "name": "CartaCapital",
+          "url": "https://www.cartacapital.com.br/politica/comissao-da-camara-deve-votar-pec-que-reduz-maioridade-penal-para-16-anos/"
+        },
+        {
+          "name": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/politica/comissao-da-camara-retoma-hoje-votacao-de-pec-que-reduz-maioridade-penal/"
         }
       ],
-      "updatedAt": "2026-12-08T01:26:22.000Z",
-      "imageUrl": "https://s2-ge.glbimg.com/VZaI9g3qMbXOac7oMOIhor-RWJM=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/0/7/t9WfJ6ROACKTu9TAFgYg/1670338020638f55e436495-1670338020-3x2-rt.jpg"
+      "updatedAt": "2026-12-08T12:47:14.000Z",
+      "imageUrl": "https://www.cartacapital.com.br/wp-content/uploads/2026/11/img20260812155654286.jpeg"
     },
     {
-      "clusterId": "a89bd9305465ca58",
-      "slug": "a3f27c4d388d0f11",
-      "titulo": "Palmeiras conquista Copa do Brasil 2026 e 128 clubes confirmados para 2027",
-      "resumo": "O Palmeiras venceu o Grêmio por 2 a 1 no Estádio Mané Garrincha, encerrando o calendário nacional de 2026 com seu pentacampeonato. A Confederação Brasileira de Futebol confirmou 128 participantes para a Copa do Brasil 2027, incluindo os campeões estaduais Treze (Paraíba) e Naviraiense (Mato Grosso do Sul). Treze entra na segunda fase da competição graças ao seu ranking nacional, enquanto Naviraiense garante vaga após vencer o DAC nos pênaltis.",
-      "porQueImporta": "A vitória do Palmeiras reforça sua posição dominante no futebol brasileiro e a confirmação de 128 clubes amplia a competitividade da Copa do Brasil.",
+      "clusterId": "ca27c015afa4ee2c",
+      "slug": "5496b97e99e4c414",
+      "titulo": "Políticos bolsonaristas pedem posicionamento de Flávio Bolsonaro para disciplinar Nikolas Ferreira",
+      "resumo": "Flávio Bolsonaro e Valdemar Costa Neto defendem o deputado Nikolas Ferreira, destacando sua lealdade à campanha de Flávio e ao ex‑presidente Jair Bolsonaro. Enquanto isso, Eduardo Bolsonaro considera Nikolas uma ameaça e busca subordinar o parlamentar politicamente. A disputa reflete tensões internas no núcleo bolsonarista, com diferentes facções buscando consolidar poder e influência.",
+      "porQueImporta": "A crise interna pode afetar a coesão e a estratégia política do bloco bolsonarista nas próximas eleições.",
+      "category": "politica",
+      "sources": [
+        {
+          "name": "Metrópoles",
+          "url": "https://www.metropoles.com/colunas/andreza-matais/a-ala-bolsonarista-que-cobra-de-flavio-um-confronto-direto-com-nikolas"
+        },
+        {
+          "name": "G1",
+          "url": "https://g1.globo.com/politica/blog/andreia-sadi/post/2026/12/08/valdemar-nikolas-ferreira-eduardo-bolsonaro.ghtml"
+        },
+        {
+          "name": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/politica/flavio-e-valdemar-contrariam-eduardo-e-elogiam-nikolas-jovem-aguerrido/"
+        }
+      ],
+      "updatedAt": "2026-12-08T12:40:09.000Z",
+      "imageUrl": "https://images.metroimg.com/2026/11/image-1b7134fd-3x2-1.jpg"
+    },
+    {
+      "clusterId": "9a6c19593639220c",
+      "slug": "c97ebb2d2de846c4",
+      "titulo": "Arsenal renova contrato de Declan Rice até 2031",
+      "resumo": "O Arsenal anunciou a renovação do contrato do volante inglês Declan Rice, que agora ficará vinculado ao clube até junho de 2031, com opção de extensão por mais uma temporada. O jogador, de 27 anos, já tinha contrato válido até 2028 e receberá aumento salarial. Rice é considerado um dos principais jogadores da equipe de Mikel Arteta, sendo o mais utilizado nas duas últimas temporadas.",
+      "porQueImporta": "A extensão garante a continuidade de um dos pilares defensivos do Arsenal e reflete a confiança do clube em seu desempenho.",
       "category": "esportes",
       "sources": [
         {
           "name": "Metrópoles",
-          "url": "https://www.metropoles.com/esportes/cbf-confirma-os-128-participantes-da-copa-do-brasil-2027-confira"
+          "url": "https://www.metropoles.com/esportes/declan-rice-renova-com-arsenal-ate-2031"
         },
         {
           "name": "GE",
-          "url": "https://ge.globo.com/blogs/completando-a-jogada/post/2026/12/07/palmeiras-insaciavel-em-2026-campeao-da-libertadores-e-da-copa-do-brasil.ghtml"
+          "url": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/08/arsenal-anuncia-renovacao-de-contrato-com-declan-rice-ate-2031.ghtml"
+        },
+        {
+          "name": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/futebol-ingles/declan-rice-assina-novo-contrato-de-longa-duracao-com-o-arsenal/"
         }
       ],
-      "updatedAt": "2026-12-08T01:13:12.000Z",
-      "imageUrl": "https://images.metroimg.com/2026/12/071226-wa-camarote-metropoles-na-final-da-copa-do-brasil-entre-palmeiras-e-gremio-146.jpg"
+      "updatedAt": "2026-12-08T12:27:33.000Z",
+      "imageUrl": "https://images.metroimg.com/2026/12/declan-rice-arsenal-renovacao.jpeg"
+    },
+    {
+      "clusterId": "724919f6ec141b65",
+      "slug": "b423d42bd0db0d53",
+      "titulo": "AfD eleita premiê de Saxônia-Anhalt",
+      "resumo": "Ulrich Siegmund, do partido Alternativa para a Alemanha (AfD), foi eleito ministro-presidente da Saxônia-Anhalt, cargo equivalente ao de governador, com 44 dos 83 votos no Parlamento estadual. A vitória garante à AfD a maioria absoluta e coloca a extrema direita no poder de um estado alemão pela primeira vez desde o fim da Segunda Guerra Mundial. O resultado foi obtido no segundo turno da votação, em 8 de dezembro de 2026.",
+      "porQueImporta": "Marca o retorno da extrema direita ao governo estadual na Alemanha, alterando o panorama político do país.",
+      "category": "geral",
+      "sources": [
+        {
+          "name": "G1",
+          "url": "https://g1.globo.com/mundo/noticia/2026/12/08/o-que-e-a-afd-partido-de-extrema-direita-que-assumiu-o-governo-de-um-estado-alemao-pela-primeira-vez-desde-o-nazismo.ghtml"
+        },
+        {
+          "name": "CartaCapital",
+          "url": "https://www.cartacapital.com.br/mundo/estado-alemao-elege-primeiro-governador-de-extrema-direita-desde-a-derrota-do-nazismo/"
+        },
+        {
+          "name": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/internacional/com-agenda-anti-imigracao-e-pro-russia-afd-chega-ao-poder-em-estado-alemao/"
+        }
+      ],
+      "updatedAt": "2026-12-08T12:26:18.000Z",
+      "imageUrl": "https://s2-g1.glbimg.com/h6Q5dJILczZz_XFq7kOADn4qUYc=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/m/K/srR9JySMmReQJknAKYsQ/2026-09-06t205139z-2093134816-rc2vdnandkf5-rtrmadp-3-germany-election-saxony-anhalt-afd.jpg"
     }
   ],
   "categorias": {
     "politica": [
       {
-        "clusterId": "ffdd66191264d216",
-        "slug": "aa703ed20c9155a1",
-        "titulo": "Governo Lula anuncia novo pacote fiscal para conter gastos públicos",
-        "resumo": "O governo Lula divulgou um pacote fiscal que inclui medidas de controle de gastos e ajustes na legislação tributária. O futuro ministro da Fazenda, Luiz Carlos Trabuco, afirmou que as ações visam fortalecer o arcabouço fiscal e garantir credibilidade de governança, embora não sejam solução definitiva. Economistas divergiram: um os descreve como repetição de fracasso, enquanto outro destaca a necessidade de medidas complexas em tempos difíceis.",
-        "porQueImporta": "O pacote pode influenciar a estabilidade econômica e a confiança dos investidores no Brasil.",
+        "clusterId": "2f3152a2ae775f2e",
+        "slug": "69b0e68eba24197c",
+        "titulo": "Comissão da Câmara vota proposta de reduzir maioridade penal para 16 anos",
+        "resumo": "A Comissão Especial da Câmara se reúne para votar uma proposta que propõe reduzir a maioridade penal de 18 para 16 anos. Caso aprovada, o texto seguirá ao plenário, onde precisará de dois turnos de votação antes de ir ao Senado. O governo Lula defende a redução apenas para crimes hediondos, enquanto a oposição apoia a medida para todos os crimes. A proposta enfrenta resistência de governistas e pode ser analisada ainda nesta semana.",
+        "porQueImporta": "A mudança pode alterar a forma como o sistema penal trata jovens infratores.",
         "category": "politica",
         "sources": [
           {
-            "name": "Veja",
-            "url": "https://veja.abril.com.br/economia/novo-pacote-e-mais-uma-copia-do-fracasso-do-arcabouco-fiscal-diz-economista/"
+            "name": "G1",
+            "url": "https://g1.globo.com/politica/ao-vivo/camara-votacao-reducao-maioridade-penal.ghtml"
           },
           {
             "name": "CartaCapital",
-            "url": "https://www.cartacapital.com.br/economia/trabuco-diz-que-pacote-fiscal-fortalece-arcabouco-mas-nao-e-bala-de-prata/"
+            "url": "https://www.cartacapital.com.br/politica/comissao-da-camara-deve-votar-pec-que-reduz-maioridade-penal-para-16-anos/"
           },
           {
-            "name": "G1",
-            "url": "https://g1.globo.com/economia/noticia/2026/12/07/tempos-dificeis-requerem-medidas-complexas-diz-trabuco-sobre-novo-pacote-fiscal.ghtml"
+            "name": "CNN Brasil",
+            "url": "https://www.cnnbrasil.com.br/politica/comissao-da-camara-retoma-hoje-votacao-de-pec-que-reduz-maioridade-penal/"
           }
         ],
-        "updatedAt": "2026-12-08T01:21:58.000Z",
-        "imageUrl": "https://veja.abril.com.br/wp-content/uploads/2026/09/55695949981_52b08f1864_k.jpg"
+        "updatedAt": "2026-12-08T12:47:14.000Z",
+        "imageUrl": "https://www.cartacapital.com.br/wp-content/uploads/2026/11/img20260812155654286.jpeg"
       },
       {
-        "clusterId": "ae930470678a6dd3",
-        "slug": "46da5fe1a75aaf55",
-        "titulo": "STF nega prisão domiciliar para Deolane Bezerra",
-        "resumo": "A defesa de Deolane Bezerra recorreu ao STF pedindo prisão domiciliar, alegando crise de pânico e problemas de saúde mental da filha de 10 anos. O ministro André Mendonça negou o pedido, argumentando que o recolhimento domiciliar não neutralizaria o risco de reiteração. Deolane está presa desde 21 de maio de 2026, após a Operação Vérnix, e é ré por organização criminosa e lavagem de dinheiro.",
-        "porQueImporta": "O caso envolve a aplicação de medidas de segurança e a proteção de menores em situação de risco.",
+        "clusterId": "ca27c015afa4ee2c",
+        "slug": "5496b97e99e4c414",
+        "titulo": "Políticos bolsonaristas pedem posicionamento de Flávio Bolsonaro para disciplinar Nikolas Ferreira",
+        "resumo": "Flávio Bolsonaro e Valdemar Costa Neto defendem o deputado Nikolas Ferreira, destacando sua lealdade à campanha de Flávio e ao ex‑presidente Jair Bolsonaro. Enquanto isso, Eduardo Bolsonaro considera Nikolas uma ameaça e busca subordinar o parlamentar politicamente. A disputa reflete tensões internas no núcleo bolsonarista, com diferentes facções buscando consolidar poder e influência.",
+        "porQueImporta": "A crise interna pode afetar a coesão e a estratégia política do bloco bolsonarista nas próximas eleições.",
         "category": "politica",
         "sources": [
           {
             "name": "Metrópoles",
-            "url": "https://www.metropoles.com/celebridades/defesa-de-deolane-recorreu-ao-stf-apos-crise-de-panico-da-filha"
+            "url": "https://www.metropoles.com/colunas/andreza-matais/a-ala-bolsonarista-que-cobra-de-flavio-um-confronto-direto-com-nikolas"
           },
           {
             "name": "G1",
-            "url": "https://g1.globo.com/politica/noticia/2026/12/07/andre-mendonca-nega-domiciliar-para-deolane-bezerra.ghtml"
-          }
-        ],
-        "updatedAt": "2026-12-08T00:06:08.000Z",
-        "imageUrl": "https://images.metroimg.com/2026/10/filha-deolane.jpg"
-      },
-      {
-        "clusterId": "a9792400810c957c",
-        "slug": "432499f011f4a247",
-        "titulo": "Assembleia Legislativa de Alagoas aprova Paulo Dantas para o TCE",
-        "resumo": "O ex-governador Paulo Dantas, que renunciou no domingo, foi indicado por seu sucessor e aprovado em votação secreta pela Assembleia Legislativa de Alagoas para ocupar vaga de conselheiro no Tribunal de Contas do estado. O cargo tem remuneração mensal de R$ 41,8 mil e é vitalício.",
-        "porQueImporta": "A nomeação de um ex-governador para o TCE pode influenciar a fiscalização e controle dos recursos públicos do estado.",
-        "category": "politica",
-        "sources": [
-          {
-            "name": "CartaCapital",
-            "url": "https://www.cartacapital.com.br/politica/em-sessao-relampago-assembleia-legislativa-de-alagoas-aprova-paulo-dantas-para-o-tce/"
+            "url": "https://g1.globo.com/politica/blog/andreia-sadi/post/2026/12/08/valdemar-nikolas-ferreira-eduardo-bolsonaro.ghtml"
           },
           {
             "name": "CNN Brasil",
-            "url": "https://www.cnnbrasil.com.br/politica/assembleia-aprova-indicacao-de-paulo-dantas-para-o-tce-de-alagoas/"
+            "url": "https://www.cnnbrasil.com.br/politica/flavio-e-valdemar-contrariam-eduardo-e-elogiam-nikolas-jovem-aguerrido/"
           }
         ],
-        "updatedAt": "2026-12-07T22:34:40.000Z",
-        "imageUrl": "https://www.cartacapital.com.br/wp-content/uploads/2026/12/1665676281634833f949dba_1665676281_3x2_md.jpg"
+        "updatedAt": "2026-12-08T12:40:09.000Z",
+        "imageUrl": "https://images.metroimg.com/2026/11/image-1b7134fd-3x2-1.jpg"
       },
       {
-        "clusterId": "828c9a428fee2e86",
-        "slug": "70569e3e4130c32b",
-        "titulo": "Força Nacional do SUS amplia atendimento a indígenas atingidos por queimadas no Pará",
-        "resumo": "A Força Nacional do SUS mobilizou equipes para atender indígenas nas aldeias dos rios Maró, Arapiuns e Tapajós, em duas etapas. O objetivo é alcançar 28 aldeias, onde vivem 2.928 indígenas. As equipes prestarão cuidados médicos e apoio às comunidades afetadas pelas queimadas.",
-        "porQueImporta": "A iniciativa garante assistência de saúde a populações vulneráveis afetadas por desastres ambientais.",
-        "category": "politica",
-        "sources": [
-          {
-            "name": "CartaCapital",
-            "url": "https://www.cartacapital.com.br/saude/forca-nacional-do-sus-amplia-atendimento-a-indigenas-atingidos-por-queimadas-no-para/"
-          }
-        ],
-        "updatedAt": "2026-12-08T00:18:08.000Z",
-        "imageUrl": "https://www.cartacapital.com.br/wp-content/uploads/2024/07/queimada_amazonia.jpg"
-      },
-      {
-        "clusterId": "37becbed3e9538c3",
-        "slug": "a794a2528dddfb66",
-        "titulo": "MP denuncia policial por incitação à discriminação racial",
-        "resumo": "Um membro do Ministério Público apresentou denúncia contra um policial por suposta incitação à discriminação racial nas redes sociais. A acusação se baseia na legislação brasileira que prevê pena de dois a cinco anos de prisão e multa para quem pratica, induz ou incita a discriminação racial. O caso destaca a responsabilidade de agentes públicos em respeitar direitos civis e combater o racismo. A denúncia entra em contexto de maior atenção a casos de abuso de poder e discriminação no Brasil.",
-        "porQueImporta": "Ilustra a aplicação da lei contra discriminação racial e a fiscalização de condutas de policiais.",
-        "category": "politica",
-        "sources": [
-          {
-            "name": "CartaCapital",
-            "url": "https://www.cartacapital.com.br/justica/patrulha-ku-klux-klan-mp-denuncia-policial-por-incitacao-a-discriminacao-racial/"
-          }
-        ],
-        "updatedAt": "2026-12-07T23:49:38.000Z",
-        "imageUrl": "https://www.cartacapital.com.br/wp-content/uploads/2025/01/pm-sp-bolsonarista.jpg"
-      },
-      {
-        "clusterId": "a34cd8de9413599d",
+        "clusterId": "30fac38876056506",
         "slug": "caf7fc061294c019",
         "titulo": "Judiciário condena e Congresso corrige penas na Lei da Dosimetria",
         "resumo": "O jurista Lenio Streck afirmou que apenas no Brasil o Judiciário condena e o Congresso corrige as penas previstas na Lei da Dosimetria. Ele alerta para o risco de efeito cascata que pode surgir dessa dinâmica. Streck destaca que a prática pode levar a ajustes frequentes nas sentenças, gerando insegurança jurídica. A discussão envolve a relação entre poder legislativo e judiciário na aplicação da lei.",
@@ -358,177 +338,300 @@
         "category": "politica",
         "sources": [
           {
+            "name": "Metrópoles",
+            "url": "https://www.metropoles.com/blog-do-noblat/o-bisturi-do-stf-na-dosimetria-que-corta-penas-e-extirpa-a-anistia"
+          },
+          {
+            "name": "CNN Brasil",
+            "url": "https://www.cnnbrasil.com.br/politica/anistia-esta-superada-apos-maioria-no-stf-validar-dosimetria-diz-paulinho/"
+          },
+          {
             "name": "CartaCapital",
             "url": "https://www.cartacapital.com.br/politica/so-no-brasil-o-judiciario-condena-e-o-congresso-corrige-as-penas-diz-lenio-streck-sobre-a-lei-da-dosimetria/"
           }
         ],
-        "updatedAt": "2026-12-07T22:40:26.000Z",
-        "imageUrl": "https://www.cartacapital.com.br/wp-content/uploads/2026/09/jair-bolsonaro-7-de-setembro-de-2021-foto-afp.jpg"
+        "updatedAt": "2026-12-08T12:00:37.000Z",
+        "imageUrl": "https://images.metroimg.com/2026/03/8-de-janeiro-foto-igo-estrela.jpg"
       },
       {
-        "clusterId": "41557e9afa5cfd37",
-        "slug": "91dc56ee6bf93818",
-        "titulo": "Pesquisas mostram 67% dos brasileiros apoiam fim das apostas",
-        "resumo": "Uma pesquisa recente indica que 67% dos brasileiros concordam com a extinção das apostas. Entre as mulheres, a aprovação sobe para 72%. A maioria dos entrevistados acredita que o fim das bets traria benefícios sociais e econômicos. O levantamento reflete a opinião predominante sobre o tema no país.",
-        "porQueImporta": "O resultado demonstra a forte preferência popular por regulamentar ou eliminar as apostas no Brasil.",
+        "clusterId": "ddebcc296d9fce16",
+        "slug": "2426243dcdb08514",
+        "titulo": "Marcelo Victor assume cargo de governador de Alagoas até posse de JHC",
+        "resumo": "O presidente da Assembleia Legislativa, Marcelo Victor, foi nomeado e tomou posse como governador de Alagoas após a renúncia de Paulo Dantas. Ele exercerá todas as atribuições do cargo até 6 de janeiro, data da posse do governador eleito, JHC. A nomeação foi aprovada em sessão relâmpago da Assembleia Legislativa.",
+        "porQueImporta": "Garantia de continuidade administrativa no estado até a chegada do novo governador.",
+        "category": "politica",
+        "sources": [
+          {
+            "name": "G1",
+            "url": "https://g1.globo.com/al/alagoas/noticia/2026/12/08/o-que-marcelo-victor-podera-fazer-no-governo-de-alagoas-durante-o-mes-que-antecede-a-posse-de-jhc.ghtml"
+          },
+          {
+            "name": "CartaCapital",
+            "url": "https://www.cartacapital.com.br/politica/em-sessao-relampago-assembleia-legislativa-de-alagoas-aprova-paulo-dantas-para-o-tce/"
+          }
+        ],
+        "updatedAt": "2026-12-08T12:46:26.000Z",
+        "imageUrl": "https://s2-g1.glbimg.com/3s9iRC7fH13aaKeor5sHYGMkGes=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/9/A/3kYzmETayA8nLoHNKKjQ/paulo-dantas-esq-e-marcelo-victor-em-frente-a-assembleia-legislativa-de-alagoas.jpg"
+      },
+      {
+        "clusterId": "3e5761b95e424b88",
+        "slug": "85948f67810d682f",
+        "titulo": "Ministro da Justiça é esperado hoje na Câmara para explicar trocas na PF",
+        "resumo": "Wellington César Lima e Silva foi convocado pela Comissão de Segurança Pública para falar sobre a troca de delegados ligados às investigações do Master; atualmente, corporação policial está sob o guarda-chuva da pasta ministerial",
+        "porQueImporta": "",
         "category": "politica",
         "sources": [
           {
             "name": "CartaCapital",
-            "url": "https://www.cartacapital.com.br/sociedade/fim-das-bets-tem-apoio-de-67-dos-brasileiros-diz-pesquisa/"
+            "url": "https://www.cartacapital.com.br/politica/ministro-da-justica-vai-a-camara-explicar-mudancas-na-pf-e-revisao-de-relatorios-do-master/"
+          },
+          {
+            "name": "CNN Brasil",
+            "url": "https://www.cnnbrasil.com.br/politica/ministro-da-justica-e-esperado-hoje-na-camara-para-explicar-trocas-na-pf/"
           }
         ],
-        "updatedAt": "2026-12-07T22:05:18.000Z",
-        "imageUrl": "https://www.cartacapital.com.br/wp-content/uploads/2026/06/bets_apostas_esportivas.jpg"
+        "updatedAt": "2026-12-08T11:01:57.000Z",
+        "imageUrl": "https://www.cartacapital.com.br/wp-content/uploads/2026/01/wellington-cesar-lima-secretario.jpg"
       },
       {
-        "clusterId": "91cb6dd730438a5d",
-        "slug": "9540a658aa149b61",
-        "titulo": "Jantar saudável: 3 saladas nutritivas e refrescantes para os dias quentes",
-        "resumo": "Com o aumento das temperaturas, refeições leves e refrescantes ganham destaque no cardápio. As saladas se destacam pela versatilidade, permitindo combinar diferentes grupos alimentares em uma única preparação. Além das folhas verdes, podem incluir legumes, grãos, frutas e proteínas.",
-        "porQueImporta": "Oferece opções práticas e equilibradas para manter a saúde durante o calor.",
+        "clusterId": "aba1d78f3c8aa49c",
+        "slug": "9f8a16099e9d61bb",
+        "titulo": "Senado analisa projeto que pune discriminação de bancos contra políticos",
+        "resumo": "O Senado votará hoje um projeto que já foi aprovado na Câmara, que prevê prisão e multa para instituições financeiras que neguem crédito ou abertura de conta a políticos. O texto foi escrito por Dani Cunha, filha do ex-deputado Eduardo Cunha, e tem como objetivo coibir práticas discriminatórias no setor bancário.",
+        "porQueImporta": "O projeto busca garantir igualdade de acesso a serviços financeiros para todos os cidadãos, inclusive políticos.",
         "category": "politica",
         "sources": [
           {
+            "name": "CNN Brasil",
+            "url": "https://www.cnnbrasil.com.br/politica/senado-analisa-hoje-punicao-por-discriminacao-de-bancos-contra-politicos/"
+          },
+          {
             "name": "CartaCapital",
-            "url": "https://www.cartacapital.com.br/receitas/jantar-saudavel-3-saladas-nutritivas-e-refrescantes-para-os-dias-quentes/"
+            "url": "https://www.cartacapital.com.br/politica/senado-vota-nesta-terca-feira-projeto-que-pune-discriminacao-contra-politicos/"
           }
         ],
-        "updatedAt": "2026-12-07T22:03:10.000Z",
-        "imageUrl": "https://www.cartacapital.com.br/wp-content/uploads/2026/12/Salada-cremosa-de-batata-com-rabanete-1024x683.png"
+        "updatedAt": "2026-12-08T07:15:00.000Z",
+        "imageUrl": "https://www.cartacapital.com.br/wp-content/uploads/2023/06/img20230614200222970MED.jpg"
+      },
+      {
+        "clusterId": "851918adc55c7623",
+        "slug": "2afd0651051c6149",
+        "titulo": "Tributação do cigarro não pode fortalecer mercado ilegal",
+        "resumo": "A Abifumo alerta que a nova alíquota sobre cigarros deve levar em conta os impactos no comércio clandestino e no crime organizado. A organização argumenta que aumentos excessivos podem incentivar a produção e venda de cigarros piratas. A proposta visa evitar que a tributação favoreça o mercado ilegal. A discussão envolve a necessidade de equilibrar arrecadação e controle do tráfico.",
+        "porQueImporta": "Garantir que a política fiscal não favoreça o crime organizado.",
+        "category": "politica",
+        "sources": [
+          {
+            "name": "Poder360",
+            "url": "https://www.poder360.com.br/conteudo-de-marca/tributacao-do-cigarro-nao-pode-fortalecer-o-mercado-ilegal/"
+          }
+        ],
+        "updatedAt": "2026-12-08T12:38:39.000Z"
+      },
+      {
+        "clusterId": "1b35db459b3929fe",
+        "slug": "e7b6802df0a17698",
+        "titulo": "Justiça autoriza empréstimo de até R$55 milhões ao Vasco",
+        "resumo": "A Justiça concedeu ao Vasco da Gama um empréstimo de até R$55 milhões, proveniente de recursos da empresa de Marcos Lamacchia. O valor será destinado ao pagamento de despesas do clube de futebol até o final de 2026. O empréstimo visa garantir a continuidade das atividades esportivas do time. A decisão foi tomada após análise de viabilidade financeira do clube.",
+        "porQueImporta": "O financiamento assegura a estabilidade financeira do Vasco e a continuidade de suas operações esportivas.",
+        "category": "politica",
+        "sources": [
+          {
+            "name": "Poder360",
+            "url": "https://www.poder360.com.br/poder-sportsmkt/justica-autoriza-emprestimo-de-ate-r-55-milhoes-ao-vasco/"
+          }
+        ],
+        "updatedAt": "2026-12-08T12:28:53.000Z"
       }
     ],
     "economia": [
       {
-        "clusterId": "a92a0e3d2b9fb6ec",
-        "slug": "6c8646bb31bc203b",
-        "titulo": "Resultados dos concursos de loterias do dia 7 de abril",
-        "resumo": "No dia 7 de abril, o concurso 1366 da Lotofácil foi sorteado com prêmio estimado em R$ 2 milhões. O concurso 3008 da Lotomania teve 20 dezenas sorteadas, com valor estimado do prêmio a ser divulgado. O concurso 7180 da Quina foi realizado, com prêmio estimado em R$ 5,2 milhões. O concurso 1366 da Lotofácil teve seu resultado divulgado, com prêmio estimado de R$ 2,4 milhões.",
-        "porQueImporta": "Esses resultados informam os participantes sobre os prêmios e a necessidade de conferir os números ganhos.",
+        "clusterId": "fa619963c6ca422c",
+        "slug": "41ea040b9a6ebba1",
+        "titulo": "Dólar sobe acima de R$5,70 após anúncio de pacote fiscal e expectativa de decisão do Fed e Copom",
+        "resumo": "O dólar fechou em alta, ultrapassando a marca de R$5,70, impulsionado pelo anúncio de um pacote fiscal que reduziu a queda de preço. Os investidores ajustaram posições em antecipação às decisões de política monetária do Fed e do Copom previstas para quarta-feira. A alta do dólar reflete a expectativa de impacto das políticas monetárias e fiscais no mercado.",
+        "porQueImporta": "A valorização do dólar afeta os preços de importação e a competitividade das exportações brasileiras.",
         "category": "economia",
         "sources": [
           {
             "name": "InfoMoney",
-            "url": "https://www.infomoney.com.br/consumo/dia-de-sorte-confira-o-resultado-do-concurso-1366-sorteado-nesta-segunda-7/"
+            "url": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-08122026/"
+          },
+          {
+            "name": "Metrópoles",
+            "url": "https://www.metropoles.com/brasil/dolar-nesta-terca-5"
           }
         ],
-        "updatedAt": "2026-12-08T00:18:51.000Z",
-        "imageUrl": "https://www.infomoney.com.br/wp-content/uploads/2026/07/dia_de_sorte.png?fit=300%2C170&amp;quality=70&amp;strip=all"
+        "updatedAt": "2026-12-08T12:43:36.000Z",
+        "imageUrl": "https://www.infomoney.com.br/wp-content/uploads/2026/04/2026-04-23T223943Z_1_LYNXMPEM3M1IY_RTROPTP_4_IRAN-ECONOMY.jpg?fit=300%2C200&amp;quality=70&amp;strip=all"
       },
       {
-        "clusterId": "6fba3cb9ef24cb58",
-        "slug": "900570f74ac5288c",
-        "titulo": "BC anuncia rolagem de swaps cambiais de fevereiro",
-        "resumo": "O Banco Central divulgou que os swaps cambiais de fevereiro serão rolados. As condições de cada leilão serão comunicadas em comunicado oficial. A operação visa manter a liquidez no mercado de câmbio. O anúncio foi feito em meio a ajustes nas políticas de juros.",
-        "porQueImporta": "Garante estabilidade e previsibilidade no mercado cambial.",
+        "clusterId": "ae2605364a8d86fa",
+        "slug": "6bacea70f39b8d32",
+        "titulo": "Copom mantém Selic em 13,75% e encerra 2026 sem sinalizar novos cortes",
+        "resumo": "O Comitê de Política Monetária (Copom) decidiu manter a taxa Selic em 13,75%, refletindo projeções de inflação em alta e sinais de desaceleração econômica. A reunião foi conduzida sob a expectativa de não alterar a taxa, encerrando o ano de 2026 sem indicar novos cortes. Economistas divergem quanto à trajetória dos juros em 2027, enquanto o Banco Central observa mudanças na política fiscal e na inflação.",
+        "porQueImporta": "A decisão influencia o custo do crédito e a confiança dos investidores no cenário econômico brasileiro.",
         "category": "economia",
         "sources": [
           {
-            "name": "InfoMoney",
-            "url": "https://www.infomoney.com.br/economia/bc-anuncia-rolagem-de-swaps-cambiais-de-fevereiro/"
-          }
-        ],
-        "updatedAt": "2026-12-07T22:57:52.000Z",
-        "imageUrl": "https://www.infomoney.com.br/wp-content/uploads/2026/11/2026-11-29T153506Z_1_LYNXMPEMAS0CT_RTROPTP_4_BRAZIL-ECONOMY-MINUTES.jpg?fit=300%2C214&amp;quality=70&amp;strip=all"
-      },
-      {
-        "clusterId": "baacff396e2954ea",
-        "slug": "45465d96c636fd59",
-        "titulo": "Gustavo Franco defende que juros altos são \"anticorpo\" contra irresponsabilidade fiscal",
-        "resumo": "O ex‑presidente do Banco Central, Gustavo Franco, argumenta que a alta dos juros deve ser usada como instrumento para conter a irresponsabilidade fiscal. Ele pede que o governo demonstre que é possível equilibrar as contas públicas enquanto combate a pobreza. Franco critica o recente pacote fiscal anunciado pelo governo, alegando que não atende a esses objetivos.",
-        "porQueImporta": "A posição do ex‑BC destaca a tensão entre políticas de austeridade e inclusão social no cenário econômico atual.",
-        "category": "economia",
-        "sources": [
-          {
-            "name": "InfoMoney",
-            "url": "https://www.infomoney.com.br/economia/gustavo-franco-juro-alto-anticorpo-irresponsabilidade-fiscal/"
-          }
-        ],
-        "updatedAt": "2026-12-07T22:49:47.000Z",
-        "imageUrl": "https://www.infomoney.com.br/wp-content/uploads/2026/10/Gustavo-Franco-socio-da-Rio-Bravo.jpg?fit=300%2C204&amp;quality=70&amp;strip=all"
-      },
-      {
-        "clusterId": "67b62840d78c07c5",
-        "slug": "52eed2ffd67943cd",
-        "titulo": "BC anuncia leilões de linha no total de até US$ 2 bi para terça-feira",
-        "resumo": "O Banco Central do Brasil (BC) divulgou que realizará leilões de linha de crédito no valor total de até US$ 2 bilhões. As operações de venda serão liquidadas em 10 de dezembro de 2026. O leilão ocorrerá na terça-feira, conforme comunicado oficial. O BC não detalhou os critérios de seleção dos participantes.",
-        "porQueImporta": "O leilão pode influenciar a liquidez e as condições de crédito no mercado brasileiro.",
-        "category": "economia",
-        "sources": [
-          {
-            "name": "InfoMoney",
-            "url": "https://www.infomoney.com.br/economia/bc-anuncia-leiloes-de-linha-no-total-de-ate-us-2-bi-para-terca-feira/"
-          }
-        ],
-        "updatedAt": "2026-12-07T22:34:39.000Z",
-        "imageUrl": "https://www.infomoney.com.br/wp-content/uploads/2026/10/20231025_150126-3-1.jpg?fit=300%2C193&amp;quality=70&amp;strip=all"
-      },
-      {
-        "clusterId": "34cae1d415081222",
-        "slug": "c13d9ff0ca88f92f",
-        "titulo": "Pacote fiscal não estabiliza dívida, diz Guilherme Mello",
-        "resumo": "O analista Guilherme Mello, do Planejamento, afirma que a proposta de emenda à Constituição (PEC) que limita o crescimento real das despesas a 1,8% ao ano não é suficiente para estabilizar a dívida bruta em relação ao PIB. Ele destaca que o pacote fiscal sozinho não garante a redução do endividamento do país. A PEC prevê ajustes apenas quando a dívida ultrapassar o limite estabelecido, mas não aborda outras medidas necessárias para controlar o endividamento. O analista alerta para a necessidade de políticas complementares para alcançar a estabilidade fiscal.",
-        "porQueImporta": "A avaliação indica que o pacote fiscal proposto pode não ser eficaz na redução da dívida, afetando a sustentabilidade financeira do país.",
-        "category": "economia",
-        "sources": [
-          {
-            "name": "InfoMoney",
-            "url": "https://www.infomoney.com.br/politica/pacote-fiscal-sozinho-nao-estabiliza-a-divida-diz-guilherme-mello-do-planejamento/"
-          }
-        ],
-        "updatedAt": "2026-12-07T22:17:15.000Z",
-        "imageUrl": "https://www.infomoney.com.br/wp-content/uploads/2023/05/52687581875_e146b1acd1_c.jpg?fit=300%2C200&amp;quality=70&amp;strip=all"
-      },
-      {
-        "clusterId": "f873033af25d3c57",
-        "slug": "89b6ce9cbfd3353c",
-        "titulo": "Mike White planeja reunir personagens antigos em temporada especial de 'The White Lotus'",
-        "resumo": "O criador Mike White anunciou que a série 'The White Lotus' terá uma temporada especial no formato all‑star, reunindo personagens de temporadas anteriores. A proposta visa criar uma despedida para a franquia, trazendo de volta figuras marcantes da narrativa. A iniciativa foi divulgada em entrevista à Exame.",
-        "porQueImporta": "A reunião de personagens pode consolidar o legado da série e atrair atenção de fãs e novos espectadores.",
-        "category": "economia",
-        "sources": [
+            "name": "Veja",
+            "url": "https://veja.abril.com.br/economia/copom-comeca-reuniao-sob-expectativa-de-manter-selic-em-1375/"
+          },
           {
             "name": "Exame",
-            "url": "https://exame.com/pop/the-white-lotus-prepara-despedida-com-retorno-de-personagens-de-outras-temporadas/"
+            "url": "https://exame.com/economia/copom-deve-manter-selic-em-1375-e-encerrar-2026-sem-sinalizar-novos-cortes/"
           }
         ],
-        "updatedAt": "2026-12-07T21:12:46.000Z"
+        "updatedAt": "2026-12-08T12:24:36.000Z",
+        "imageUrl": "https://veja.abril.com.br/wp-content/uploads/2016/06/banco-central-original24-e1468864642941.jpeg"
       },
       {
-        "clusterId": "aa3767ae5b5e65b4",
-        "slug": "3a6480a3439dac5a",
-        "titulo": "Ministro da Fazenda destaca importância de preencher vagas na diretoria do Banco Central",
-        "resumo": "O ministro da Fazenda, Dario Durigan, afirmou que é importante aproveitar a disposição do Congresso Nacional para avançar nas indicações das duas vagas na diretoria do Banco Central, que estão abertas desde o início do ano. Ele ressaltou que o ideal seria que o processo fosse concluído o quanto antes, preferencialmente ainda neste ano. Durigan enfatizou que tempos difíceis exigem medidas complexas e que a nomeação de novos diretores é fundamental para a estabilidade da política monetária.",
-        "porQueImporta": "A nomeação de diretores do Banco Central influencia diretamente a condução da política monetária e a estabilidade econômica do país.",
+        "clusterId": "b2c4d62b6576269d",
+        "slug": "c92c28228bd8e140",
+        "titulo": "Economistas avaliam pacote fiscal, destacam avanços e desafios",
+        "resumo": "Os economistas reconheceram avanços no pacote fiscal, como a criação de uma trava vinculada à dívida pública e a redução de emendas parlamentares. Contudo, apontam que o teto de gastos permanece frouxo e que o ajuste fiscal ainda não está completo. As estimativas indicam impacto superior a R$ 100 bilhões em 2027, mas o mercado alerta para a pressão das despesas obrigatórias no longo prazo.",
+        "porQueImporta": "O pacote fiscal influencia a sustentabilidade das finanças públicas e a confiança dos investidores.",
+        "category": "economia",
+        "sources": [
+          {
+            "name": "InfoMoney",
+            "url": "https://www.infomoney.com.br/economia/pacote-fiscal-100-bi-divide-mercado-corte-gastos-congresso/"
+          },
+          {
+            "name": "CNN Brasil",
+            "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/contas-caminham-para-equilibrio-com-pacote-mas-economistas-veem-desafios/"
+          }
+        ],
+        "updatedAt": "2026-12-08T12:05:32.000Z",
+        "imageUrl": "https://www.infomoney.com.br/wp-content/uploads/2026/12/Captura-de-tela-2026-12-07-173905.png?fit=300%2C198&amp;quality=70&amp;strip=all"
+      },
+      {
+        "clusterId": "c47f9cf38bef894a",
+        "slug": "1ec4635fe754fc7f",
+        "titulo": "Diretor da Nvidia e acionistas questionam decisões do CEO",
+        "resumo": "Um diretor da Nvidia alegou ter alertado o CEO Jensen Huang sobre bloqueio de vendas para a Megaspeed, mas a empresa negou a acusação. Enquanto isso, acionistas processam o conselho da Nvidia, alegando que ele se apoiou em Donald Trump e não aguardou o fim da investigação sobre o CEO. O caso envolve disputas internas e questões de governança corporativa na gigante de chips.",
+        "porQueImporta": "A disputa pode afetar a confiança dos investidores e a reputação da Nvidia no mercado de tecnologia.",
+        "category": "economia",
+        "sources": [
+          {
+            "name": "CNN Brasil",
+            "url": "https://www.cnnbrasil.com.br/internacional/analise-depoimento-de-diretor-da-nvidia-contradiz-versao-de-jensen-huang/"
+          },
+          {
+            "name": "Exame",
+            "url": "https://exame.com/invest/mercados/acionista-processa-conselho-da-nvidia-por-volta-de-jensen-huang-ao-comando-da-empresa/"
+          }
+        ],
+        "updatedAt": "2026-12-08T11:28:54.000Z"
+      },
+      {
+        "clusterId": "09acb2fc5a39ec55",
+        "slug": "2daa139ae298cbad",
+        "titulo": "Festa de Nossa Senhora da Conceição encerra em Santarém e 8 de dezembro pode ser feriado em algumas capitais",
+        "resumo": "A celebração da padroeira da Arquidiocese de Santarém terminou nesta terça-feira (8) com missas, adoração ao Santíssimo Sacramento, procissão e apresentações culturais. O evento também divulgou o tema do próximo Círio. Em outras cidades, o Dia de Nossa Senhora da Conceição, celebrado em 8 de dezembro, pode ser feriado municipal ou estadual, mas não há feriado nacional. Em 11 capitais brasileiras, o dia foi decretado como folga.",
+        "porQueImporta": "O reconhecimento da data como feriado varia por região, afetando a agenda pública e a organização de eventos religiosos.",
         "category": "economia",
         "sources": [
           {
             "name": "G1",
-            "url": "https://g1.globo.com/economia/noticia/2026/12/07/seria-importante-aproveitar-a-disposicao-do-congresso-para-avancar-nas-indicacoes-ao-bc-diz-durigan.ghtml"
+            "url": "https://g1.globo.com/pa/santarem-regiao/noticia/2026/12/08/festa-de-nossa-senhora-da-conceicao-encerra-com-procissao-e-programacao-cultural-em-santarem.ghtml"
+          },
+          {
+            "name": "Exame",
+            "url": "https://exame.com/brasil/hoje-e-feriado-veja-em-quais-capitais-o-dia-de-nossa-senhora-da-conceicao-garante-folga/"
           }
         ],
-        "updatedAt": "2026-12-07T21:06:00.000Z",
-        "imageUrl": "https://s2-g1.glbimg.com/UsKvjiyPmmWeS40p9xVUWvse50g=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/A/i/HJ6v2QShAfiAzvBbB3Rg/55696353560-e57da3647c-k.jpg"
+        "updatedAt": "2026-12-08T11:28:39.000Z",
+        "imageUrl": "https://s2-g1.glbimg.com/dDilSGrRmxnQGfy6Pf8XNlJRs6k=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/G/K/5inRgbRUOLtgeMBUELjw/whatsapp-image-2026-12-08-at-08.24.07.jpeg"
       },
       {
-        "clusterId": "a63538a139ad388d",
-        "slug": "249d8a844a5f54ac",
-        "titulo": "CBF reformula Seleção masculina e prepara mudança de comando para 2027",
-        "resumo": "A CBF decidiu não renovar contratos de dirigentes e integrantes da comissão permanente da Seleção masculina, encerrando os papéis de alguns membros. A entidade planeja uma nova estrutura de comando que entrará em vigor em 2027. A mudança visa atualizar a equipe técnica e administrativa da equipe nacional. A decisão foi anunciada em comunicado oficial da CBF.",
-        "porQueImporta": "A reforma pode influenciar o desempenho da Seleção em competições internacionais.",
+        "clusterId": "6287682e231b1384",
+        "slug": "ba57f00ae5f2de36",
+        "titulo": "Pacote fiscal 2027 pode gerar estagflação, alertam XP e ASA",
+        "resumo": "Economistas da XP e da ASA afirmam que o pacote fiscal de 2027 se assemelha a uma \"dieta sem comer menos\", pois prevê cortes graduais na Selic apenas no final do ano. O cenário projeta o PIB próximo de zero e inflação elevada no primeiro semestre. O risco de estagflação aumenta se o governo não controlar os gastos.",
+        "porQueImporta": "O resultado pode afetar a estabilidade econômica e a política monetária do país.",
         "category": "economia",
         "sources": [
           {
-            "name": "Exame",
-            "url": "https://exame.com/esporte/cbf-reformula-selecao-masculina-e-prepara-mudanca-de-comando-para-2027-veja-saidas/"
+            "name": "InfoMoney",
+            "url": "https://www.infomoney.com.br/economia/cenario-economico-2027-pib-ipca-selic-risco-fiscal-onde-investir-2027/"
           }
         ],
-        "updatedAt": "2026-12-07T20:59:16.000Z"
+        "updatedAt": "2026-12-08T12:54:29.000Z",
+        "imageUrl": "https://www.infomoney.com.br/wp-content/uploads/2026/12/onde-investir.jpg?fit=300%2C170&amp;quality=70&amp;strip=all"
+      },
+      {
+        "clusterId": "5e4817d2f7bee61c",
+        "slug": "b5812899f64d940c",
+        "titulo": "Ibovespa acompanha movimentações globais e juros domésticos",
+        "resumo": "O Ibovespa registrou variação moderada na sessão, refletindo o avanço dos índices futuros nos EUA e a manutenção de níveis de juros no Brasil. O dólar apresentou leve alta, influenciando as expectativas de inflação e política monetária. Os investidores observaram os movimentos de commodities e ações globais como fatores que impactam a bolsa brasileira.",
+        "porQueImporta": "O desempenho do Ibovespa indica a sensibilidade do mercado brasileiro a fatores externos e à política monetária interna, afetando decisões de investimento e a economia nacional.",
+        "category": "economia",
+        "sources": [
+          {
+            "name": "InfoMoney",
+            "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-08122026/"
+          }
+        ],
+        "updatedAt": "2026-12-08T12:47:27.000Z",
+        "imageUrl": "https://www.infomoney.com.br/wp-content/uploads/2026/11/Ibovespa-ao-vivo-31.jpeg?fit=300%2C200&amp;quality=70&amp;strip=all"
+      },
+      {
+        "clusterId": "a1282be16f828365",
+        "slug": "149a3794925ef504",
+        "titulo": "Setor aéreo global prevê queda na margem de lucro líquido em 2027",
+        "resumo": "A IATA projeta que a margem de lucro líquido das companhias aéreas globais cairá de 1,8% em 2026 para 1,1% em 2027. As receitas deverão crescer 8,4%, enquanto as despesas operacionais aumentam 9,4%. A diferença entre crescimento de receitas e despesas indica margens mais apertadas.",
+        "porQueImporta": "A redução das margens pode afetar a rentabilidade das companhias aéreas e impactar preços e investimentos no setor.",
+        "category": "economia",
+        "sources": [
+          {
+            "name": "InfoMoney",
+            "url": "https://www.infomoney.com.br/economia/setor-aereo-global-ve-lucro-menor-e-margens-ainda-mais-espremidas-em-2027/"
+          }
+        ],
+        "updatedAt": "2026-12-08T12:38:02.000Z",
+        "imageUrl": "https://www.infomoney.com.br/wp-content/uploads/2024/07/2024-07-09T000729Z_1_LYNXMPEK68004_RTROPTP_4_USA-THANKSGIVING-TRAVEL.jpg?fit=300%2C200&amp;quality=70&amp;strip=all"
       }
     ],
     "mundo": [
       {
-        "clusterId": "3cf339a775bdc455",
+        "clusterId": "7cfba5b925e78a65",
+        "slug": "a082d3fe32f0b2ce",
+        "titulo": "Ulrich Siegmund eleito governador da Saxônia-Anhalt",
+        "resumo": "Ulrich Siegmund, candidato da AfD, foi eleito governador da Saxônia-Anhalt após duas rodadas de votação, tornando-se o primeiro chefe de governo estadual de extrema direita na Alemanha desde o fim do nazismo. O resultado foi alcançado com apoio de parlamentares de outros partidos, apesar da AfD não possuir maioria absoluta no parlamento estadual. A eleição representa um marco histórico para o partido e para a política alemã.",
+        "porQueImporta": "A vitória sinaliza a ascensão da extrema direita na política alemã e pode influenciar a abordagem do país em relação à memória do nazismo.",
+        "category": "mundo",
+        "sources": [
+          {
+            "name": "Veja",
+            "url": "https://veja.abril.com.br/mundo/extrema-direita-assume-poder-na-alemanha-pela-primeira-vez-desde-o-fim-do-nazismo/"
+          },
+          {
+            "name": "InfoMoney",
+            "url": "https://www.infomoney.com.br/mundo/alemanha-tera-primeiro-governador-de-extrema-direita-desde-o-fim-do-nazismo/"
+          },
+          {
+            "name": "DW Brasil",
+            "url": "https://www.dw.com/pt-br/ultradireita-governará-estado-na-alemanha-pela-1ª-vez-desde-1945/live-80164836?maca=bra-rss-br-all-1030-rdf"
+          },
+          {
+            "name": "G1",
+            "url": "https://g1.globo.com/mundo/noticia/2026/12/08/quem-e-ulrich-siegmund-novo-governador-saxonia-anhalt-alemanha.ghtml"
+          },
+          {
+            "name": "CNN Brasil",
+            "url": "https://www.cnnbrasil.com.br/internacional/na-alemanha-afd-tenta-chegar-ao-governo-estadual-com-agenda-anti-imigracao/"
+          },
+          {
+            "name": "Exame",
+            "url": "https://exame.com/mundo/alemanha-pode-eleger-seu-primeiro-governador-do-partido-extremista-afd-nesta-terca-feira/"
+          }
+        ],
+        "updatedAt": "2026-12-08T12:43:15.000Z",
+        "imageUrl": "https://veja.abril.com.br/wp-content/uploads/2026/09/AFP__20260906__C7HJ38M__v6__HighRes__TopshotGermanyPoliticsVoteStateSaxonyAnhalt.jpg"
+      },
+      {
+        "clusterId": "a12e3913c45c1bb6",
         "slug": "a65242cfcb48e8ca",
         "titulo": "Tesla e SpaceX encerram negociações de fusão",
         "resumo": "As empresas de Elon Musk, Tesla e SpaceX, ambas avaliadas em mais de US$ 1 trilhão, abandonaram a proposta de fusão após não conseguirem chegar a um acordo sobre os termos e valores. Os comitês especiais das companhias encerraram as negociações e a Tesla dissolveu o comitê responsável pela avaliação. A decisão foi motivada por divergências nas condições do acordo.",
@@ -540,6 +643,10 @@
             "url": "https://www.bbc.com/portuguese/articles/ck8dvl5g3j7yo?at_medium=RSS&at_campaign=rss"
           },
           {
+            "name": "CartaCapital",
+            "url": "https://www.cartacapital.com.br/mundo/negociacoes-para-fusao-entre-spacex-e-tesla-fracassam/"
+          },
+          {
             "name": "DW Brasil",
             "url": "https://www.dw.com/pt-br/tesla-e-spacex-abandonam-plano-de-megafusão-trilionária/a-80162036?maca=bra-rss-br-all-1030-rdf"
           },
@@ -548,31 +655,35 @@
             "url": "https://g1.globo.com/economia/negocios/noticia/2026/12/07/tesla-spacex-fusao.ghtml"
           }
         ],
-        "updatedAt": "2026-12-07T17:58:33.000Z",
+        "updatedAt": "2026-12-08T07:50:14.000Z",
         "imageUrl": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0ad9/live/b9373db0-f240-11f1-a094-5fdc692f3e33.jpg"
       },
       {
-        "clusterId": "f26fdcb51506c8ae",
-        "slug": "ddee351450e9fcf7",
-        "titulo": "Brasileiro libertado no Paraguai após sequestro e ameaça de morte",
-        "resumo": "Rodrigo Willian da Silva Wenzel, 38 anos, foi sequestrado na manhã de 7 de abril no Paraguai e levado de sua casa por volta das 2h. Os criminosos exigiram US$ 100 mil (aproximadamente R$ 530 mil) para sua liberação e ameaçaram matá‑lo caso o pagamento não fosse efetuado. A Polícia Nacional paraguaia realizou uma operação que resultou na libertação do homem após mais de 12 horas de detenção. A promotora Zunilda Ocampos coordenou o caso junto às autoridades.",
-        "porQueImporta": "O caso destaca a vulnerabilidade de brasileiros em fronteiras e a atuação conjunta de autoridades paraguaia e brasileira na resolução de sequestros transfronteiriços.",
+        "clusterId": "60f3cf923683a62e",
+        "slug": "edc6a5bedd570b8b",
+        "titulo": "Faria Lima propõe ajuste fiscal de R$3 trilhões em dez anos",
+        "resumo": "O mercado financeiro de Faria Lima apresenta um plano de ajuste fiscal que prevê a redução de R$3 trilhões nas contas públicas até 2036, com cortes anuais de cerca de R$300 bilhões. O pacote inclui revisão de benefícios sociais, mudanças na correção do salário mínimo e ajustes em educação e saúde. A proposta visa tornar as finanças públicas mais sustentáveis, mas enfrenta questionamentos sobre sua estruturação e impacto social.",
+        "porQueImporta": "O ajuste pode influenciar a estabilidade econômica e a distribuição de recursos sociais no Brasil.",
         "category": "mundo",
         "sources": [
           {
-            "name": "Metrópoles",
-            "url": "https://www.metropoles.com/mundo/brasileiro-e-libertado-no-paraguai-apos-sequestro-e-ameaca-de-morte"
+            "name": "Veja",
+            "url": "https://veja.abril.com.br/brasil/os-questionamentos-da-faria-lima-com-a-viabilidade-do-pacote-fiscal/"
           },
           {
             "name": "G1",
-            "url": "https://g1.globo.com/mundo/noticia/2026/12/07/brasileiro-e-sequestrado-no-paraguai.ghtml"
+            "url": "https://g1.globo.com/economia/noticia/2026/12/08/cortar-r-3-trilhoes-em-dez-anos-ajuste-fiscal-que-a-faria-lima-quer-preve-revisao-de-beneficios-e-mudancas-em-educacao-e-saude.ghtml"
+          },
+          {
+            "name": "BBC Brasil",
+            "url": "https://www.bbc.com/portuguese/articles/cx30grqp6qm6o?at_medium=RSS&at_campaign=rss"
           }
         ],
-        "updatedAt": "2026-12-08T01:09:17.000Z",
-        "imageUrl": "https://images.metroimg.com/2026/12/whatsapp-image-2026-12-07-at-22-00-36.jpeg"
+        "updatedAt": "2026-12-08T11:36:12.000Z",
+        "imageUrl": "https://veja.abril.com.br/wp-content/uploads/2026/12/AFP__20261207__D9RQ6DD__v1__HighRes__BrazilEconomyGovernmentPresser.jpg"
       },
       {
-        "clusterId": "da862e6007ad8483",
+        "clusterId": "756bd5d33c7999ff",
         "slug": "699a27143f625890",
         "titulo": "Gadi Eisenkot anuncia formação de coalizão que pode substituir Netanyahu",
         "resumo": "O líder da oposição, Gadi Eisenkot, anunciou que conseguiu formar uma coalizão de governo, composta por partidos de direita, centro e esquerda, e comunicou a decisão ao presidente Isaac Herzog. A aliança possui 47 cadeiras, abaixo da maioria necessária, mas espera apoio de partidos ultraortodoxos e árabes para alcançar 61 votos. Eisenkot pretende submeter a proposta ao Knesset para votação de confiança, que, se aprovada, o colocará como primeiro-ministro. Netanyahu, que lidera uma coligação de 53 cadeiras, foi acusado por Eisenkot de se unir a “inimigos de Israel”.",
@@ -581,242 +692,337 @@
         "sources": [
           {
             "name": "G1",
-            "url": "https://g1.globo.com/jornal-nacional/noticia/2026/12/07/gadi-eisenkot-constroi-alianca-entre-politicos-que-concordam-que-benjamin-netanyahu-nao-deve-governar-israel.ghtml"
+            "url": "https://g1.globo.com/mundo/noticia/2026/12/08/quem-e-o-ex-general-que-pode-se-tornar-o-novo-premie-de-israel.ghtml"
+          },
+          {
+            "name": "CartaCapital",
+            "url": "https://www.cartacapital.com.br/mundo/quem-e-o-ex-general-que-pode-se-tornar-o-novo-premie-de-israel/"
+          },
+          {
+            "name": "DW Brasil",
+            "url": "https://www.dw.com/pt-br/quem-é-o-ex-general-que-pode-se-tornar-o-novo-premiê-de-israel/a-80155719?maca=bra-rss-br-all-1030-rdf"
+          }
+        ],
+        "updatedAt": "2026-12-08T06:00:00.000Z",
+        "imageUrl": "https://s2-g1.glbimg.com/rDRE2OjySzA45bHzQm-G7zXQiaA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/j/O/Zfn6TNTJG2rkkMYc3apw/2026-12-06t191746z-1173542945-rc270mab8l1u-rtrmadp-3-israel-politics-1-.jpg"
+      },
+      {
+        "clusterId": "fef1e975640bae59",
+        "slug": "86c8c2e6df6c5187",
+        "titulo": "Reino Unido proíbe menores de 16 anos de usar redes sociais",
+        "resumo": "A partir de 26 de maio de 2027, menores de 16 anos não poderão ter contas em redes sociais no Reino Unido. O governo deixou em aberto quais plataformas devem cumprir a norma, exigindo que as empresas de tecnologia identifiquem se se enquadram na regulamentação até abril. Serviços de mensagens, e‑mail, chamadas, jogos online e streaming de áudio não serão afetados.",
+        "porQueImporta": "A medida visa proteger a saúde mental e a privacidade de crianças em idade escolar.",
+        "category": "mundo",
+        "sources": [
+          {
+            "name": "G1",
+            "url": "https://g1.globo.com/mundo/noticia/2026/12/08/como-vai-funcionar-proibicao-de-redes-sociais-para-menores-de-16-anos-no-reino-unido.ghtml"
+          },
+          {
+            "name": "CartaCapital",
+            "url": "https://www.cartacapital.com.br/mundo/reino-unido-proibe-menores-de-16-anos-de-acessarem-redes-sociais/"
           },
           {
             "name": "BBC Brasil",
-            "url": "https://www.bbc.com/portuguese/articles/ck7v2qev3jvpo?at_medium=RSS&at_campaign=rss"
+            "url": "https://www.bbc.com/portuguese/articles/c9p83d037m68o?at_medium=RSS&at_campaign=rss"
           }
         ],
-        "updatedAt": "2026-12-08T00:41:53.000Z",
-        "imageUrl": "https://s2-g1.glbimg.com/99sTjeLGARXhLc93-mDVCOwAtjk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/G/f/NlR3cWRzABet0Qgd988A/videoframe-6013155.png"
+        "updatedAt": "2026-12-08T03:00:01.000Z",
+        "imageUrl": "https://s2-g1.glbimg.com/LqErIzBmqbME7pgC4GHcyxWj_70=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/i/b/efyCbtTKiaqEajA6z9Ig/sanket-mishra-r7abdi5ohta-unsplash.jpg"
       },
       {
-        "clusterId": "ee6de2a64559f3c3",
-        "slug": "9d823b54efd0a04d",
-        "titulo": "Aprovação de Trump na economia sobe de 25% para 27%",
-        "resumo": "Uma pesquisa Reuters/Ipsos revelou que a aprovação de Donald Trump na condução da economia aumentou de 25% para 27%. O índice de aprovação geral do presidente permanece em 32%, o mesmo valor obtido nas últimas pesquisas. A pesquisa contou com 4.136 respondentes e margem de erro de dois pontos percentuais.",
-        "porQueImporta": "Reflete a percepção pública sobre a gestão econômica do presidente, importante para seu apoio político.",
-        "category": "mundo",
-        "sources": [
-          {
-            "name": "G1",
-            "url": "https://g1.globo.com/mundo/noticia/2026/12/07/aprovacao-de-trump-na-economia-sobe-para-27percent-aponta-pesquisa.ghtml"
-          },
-          {
-            "name": "CNN Brasil",
-            "url": "https://www.cnnbrasil.com.br/internacional/reuters-ipsos-aprovacao-de-trump-se-mantem-em-32-pela-5a-vez-consecutiva/"
-          }
-        ],
-        "updatedAt": "2026-12-07T20:50:02.000Z",
-        "imageUrl": "https://s2-g1.glbimg.com/1xvvIqJhu2DHf1Ke-xDGRI-Njn8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/J/r/szdyCzR8O1k9sicpA7dQ/ap26305856791045.jpg"
-      },
-      {
-        "clusterId": "c20ffbc3ff1afe1c",
-        "slug": "897b9974437eefd1",
-        "titulo": "Adolescente de 17 anos acusado de homicídio após espancamento de chef chinês em Nova York",
-        "resumo": "Um jovem de 17 anos foi denunciado por homicídio, homicídio culposo e agressão após espancá‑lo e causar a morte de Liang Jie Cai, de 42 anos, em uma estação de metrô do Brooklyn. A denúncia também inclui acusações contra um menino de 13 e uma menina de 15 anos que teriam participado do ataque. O promotor do distrito do Brooklyn, Eric Gonzalez, afirmou que o réu pode enfrentar prisão perpétua. O caso gerou protestos e atenção da comunidade chinesa em Nova York.",
-        "porQueImporta": "Ilustra a aplicação de leis de homicídio juvenil e a tensão entre comunidades em situações de violência urbana.",
+        "clusterId": "7437a9b6893611bf",
+        "slug": "1e789e9c27af50c8",
+        "titulo": "China e Rússia exibem novos armamentos em feira aeroespacial com delegação americana",
+        "resumo": "Na maior feira aeroespacial da China, a Rússia apresentou mísseis e um helicóptero militar, enquanto a China exibiu caças furtivos, drones e o modelo J‑35A, anunciando uma nova era de armamentos. O evento contou com a presença de delegados dos EUA, que observaram as demonstrações. Ambas as potências mostraram avanços em sistemas de defesa aérea e aeronaves de combate.",
+        "porQueImporta": "O encontro demonstra a crescente capacidade militar das duas nações e a atenção estratégica dos Estados Unidos.",
         "category": "mundo",
         "sources": [
           {
             "name": "CNN Brasil",
-            "url": "https://www.cnnbrasil.com.br/internacional/adolescente-enfrenta-acusacao-de-homicidio-pela-morte-de-chef-em-nova-york/"
+            "url": "https://www.cnnbrasil.com.br/internacional/russia-exibe-misseis-e-helicoptero-militar-em-feira-na-china/"
           },
           {
             "name": "G1",
-            "url": "https://g1.globo.com/mundo/noticia/2026/12/07/jovem-de-17-anos-e-acusado-por-morte-de-chef-chines-espancado-no-metro-de-nova-york.ghtml"
+            "url": "https://g1.globo.com/mundo/noticia/2026/12/07/com-eua-de-olho-china-exibe-avioes-de-guerra-nova-era-capacidade-militar.ghtml"
           }
         ],
-        "updatedAt": "2026-12-07T20:29:48.000Z",
-        "imageUrl": "https://s2-g1.glbimg.com/V-GxZhVjg7kdttp2ibQBnghjjPA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/J/W/RLXgnlSASEFVor84PdEw/2026-12-05t143901z-1732711115-mt1zuma000b9uyjz-rtrmadp-3-zuma.jpg"
+        "updatedAt": "2026-12-08T11:26:39.000Z",
+        "imageUrl": "https://s2-g1.glbimg.com/EiB_wD8MguVX4zRD_luRSxFshhI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/H/i/vvoeuwSoCBYPy4F7JD1g/design-sem-nome-2026-12-07t082107.300.jpg"
       },
       {
-        "clusterId": "ab86778dd1b7b6f3",
-        "slug": "71bda572f48a1ac2",
-        "titulo": "Criminosos tentam resgatar chefe de facção em hospital boliviano",
-        "resumo": "Mais de 30 homens armados invadiram um hospital em Santa Cruz de la Sierra na madrugada de segunda-feira para tentar resgatar Engri Junior de Almeida Maia, chefe de facção de Goiás ligado ao PCC. Os invasores, encapuzados e armados, fizeram funcionários reféns e foram impedidos por sete policiais, conforme relato do ministro de governo boliviano. Engri Junior permanece internado na UTI desde que foi baleado em confronto com a polícia.",
-        "porQueImporta": "A ação demonstra a extensão da influência de facções criminosas brasileiras no exterior e a vulnerabilidade de hospitais a ataques armados.",
+        "clusterId": "ecac3b9296a667b7",
+        "slug": "03feb316c928ba76",
+        "titulo": "Piloto canadense desaparece após pouso de emergência nos Everglades",
+        "resumo": "Steven Edwin Mylrea, piloto canadense, sobrevoou Havana lançando panfletos contra o regime cubano e depois retornou ao aeroporto de Summerland, na Flórida, onde foi detido pela alfândega. Ele decolou novamente no domingo, fez um pouso de emergência em um parque nos Everglades e não foi localizado. A imprensa dos Estados Unidos informou que o avião caiu na região pantanosa e o piloto permanece desaparecido.",
+        "porQueImporta": "O caso destaca a tensão entre Cuba e países ocidentais e a preocupação com a segurança de voos não autorizados na região.",
         "category": "mundo",
         "sources": [
+          {
+            "name": "CNN Brasil",
+            "url": "https://www.cnnbrasil.com.br/internacional/piloto-que-lancou-panfletos-sobre-cuba-desaparece-apos-pouso-de-emergencia/"
+          },
           {
             "name": "G1",
-            "url": "https://g1.globo.com/jornal-nacional/noticia/2026/12/07/cerca-de-30-homens-invadem-hospital-na-bolivia-para-tentar-resgatar-chefe-de-faccao-criminosa-de-goias-ligada-ao-pcc.ghtml"
+            "url": "https://g1.globo.com/mundo/noticia/2026/12/07/piloto-que-sobrevoou-cuba-panfletos-desaparece-acidente.ghtml"
           }
         ],
-        "updatedAt": "2026-12-08T01:10:34.000Z",
-        "imageUrl": "https://s2-g1.glbimg.com/MlHC2jhGug_6cr90JctmUlDlBR8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/U/g/5e0LnrRA6OpQnNylxSdA/videoframe-6424852.png"
+        "updatedAt": "2026-12-08T10:51:33.000Z",
+        "imageUrl": "https://s2-g1.glbimg.com/ATloGSIZKgulg-mhsfibndKCuL8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/J/G/WUHktqQkC9hhpYEa6X8Q/foto-1200x800-preta.png"
       },
       {
-        "clusterId": "f41a215864275151",
-        "slug": "9a6f5fe52acf6f93",
-        "titulo": "Novo pacote de ajuste fiscal de Lula prevê R$ 645,9 bilhões de impacto até 2030",
-        "resumo": "O governo projeta que o pacote de ajuste fiscal, que inclui cortes de gastos e novos impostos, terá um impacto de R$ 645,9 bilhões até 2030. Entre os grupos que pagarão mais imposto estão produtores rurais ricos, bancos e Big Techs. As medidas ainda precisam ser aprovadas no Congresso.",
-        "porQueImporta": "O ajuste fiscal pode alterar a carga tributária de setores-chave da economia.",
+        "clusterId": "e3a1422b45e8ca69",
+        "slug": "0d8a9850e2725c52",
+        "titulo": "Síria celebra dois anos da queda de Bashar al-Assad",
+        "resumo": "Em Damasco e Aleppo, a população se reuniu para comemorar o fim do regime de Bashar al-Assad e solicitar um governo justo e sem corrupção. O governo interino recebeu reconhecimento e apoio internacional para a reconstrução, mas conflitos internos e lacunas no Estado de direito e na proteção das minorias continuam. A celebração reflete tanto a esperança de mudança quanto as dificuldades persistentes no país.",
+        "porQueImporta": "O evento destaca a transição política na Síria e os desafios que ainda afetam a estabilidade e os direitos humanos.",
         "category": "mundo",
         "sources": [
           {
-            "name": "BBC Brasil",
-            "url": "https://www.bbc.com/portuguese/articles/cm0l3ey62408o?at_medium=RSS&at_campaign=rss"
-          }
-        ],
-        "updatedAt": "2026-12-08T00:44:22.000Z",
-        "imageUrl": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/65e6/live/05a1fbb0-f285-11f1-8165-b54a730d8d42.jpg"
-      },
-      {
-        "clusterId": "a4b8ab580eb1e409",
-        "slug": "7ccce9e2eed2ac99",
-        "titulo": "Trump pretende usar recursos de acordo com TikTok para obras públicas em Washington",
-        "resumo": "O governo Trump planeja destinar cerca de US$ 300 a 400 milhões recebidos de um acordo judicial com a TikTok para financiar projetos de embelezamento em Washington, como um novo salão de festas na Casa Branca, um arco em homenagem ao presidente e um calçadão no Memorial Lincoln. O Departamento de Justiça avaliou a legalidade do uso desses fundos para os projetos propostos. A iniciativa visa reforçar o legado do presidente nos espaços públicos do país.",
-        "porQueImporta": "A utilização de recursos de indenização de empresas para projetos de embelezamento público gera debate sobre a destinação adequada de fundos judiciais.",
-        "category": "mundo",
-        "sources": [
+            "name": "CNN Brasil",
+            "url": "https://www.cnnbrasil.com.br/internacional/siria-celebra-dois-anos-da-queda-do-ditador-bashar-al-assad/"
+          },
           {
-            "name": "G1",
-            "url": "https://g1.globo.com/jornal-nacional/noticia/2026/12/07/governo-trump-usa-us-300-milhoes-de-acordo-judicial-com-tiktok-para-financiar-obras-publicas.ghtml"
+            "name": "DW Brasil",
+            "url": "https://www.dw.com/pt-br/síria-dois-anos-após-assad-entre-a-reforma-e-a-concentração-de-poder/a-80157867?maca=bra-rss-br-all-1030-rdf"
           }
         ],
-        "updatedAt": "2026-12-08T00:35:38.000Z",
-        "imageUrl": "https://s2-g1.glbimg.com/bQEO4pUPaULGHRsbdjPP7BUwhNk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/A/d/kEBKvpSWO56lUV0LzS3g/videoframe-5865516.png"
+        "updatedAt": "2026-12-08T10:29:49.000Z"
       }
     ],
     "tecnologia": [
       {
-        "clusterId": "737ee400d3d9bde0",
-        "slug": "994c2ae628f1a6bd",
-        "titulo": "Reino Unido vai proibir redes sociais para menores de 16 anos em 2027",
-        "resumo": "O governo britânico anunciou que, a partir de maio de 2027, menores de 16 anos não poderão usar redes sociais que ofereçam feeds infinitos ou algoritmos de engajamento. A medida se aplica às principais plataformas digitais do mundo. A proibição será uma das mais abrangentes já implementadas globalmente.",
-        "porQueImporta": "A restrição visa proteger crianças de conteúdos e práticas de manipulação digital.",
+        "clusterId": "6bfb3f7dba479a44",
+        "slug": "74ad8c65dfa9d7f1",
+        "titulo": "New York Times processa SpaceX por uso de artigos para treinar IA",
+        "resumo": "O jornal New York Times entrou com ação contra a SpaceX, alegando que a empresa utilizou milhões de textos sem autorização para treinar seu chatbot Grok. O processo, ajuizado em São Francisco, pede indenização bilionária e a destruição dos modelos treinados com o conteúdo do NYT. A SpaceX nega as acusações e contestará o pedido em tribunal.",
+        "porQueImporta": "A decisão pode definir limites legais para o uso de conteúdo jornalístico em sistemas de inteligência artificial.",
         "category": "tecnologia",
         "sources": [
           {
-            "name": "Olhar Digital",
-            "url": "https://olhardigital.com.br/2026/12/07/internet-e-redes-sociais/reino-unido-vai-proibir-redes-sociais-para-menores-de-16-anos-em-2027/"
-          },
-          {
-            "name": "CNN Brasil",
-            "url": "https://www.cnnbrasil.com.br/internacional/reino-unido-proibira-redes-para-menores-de-16-anos-a-partir-de-maio-de-2027/"
-          }
-        ],
-        "updatedAt": "2026-12-08T00:40:16.000Z"
-      },
-      {
-        "clusterId": "8ade03492b659d22",
-        "slug": "1cd7e18223646854",
-        "titulo": "Resultado da Lotofácil 3848 divulgado",
-        "resumo": "O concurso 3848 da Lotofácil foi sorteado na noite de segunda-feira, 7 de dezembro, às 21h. O prêmio estimado é de R$ 2 milhões. Os números sorteados foram divulgados pela Caixa Econômica Federal. A Caixa também realizou os sorteios de Lotomania, Dupla Sena, Super Sete e +Milionária na mesma data.",
-        "porQueImporta": "Os resultados permitem aos apostadores verificar se ganharam e acompanhar o valor do prêmio.",
-        "category": "tecnologia",
-        "sources": [
-          {
-            "name": "Metrópoles",
-            "url": "https://www.metropoles.com/brasil/confira-o-resultado-da-lotofacil-3848-sorteada-hoje-7-12"
+            "name": "Poder360",
+            "url": "https://www.poder360.com.br/poder-midia/new-york-times-processa-empresa-de-musk-por-uso-de-reportagens-em-ia/"
           },
           {
             "name": "Olhar Digital",
-            "url": "https://olhardigital.com.br/2026/12/07/internet-e-redes-sociais/resultado-da-lotofacil-de-hoje-veja-numeros-e-ganhadores-do-concurso-3848-segunda-07-12/"
-          }
-        ],
-        "updatedAt": "2026-12-08T00:09:42.000Z",
-        "imageUrl": "https://images.metroimg.com/2026/09/Loterias-Caixa-Lotofacil.jpg"
-      },
-      {
-        "clusterId": "b6d2d3971e7a12c2",
-        "slug": "9ba2a16dc6f2a5da",
-        "titulo": "WEG e outras empresas fornecem 3,4 GWh de baterias para projetos de armazenamento no Brasil",
-        "resumo": "O leilão de baterias do Ministério de Minas e Energia resultou na contratação de 2,17 GW de potência, equivalente a 3,4 GWh de capacidade de armazenamento, com investimento de cerca de R$ 15 bilhões. A WEG foi escolhida para fornecer baterias a cinco das empresas vencedoras, enquanto outras empresas também foram selecionadas. Os projetos, distribuídos por nove estados, permitirão armazenar excedentes de energia solar e eólica para uso em períodos de maior demanda.",
-        "porQueImporta": "O investimento fortalece a infraestrutura de armazenamento de energia renovável, aumentando a segurança e a eficiência da matriz energética brasileira.",
-        "category": "tecnologia",
-        "sources": [
+            "url": "https://olhardigital.com.br/2026/12/08/inteligencia-artificial/jornal-acusa-empresa-de-musk-de-copiar-milhoes-de-artigos-para-ia/"
+          },
           {
             "name": "CNN Brasil",
-            "url": "https://www.cnnbrasil.com.br/infra/weg-vai-fornecer-34-gwh-em-projetos-vencedores-do-leilao-de-baterias/"
+            "url": "https://www.cnnbrasil.com.br/economia/money/tecnologia/new-york-times-processa-empresa-de-musk-por-uso-de-artigos-no-grok/"
+          },
+          {
+            "name": "G1",
+            "url": "https://g1.globo.com/tecnologia/noticia/2026/12/08/new-york-times-processa-spacex-de-elon-musk-por-copiar-artigos-para-treinar-ia.ghtml"
           },
           {
             "name": "Canaltech",
-            "url": "https://canaltech.com.br/eletro/brasil-vai-estocar-vento-e-sol-com-r-15-bilhoes-em-baterias/"
+            "url": "https://canaltech.com.br/mercado/new-york-times-fecha-acordo-para-comprar-letterboxd-por-us-330-milhoes/"
           }
         ],
-        "updatedAt": "2026-12-07T22:04:20.000Z",
-        "imageUrl": "https://tl.ctcdn.com.br/BEx7j1X9_iWF6-71aME-T-OKVgk=/1200x675/smart/filters:format(webp):quality(85)/bffc20df-3c87-4b34-9bbd-832e1323a674.jpeg"
+        "updatedAt": "2026-12-08T12:44:08.000Z",
+        "imageUrl": "https://s2-g1.glbimg.com/Y5X2CZ-gjtmzR9d-jyPO1oEKxuw=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/r/W/QrP7EnQYO7UqbMcLAokA/design-sem-nome-42-.png"
       },
       {
-        "clusterId": "8ba15e623eec33a8",
-        "slug": "961853692ef02ae9",
-        "titulo": "Olhar Digital News apresenta cobertura de tecnologia e ciência",
-        "resumo": "O programa Olhar Digital News exibiu em 07/12/2026 as principais notícias do mundo da tecnologia e da ciência. A transmissão incluiu entrevistas, análises e novidades sobre avanços científicos e inovações tecnológicas. O conteúdo foi disponibilizado na íntegra no site do Olhar Digital.",
-        "porQueImporta": "Mantém o público informado sobre os desenvolvimentos mais relevantes nas áreas de tecnologia e ciência.",
+        "clusterId": "a4de65ccd329b1e8",
+        "slug": "e9a531f5143a103e",
+        "titulo": "Samsung Galaxy A07 e A17 em promoção na Amazon e Galaxy Fit 4 já listado em loja francesa",
+        "resumo": "A Amazon oferece descontos nas versões Galaxy A07 e A17, com opções de cores cinza e azul, visando consumidores que buscam custo-benefício. Paralelamente, uma loja francesa já disponibilizou listagens do Galaxy Fit 4 em três cores – preto, prata e verde-água – antes do lançamento oficial, embora sem fotos ou preços confirmados. A divulgação antecipada sugere que a Samsung pode lançar o smartwatch em breve, enquanto as promoções na Amazon atendem a demanda por smartphones acessíveis.",
+        "porQueImporta": "A informação mostra oportunidades de compra e indica o próximo lançamento de smartwatch da Samsung.",
         "category": "tecnologia",
         "sources": [
           {
             "name": "Olhar Digital",
-            "url": "https://olhardigital.com.br/2026/12/07/videos/confira-o-olhar-digital-news-na-integra-07-12-2026/"
+            "url": "https://olhardigital.com.br/2026/12/08/reviews/samsung-galaxy-a07-e-a17-em-promocao-veja-as-melhores-ofertas-da-linha-na-amazon-2/"
+          },
+          {
+            "name": "Canaltech",
+            "url": "https://canaltech.com.br/smartwatch/loja-se-antecipa-a-samsung-e-revela-galaxy-fit-4-antes-do-lancamento/"
           }
         ],
-        "updatedAt": "2026-12-08T01:00:16.000Z"
+        "updatedAt": "2026-12-08T12:17:48.000Z",
+        "imageUrl": "https://tl.ctcdn.com.br/V0Y8tSyf0CSZ97IVcdL0QNK2PuA=/1200x675/smart/filters:format(webp):quality(85)/34c24565-1edc-44d2-b3a2-91252860ad7e.jpg"
       },
       {
-        "clusterId": "3542149947b10ea8",
-        "slug": "a9f257bfff5b386e",
-        "titulo": "Inteligência artificial gera paradoxo no setor de cibersegurança",
-        "resumo": "A crescente adoção de inteligência artificial (IA) no combate a ameaças digitais tem gerado um paradoxo: enquanto a IA aumenta a eficiência na detecção de ataques, também cria novas vulnerabilidades e facilita o desenvolvimento de malware mais sofisticado. Empresas de tecnologia estão investindo pesadamente em soluções de IA para proteger dados, mas enfrentam desafios de escalabilidade e de garantir que os próprios algoritmos não sejam explorados por cibercriminosos. A competição entre gigantes do setor intensifica a corrida por tecnologias de IA mais robustas, ao mesmo tempo em que aumenta a complexidade regulatória e de conformidade.",
-        "porQueImporta": "O paradoxo destaca a necessidade de equilibrar inovação tecnológica com segurança e governança no combate a ameaças digitais.",
+        "clusterId": "fe4ba8a9a0de900e",
+        "slug": "1ef7f6afe247b14e",
+        "titulo": "GTA 6 roda 30 FPS em PS5 Pro e em PC com portagem de fãs",
+        "resumo": "O jogo GTA 6 mantém 30 FPS no PS5 Pro devido à alta carga de CPU, mesmo com o processador ligeiramente melhor que o PS5 base. Em PCs, uma recompilação de fãs chamada larp-amd alcançou 29,2 FPS usando uma RTX 4070 e um AMD Ryzen 7 7700X, exigindo hardware topo de linha. O progresso do port não oficial tem sido monitorado pelo PortWatchVI, enquanto a Take‑Two tenta impedir tais projetos por questões de direitos autorais.",
+        "porQueImporta": "Esses números mostram as limitações de desempenho do jogo em diferentes plataformas e a viabilidade de portagens não oficiais.",
         "category": "tecnologia",
         "sources": [
           {
             "name": "Olhar Digital",
-            "url": "https://olhardigital.com.br/2026/12/07/colunistas/spotlight-ia-esta-criando-paradoxo-no-setor-de-ciberseguranca/"
+            "url": "https://olhardigital.com.br/2026/12/08/games-e-consoles/gta-6-30-fps-ps5-pro-rockstar-explica/"
+          },
+          {
+            "name": "Canaltech",
+            "url": "https://canaltech.com.br/games/gta-6-no-pc-recompilacao-de-fas-chega-a-30-fps-mas-exige-maquina-topo-de-linha/"
           }
         ],
-        "updatedAt": "2026-12-08T00:56:33.000Z"
+        "updatedAt": "2026-12-08T12:00:00.000Z",
+        "imageUrl": "https://tl.ctcdn.com.br/z22aMqrsTBcAFmVlOofitUGcpqQ=/1200x675/smart/filters:format(webp):quality(85)/98991762-3f20-4b04-9c0a-afdd417144d0.jpg"
       },
       {
-        "clusterId": "f568808feaa9ae1f",
-        "slug": "54860faa42a14367",
-        "titulo": "CEO da Anthropic alerta que EUA não devem frear IA se China continuar avançando",
-        "resumo": "Dario Amodei, CEO da Anthropic, afirmou no X que as chances de Pequim aderir a uma pausa global de IA são muito baixas. Ele defendeu a tentativa de uma pausa, mas ressaltou que os EUA não devem impedir o desenvolvimento da IA caso a China continue progredindo. A declaração foi publicada em Olhar Digital.",
-        "porQueImporta": "A posição do CEO pode influenciar a política de regulação de IA nos EUA e a competição internacional.",
+        "clusterId": "54fb33f1d8d83d79",
+        "slug": "9e07bd4b50da5c62",
+        "titulo": "OpenAI não alertou polícia após jovem discutir ataques a escola no ChatGPT",
+        "resumo": "Um jovem utilizou o ChatGPT para discutir planos de ataques a uma escola, e a OpenAI não informou a polícia sobre o conteúdo. A empresa agora enfrenta dezenas de ações judiciais movidas por familiares das vítimas. A análise de chats revelou que o usuário estava descrevendo detalhes de possíveis ataques. A falta de notificação gerou críticas sobre a responsabilidade da OpenAI em prevenir ameaças.",
+        "porQueImporta": "O caso destaca a necessidade de protocolos de segurança e monitoramento de conteúdo em plataformas de IA.",
         "category": "tecnologia",
         "sources": [
           {
             "name": "Olhar Digital",
-            "url": "https://olhardigital.com.br/2026/12/07/inteligencia-artificial/ceo-da-anthropic-diz-que-eua-nao-devem-frear-ia-se-china-continuar-avancando/"
+            "url": "https://olhardigital.com.br/2026/12/08/inteligencia-artificial/openai-ignorou-alerta-apos-jovem-discutir-ataques-a-escola-com-o-chatgpt/"
           }
         ],
-        "updatedAt": "2026-12-07T23:41:39.000Z"
+        "updatedAt": "2026-12-08T12:33:00.000Z"
       },
       {
-        "clusterId": "f9f674cd5a6a4ec9",
-        "slug": "6fafd7b470c1323d",
-        "titulo": "Resultado da Quina do concurso 7180",
-        "resumo": "O sorteio da Quina, realizado em São Paulo, premiou cinco números e distribuiu R$ 5,2 milhões. Os ganhadores foram anunciados e instruções sobre como resgatar o prêmio foram disponibilizadas. O concurso 7180 foi o último da série de sorteios da semana.",
-        "porQueImporta": "A Quina é uma das loterias mais populares do Brasil, e o resultado afeta milhares de apostadores que aguardam o prêmio.",
+        "clusterId": "67844fe338cf6e2a",
+        "slug": "4bebb5025f043a5b",
+        "titulo": "Desenvolvedor adapta watchOS para iPod Nano de 2012",
+        "resumo": "Um perfil no GitHub publicou uma versão do watchOS adaptada para o iPod Nano de 7ª geração, mantendo o carrossel de apps e permitindo funções como alarme. A adaptação suporta as versões 1.0, 2.1 e 3.0 do watchOS e funciona com apenas 62 MB de RAM, sem necessidade de parear com iPhone. A versão 2.1 é a mais completa até o momento.",
+        "porQueImporta": "Mostra a viabilidade de executar sistemas operacionais modernos em dispositivos antigos, evidenciando avanços em otimização de software.",
+        "category": "tecnologia",
+        "sources": [
+          {
+            "name": "Canaltech",
+            "url": "https://canaltech.com.br/apps/dev-faz-watchos-rodar-dentro-de-ipod-nano-lancado-em-2012/"
+          }
+        ],
+        "updatedAt": "2026-12-08T12:07:08.000Z",
+        "imageUrl": "https://tl.ctcdn.com.br/DuVqmFvcj7Vx7JzJbfkW379NEEw=/1200x675/smart/filters:format(webp):quality(85)/2899b20a-9bb1-404e-99ac-4792138ae09e.png"
+      },
+      {
+        "clusterId": "5a2876dcd420cfcf",
+        "slug": "a0bf22a2f9b16cee",
+        "titulo": "UE impõe novas regras à Amazon e à Microsoft para serviços de nuvem",
+        "resumo": "A União Europeia aprovou regras que obrigam a Amazon Web Services e a Microsoft Azure a reduzir a dependência de seus clientes em relação a seus próprios serviços de nuvem. As medidas visam facilitar a troca de serviços entre provedores e aumentar a competitividade do mercado. As empresas deverão abrir suas infraestruturas para concorrentes e garantir interoperabilidade. A decisão faz parte de uma estratégia mais ampla de regulação de tecnologia na UE.",
+        "porQueImporta": "A medida pode alterar a forma como grandes provedores de nuvem operam no mercado europeu, impactando empresas e consumidores.",
         "category": "tecnologia",
         "sources": [
           {
             "name": "Olhar Digital",
-            "url": "https://olhardigital.com.br/2026/12/07/internet-e-redes-sociais/resultado-da-quina-de-hoje-veja-numeros-e-ganhadores-do-concurso-7180-segunda-07-12/"
+            "url": "https://olhardigital.com.br/2026/12/08/pro/ue-impoe-novas-regras-a-amazon-e-a-microsoft-para-servicos-de-nuvem/"
           }
         ],
-        "updatedAt": "2026-12-07T23:40:00.000Z"
+        "updatedAt": "2026-12-08T12:04:16.000Z"
       },
       {
-        "clusterId": "4ee6e7370792fb71",
-        "slug": "a33d6eda52d1fddd",
-        "titulo": "Acordo da Nvidia com a China pode ter beneficiado DeepSeek",
-        "resumo": "Em 2019, durante a aquisição da Mellanox, a Nvidia firmou um acordo que permite que empresas chinesas acessem tecnologias de rede. Esse entendimento teria facilitado o acesso de DeepSeek a recursos de rede avançada. A empresa chinesa, especializada em inteligência artificial, pode ter se beneficiado desse acesso para acelerar seus projetos. O acordo demonstra como parcerias corporativas podem impactar o desenvolvimento tecnológico em diferentes países.",
-        "porQueImporta": "Ilustra como acordos corporativos internacionais podem influenciar o avanço de startups de IA.",
+        "clusterId": "7802e21043241ed4",
+        "slug": "a54fba036b6cf4b4",
+        "titulo": "Anbernic lança portátil com duas telas que roda jogos de Nintendo Switch",
+        "resumo": "A Anbernic lançou o portátil RG DDS, com formato de duas telas inspirado no Nintendo 3DS XL, equipado com o chip Qualcomm Snapdragon G2 Gen 2. O aparelho tem preço inicial de US$ 285 e compete com modelos como AYN Thor e Retroid Pocket Duo. As entregas devem começar em 8 de dezembro. Primeiras análises indicam desempenho adequado, mas com algumas limitações.",
+        "porQueImporta": "O lançamento amplia opções de dispositivos portáteis capazes de executar jogos do Nintendo Switch, oferecendo uma alternativa mais acessível para gamers.",
         "category": "tecnologia",
         "sources": [
           {
-            "name": "Olhar Digital",
-            "url": "https://olhardigital.com.br/2026/12/07/pro/acordo-da-nvidia-com-a-china-pode-ter-beneficiado-deepseek/"
+            "name": "Canaltech",
+            "url": "https://canaltech.com.br/games/anbernic-lanca-portatil-que-roda-jogos-de-nintendo-switch/"
           }
         ],
-        "updatedAt": "2026-12-07T23:02:38.000Z"
+        "updatedAt": "2026-12-08T12:04:00.000Z",
+        "imageUrl": "https://tl.ctcdn.com.br/DXayQ6vlPOUDF54Ea9komYy0j60=/1200x675/smart/filters:format(webp):quality(85)/7fcb65dc-8d3d-4e40-a466-b9d1e415b78b.jpg"
+      },
+      {
+        "clusterId": "18756dd28a4133cf",
+        "slug": "a966cde025306ce5",
+        "titulo": "Hyundai encerra produção do HB20S para dar lugar ao SUV Bayon",
+        "resumo": "A Hyundai encerrou a produção do HB20S no Brasil após 13 anos de mercado, substituindo-o pelo SUV Bayon na fábrica de Piracicaba, SP. A decisão foi motivada pela necessidade de abrir espaço na planta, que opera em plena capacidade, e pela mudança de preferência dos consumidores em direção a SUVs. O novo modelo representa a primeira entrada da marca em veículos utilitários esportivos no país.",
+        "porQueImporta": "Reflete a mudança de estratégia da Hyundai e a tendência de crescimento dos SUVs no mercado brasileiro.",
+        "category": "tecnologia",
+        "sources": [
+          {
+            "name": "Canaltech",
+            "url": "https://canaltech.com.br/carros/hyundai-tira-ex-campeao-em-vendas-de-linha-no-brasil/"
+          }
+        ],
+        "updatedAt": "2026-12-08T12:02:00.000Z",
+        "imageUrl": "https://tl.ctcdn.com.br/1-YXcKejEMs-tMDwXY-COSTQBnY=/1200x675/smart/filters:format(webp):quality(85)/0e17c1f9-c66d-4464-89ff-19922e2fd130.jpg"
       }
     ],
     "ciencia": [
+      {
+        "clusterId": "bd2f92832911f8ca",
+        "slug": "487a882eff5ecff8",
+        "titulo": "Embalagem biodegradável com nanopartículas de prata combate bactérias e preserva alimentos",
+        "resumo": "A pesquisa da USP desenvolveu uma embalagem biodegradável que incorpora nanopartículas de prata, capazes de inibir o crescimento de bactérias. O material mantém a qualidade dos alimentos por mais tempo, reduzindo perdas e a necessidade de conservantes químicos. A tecnologia combina sustentabilidade com segurança alimentar, apresentando uma alternativa viável para a indústria de embalagens.",
+        "porQueImporta": "A inovação pode diminuir o desperdício de alimentos e a dependência de aditivos químicos, beneficiando consumidores e o meio ambiente.",
+        "category": "ciencia",
+        "sources": [
+          {
+            "name": "Jornal da USP",
+            "url": "https://jornal.usp.br/ciencias/embalagem-biodegradavel-com-nanoparticulas-de-prata-combate-bacterias-e-preserva-alimentos/"
+          }
+        ],
+        "updatedAt": "2026-12-08T11:40:06.000Z",
+        "imageUrl": "https://jornal.usp.br/wp-content/uploads/2026/12/20261119_caju-1024x538.jpg"
+      },
+      {
+        "clusterId": "d074faba26b500e2",
+        "slug": "cc408a5d7e2c5638",
+        "titulo": "Maioria dos casos de demência no Brasil não possui diagnóstico",
+        "resumo": "Estudo aponta que a maioria dos pacientes com demência no Brasil não recebe diagnóstico formal. A dificuldade em identificar os primeiros sintomas pode atrasar o acompanhamento clínico e prejudicar a autonomia do indivíduo. A falta de diagnóstico impede o acesso a tratamentos e suporte adequados.",
+        "porQueImporta": "Diagnosticar precocemente a demência é essencial para garantir cuidados adequados e preservar a qualidade de vida dos pacientes.",
+        "category": "ciencia",
+        "sources": [
+          {
+            "name": "Jornal da USP",
+            "url": "https://jornal.usp.br/atualidades/maioria-dos-casos-de-demencia-no-brasil-nao-possui-diagnostico/"
+          }
+        ],
+        "updatedAt": "2026-12-08T10:30:12.000Z",
+        "imageUrl": "https://jornal.usp.br/wp-content/uploads/2026/12/20261203_exame-1024x538.jpg"
+      },
+      {
+        "clusterId": "75c8a8ca892ca2ae",
+        "slug": "6256f898bd29f1d9",
+        "titulo": "Câmeras revelam a vida noturna dos macacos da Mata Atlântica",
+        "resumo": "Câmeras de armadilha fotográfica registraram muriquis-do-sul acordando na copa de uma copaíba no Parque Estadual Carlos Botelho, em São Paulo. O vídeo mostra os macacos se movimentando e interagindo em seu habitat noturno. A gravação destaca a adaptação desses primatas ao ambiente florestal.",
+        "porQueImporta": "A observação direta contribui para o entendimento do comportamento noturno dos muriquis e para a conservação da Mata Atlântica.",
+        "category": "ciencia",
+        "sources": [
+          {
+            "name": "Super Interessante",
+            "url": "https://super.abril.com.br/ciencia/a-vida-noturna-dos-macacos-da-mata-atlantica/"
+          }
+        ],
+        "updatedAt": "2026-12-08T10:00:53.000Z",
+        "imageUrl": "https://super.abril.com.br/wp-content/uploads/2026/12/muriquis-copaiba-armadilha-fotografica-mata-atlantica.jpg"
+      },
+      {
+        "clusterId": "ae5a73b730d345c6",
+        "slug": "fe42925954bce486",
+        "titulo": "Ondas de limpeza cerebral durante o sono são prejudicadas em idosos",
+        "resumo": "Pesquisadores do MIT descobriram que o processo de eliminação de resíduos cerebrais, que ocorre durante o sono profundo, apresenta redução em pessoas idosas. O envelhecimento está associado a períodos de sono mais curtos e interrupções frequentes, o que pode agravar a diminuição das ondas de limpeza. O estudo destaca a importância de manter a qualidade do sono para a saúde cerebral em idosos.",
+        "porQueImporta": "A redução das ondas de limpeza cerebral pode contribuir para o acúmulo de toxinas e aumentar o risco de doenças neurodegenerativas.",
+        "category": "ciencia",
+        "sources": [
+          {
+            "name": "G1",
+            "url": "https://g1.globo.com/bemestar/blog/longevidade-modo-de-usar/post/2026/12/08/ondas-que-limpam-residuos-do-cerebro-durante-o-sono-ficam-prejudicadas-em-idosos.ghtml"
+          }
+        ],
+        "updatedAt": "2026-12-08T06:00:00.000Z",
+        "imageUrl": "https://s2-g1.glbimg.com/35-whHQ37MXNn2L_9Dr4YawnGHc=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/B/S/4FkPDrRimGbfOwYxZr7A/sonolimpezaafetadanavelhice.jpg"
+      },
+      {
+        "clusterId": "d9be0a55e04c1298",
+        "slug": "58bca1a4092817a3",
+        "titulo": "USP abre inscrições para processo seletivo que usa a nota do Enem",
+        "resumo": "A Universidade de São Paulo (USP) abriu inscrições para o Enem-USP 2027, que oferece 1.500 vagas em diversos cursos. Os estudantes podem escolher até três opções dentro de uma área do conhecimento. As inscrições encerram em 8 de janeiro.",
+        "porQueImporta": "Permite que estudantes de todo o país acessem vagas em uma das universidades mais prestigiadas do Brasil.",
+        "category": "ciencia",
+        "sources": [
+          {
+            "name": "Jornal da USP",
+            "url": "https://jornal.usp.br/universidade/usp-abre-inscricoes-para-processo-seletivo-que-usa-a-nota-do-enem/"
+          }
+        ],
+        "updatedAt": "2026-12-08T03:26:44.000Z",
+        "imageUrl": "https://jornal.usp.br/wp-content/uploads/2026/12/20261207_enem-1024x538.jpg"
+      },
       {
         "clusterId": "327ce3b583e9eb92",
         "slug": "26c79e236151cd4b",
@@ -834,6 +1040,22 @@
         "imageUrl": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_recorde-dos-repteis_site-CAPA.jpg"
       },
       {
+        "clusterId": "24442e7975000199",
+        "slug": "72d28f9ecac61750",
+        "titulo": "Maior floresta marinha tropical do mundo encontrada entre a Bahia e o Espírito Santo",
+        "resumo": "Um estudo brasileiro identificou a maior floresta marinha tropical do planeta, localizada entre as regiões da Bahia e do Espírito Santo. O ecossistema, composto por algas, cobre aproximadamente 14,5 mil quilômetros quadrados. A pesquisa envolveu mapeamento detalhado e destaca a importância da área para a biodiversidade marinha.",
+        "porQueImporta": "A descoberta reforça a necessidade de proteger grandes áreas marinhas que são cruciais para a conservação da biodiversidade e dos serviços ecossistêmicos.",
+        "category": "ciencia",
+        "sources": [
+          {
+            "name": "Super Interessante",
+            "url": "https://super.abril.com.br/ciencia/maior-floresta-marinha-tropical-do-mundo-e-encontrada-na-bahia/"
+          }
+        ],
+        "updatedAt": "2026-12-07T21:50:54.000Z",
+        "imageUrl": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_floresta-submersa-bahia_site.jpg"
+      },
+      {
         "clusterId": "c218706ed15ded74",
         "slug": "d9d6ba2f5eebaecc",
         "titulo": "Bilionários representam ameaça à democracia segundo Manifesto de Paris",
@@ -848,102 +1070,6 @@
         ],
         "updatedAt": "2026-12-07T21:44:55.000Z",
         "imageUrl": "https://jornal.usp.br/wp-content/uploads/2023/10/perfil_dest_Paulo-Feldmann.jpg"
-      },
-      {
-        "clusterId": "ce8f57382008b28a",
-        "slug": "aa605e3037a191b6",
-        "titulo": "USP participa de iniciativa internacional em Direito Privado e Direitos Fundamentais",
-        "resumo": "A Universidade de São Paulo integrou uma iniciativa internacional que reúne uma das maiores redes de pós-graduação em Direito. O módulo \"Direito Privado e Direitos Fundamentais\" contou com mais de 80 professores e estudantes. O evento ocorreu em Buenos Aires no final de novembro.",
-        "porQueImporta": "Fortalece a colaboração acadêmica e amplia o alcance da pesquisa jurídica da USP.",
-        "category": "ciencia",
-        "sources": [
-          {
-            "name": "Jornal da USP",
-            "url": "https://jornal.usp.br/universidade/usp-integra-rede-internacional-de-uma-das-maiores-disciplinas-em-rede-de-pos-graduacao-em-direito/"
-          }
-        ],
-        "updatedAt": "2026-12-07T21:28:24.000Z",
-        "imageUrl": "https://jornal.usp.br/wp-content/uploads/2026/12/20261207_00_docentes_encontro_disciplina_pos_direito.jpg"
-      },
-      {
-        "clusterId": "363fb2f1d3cd2819",
-        "slug": "09b27f9e65689fac",
-        "titulo": "Theranos não conseguiu realizar exames com apenas uma gota de sangue",
-        "resumo": "A proposta de Elizabeth Holmes de usar um único aparelho para fazer centenas de testes com apenas uma gota de sangue não era viável devido a limitações de volume, método e coleta. A tecnologia da Theranos não conseguiu superar esses obstáculos, tornando a promessa impraticável. O fracasso demonstrou que a empresa não tinha a capacidade técnica para cumprir suas alegações.",
-        "porQueImporta": "Revela falhas graves em promessas de inovação médica que podem comprometer a saúde pública.",
-        "category": "ciencia",
-        "sources": [
-          {
-            "name": "Super Interessante",
-            "url": "https://super.abril.com.br/ciencia/exames-com-so-uma-gota-de-sangue-por-que-proposta-de-elizabeth-holmes-nao-fazia-o-menor-sentido/"
-          }
-        ],
-        "updatedAt": "2026-12-07T21:27:10.000Z",
-        "imageUrl": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_Proposta-Elizabeth-Holmes_site.jpg"
-      },
-      {
-        "clusterId": "ae123617bd66034e",
-        "slug": "56b10e36e3c2bfdc",
-        "titulo": "Desafios da conservação da biodiversidade",
-        "resumo": "O artigo destaca que a biodiversidade é essencial para a estabilidade dos ecossistemas e para a sobrevivência humana. Aponta que a perda de espécies e a fragmentação de habitats ameaçam essa continuidade. O autor enfatiza a necessidade de políticas integradas e de ações de conservação em escala global. Conclui que a preservação da biodiversidade requer esforços coordenados entre ciência, governo e sociedade.",
-        "porQueImporta": "Garantir a biodiversidade é fundamental para manter serviços ecossistêmicos que sustentam a vida humana.",
-        "category": "ciencia",
-        "sources": [
-          {
-            "name": "Jornal da USP",
-            "url": "https://jornal.usp.br/articulistas/marcos-buckeridge/biodiversidade-o-desafio-de-conservar-a-continuidade-da-vida/"
-          }
-        ],
-        "updatedAt": "2026-12-07T21:15:58.000Z",
-        "imageUrl": "https://jornal.usp.br/wp-content/uploads/2023/10/perfil_dest_Marcos-Buckeridge.jpg"
-      },
-      {
-        "clusterId": "7e2a990a792d3f3b",
-        "slug": "b1f3d3012fbd333a",
-        "titulo": "Letramento digital é política de serviço público",
-        "resumo": "O letramento digital, entendido como a capacidade de usar tecnologias digitais de forma crítica e produtiva, foi reconhecido como uma política de serviço público. A iniciativa visa garantir acesso e competências digitais a todos os cidadãos, especialmente em contextos de desigualdade. A proposta destaca a importância de integrar o letramento digital nas políticas públicas de educação e inclusão digital.",
-        "porQueImporta": "Garantir o letramento digital amplia oportunidades de participação cidadã e reduz a exclusão digital.",
-        "category": "ciencia",
-        "sources": [
-          {
-            "name": "Jornal da USP",
-            "url": "https://jornal.usp.br/artigos/letramento-digital-tambem-e-politica-de-servico-publico/"
-          }
-        ],
-        "updatedAt": "2026-12-07T20:52:13.000Z",
-        "imageUrl": "https://jornal.usp.br/wp-content/uploads/2026/12/20261207_sushilagrande-1024x538.jpg"
-      },
-      {
-        "clusterId": "e011bc57987bc07f",
-        "slug": "c30ba7e0e9c96c51",
-        "titulo": "Poli da USP lança iniciativa para aprimorar formação de engenheiros",
-        "resumo": "A Faculdade de Educação da USP, por meio da Poli, iniciou um projeto que visa melhorar a qualidade da formação de engenheiros. A iniciativa envolve a revisão de currículos, a inclusão de novas competências e a colaboração entre docentes e profissionais da indústria. O objetivo é alinhar a educação às demandas atuais do mercado e promover uma aprendizagem mais prática e atualizada.",
-        "porQueImporta": "Melhorar a formação de engenheiros contribui para a competitividade e inovação tecnológica do país.",
-        "category": "ciencia",
-        "sources": [
-          {
-            "name": "Jornal da USP",
-            "url": "https://jornal.usp.br/artigos/na-poli-uma-iniciativa-louvavel-para-garantir-uma-formacao-cada-vez-melhor-de-engenheiros/"
-          }
-        ],
-        "updatedAt": "2026-12-07T20:43:00.000Z",
-        "imageUrl": "https://jornal.usp.br/wp-content/uploads/2026/12/20261207_mauricioesonia-1024x538.jpg"
-      },
-      {
-        "clusterId": "8fc6daa5c2d1fabd",
-        "slug": "a93269325244e842",
-        "titulo": "Publicação oferece mapas de biodiversidade para gestão de políticas ambientais",
-        "resumo": "A nota faz parte da série Biota Síntese e descreve metodologias, evidências e estratégias para produzir, sistematizar e usar Modelos de Distribuição de Espécies. Esses modelos servem como subsídio à gestão pública de recursos naturais. A publicação destaca a aplicação prática das ferramentas em políticas ambientais. Os autores apresentam exemplos de uso em diferentes contextos regionais.",
-        "porQueImporta": "Os mapas gerados auxiliam gestores a tomar decisões mais embasadas na conservação da biodiversidade.",
-        "category": "ciencia",
-        "sources": [
-          {
-            "name": "Jornal da USP",
-            "url": "https://jornal.usp.br/universidade/publicacao-oferece-mapas-de-biodiversidade-para-gestao-de-politicas-ambientais/"
-          }
-        ],
-        "updatedAt": "2026-12-07T20:36:11.000Z",
-        "imageUrl": "https://jornal.usp.br/wp-content/uploads/2026/12/20261207_00_mapeamento_biodiversidade_biota_sintese.jpg"
       }
     ],
     "saude": [
@@ -995,115 +1121,103 @@
     ],
     "esportes": [
       {
-        "clusterId": "1709899b8c82f874",
-        "slug": "63849eef6424d130",
-        "titulo": "Flamengo lidera Ranking Nacional de Clubes da CBF, Palmeiras ocupa segunda posição",
-        "resumo": "O Flamengo mantém a liderança do Ranking Nacional de Clubes da CBF, enquanto o Palmeiras assume o segundo lugar e o Vasco entra no Top‑5. No Ranking Nacional das Federações, São Paulo permanece na frente com 100.837 pontos, seguido pelo Rio de Janeiro e Minas Gerais. Na região Nordeste, o Bahia é o melhor clube estadual, ocupando a primeira posição, e o Fortaleza mantém a segunda colocação.",
-        "porQueImporta": "Esses rankings refletem a performance e influência dos clubes e federações no cenário do futebol brasileiro.",
+        "clusterId": "c4335f6a7f2658a9",
+        "slug": "144785d6f33e099f",
+        "titulo": "Polícia Civil realiza operação contra esquema de manipulação de resultados de jogos de futebol no Rio de Janeiro e São Paulo",
+        "resumo": "A Polícia Civil do Rio de Janeiro deflagrou uma operação que investigou um esquema de manipulação de resultados de partidas de futebol do Campeonato Carioca, envolvendo milicianos, dirigentes de clubes, membros de comissão técnica e apostadores. Foram cumpridos 25 mandados de busca e apreensão em cidades dos estados do Rio de Janeiro e de São Paulo, e um ex-policial militar foi preso em flagrante com arma de fogo. Quatro jogadores também foram alvo de buscas.",
+        "porQueImporta": "O caso evidencia a influência de grupos criminosos no esporte e a necessidade de controle e transparência nas competições.",
+        "category": "esportes",
+        "sources": [
+          {
+            "name": "GE",
+            "url": "https://ge.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/08/policia-faz-operacao-contra-esquema-de-manipulacao-de-resultados-que-envolve-clube-do-rj.ghtml"
+          },
+          {
+            "name": "Veja",
+            "url": "https://veja.abril.com.br/brasil/operacao-mira-esquema-de-manipulacao-de-resultados-de-jogos-de-futebol-por-milicianos/"
+          },
+          {
+            "name": "G1",
+            "url": "https://g1.globo.com/rj/rio-de-janeiro/bom-dia-rio/noticia/2026/12/08/operacao-contra-manipulacao-de-resultados-de-jogos-de-futebol-no-rj.ghtml"
+          },
+          {
+            "name": "CNN Brasil",
+            "url": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/operacao-mira-esquema-de-manipulacao-no-futebol-envolvendo-milicianos/"
+          }
+        ],
+        "updatedAt": "2026-12-08T12:49:58.000Z",
+        "imageUrl": "https://s2-ge.glbimg.com/qt7NG1eU76vI-Rh19qShxs_CKzE=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2025/I/O/1SJRfmQWKQHmLrKpzPqw/whatsapp-image-2025-10-30-at-15.39.00.jpeg"
+      },
+      {
+        "clusterId": "9a6c19593639220c",
+        "slug": "c97ebb2d2de846c4",
+        "titulo": "Arsenal renova contrato de Declan Rice até 2031",
+        "resumo": "O Arsenal anunciou a renovação do contrato do volante inglês Declan Rice, que agora ficará vinculado ao clube até junho de 2031, com opção de extensão por mais uma temporada. O jogador, de 27 anos, já tinha contrato válido até 2028 e receberá aumento salarial. Rice é considerado um dos principais jogadores da equipe de Mikel Arteta, sendo o mais utilizado nas duas últimas temporadas.",
+        "porQueImporta": "A extensão garante a continuidade de um dos pilares defensivos do Arsenal e reflete a confiança do clube em seu desempenho.",
         "category": "esportes",
         "sources": [
           {
             "name": "Metrópoles",
-            "url": "https://www.metropoles.com/esportes/flamengo-mantem-lideranca-do-ranking-nacional-de-clubes-veja-posicoes"
+            "url": "https://www.metropoles.com/esportes/declan-rice-renova-com-arsenal-ate-2031"
           },
           {
             "name": "GE",
-            "url": "https://ge.globo.com/rn/noticia/2026/12/07/veja-como-ficou-o-ranking-nacional-das-federacoes-2027.ghtml"
+            "url": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/08/arsenal-anuncia-renovacao-de-contrato-com-declan-rice-ate-2031.ghtml"
           },
-          {
-            "name": "Exame",
-            "url": "https://exame.com/esporte/palmeiras-amplia-lideranca-de-titulos-nacionais-apos-penta-da-copa-do-brasil-veja-o-ranking/"
-          }
-        ],
-        "updatedAt": "2026-12-08T00:11:58.000Z",
-        "imageUrl": "https://images.metroimg.com/2026/12/gettyimages-2307390280.jpg"
-      },
-      {
-        "clusterId": "2341a2af0b3024e7",
-        "slug": "56c74422b96776db",
-        "titulo": "Ricardinho assume cargo de executivo de futebol do Corinthians",
-        "resumo": "O ex-meio-campista Ricardinho, campeão mundial em 2002, foi contratado como executivo de futebol do Corinthians, atuando na gestão do presidente eleito Sérgio Janikian. Ele já iniciou a montagem do elenco e assumirá oficialmente o cargo em 4 de janeiro de 2027. Ricardinho deixou a bancada da Globo para assumir a função. A contratação foi confirmada pelo presidente eleito e comunicada à torcida.",
-        "porQueImporta": "A nomeação de Ricardinho reforça a estratégia do clube em fortalecer o departamento de futebol com experiência de alto nível.",
-        "category": "esportes",
-        "sources": [
           {
             "name": "CNN Brasil",
-            "url": "https://www.cnnbrasil.com.br/esportes/futebol/corinthians/ex-jogador-ricardinho-e-o-novo-executivo-de-futebol-do-corinthians/"
-          },
-          {
-            "name": "GE",
-            "url": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/07/ricardinho-novo-executivo-do-corinthians-envia-mensagem-a-torcida-aceitei-com-muito-prazer.ghtml"
+            "url": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/futebol-ingles/declan-rice-assina-novo-contrato-de-longa-duracao-com-o-arsenal/"
           }
         ],
-        "updatedAt": "2026-12-08T01:26:22.000Z",
-        "imageUrl": "https://s2-ge.glbimg.com/VZaI9g3qMbXOac7oMOIhor-RWJM=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/0/7/t9WfJ6ROACKTu9TAFgYg/1670338020638f55e436495-1670338020-3x2-rt.jpg"
+        "updatedAt": "2026-12-08T12:27:33.000Z",
+        "imageUrl": "https://images.metroimg.com/2026/12/declan-rice-arsenal-renovacao.jpeg"
       },
       {
-        "clusterId": "a89bd9305465ca58",
-        "slug": "a3f27c4d388d0f11",
-        "titulo": "Palmeiras conquista Copa do Brasil 2026 e 128 clubes confirmados para 2027",
-        "resumo": "O Palmeiras venceu o Grêmio por 2 a 1 no Estádio Mané Garrincha, encerrando o calendário nacional de 2026 com seu pentacampeonato. A Confederação Brasileira de Futebol confirmou 128 participantes para a Copa do Brasil 2027, incluindo os campeões estaduais Treze (Paraíba) e Naviraiense (Mato Grosso do Sul). Treze entra na segunda fase da competição graças ao seu ranking nacional, enquanto Naviraiense garante vaga após vencer o DAC nos pênaltis.",
-        "porQueImporta": "A vitória do Palmeiras reforça sua posição dominante no futebol brasileiro e a confirmação de 128 clubes amplia a competitividade da Copa do Brasil.",
+        "clusterId": "6a59241ec0dd80ee",
+        "slug": "de25fcb1db647e84",
+        "titulo": "Briga entre torcedores de Roma e Sporting resulta em 77 detenções na Itália",
+        "resumo": "Na madrugada de terça-feira, confrontos entre torcedores da Roma e do Sporting causaram destruição nas ruas de Roma, antes do duelo da Champions League. A polícia deteve 77 torcedores, apreendeu facas, martelos, bastões e artefatos pirotécnicos, e pelo menos uma pessoa ficou ferida e hospitalizada. Aproximadamente 150 torcedores do Sporting também foram abordados pelas autoridades italianas.",
+        "porQueImporta": "O incidente destaca a crescente violência entre torcedores em eventos de futebol internacional.",
         "category": "esportes",
         "sources": [
           {
             "name": "Metrópoles",
-            "url": "https://www.metropoles.com/esportes/cbf-confirma-os-128-participantes-da-copa-do-brasil-2027-confira"
+            "url": "https://www.metropoles.com/esportes/briga-entre-torcedores-de-roma-e-sporting-termina-com-77-presos-na-italia"
           },
           {
             "name": "GE",
-            "url": "https://ge.globo.com/blogs/completando-a-jogada/post/2026/12/07/palmeiras-insaciavel-em-2026-campeao-da-libertadores-e-da-copa-do-brasil.ghtml"
+            "url": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/08/briga-entre-torcedores-causa-destruicao-e-deixa-77-detidos-antes-da-champions-em-roma.ghtml"
           }
         ],
-        "updatedAt": "2026-12-08T01:13:12.000Z",
-        "imageUrl": "https://images.metroimg.com/2026/12/071226-wa-camarote-metropoles-na-final-da-copa-do-brasil-entre-palmeiras-e-gremio-146.jpg"
+        "updatedAt": "2026-12-08T12:48:49.000Z",
+        "imageUrl": "https://images.metroimg.com/2026/12/roma-sporting-torcedores-scaled.jpg"
       },
       {
-        "clusterId": "7db3eb1d840d33ec",
-        "slug": "689faadb0fa992ef",
-        "titulo": "Palmeiras usa tecnologia e conforto de voo para se preparar para Intercontinental",
-        "resumo": "O Palmeiras adotou tecnologia para ajustar o relógio biológico dos jogadores, incluindo dispositivos circadianos, óculos de bloqueio de luz azul e anéis inteligentes, visando minimizar o impacto das seis horas de diferença de fuso horário. A delegação embarcou em um Boeing 777 fretado, com 42 assentos de classe executiva que se transformam em camas, para garantir descanso adequado durante a viagem a Doha. A equipe, composta por 26 jogadores, partiu de Brasília após conquistar a Copa do Brasil.",
-        "porQueImporta": "A preparação tecnológica e de conforto demonstra o investimento do clube em condições ideais para desempenho internacional.",
+        "clusterId": "ef4e3c7137aa5598",
+        "slug": "46692074076d9a28",
+        "titulo": "Barcelona enfrenta Manchester City na Champions League",
+        "resumo": "O confronto entre Barcelona e Manchester City está marcado para a terça-feira, 8, com ambos os clubes disputando vaga direta nas oitavas de final. O jogo será transmitido em canais específicos e contará com escalações previstas. Enquanto o Barcelona busca avançar na competição europeia, o Manchester City enfrenta incertezas fora de campo devido a um escândalo financeiro que pode resultar em punições. A equipe inglesa permanece na parte alta da tabela da Premier League, mas o cenário de penalidades pode afetar sua situação nos próximos meses.",
+        "porQueImporta": "O resultado pode definir a trajetória de ambos os clubes na Champions League e impactar a situação do Manchester City diante de possíveis sanções financeiras.",
         "category": "esportes",
         "sources": [
           {
-            "name": "GE",
-            "url": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/07/palmeiras-usa-tecnologia-para-driblar-fuso-e-desgaste-antes-do-intercontinental.ghtml"
-          },
-          {
-            "name": "CNN Brasil",
-            "url": "https://www.cnnbrasil.com.br/esportes/futebol/palmeiras/palmeiras-relaciona-26-jogadores-para-o-intercontinental-veja-lista/"
-          }
-        ],
-        "updatedAt": "2026-12-08T00:38:15.000Z",
-        "imageUrl": "https://s2-ge.glbimg.com/oxXD0fHJEpB91z-aIxA5YOqQd64=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/H/V/5CipZvR1mW1tqb1Z3qBg/whatsapp-image-2026-12-07-at-14.43.10-2-.jpeg"
-      },
-      {
-        "clusterId": "d971608bbfd0881f",
-        "slug": "dd2f6c7efff8d602",
-        "titulo": "Larissa Machado se aposenta aos 17 anos para tentar ser delegada",
-        "resumo": "A ginasta Larissa Machado, campeã brasileira no salto e atleta do Flamengo, anunciou sua aposentadoria aos 17 anos, citando lesões graves que a impediram de competir. Ela pretende cursar Direito e ingressar na Polícia Civil, com o objetivo de se tornar delegada. A decisão foi tomada após uma carreira de dez anos defendendo o Rubro-Negro.",
-        "porQueImporta": "Sua aposentadoria precoce destaca os desafios físicos enfrentados por atletas de alto nível e a busca por novas carreiras dentro do esporte.",
-        "category": "esportes",
-        "sources": [
-          {
-            "name": "CNN Brasil",
-            "url": "https://www.cnnbrasil.com.br/esportes/outros-esportes/campea-brasileira-ginasta-se-aposenta-aos-17-anos-para-ser-delegada/"
+            "name": "Veja",
+            "url": "https://veja.abril.com.br/esporte/barcelona-x-manchester-city-na-liga-dos-campeoes-onde-assistir-horario-e-escalacoes/"
           },
           {
             "name": "GE",
-            "url": "https://ge.globo.com/ginastica-artistica/noticia/2026/12/07/campea-brasileira-de-ginastica-pelo-flamengo-se-aposenta-aos-17-anos-para-tentar-ser-delegada.ghtml"
+            "url": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/08/futuro-incerto-como-o-escandalo-financeiro-afeta-os-bastidores-do-manchester-city.ghtml"
           }
         ],
-        "updatedAt": "2026-12-07T22:59:26.000Z",
-        "imageUrl": "https://s2-ge.glbimg.com/lcFPB-U58WBkB2OK9UN8tEkarY4=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/p/T/mqBGTOSTalayFWMJjtng/larissa-machado-ginastica.jpg"
+        "updatedAt": "2026-12-08T12:19:49.000Z",
+        "imageUrl": "https://veja.abril.com.br/wp-content/uploads/2026/03/GettyImages-2264612824.jpg"
       },
       {
-        "clusterId": "ece815ee4caf0fa2",
-        "slug": "3bc6f4899962a306",
-        "titulo": "Bahia define data de reapresentação do elenco para 2027",
-        "resumo": "O clube Bahia estabeleceu que o elenco principal será reapresentado no dia 3 de janeiro de 2027, após o fim do Campeonato Brasileiro. A base já está em preparação para o Campeonato Baiano, que terá início em 9 de janeiro. A reapresentação marca o retorno dos jogadores ao clube para a temporada seguinte.",
-        "porQueImporta": "A data define o início oficial da preparação do time para a próxima temporada, impactando planejamento e logística do clube.",
+        "clusterId": "ac898c66b965a8fa",
+        "slug": "12e345cd39bb96b4",
+        "titulo": "Bahia mantém departamento médico vazio na reta final do Brasileirão 2026",
+        "resumo": "O Bahia alcançou o quinto lugar no Campeonato Brasileiro de pontos corridos em 2026, resultado fruto de desempenho em campo e planejamento estratégico. O departamento médico permaneceu vazio na fase final da competição, conforme relatado pelo GE. O técnico Rogério Ceni não contou com o jogador Acevedo, que estava vetado por lesão na última rodada.",
+        "porQueImporta": "O fato demonstra a importância do planejamento de saúde e performance para o sucesso esportivo da equipe.",
         "category": "esportes",
         "sources": [
           {
@@ -1112,52 +1226,64 @@
           },
           {
             "name": "GE",
-            "url": "https://ge.globo.com/ba/futebol/times/bahia/noticia/2026/12/07/bahia-define-data-de-reapresentacao-do-elenco-para-2027.ghtml"
+            "url": "https://ge.globo.com/ba/futebol/times/bahia/noticia/2026/12/08/entenda-como-o-bahia-esvaziou-o-departamento-medico-na-reta-final-da-campanha-historica-na-serie-a.ghtml"
           }
         ],
-        "updatedAt": "2026-12-07T22:39:33.000Z",
-        "imageUrl": "https://s2-ge.glbimg.com/jHwtmIwYHhVRBpMmPLNBxchPLxw=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2023/x/U/dB4tbQTuqdhUD0FrRdug/aaa.jpg"
+        "updatedAt": "2026-12-08T11:29:56.000Z",
+        "imageUrl": "https://s2-ge.glbimg.com/ibRUYeg79FSgYkUZmdeLWVaKJ0c=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2025/o/B/VC4lk0Rw6dkAP7SZQIPw/54796896028-404f197596-k.jpg"
       },
       {
-        "clusterId": "3061d0d87ace30f9",
-        "slug": "de72d53b1e019fbe",
-        "titulo": "Newcastle faz proposta de 24 milhões de euros por Arthur Dias",
-        "resumo": "O clube inglês Newcastle United apresentou uma oferta direta ao Athletico-PR de aproximadamente 24 milhões de euros (cerca de R$148 milhões) pelo zagueiro Arthur Dias, de 19 anos. A proposta foi considerada interessante e impulsionou a negociação entre os dois clubes. O Athletico-PR demonstrou interesse em avançar com a transação, enquanto o clube paranaense também tem interesse em outro jogador, o goleiro Walter, do Mirassol.",
-        "porQueImporta": "A transferência pode fortalecer o elenco do Newcastle e consolidar a carreira de Arthur Dias na seleção brasileira.",
-        "category": "esportes",
-        "sources": [
-          {
-            "name": "CNN Brasil",
-            "url": "https://www.cnnbrasil.com.br/esportes/futebol/athletico-paranaense/newcastle-atravessa-barcelona-e-avanca-por-joia-do-athletico-pr-e-selecao/"
-          },
-          {
-            "name": "GE",
-            "url": "https://ge.globo.com/pr/blogs/blog-da-nadja/post/2026/12/07/newcastle-atravessa-barcelona-e-avanca-por-arthur-dias-do-athletico-veja-valores.ghtml"
-          }
-        ],
-        "updatedAt": "2026-12-07T21:22:09.000Z",
-        "imageUrl": "https://s2-ge.glbimg.com/6TKIgb-zlMWmBQiiDhCVDqz3XXs=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/2/i/N3PtkSRkCLOZAi9D6GRg/ht9pto6wsae0ubx.jpg"
-      },
-      {
-        "clusterId": "a22e4f85d25851a9",
-        "slug": "3a63f694d6e609b3",
-        "titulo": "Candidato ao Inter anuncia Paulo Roberto Falcão como diretor e técnico do Palmeiras lamenta rebaixamento do clube",
-        "resumo": "O candidato à presidência do Inter, Leonardo Aquino, anunciou que Paulo Roberto Falcão será diretor de futebol se for eleito. A declaração ocorreu durante a fase final das eleições coloradas. Paralelamente, Abel Ferreira, técnico do Palmeiras, lamentou o rebaixamento do Inter e pediu maior responsabilidade na gestão dos clubes brasileiros.",
-        "porQueImporta": "A escolha de um diretor de futebol pode influenciar a estratégia e a performance do Inter, enquanto a crítica de um técnico de alto nível destaca a importância da gestão esportiva no futebol brasileiro.",
+        "clusterId": "fbd37bb5cf5e71cb",
+        "slug": "b40acd8dbc061f9b",
+        "titulo": "Tigres do México demonstra interesse em Fernando Diniz",
+        "resumo": "O clube mexicano Tigres entrou em contato com o treinador Fernando Diniz, que ainda não confirmou interesse em assumir a equipe devido a questões familiares. Diniz está em processo de demissão do Corinthians, onde sofreu a sétima derrota consecutiva no Brasileirão. O interesse do Tigres permanece ativo enquanto Diniz avalia a proposta.",
+        "porQueImporta": "A possível mudança de Diniz pode impactar a dinâmica do futebol mexicano e o cenário de contratações no Brasil.",
         "category": "esportes",
         "sources": [
           {
             "name": "GE",
-            "url": "https://ge.globo.com/rs/futebol/times/internacional/noticia/2026/12/07/candidato-a-presidencia-do-inter-anuncia-que-tera-paulo-roberto-falcao-como-diretor-se-eleito.ghtml"
+            "url": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/08/tigres-do-mexico-tem-interesse-em-fernando-diniz.ghtml"
           }
         ],
-        "updatedAt": "2026-12-08T01:15:36.000Z",
-        "imageUrl": "https://s2-ge.glbimg.com/5KpMCa8y8HLrE6lv4yX7EyKrdIs=/s.glbimg.com/es/ge/f/original/2016/08/07/img_0641.jpg"
+        "updatedAt": "2026-12-08T12:47:59.000Z",
+        "imageUrl": "https://s2-ge.glbimg.com/528OqEUuj1WhPx_t6K3FT5JlUEw=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/I/p/jnZhWsSp6E47Oqk66mPA/agif26100721074485.jpg"
+      },
+      {
+        "clusterId": "8a52e3447120eddc",
+        "slug": "8a54b0a3d1811c3a",
+        "titulo": "Imperatriz agenda amistosos contra Águia de Marabá na pré-temporada",
+        "resumo": "O Imperatriz confirmou dois amistosos de ida e volta contra o Águia de Marabá, ambos em dezembro. O primeiro jogo ocorrerá em 23 de dezembro, no Estádio Frei Epifânio, em Imperatriz, e o segundo em 30 de dezembro, em Nova Ipixuna, Pará. Os confrontos fazem parte da preparação para os campeonatos estaduais de 2027.",
+        "porQueImporta": "Esses amistosos permitem que os times ajustem estratégias e avaliem desempenho antes da competição oficial.",
+        "category": "esportes",
+        "sources": [
+          {
+            "name": "GE",
+            "url": "https://ge.globo.com/ma/futebol/times/imperatriz/noticia/2026/12/08/imperatriz-fara-amistosos-de-ida-e-volta-contra-o-aguia-de-maraba-durante-pre-temporada.ghtml"
+          }
+        ],
+        "updatedAt": "2026-12-08T12:39:10.000Z",
+        "imageUrl": "https://s2-ge.glbimg.com/KMHmTqDEZZkKi_BU3UIEfn3PQUc=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/h/J/dZdpCIRAWAIzUcmTsVBg/boletim-atualiza-imperatriz-joao-lisboa-bd.00-02-53-23.still002.png"
+      },
+      {
+        "clusterId": "9ced2766cab7e7a8",
+        "slug": "b1cdf1bcbe744951",
+        "titulo": "Mirassol mantém vaga na Série A do Brasileirão",
+        "resumo": "O Mirassol conseguiu permanecer na Série A do Campeonato Brasileiro após uma temporada marcada por dificuldades. O atacante André Luís comemorou a conquista, descrevendo-a como um dever cumprido. O clube destacou a importância da permanência para sua história e para os envolvidos.",
+        "porQueImporta": "A permanência garante ao clube acesso a maiores receitas e visibilidade no cenário nacional.",
+        "category": "esportes",
+        "sources": [
+          {
+            "name": "GE",
+            "url": "https://ge.globo.com/sp/tem-esporte/futebol/times/mirassol/noticia/2026/12/08/em-fim-de-contrato-andre-luis-celebra-permanencia-do-mirassol-na-serie-a-dever-cumprido.ghtml"
+          }
+        ],
+        "updatedAt": "2026-12-08T12:28:00.000Z",
+        "imageUrl": "https://s2-ge.glbimg.com/a2yYdRLA63ffeoCLM8bBQc6s0Hc=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/I/X/mTAvZxRmGLZYX8bamBoQ/ge1-1-.png"
       }
     ],
     "entretenimento": [
       {
-        "clusterId": "bb4f1785d0f4d30d",
+        "clusterId": "b75aefabb605b65e",
         "slug": "ea22e82af09e07cb",
         "titulo": "Duna: Parte 3 recebe única indicação ao Globo de Ouro",
         "resumo": "O filme Duna: Parte 3, dirigido por Denis Villeneuve, foi indicado apenas na categoria de Melhor Trilha Sonora na 84ª edição do Globo de Ouro. Ele não apareceu em nenhuma das principais categorias de cinema, apesar de ter sido esperado para competir. A ausência de outras indicações reflete a percepção de que o filme não atingiu o mesmo nível de reconhecimento que outros títulos da temporada.",
@@ -1165,8 +1291,8 @@
         "category": "entretenimento",
         "sources": [
           {
-            "name": "Exame",
-            "url": "https://exame.com/pop/por-que-duna-parte-3-ficou-de-fora-de-quase-todas-as-categorias-do-globo-de-ouro/"
+            "name": "Super Interessante",
+            "url": "https://super.abril.com.br/cultura/conheca-os-brasileiros-que-ja-foram-indicados-ao-globo-de-ouro/"
           },
           {
             "name": "BBC Brasil",
@@ -1181,8 +1307,28 @@
             "url": "https://canaltech.com.br/entretenimento/a-odisseia-lidera-indicacoes-ao-globo-de-ouro-2027-veja-lista-completa/"
           }
         ],
-        "updatedAt": "2026-12-07T20:56:47.000Z",
-        "imageUrl": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c6d5/live/6cec5660-f241-11f1-9dd6-fbf6818d6ef3.jpg"
+        "updatedAt": "2026-12-08T09:00:14.000Z",
+        "imageUrl": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_brasileiros-globo-de-ouro_site.jpg"
+      },
+      {
+        "clusterId": "ea389316f17318a5",
+        "slug": "8b34e5c47f492d05",
+        "titulo": "Carlinhos Brown pede anulação da marca Mano Brown",
+        "resumo": "Carlinhos Brown e sua equipe solicitaram ao INPI a anulação da marca Mano Brown, registrada pela produtora do rapper Mano Brown. A alegação é de que o nome artístico já é conhecido e conflita com marcas já registradas por Carlinhos para suas atividades musicais. O pedido foi apresentado como violação de direitos de nome artístico e de marcas anteriores.",
+        "porQueImporta": "A disputa envolve direitos de propriedade intelectual de artistas conhecidos, podendo afetar a identidade e a comercialização de suas marcas.",
+        "category": "entretenimento",
+        "sources": [
+          {
+            "name": "Veja",
+            "url": "https://veja.abril.com.br/cultura/carlinhos-brown-se-pronuncia-sobre-pedido-para-anular-marca-de-mano-brown/"
+          },
+          {
+            "name": "G1",
+            "url": "https://g1.globo.com/pop-arte/noticia/2026/12/07/carlinhos-brown-pede-anulacao-da-marca-mano-brown-e-alega-conflito-de-nomes-artisticos.ghtml"
+          }
+        ],
+        "updatedAt": "2026-12-08T12:21:21.000Z",
+        "imageUrl": "https://veja.abril.com.br/wp-content/uploads/2026/08/WhatsApp-Image-2026-08-23-at-19.51.18.jpeg"
       },
       {
         "clusterId": "201591140be5bfda",
@@ -1201,6 +1347,22 @@
         "imageUrl": "https://s2-g1.glbimg.com/T1hpXt18QUQQuLR79qdUGzEQ1gk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/4/C/Eeg28tR6ameqI1AlbG7Q/rubelfoto.jpg"
       },
       {
+        "clusterId": "84f38d415d564028",
+        "slug": "1535c6c87e9fbbac",
+        "titulo": "Arismar do Espírito Santo lança álbum autoral 'Vim da Linda'",
+        "resumo": "O músico paulista Arismar do Espírito Santo lançou em 27 de novembro o álbum autoral 'Vim da Linda', contendo 14 faixas. O artista, conhecido por tocar contrabaixo, também é multi-instrumentista, tocando baixo acústico, baixo elétrico e outros instrumentos. A capa do disco apresenta um contrabaixo acústico, destacando a importância desse instrumento na carreira de Arismar, que começou como baterista na década de 1970.",
+        "porQueImporta": "O lançamento demonstra a continuidade da produção musical de Arismar e a valorização do contrabaixo no cenário brasileiro.",
+        "category": "entretenimento",
+        "sources": [
+          {
+            "name": "G1",
+            "url": "https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2026/12/07/arismar-do-espirito-santo-celebra-leny-andrade-e-os-70-anos-de-vida-no-circulo-familiar-do-album-autoral-vim-da-linda.ghtml"
+          }
+        ],
+        "updatedAt": "2026-12-07T19:44:53.000Z",
+        "imageUrl": "https://s2-g1.glbimg.com/wXYs0jNQERI_tmSfGeir6pt8pvg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/D/0/eTAAy1Rx2UZWFYXea3JQ/arismar-do-espirito-santo-ft-adauto-perin-15.jpg"
+      },
+      {
         "clusterId": "2f7c7b19db5e956b",
         "slug": "8e636e2e459fc8ac",
         "titulo": "Jaqueta de Michael Jackson em 'Thriller' é leiloada por US$ 13,3 milhões",
@@ -1217,11 +1379,11 @@
         "imageUrl": "https://s2-g1.glbimg.com/Kp2g-Ien4mXzs9HiiMqS3SE1vn0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2024/2/L/u68H0YSBy805NBldeSjw/thriller40.jpg"
       },
       {
-        "clusterId": "0bb1b5566a10fdf1",
-        "slug": "1dd9789e587d3cb8",
-        "titulo": "Primavera Sound São Paulo encerra com Gorillaz, Yung Lean e Arca",
-        "resumo": "O festival de dois dias no Autódromo de Interlagos terminou no domingo (6) com o show de Gorillaz, que apresentou o álbum 'The Mountain'. Yung Lean e Arca também se apresentaram, enquanto a chuva não impediu o público de assistir. O primeiro dia contou com Strokes, Lily Allen e FKA Twigs.",
-        "porQueImporta": "Reafirma a retomada do festival após dois anos de pausa, destacando a presença de artistas de destaque internacional.",
+        "clusterId": "1cd6c8c1f6972189",
+        "slug": "0715f6842b7cea8a",
+        "titulo": "Primavera Sound São Paulo confirmado para 2027 e encerra 2026 com Gorillaz",
+        "resumo": "A produção do Primavera Sound confirmou a edição de 2027 em São Paulo, embora a Bonus Track ainda não tenha divulgado datas, atrações ou local. O festival iniciou em 2022 no Distrito Anhembi e migrou para o Autódromo de Interlagos em 2023. Em 2026, o evento terminou no Autódromo, com destaque para a apresentação do Gorillaz, além de shows de Yung Lean, Arca e outros artistas. A confirmação de 2027 mantém a presença do festival na capital paulista, consolidando sua expansão internacional.",
+        "porQueImporta": "A continuidade do Primavera Sound em São Paulo reforça a posição da cidade como palco de eventos culturais de grande escala.",
         "category": "entretenimento",
         "sources": [
           {
@@ -1263,38 +1425,6 @@
         ],
         "updatedAt": "2026-12-07T14:52:17.000Z",
         "imageUrl": "https://s2-g1.glbimg.com/QixORDOEP0Gn0hi0_TFWAD5gLP0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/q/Q/DLiEJmRNyY2DjOAfwLzA/a-leste-do-eden-redimensionado-para-1500x869.jpeg"
-      },
-      {
-        "clusterId": "c91c55d627a3f20b",
-        "slug": "d00997c8e224023d",
-        "titulo": "Cartola grava seu primeiro álbum solo em 1974",
-        "resumo": "Em 15 de janeiro de 1974, Cartola finalmente iniciou a gravação de seu primeiro álbum solo, após anos de promessas não cumpridas. O lançamento, que consolidou sua imagem como compositor carioca, foi detalhado em um livro que expande o conhecimento sobre o LP. O projeto marcou a sagração tardia do artista no cenário musical brasileiro.",
-        "porQueImporta": "O álbum representa um marco na carreira de Cartola e na história do samba.",
-        "category": "entretenimento",
-        "sources": [
-          {
-            "name": "G1",
-            "url": "https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2026/12/07/gravacao-do-primeiro-album-de-cartola-e-detalhada-em-livro-que-extrapola-o-que-ja-tinha-sido-escrito-sobre-o-lp-de-1974.ghtml"
-          }
-        ],
-        "updatedAt": "2026-12-07T14:13:01.000Z",
-        "imageUrl": "https://s2-g1.glbimg.com/E2-uDir4JKVdjfkfgiu2cc1E4Rc=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/M/B/0MKMX5TYWKzNXLLsrIEA/cartolafotocapaprimeiroalbum.jpg"
-      },
-      {
-        "clusterId": "6fa862eb0b7333f1",
-        "slug": "fb6218feba4ca8f6",
-        "titulo": "Influenciadora vietnamita Dan Thy morre aos 23 anos",
-        "resumo": "Dan Thy, influenciadora de TikTok com mais de 17 milhões de seguidores, faleceu no fim de semana de 2024 após lutar contra leucemia. Nascida em 2003, ela era conhecida por vídeos de transformações de maquiagem e figurinos que atraíam grande público. A morte ocorreu em Ho Chi Minh, onde vivia.",
-        "porQueImporta": "Sua morte destaca a vulnerabilidade de celebridades digitais e a importância da saúde mental e física em ambientes de alta exposição.",
-        "category": "entretenimento",
-        "sources": [
-          {
-            "name": "G1",
-            "url": "https://g1.globo.com/pop-arte/noticia/2026/12/07/quem-era-dan-thy-influenciadora-do-vietna-com-mais-de-17-milhoes-de-seguidores-que-morreu-de-leucemia.ghtml"
-          }
-        ],
-        "updatedAt": "2026-12-07T13:08:10.000Z",
-        "imageUrl": "https://s2-g1.glbimg.com/V7xCj0_ew9OK8Te4lFbgrYPkUOk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/r/f/snuDmrTqyEfHkl7FHKAA/dan-thy-e1796585245282.webp"
       }
     ]
   }
