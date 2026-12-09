@@ -1,10 +1,11 @@
 {
-  "ranAt": "2026-12-08T12:58:17.445Z",
-  "editionDate": "2026-12-08",
-  "hourUtc": 12,
-  "outcome": "generated",
-  "reason": "\"Vendas no varejo sobem, política alemã e brasileira se movimentam, e tecnologia e esportes mostram contrastes\" (4 parágrafos)",
+  "ranAt": "2026-12-09T11:04:33.652Z",
+  "editionDate": "2026-12-09",
+  "hourUtc": 11,
+  "outcome": "not-generated",
+  "reason": "IA fora ou validação reprovou",
   "attempts": [
-    "ok"
+    "reprovado — poucos parágrafos (1)",
+    "erro — Error: cerebras 402: {\"message\":\"Payment required to access this resource. Visit your billing tab.\",\"type\":\"payment_requ"
   ]
 }
