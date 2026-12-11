@@ -1,10 +1,8 @@
 {
-  "ranAt": "2026-12-10T17:53:33.472Z",
-  "editionDate": "2026-12-10",
-  "hourUtc": 17,
-  "outcome": "generated",
-  "reason": "\"Decisões judiciais, ajustes fiscais e ciberataques marcam o dia\" (3 parágrafos)",
-  "attempts": [
-    "ok"
-  ]
+  "ranAt": "2026-12-11T09:01:03.580Z",
+  "editionDate": "2026-12-11",
+  "hourUtc": 9,
+  "outcome": "skipped",
+  "reason": "fora da janela (9h < 11h UTC)",
+  "attempts": []
 }
