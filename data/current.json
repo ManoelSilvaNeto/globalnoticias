@@ -1,161 +1,69 @@
 {
   "date": "2026-12-17",
-  "generatedAt": "2026-12-17T05:15:21.279Z",
+  "generatedAt": "2026-12-17T12:41:21.496Z",
   "home": [
     {
-      "clusterId": "3303446275c1bb12",
-      "slug": "7f721d97214c9e3b",
-      "titulo": "Projeto de lei proíbe bancos de recusar contas e crédito a políticos",
-      "resumo": "A Câmara dos Deputados aprovou, em 16 de abril, um projeto de lei que impede bancos de negar abertura de conta ou concessão de crédito a pessoas expostas politicamente, inclusive investigadas. O relator retirou a vedação de inclusão de réus e investigados na lista de Pessoas Expostas Politicamente. O Senado aprovou o projeto em 15 de abril, com alterações que eliminaram a pena de prisão e excluíram réus e investigados. O texto segue para sanção presidencial.",
-      "porQueImporta": "A medida busca garantir acesso bancário a políticos, mas pode gerar controvérsias sobre proteção a criminosos e segurança jurídica.",
+      "clusterId": "54fb3d1bec8b96da",
+      "slug": "3f107b74896c9f6e",
+      "titulo": "Trump veta projeto de lei que ampliaria divulgação dos arquivos sobre Epstein",
+      "resumo": "O presidente Donald Trump vetou, minutos antes de entrar em vigor, um projeto de lei aprovado com amplo apoio de democratas e republicanos que exigia a divulgação de milhões de documentos sobre Jeffrey Epstein. O veto foi motivado por alegações de que a divulgação prejudicaria vítimas e testemunhas. O Congresso pode anular o veto em votação na Câmara dos Deputados.",
+      "porQueImporta": "A decisão pode afetar a transparência e a investigação sobre o caso de Epstein.",
+      "category": "mundo",
+      "sources": [
+        {
+          "name": "Veja",
+          "url": "https://veja.abril.com.br/mundo/trump-veta-projeto-de-lei-que-ampliaria-divulgacao-dos-arquivos-sobre-epstein/"
+        },
+        {
+          "name": "BBC Brasil",
+          "url": "https://www.bbc.com/portuguese/articles/cm0qjjn9l1nwo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "DW Brasil",
+          "url": "https://www.dw.com/pt-br/trump-veta-lei-que-ampliaria-divulgação-dos-arquivos-de-epstein/a-80250446?maca=bra-rss-br-all-1030-rdf"
+        },
+        {
+          "name": "CartaCapital",
+          "url": "https://www.cartacapital.com.br/mundo/trump-veta-lei-de-transparencia-dos-arquivos-epstein/"
+        },
+        {
+          "name": "G1",
+          "url": "https://g1.globo.com/mundo/noticia/2026/12/17/trump-veta-projeto-que-obriga-governo-a-divulgar-mais-documentos-do-caso-epstein.ghtml"
+        }
+      ],
+      "updatedAt": "2026-12-17T12:08:46.000Z",
+      "imageUrl": "https://veja.abril.com.br/wp-content/uploads/2025/12/GettyImages-681946576.jpg.jpg"
+    },
+    {
+      "clusterId": "2447994c4a050780",
+      "slug": "859103f42051864f",
+      "titulo": "Banco Central reduz projeção de crescimento do PIB de 2027 para 0,7%",
+      "resumo": "O Banco Central reduziu a estimativa de crescimento do PIB para 2027 de 1,4% para 0,7%, metade do valor anterior. A projeção está incluída no Relatório de Política Monetária divulgado em 17 de maio. Para 2026, a previsão permanece em 1,7%. A mudança reflete expectativas de política monetária contracionista e menor impulso fiscal e creditício.",
+      "porQueImporta": "A queda na projeção indica um cenário econômico mais fraco e pode influenciar decisões de política monetária e investimento.",
       "category": "geral",
       "sources": [
         {
-          "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/politica/senado-aprova-politica-nacional-de-economia-circular-texto-vai-a-sancao/"
-        },
-        {
-          "name": "Veja",
-          "url": "https://veja.abril.com.br/politica/camara-aprova-projeto-que-proibe-recusa-de-abertura-de-conta-a-politicos/"
-        },
-        {
-          "name": "CartaCapital",
-          "url": "https://www.cartacapital.com.br/politica/congresso-aprova-projeto-que-pune-a-discriminacao-de-bancos-contra-politicos/"
-        },
-        {
-          "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/politica/camara-aprova-projeto-que-pune-bancos-por-negar-conta-a-politicos/"
-        },
-        {
-          "name": "G1",
-          "url": "https://g1.globo.com/politica/noticia/2026/12/16/camara-aprova-projeto-que-proibe-a-recusa-de-abertura-de-conta-e-credito-a-politicos-inclusive-investigados.ghtml"
-        },
-        {
-          "name": "Exame",
-          "url": "https://exame.com/brasil/camara-aprova-multa-a-bancos-que-negarem-servicos-a-politicos-investigados-texto-vai-a-sancao/"
-        }
-      ],
-      "updatedAt": "2026-12-17T02:55:52.000Z",
-      "imageUrl": "https://www.infomoney.com.br/wp-content/uploads/2026/12/coopcatadoresdfrecicleavida.webp?fit=300%2C179&amp;quality=70&amp;strip=all"
-    },
-    {
-      "clusterId": "c0640824e951763a",
-      "slug": "e9da5beaf24bda33",
-      "titulo": "STF decide suspender e liberar diplomação de Deltan Dallagnol",
-      "resumo": "O ministro Flávio Dino suspendeu a diplomação de Deltan Dallagnol, eleito senador pelo Paraná, alegando necessidade de aguardar decisão do TSE sobre sua inelegibilidade. Em resposta, o ministro Luiz Fux suspendeu a decisão de Dino e ordenou que a Justiça Eleitoral assegure a diplomação do candidato e de seus suplentes nas mesmas condições dos demais eleitos. A medida de Fux está em vigor até que o TSE julgue os recursos, enquanto a suspensão de Dino permanece válida até que o tribunal decida sobre a alegação de fraude à Lei da Ficha Limpa.",
-      "porQueImporta": "A disputa entre ministros do STF sobre a diplomação de Deltan Dallagnol reflete tensões sobre a aplicação da Lei da Ficha Limpa e a interpretação da vontade popular nas eleições.",
-      "category": "politica",
-      "sources": [
-        {
-          "name": "G1",
-          "url": "https://g1.globo.com/politica/noticia/2026/12/17/apos-pedido-de-fachin-tse-deve-julgar-inegibilidade-de-deltan-dallagnol-nesta-quinta.ghtml"
-        },
-        {
-          "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/politica/kassio-pauta-caso-de-deltan-no-tse-em-meio-a-impasse-entre-fux-e-dino/"
-        },
-        {
-          "name": "Veja",
-          "url": "https://veja.abril.com.br/brasil/apos-guerra-de-decisoes-no-stf-nunes-marques-pauta-destino-de-deltan-no-tse/"
-        },
-        {
-          "name": "CartaCapital",
-          "url": "https://www.cartacapital.com.br/politica/nunes-marques-pauta-julgamento-sobre-candidatura-de-dallagnol-no-tse/"
-        },
-        {
-          "name": "Exame",
-          "url": "https://exame.com/brasil/tse-julga-caso-de-deltan-dallagnol-horas-antes-de-diplomacao-apos-impasse-no-stf/"
-        }
-      ],
-      "updatedAt": "2026-12-17T03:00:00.000Z",
-      "imageUrl": "https://s2-g1.glbimg.com/9wHPpjXmvTtT6xvNKXctuRVjfl4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/C/M/CBOzy3TXqi80tcM5otRA/55461989581-dcd063a0ae-k.jpg"
-    },
-    {
-      "clusterId": "6997dec4484833b5",
-      "slug": "243778c4af5ffa1d",
-      "titulo": "Senado aprova projeto que regula big techs e amplia poderes do Cade",
-      "resumo": "O Senado Federal aprovou, por 39 votos a favor e 34 contra, um projeto de lei que cria regras econômicas para grandes plataformas digitais. O texto institui um órgão dentro do Cade para fiscalizar o cumprimento das regras de concorrência e permite a aplicação de medidas preventivas contra práticas anticompetitivas. A regulamentação não inclui a moderação de conteúdos. O projeto segue para sanção presidencial.",
-      "porQueImporta": "A medida fortalece a regulação do mercado digital, protegendo concorrência, consumidores e empresas no Brasil.",
-      "category": "politica",
-      "sources": [
-        {
           "name": "Poder360",
-          "url": "https://www.poder360.com.br/poder-congresso/camara-aprova-projeto-que-muda-regras-de-custeio-das-baterias/"
+          "url": "https://www.poder360.com.br/poder-economia/banco-central-reduz-projecao-de-crescimento-do-pib-de-2027-para-07/"
         },
         {
           "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/politica/camara-aprova-projeto-que-muda-divisao-de-custos-de-baterias-eletricas/"
-        },
-        {
-          "name": "Olhar Digital",
-          "url": "https://olhardigital.com.br/2026/12/16/pro/senado-aprova-projeto-que-cria-regras-para-big-techs-no-brasil/"
+          "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/banco-central-reduz-projecao-de-crescimento-do-pib-de-2027-para-07/"
         },
         {
           "name": "G1",
-          "url": "https://g1.globo.com/politica/noticia/2026/12/16/senado-vota-nesta-quarta-regulamentacao-economica-das-big-techs-sem-moderacao-de-conteudo.ghtml"
-        }
-      ],
-      "updatedAt": "2026-12-17T01:53:08.000Z",
-      "imageUrl": "https://s2-g1.glbimg.com/DHePY4cSaBIre8Ds9TrNp_zNzA4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/J/C/LJjgzASN6GAT7qv0yVdQ/globo-canal-4-20261117-2000-frame-88954.jpeg"
-    },
-    {
-      "clusterId": "94790673baf6cdba",
-      "slug": "ef03dee0c2bfcac3",
-      "titulo": "EUA e Colômbia firmam acordo comercial para reduzir tarifas",
-      "resumo": "O governo dos Estados Unidos e o da Colômbia assinaram um acordo que elimina ou reduz tarifas sobre produtos como flores, roupas e outros bens. O pacto amplia a abertura do mercado colombiano a bens agrícolas e industriais norte‑americanos. O acordo atualiza e fortalece os laços comerciais entre os dois países aliados. Ele faz parte da estratégia americana de renegociar acordos comerciais após a imposição de sobretaxas em 2020.",
-      "porQueImporta": "O acordo facilita o comércio bilateral e pode impulsionar as exportações colombianas para os EUA.",
-      "category": "economia",
-      "sources": [
-        {
-          "name": "CartaCapital",
-          "url": "https://www.cartacapital.com.br/mundo/colombia-anuncia-acordo-comercial-com-eua-para-acabar-com-algumas-tarifas/"
-        },
-        {
-          "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/eua-e-colombia-fecham-acordo-para-reduzir-tarifas-comerciais/"
-        },
-        {
-          "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/mundo/eua-e-colombia-fecham-acordo-comercial-que-reduz-tarifas-sobre-exportacoes/"
-        },
-        {
-          "name": "G1",
-          "url": "https://g1.globo.com/economia/noticia/2026/12/15/india-e-eua-fecham-acordo-comercial-com-meta-de-us-500-bilhoes-ate-2030.ghtml"
-        }
-      ],
-      "updatedAt": "2026-12-17T01:41:45.000Z",
-      "imageUrl": "https://www.cartacapital.com.br/wp-content/uploads/2026/06/AFP__20260622__B7XD7ZQ__v1__MidRes__ComboColombiaElectionRunoffUsPolitics.jpg"
-    },
-    {
-      "clusterId": "fe87aab2ca44b3e9",
-      "slug": "eb631da39217c740",
-      "titulo": "Governo sanciona lei que cria tributo sobre big techs e aumenta impostos sobre bancos",
-      "resumo": "O presidente sancionou a lei que institui um imposto sobre grandes empresas de tecnologia, podendo influenciar os preços de serviços digitais. A medida também eleva a contribuição de bancos e altera regras de cobrança de Imposto de Renda sobre aplicações financeiras. A lei foi publicada no Diário Oficial da União e não contou com veto presidencial.",
-      "porQueImporta": "A tributação pode impactar consumidores e a competitividade das plataformas digitais.",
-      "category": "politica",
-      "sources": [
-        {
-          "name": "Veja",
-          "url": "https://veja.abril.com.br/politica/regulamentacao-economica-das-big-techs-e-aprovada-e-segue-para-sancao/"
-        },
-        {
-          "name": "CartaCapital",
-          "url": "https://www.cartacapital.com.br/politica/senado-aprova-pl-das-big-techs-que-amplia-poderes-do-cade-sobre-plataformas-digitais/"
+          "url": "https://g1.globo.com/economia/noticia/2026/12/17/banco-central-corta-projecao-de-crescimento-do-pib-para-07percent-em-2027-pior-resultado-em-sete-anos-e-preve-mais-inflacao.ghtml"
         },
         {
           "name": "Exame",
-          "url": "https://exame.com/brasil/senado-amplia-poder-do-cade-sobre-big-techs-e-cria-novas-regras-para-mercados-digitais/"
-        },
-        {
-          "name": "G1",
-          "url": "https://g1.globo.com/tecnologia/noticia/2026/12/16/governo-sanciona-imposto-sobre-big-techs-entenda-o-que-pode-mudar-para-usuarios-e-consumidores.ghtml"
+          "url": "https://exame.com/economia/bc-corta-pela-metade-projecao-do-pib-de-2027-para-07-e-eleva-previsao-de-inflacao-a-51/"
         }
       ],
-      "updatedAt": "2026-12-17T00:05:55.000Z",
-      "imageUrl": "https://veja.abril.com.br/wp-content/uploads/2026/12/55713079625_0846317dba_k.jpg"
+      "updatedAt": "2026-12-17T11:35:40.000Z",
+      "imageUrl": "https://s2-g1.glbimg.com/vxsOnwpo8ssy1JGMi4Tlx6vXaH0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/A/y/WiBDy1SpqYHc85vyiGnA/54040227534-0491894320-k.jpg"
     },
     {
-      "clusterId": "aadbd8f090b716ce",
+      "clusterId": "e8fc00010c47467c",
       "slug": "b969e481b9e9e339",
       "titulo": "Argentina entra em recessão técnica após queda de 1,6% no PIB",
       "resumo": "O Instituto Nacional de Estadística y Censos (Indec) registrou que o Produto Interno Bruto da Argentina diminuiu 1,6% no terceiro trimestre de 2026, consolidando a recessão técnica. Apenas seis dos 16 setores que compõem o PIB apresentaram crescimento, enquanto a maioria registrou retração. A queda coincide com aumento do desemprego, retração da indústria e comércio, e dificuldades para reativar a economia, apesar da inflação em queda e das contas públicas equilibradas.",
@@ -183,79 +91,103 @@
       "imageUrl": "https://www.cartacapital.com.br/wp-content/uploads/2026/02/000_98874T7.jpg"
     },
     {
-      "clusterId": "2ad72df4de911e46",
-      "slug": "c6ff7fcda5deb717",
-      "titulo": "Câmara aprova Desenrola Brasil 3.0 para renegociação de dívidas",
-      "resumo": "A Câmara dos Deputados aprovou o texto-base da medida provisória que cria o Desenrola Brasil 3.0, que permite renegociar dívidas de até R$10.000 com deságio de 90%. O programa cobre dívidas com atraso de até quatro anos e meio, podendo ser quitadas à vista ou parceladas. A proposta prevê que a União compre carteiras de dívida, totalizando R$300 bilhões, e busque quitar 50% desse valor, cerca de R$150 bilhões. O projeto já segue para análise do plenário e será enviado ao Senado.",
-      "porQueImporta": "O Desenrola 3.0 oferece uma oportunidade de redução significativa de dívidas para microempreendedores e contribuintes, podendo aliviar a pressão financeira de milhões de brasileiros.",
-      "category": "politica",
+      "clusterId": "e9b921637a693f0c",
+      "slug": "7d70b7fe6705a3be",
+      "titulo": "OMC aprova painel para analisar tarifas adicionais dos EUA sobre produtos brasileiros",
+      "resumo": "A Organização Mundial do Comércio aprovou, em 17 de julho, um painel solicitado pelo Brasil para examinar as tarifas adicionais impostas pelos Estados Unidos a produtos brasileiros. O pedido foi aceito após o bloqueio do requerimento inicial pelos EUA. O painel contará com a participação de pelo menos 18 membros da OMC, incluindo China e União Europeia, que podem atuar como partes terceiras.",
+      "porQueImporta": "O painel pode determinar se as tarifas são contrárias ao acordo comercial, afetando o comércio bilateral e a posição do Brasil na OMC.",
+      "category": "economia",
       "sources": [
-        {
-          "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/politica/camara-rejeita-mudancas-do-senado-e-mp-do-desenrola-3-0-vai-a-sancao/"
-        },
         {
           "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/politica/senado-aprova-desenrola-3-com-compra-de-dividas-pela-uniao-texto-volta-a-camara/"
-        },
-        {
-          "name": "G1",
-          "url": "https://g1.globo.com/politica/noticia/2026/12/16/senado-aprova-mp-do-desenrola-30-medida-tambem-prorroga-gas-do-povo-por-cinco-anos.ghtml"
-        }
-      ],
-      "updatedAt": "2026-12-17T04:28:26.000Z",
-      "imageUrl": "https://www.infomoney.com.br/wp-content/uploads/2026/09/55506572338_3b797c556b_z.jpg?fit=300%2C200&amp;quality=70&amp;strip=all"
-    },
-    {
-      "clusterId": "6aed5732597a18c1",
-      "slug": "aea3b32b723da6e3",
-      "titulo": "Governo prorroga imposto de 12% sobre exportação de petróleo por mais 60 dias",
-      "resumo": "O governo federal estendeu por 60 dias a cobrança de 12% sobre a exportação de petróleo bruto e minerais betuminosos, medida que entrou em vigor no início da guerra no Oriente Médio. A prorrogação foi anunciada pela Câmara de Comércio Exterior (Camex) e faz parte de um pacote de ações para proteger o abastecimento interno de combustíveis. A decisão foi tomada pelo Comitê-Executivo de Gestão (Gecex) e vinculada ao Ministério do Desenvolvimento, Indústria, Comércio e Serviços.",
-      "porQueImporta": "A extensão garante continuidade na arrecadação e na proteção do mercado interno frente à volatilidade dos preços globais.",
-      "category": "geral",
-      "sources": [
-        {
-          "name": "CartaCapital",
-          "url": "https://www.cartacapital.com.br/economia/imposto-de-12-sobre-exportacao-de-petroleo-e-estendido-por-60-dias-2/"
+          "url": "https://www.infomoney.com.br/mundo/painel-da-omc-examinara-tarifas-adicionais-dos-eua-sobre-produtos-brasileiros/"
         },
         {
           "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/infra/governo-prorroga-por-dois-meses-imposto-sobre-exportacao-de-petroleo/"
+          "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/omc-concorda-com-painel-para-analisar-tarifas-dos-eua-contra-o-brasil/"
         },
         {
           "name": "G1",
-          "url": "https://g1.globo.com/economia/noticia/2026/12/16/camex-prorroga-por-mais-dois-meses-imposto-de-12percent-de-exportacao-para-petroleo.ghtml"
+          "url": "https://g1.globo.com/economia/noticia/2026/12/17/omc-tarifas-eua-brasil.ghtml"
         }
       ],
-      "updatedAt": "2026-12-17T02:08:47.000Z",
-      "imageUrl": "https://www.cartacapital.com.br/wp-content/uploads/2022/10/1084471-img_8760_21.07.17.jpg"
+      "updatedAt": "2026-12-17T12:40:31.000Z",
+      "imageUrl": "https://www.infomoney.com.br/wp-content/uploads/2026/11/55636960030_366447a419_k.jpg?fit=300%2C200&amp;quality=70&amp;strip=all"
     },
     {
-      "clusterId": "5d452c7f3180925a",
-      "slug": "9d38514905931e05",
-      "titulo": "Dino devolve vista sobre caso Master e processo pode avançar no STF",
-      "resumo": "O ministro Flávio Dino devolveu a vista sobre o processo que investiga o envolvimento de Alexandre de Moraes no caso Master, permitindo que o caso retorne à pauta do STF. A decisão deixa a marcação da próxima sessão ao presidente do STF, Edson Fachin. Enquanto isso, a Procuradoria da República planeja apresentar pareceres sobre os ministros envolvidos apenas em 2027, evitando acelerar a análise antes do recesso judicial.",
-      "porQueImporta": "A movimentação pode determinar a continuidade das investigações sobre ministros do STF no escândalo Master.",
+      "clusterId": "c968f75fd7fd2d9b",
+      "slug": "2e8862f045cffb66",
+      "titulo": "Fachin solicita manifestação da PGR sobre rito de investigação de ministros do STF",
+      "resumo": "O presidente do STF, Edson Fachin, enviou à Procuradoria-Geral da República o primeiro relatório da Polícia Federal que aponta relações entre os ministros Moraes e Vorcaro. Fachin pediu que a PGR analise uma questão de ordem levantada pelo ministro Gilmar Mendes na sessão histórica de 15 de setembro, sobre os procedimentos preliminares antes de decidir sobre a abertura de inquérito. A petição também menciona o ministro André Mendonça em relação a um documento de inteligência apresentado.",
+      "porQueImporta": "A decisão pode determinar se os ministros do STF serão investigados formalmente, impactando a confiança no Judiciário.",
+      "category": "economia",
+      "sources": [
+        {
+          "name": "G1",
+          "url": "https://g1.globo.com/politica/noticia/2026/12/17/fachin-pede-manifestacao-da-pgr-sobre-rito-para-decidir-sobre-investigacao-de-ministros.ghtml"
+        },
+        {
+          "name": "Veja",
+          "url": "https://veja.abril.com.br/brasil/fachin-joga-para-2027-definicao-sobre-relacao-de-ministros-com-vorcaro/"
+        },
+        {
+          "name": "Exame",
+          "url": "https://exame.com/brasil/fachin-pede-parecer-da-pgr-sobre-rito-para-investigar-ministros-do-stf/"
+        }
+      ],
+      "updatedAt": "2026-12-17T12:35:21.000Z",
+      "imageUrl": "https://veja.abril.com.br/wp-content/uploads/2026/12/55712584519_9ea0eb950c_c.jpg"
+    },
+    {
+      "clusterId": "e37db59131aa843c",
+      "slug": "a202f5c3277683a3",
+      "titulo": "TikTok multado em quase 2 bilhões de euros pela UE por recursos considerados viciantes",
+      "resumo": "A Comissão Europeia impôs uma multa de 1,91 bilhão de euros ao TikTok por considerar que recursos como rolagem infinita, reprodução automática e recomendações personalizadas incentivam o uso excessivo da plataforma, especialmente entre crianças e adolescentes. A empresa contestou a decisão e afirmou ter tentado resolver as preocupações, mas o regulador não se mostrou receptivo. O valor representa a maior multa já aplicada sob a lei digital da UE. O TikTok planeja recorrer da decisão.",
+      "porQueImporta": "A multa destaca a crescente atenção regulatória sobre o impacto de redes sociais no bem‑estar dos usuários.",
+      "category": "economia",
+      "sources": [
+        {
+          "name": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/tiktok-e-multado-em-2-bilhoes-de-euros-pela-ue-por-designs-viciantes/"
+        },
+        {
+          "name": "G1",
+          "url": "https://g1.globo.com/tecnologia/noticia/2026/12/17/tik-tok-ue-multa-viciante.ghtml"
+        },
+        {
+          "name": "Exame",
+          "url": "https://exame.com/tecnologia/tiktok-multa-recorde-uniao-europeia/"
+        }
+      ],
+      "updatedAt": "2026-12-17T12:28:28.000Z",
+      "imageUrl": "https://s2-g1.glbimg.com/MtqJoyhAafoeHwp-XJSQMsmc9UM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2023/P/c/HntGYvSymadIA5qxY94w/globo-canal-4-1-9-frame-5786.jpeg"
+    },
+    {
+      "clusterId": "dee2fdf49d4d3aaa",
+      "slug": "e9da5beaf24bda33",
+      "titulo": "STF decide suspender e liberar diplomação de Deltan Dallagnol",
+      "resumo": "O ministro Flávio Dino suspendeu a diplomação de Deltan Dallagnol, eleito senador pelo Paraná, alegando necessidade de aguardar decisão do TSE sobre sua inelegibilidade. Em resposta, o ministro Luiz Fux suspendeu a decisão de Dino e ordenou que a Justiça Eleitoral assegure a diplomação do candidato e de seus suplentes nas mesmas condições dos demais eleitos. A medida de Fux está em vigor até que o TSE julgue os recursos, enquanto a suspensão de Dino permanece válida até que o tribunal decida sobre a alegação de fraude à Lei da Ficha Limpa.",
+      "porQueImporta": "A disputa entre ministros do STF sobre a diplomação de Deltan Dallagnol reflete tensões sobre a aplicação da Lei da Ficha Limpa e a interpretação da vontade popular nas eleições.",
       "category": "politica",
       "sources": [
         {
-          "name": "Veja",
-          "url": "https://veja.abril.com.br/politica/flavio-dino-devolve-processo-sobre-envolvimento-de-alexandre-de-moraes-no-caso-master/"
+          "name": "Poder360",
+          "url": "https://www.poder360.com.br/poder-justica/ao-vivo-tse-analisa-candidatura-de-deltan-dallagnol-ao-senado/"
         },
         {
           "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/politica/dino-devolve-vista-sobre-caso-master-e-processo-pode-avancar-no-stf/"
+          "url": "https://www.cnnbrasil.com.br/politica/tse-julga-candidatura-de-dallagnol-ao-senado-apos-impasse-entre-dino-e-fux/"
         },
         {
           "name": "G1",
-          "url": "https://g1.globo.com/politica/blog/andreia-sadi/post/2026/12/15/pgr-deixa-para-2027-pareceres-sobre-ministros-do-stf-no-caso-master.ghtml"
+          "url": "https://g1.globo.com/politica/noticia/2026/12/17/apos-pedido-de-fachin-tse-deve-julgar-inegibilidade-de-deltan-dallagnol-nesta-quinta.ghtml"
         }
       ],
-      "updatedAt": "2026-12-17T01:58:13.000Z",
-      "imageUrl": "https://veja.abril.com.br/wp-content/uploads/2025/09/1-FLAVIO-DINO-ALEXANDRE-DE-MORAES-2023-78.jpg-e1778102521634.jpg"
+      "updatedAt": "2026-12-17T12:18:41.000Z",
+      "imageUrl": "https://s2-g1.glbimg.com/9wHPpjXmvTtT6xvNKXctuRVjfl4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/C/M/CBOzy3TXqi80tcM5otRA/55461989581-dcd063a0ae-k.jpg"
     },
     {
-      "clusterId": "54a1d05523d72619",
+      "clusterId": "3b9d0f8cdeb25500",
       "slug": "701fc8d15f236e33",
       "titulo": "Anvisa suspende importação de insumos para GLP‑1 e tirzepatida por 270 dias",
       "resumo": "A Anvisa suspendeu, de forma cautelar, a importação de insumos farmacêuticos ativos à base de tirzepatida, princípio ativo do Mounjaro, para farmácias de manipulação de canetas emagrecedoras. A medida tem efeito imediato e dura 270 dias. Estoques já liberados pela agência podem continuar sendo usados, enquanto insumos comprados e embarcados após a suspensão ficam indisponíveis.",
@@ -263,26 +195,74 @@
       "category": "politica",
       "sources": [
         {
-          "name": "CartaCapital",
-          "url": "https://www.cartacapital.com.br/saude/anvisa-proibe-importacao-de-insumos-para-canetas-emagrecedoras/"
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/mercados/anvisa-barra-insumos-de-canetas-emagrecedoras-manipuladas-quais-acoes-podem-ganhar/"
         },
         {
-          "name": "Olhar Digital",
-          "url": "https://olhardigital.com.br/2026/12/16/medicina-e-saude/anvisa-suspende-importacao-de-insumos-para-canetas-emagrecedoras-por-270-dias/"
+          "name": "CartaCapital",
+          "url": "https://www.cartacapital.com.br/saude/anvisa-proibe-importacao-de-insumos-para-canetas-emagrecedoras/"
         },
         {
           "name": "G1",
           "url": "https://g1.globo.com/politica/noticia/2026/12/16/denuncias-dos-ultimos-dias-serao-apuradas-diz-diretor-da-anvisa.ghtml"
         }
       ],
-      "updatedAt": "2026-12-17T01:04:19.000Z",
-      "imageUrl": "https://www.cartacapital.com.br/wp-content/uploads/2026/09/AFP__20230223__339V7D8__v1__MidRes__FranceHealthTiktokOzempic.jpg"
+      "updatedAt": "2026-12-17T12:11:00.000Z",
+      "imageUrl": "https://www.infomoney.com.br/wp-content/uploads/2026/11/towfiqu-barbhuiya-msQB97gUxY0-unsplash.jpg?fit=300%2C200&amp;quality=70&amp;strip=all"
+    },
+    {
+      "clusterId": "51bbbd9e2353b68b",
+      "slug": "9b809e786ee09a90",
+      "titulo": "Curta de animação inspirado em história real pode representar Brasil no Oscar 2027",
+      "resumo": "O curta-metragem de animação \"18 Months\" conta a história de um casal que encontrou um bebê abandonado no metrô de Nova York, inspirando a narrativa. A obra, coprodução entre Brasil e Estados Unidos, foi pré-selecionada para competir no Oscar 2027. O filme foi escrito por Spike Lee e produzido pelo estúdio brasileiro Colossal. A história real do casal, que mudou a vida de três pessoas, foi relatada por Peter Mercurio e divulgada em diversas mídias.",
+      "porQueImporta": "O curta destaca a colaboração internacional e a possibilidade de reconhecimento internacional para o cinema brasileiro.",
+      "category": "geral",
+      "sources": [
+        {
+          "name": "Veja",
+          "url": "https://veja.abril.com.br/cultura/como-o-brasil-ainda-tem-chance-de-ser-representado-no-oscar-2027/"
+        },
+        {
+          "name": "G1",
+          "url": "https://g1.globo.com/pop-arte/noticia/2026/12/16/a-historia-do-casal-que-encontrou-seu-bebe-no-metro-e-inspirou-curta-que-pode-representar-o-brasil-no-oscar-2027.ghtml"
+        },
+        {
+          "name": "BBC Brasil",
+          "url": "https://www.bbc.com/portuguese/articles/c60qjkkd7lpvo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "updatedAt": "2026-12-17T12:00:25.000Z",
+      "imageUrl": "https://veja.abril.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-16-at-16.57.56.jpeg"
+    },
+    {
+      "clusterId": "20901320ceadb00a",
+      "slug": "4c0fd5b672147a25",
+      "titulo": "Luka Doncic marca 42 pontos e quebra recordes dos Lakers",
+      "resumo": "O esloveno Luka Doncic marcou 42 pontos na vitória do Los Angeles Lakers sobre o Minnesota Timberwolves, 31 deles no primeiro quarto. Ele estabeleceu um novo recorde da franquia no primeiro período e superou a marca histórica de Kobe Bryant. Além disso, ultrapassou Shaquille O’Neal em outra lista de recordes dos Lakers. A performance foi decisiva para a vitória por 121 a 118.",
+      "porQueImporta": "Demonstrou a capacidade de Doncic de liderar o time em momentos críticos, reforçando seu status como estrela dominante da NBA.",
+      "category": "esportes",
+      "sources": [
+        {
+          "name": "Metrópoles",
+          "url": "https://www.metropoles.com/esportes/doncic-brilha-pelo-lakers-e-bate-recordes-de-kobe-bryant-e-shaquille-oneal"
+        },
+        {
+          "name": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/esportes/basquete/doncic-faz-42-pontos-bate-recorde-de-kobe-e-lakers-vencem-timberwolves/"
+        },
+        {
+          "name": "GE",
+          "url": "https://ge.globo.com/basquete/nba/noticia/2026/12/17/luka-doncic-marca-31-pontos-no-primeiro-quarto-e-bate-recordes-de-kobe-e-shaq-nos-lakers.ghtml"
+        }
+      ],
+      "updatedAt": "2026-12-17T11:56:52.000Z",
+      "imageUrl": "https://images.metroimg.com/2026/11/luka-doncic-nba-los-angeles-lakers.jpg"
     }
   ],
   "categorias": {
     "politica": [
       {
-        "clusterId": "c0640824e951763a",
+        "clusterId": "dee2fdf49d4d3aaa",
         "slug": "e9da5beaf24bda33",
         "titulo": "STF decide suspender e liberar diplomação de Deltan Dallagnol",
         "resumo": "O ministro Flávio Dino suspendeu a diplomação de Deltan Dallagnol, eleito senador pelo Paraná, alegando necessidade de aguardar decisão do TSE sobre sua inelegibilidade. Em resposta, o ministro Luiz Fux suspendeu a decisão de Dino e ordenou que a Justiça Eleitoral assegure a diplomação do candidato e de seus suplentes nas mesmas condições dos demais eleitos. A medida de Fux está em vigor até que o TSE julgue os recursos, enquanto a suspensão de Dino permanece válida até que o tribunal decida sobre a alegação de fraude à Lei da Ficha Limpa.",
@@ -290,135 +270,23 @@
         "category": "politica",
         "sources": [
           {
+            "name": "Poder360",
+            "url": "https://www.poder360.com.br/poder-justica/ao-vivo-tse-analisa-candidatura-de-deltan-dallagnol-ao-senado/"
+          },
+          {
+            "name": "CNN Brasil",
+            "url": "https://www.cnnbrasil.com.br/politica/tse-julga-candidatura-de-dallagnol-ao-senado-apos-impasse-entre-dino-e-fux/"
+          },
+          {
             "name": "G1",
             "url": "https://g1.globo.com/politica/noticia/2026/12/17/apos-pedido-de-fachin-tse-deve-julgar-inegibilidade-de-deltan-dallagnol-nesta-quinta.ghtml"
-          },
-          {
-            "name": "InfoMoney",
-            "url": "https://www.infomoney.com.br/politica/kassio-pauta-caso-de-deltan-no-tse-em-meio-a-impasse-entre-fux-e-dino/"
-          },
-          {
-            "name": "Veja",
-            "url": "https://veja.abril.com.br/brasil/apos-guerra-de-decisoes-no-stf-nunes-marques-pauta-destino-de-deltan-no-tse/"
-          },
-          {
-            "name": "CartaCapital",
-            "url": "https://www.cartacapital.com.br/politica/nunes-marques-pauta-julgamento-sobre-candidatura-de-dallagnol-no-tse/"
-          },
-          {
-            "name": "Exame",
-            "url": "https://exame.com/brasil/tse-julga-caso-de-deltan-dallagnol-horas-antes-de-diplomacao-apos-impasse-no-stf/"
           }
         ],
-        "updatedAt": "2026-12-17T03:00:00.000Z",
+        "updatedAt": "2026-12-17T12:18:41.000Z",
         "imageUrl": "https://s2-g1.glbimg.com/9wHPpjXmvTtT6xvNKXctuRVjfl4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/C/M/CBOzy3TXqi80tcM5otRA/55461989581-dcd063a0ae-k.jpg"
       },
       {
-        "clusterId": "6997dec4484833b5",
-        "slug": "243778c4af5ffa1d",
-        "titulo": "Senado aprova projeto que regula big techs e amplia poderes do Cade",
-        "resumo": "O Senado Federal aprovou, por 39 votos a favor e 34 contra, um projeto de lei que cria regras econômicas para grandes plataformas digitais. O texto institui um órgão dentro do Cade para fiscalizar o cumprimento das regras de concorrência e permite a aplicação de medidas preventivas contra práticas anticompetitivas. A regulamentação não inclui a moderação de conteúdos. O projeto segue para sanção presidencial.",
-        "porQueImporta": "A medida fortalece a regulação do mercado digital, protegendo concorrência, consumidores e empresas no Brasil.",
-        "category": "politica",
-        "sources": [
-          {
-            "name": "Poder360",
-            "url": "https://www.poder360.com.br/poder-congresso/camara-aprova-projeto-que-muda-regras-de-custeio-das-baterias/"
-          },
-          {
-            "name": "CNN Brasil",
-            "url": "https://www.cnnbrasil.com.br/politica/camara-aprova-projeto-que-muda-divisao-de-custos-de-baterias-eletricas/"
-          },
-          {
-            "name": "Olhar Digital",
-            "url": "https://olhardigital.com.br/2026/12/16/pro/senado-aprova-projeto-que-cria-regras-para-big-techs-no-brasil/"
-          },
-          {
-            "name": "G1",
-            "url": "https://g1.globo.com/politica/noticia/2026/12/16/senado-vota-nesta-quarta-regulamentacao-economica-das-big-techs-sem-moderacao-de-conteudo.ghtml"
-          }
-        ],
-        "updatedAt": "2026-12-17T01:53:08.000Z",
-        "imageUrl": "https://s2-g1.glbimg.com/DHePY4cSaBIre8Ds9TrNp_zNzA4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/J/C/LJjgzASN6GAT7qv0yVdQ/globo-canal-4-20261117-2000-frame-88954.jpeg"
-      },
-      {
-        "clusterId": "fe87aab2ca44b3e9",
-        "slug": "eb631da39217c740",
-        "titulo": "Governo sanciona lei que cria tributo sobre big techs e aumenta impostos sobre bancos",
-        "resumo": "O presidente sancionou a lei que institui um imposto sobre grandes empresas de tecnologia, podendo influenciar os preços de serviços digitais. A medida também eleva a contribuição de bancos e altera regras de cobrança de Imposto de Renda sobre aplicações financeiras. A lei foi publicada no Diário Oficial da União e não contou com veto presidencial.",
-        "porQueImporta": "A tributação pode impactar consumidores e a competitividade das plataformas digitais.",
-        "category": "politica",
-        "sources": [
-          {
-            "name": "Veja",
-            "url": "https://veja.abril.com.br/politica/regulamentacao-economica-das-big-techs-e-aprovada-e-segue-para-sancao/"
-          },
-          {
-            "name": "CartaCapital",
-            "url": "https://www.cartacapital.com.br/politica/senado-aprova-pl-das-big-techs-que-amplia-poderes-do-cade-sobre-plataformas-digitais/"
-          },
-          {
-            "name": "Exame",
-            "url": "https://exame.com/brasil/senado-amplia-poder-do-cade-sobre-big-techs-e-cria-novas-regras-para-mercados-digitais/"
-          },
-          {
-            "name": "G1",
-            "url": "https://g1.globo.com/tecnologia/noticia/2026/12/16/governo-sanciona-imposto-sobre-big-techs-entenda-o-que-pode-mudar-para-usuarios-e-consumidores.ghtml"
-          }
-        ],
-        "updatedAt": "2026-12-17T00:05:55.000Z",
-        "imageUrl": "https://veja.abril.com.br/wp-content/uploads/2026/12/55713079625_0846317dba_k.jpg"
-      },
-      {
-        "clusterId": "2ad72df4de911e46",
-        "slug": "c6ff7fcda5deb717",
-        "titulo": "Câmara aprova Desenrola Brasil 3.0 para renegociação de dívidas",
-        "resumo": "A Câmara dos Deputados aprovou o texto-base da medida provisória que cria o Desenrola Brasil 3.0, que permite renegociar dívidas de até R$10.000 com deságio de 90%. O programa cobre dívidas com atraso de até quatro anos e meio, podendo ser quitadas à vista ou parceladas. A proposta prevê que a União compre carteiras de dívida, totalizando R$300 bilhões, e busque quitar 50% desse valor, cerca de R$150 bilhões. O projeto já segue para análise do plenário e será enviado ao Senado.",
-        "porQueImporta": "O Desenrola 3.0 oferece uma oportunidade de redução significativa de dívidas para microempreendedores e contribuintes, podendo aliviar a pressão financeira de milhões de brasileiros.",
-        "category": "politica",
-        "sources": [
-          {
-            "name": "CNN Brasil",
-            "url": "https://www.cnnbrasil.com.br/politica/camara-rejeita-mudancas-do-senado-e-mp-do-desenrola-3-0-vai-a-sancao/"
-          },
-          {
-            "name": "InfoMoney",
-            "url": "https://www.infomoney.com.br/politica/senado-aprova-desenrola-3-com-compra-de-dividas-pela-uniao-texto-volta-a-camara/"
-          },
-          {
-            "name": "G1",
-            "url": "https://g1.globo.com/politica/noticia/2026/12/16/senado-aprova-mp-do-desenrola-30-medida-tambem-prorroga-gas-do-povo-por-cinco-anos.ghtml"
-          }
-        ],
-        "updatedAt": "2026-12-17T04:28:26.000Z",
-        "imageUrl": "https://www.infomoney.com.br/wp-content/uploads/2026/09/55506572338_3b797c556b_z.jpg?fit=300%2C200&amp;quality=70&amp;strip=all"
-      },
-      {
-        "clusterId": "5d452c7f3180925a",
-        "slug": "9d38514905931e05",
-        "titulo": "Dino devolve vista sobre caso Master e processo pode avançar no STF",
-        "resumo": "O ministro Flávio Dino devolveu a vista sobre o processo que investiga o envolvimento de Alexandre de Moraes no caso Master, permitindo que o caso retorne à pauta do STF. A decisão deixa a marcação da próxima sessão ao presidente do STF, Edson Fachin. Enquanto isso, a Procuradoria da República planeja apresentar pareceres sobre os ministros envolvidos apenas em 2027, evitando acelerar a análise antes do recesso judicial.",
-        "porQueImporta": "A movimentação pode determinar a continuidade das investigações sobre ministros do STF no escândalo Master.",
-        "category": "politica",
-        "sources": [
-          {
-            "name": "Veja",
-            "url": "https://veja.abril.com.br/politica/flavio-dino-devolve-processo-sobre-envolvimento-de-alexandre-de-moraes-no-caso-master/"
-          },
-          {
-            "name": "CNN Brasil",
-            "url": "https://www.cnnbrasil.com.br/politica/dino-devolve-vista-sobre-caso-master-e-processo-pode-avancar-no-stf/"
-          },
-          {
-            "name": "G1",
-            "url": "https://g1.globo.com/politica/blog/andreia-sadi/post/2026/12/15/pgr-deixa-para-2027-pareceres-sobre-ministros-do-stf-no-caso-master.ghtml"
-          }
-        ],
-        "updatedAt": "2026-12-17T01:58:13.000Z",
-        "imageUrl": "https://veja.abril.com.br/wp-content/uploads/2025/09/1-FLAVIO-DINO-ALEXANDRE-DE-MORAES-2023-78.jpg-e1778102521634.jpg"
-      },
-      {
-        "clusterId": "54a1d05523d72619",
+        "clusterId": "3b9d0f8cdeb25500",
         "slug": "701fc8d15f236e33",
         "titulo": "Anvisa suspende importação de insumos para GLP‑1 e tirzepatida por 270 dias",
         "resumo": "A Anvisa suspendeu, de forma cautelar, a importação de insumos farmacêuticos ativos à base de tirzepatida, princípio ativo do Mounjaro, para farmácias de manipulação de canetas emagrecedoras. A medida tem efeito imediato e dura 270 dias. Estoques já liberados pela agência podem continuar sendo usados, enquanto insumos comprados e embarcados após a suspensão ficam indisponíveis.",
@@ -426,40 +294,100 @@
         "category": "politica",
         "sources": [
           {
-            "name": "CartaCapital",
-            "url": "https://www.cartacapital.com.br/saude/anvisa-proibe-importacao-de-insumos-para-canetas-emagrecedoras/"
+            "name": "InfoMoney",
+            "url": "https://www.infomoney.com.br/mercados/anvisa-barra-insumos-de-canetas-emagrecedoras-manipuladas-quais-acoes-podem-ganhar/"
           },
           {
-            "name": "Olhar Digital",
-            "url": "https://olhardigital.com.br/2026/12/16/medicina-e-saude/anvisa-suspende-importacao-de-insumos-para-canetas-emagrecedoras-por-270-dias/"
+            "name": "CartaCapital",
+            "url": "https://www.cartacapital.com.br/saude/anvisa-proibe-importacao-de-insumos-para-canetas-emagrecedoras/"
           },
           {
             "name": "G1",
             "url": "https://g1.globo.com/politica/noticia/2026/12/16/denuncias-dos-ultimos-dias-serao-apuradas-diz-diretor-da-anvisa.ghtml"
           }
         ],
-        "updatedAt": "2026-12-17T01:04:19.000Z",
-        "imageUrl": "https://www.cartacapital.com.br/wp-content/uploads/2026/09/AFP__20230223__339V7D8__v1__MidRes__FranceHealthTiktokOzempic.jpg"
+        "updatedAt": "2026-12-17T12:11:00.000Z",
+        "imageUrl": "https://www.infomoney.com.br/wp-content/uploads/2026/11/towfiqu-barbhuiya-msQB97gUxY0-unsplash.jpg?fit=300%2C200&amp;quality=70&amp;strip=all"
       },
       {
-        "clusterId": "4ebadefdc325f79c",
-        "slug": "cdfcd112c1940018",
-        "titulo": "Tarcísio de Freitas se opõe à nomeação de Marcos Pereira para ministério no governo Lula",
-        "resumo": "O governador de São Paulo, Tarcísio de Freitas, declarou que é absolutamente contra a possibilidade de Marcos Pereira, presidente do Republicanos, assumir um cargo ministerial no governo Lula. A posição foi anunciada em coletiva de imprensa no Palácio dos Bandeirantes, após a entrega da Medalha Brigadeiro Tobias. A declaração gerou mal-estar dentro do partido, que esperava apoio ao governo. Tarcísio afirmou que poderia discordar, mas que deveria ter feito isso de forma reservada.",
-        "porQueImporta": "A decisão pode afetar a relação entre o Republicanos e o governo Lula e influenciar a composição do quarto mandato.",
+        "clusterId": "654d5b4da810bd44",
+        "slug": "356458ff8ac2498a",
+        "titulo": "Ministro Flávio Dino suspende diplomação do 1º suplente de Lahesio Bonfim",
+        "resumo": "O ministro do STF, Flávio Dino, suspendeu a diplomação de Maurício Baggio Rizzi, primeiro suplente do senador eleito Lahesio Bonfim, do Maranhão. A decisão ocorreu um dia antes da cerimônia de diplomação prevista para 17 de maio. Dino argumentou que Rizzi ainda não teria completado 35 anos, idade mínima exigida pela Constituição para o cargo de senador. A medida pode levar à cassação da chapa de Bonfim.",
+        "porQueImporta": "A suspensão pode impedir a formação da chapa de Bonfim e influenciar a composição do Senado.",
         "category": "politica",
         "sources": [
           {
-            "name": "Metrópoles",
-            "url": "https://www.metropoles.com/colunas/gustavo-zucchi/tarcisio-decepciona-petistas-ao-se-opor-a-ministerio-para-o-republicanos"
+            "name": "G1",
+            "url": "https://g1.globo.com/ma/maranhao/eleicoes/2026/noticia/2026/12/17/ministro-flavio-dino-suspende-diplomacao-de-1o-suplente-de-lahesio-bonfim-ao-senado-pelo-maranhao.ghtml"
+          },
+          {
+            "name": "Poder360",
+            "url": "https://www.poder360.com.br/poder-justica/flavio-dino-abre-caminho-para-cassar-chapa-de-senador-do-maranhao/"
+          }
+        ],
+        "updatedAt": "2026-12-17T12:03:05.000Z",
+        "imageUrl": "https://s2-g1.glbimg.com/avahVI73ABhe-p_5PzIHR3Yi5LQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2022/b/Q/zGRmvGS2ib1GbFA6AVIg/whatsapp-image-2022-09-27-at-21.48.37.jpeg"
+      },
+      {
+        "clusterId": "b579feb559bfa7a8",
+        "slug": "29e4da355481fac4",
+        "titulo": "Marinha encerra buscas por 15 pescadores desaparecidos no RS",
+        "resumo": "A Marinha e a Força Aérea suspenderam as buscas após sete dias de trabalho, sem localizar os corpos de 15 tripulantes de um barco que naufragou. As autoridades destacaram estimativas de sobrevivência, condições ambientais e oceanográficas na área, além do esgotamento das áreas de probabilidade de detecção na superfície. Aviso aos navegantes e buscas por satélite continuam em vigor.",
+        "porQueImporta": "O encerramento das buscas indica a dificuldade de localizar vítimas em condições marítimas adversas e a necessidade de alertar a comunidade de pescadores.",
+        "category": "politica",
+        "sources": [
+          {
+            "name": "CartaCapital",
+            "url": "https://www.cartacapital.com.br/sociedade/marinha-encerra-buscas-por-pescadores-desaparecidos-no-rs/"
+          },
+          {
+            "name": "CNN Brasil",
+            "url": "https://www.cnnbrasil.com.br/nacional/sul/rs/buscas-por-15-desaparecidos-em-naufragio-no-rs-e-suspensa-apos-sete-dias/"
+          }
+        ],
+        "updatedAt": "2026-12-17T11:31:28.000Z",
+        "imageUrl": "https://www.cartacapital.com.br/wp-content/uploads/2026/12/alalunga_embarcacao.jpg"
+      },
+      {
+        "clusterId": "8a41cb8dd0e3fcbb",
+        "slug": "147022fbcbe3c3d0",
+        "titulo": "Senado aprova adiamento da cobrança de IBS e CBS sobre produtos do agro",
+        "resumo": "O Senado Federal aprovou projetos que permitem que produtores rurais e empresas que vendem produtos in natura, como grãos, gado, peixe e madeira, não paguem o Imposto sobre Bens e Serviços (IBS) e a Contribuição sobre Bens e Serviços (CBS) no momento da venda. O diferimento não altera a alíquota nem a base de cálculo dos tributos e não gera renúncia de receita. A escolha de adiamento pode ser indicada na nota fiscal pelo produtor ou empresa.",
+        "porQueImporta": "O adiamento facilita a gestão financeira dos produtores rurais, reduzindo a carga tributária imediata sobre suas vendas.",
+        "category": "politica",
+        "sources": [
+          {
+            "name": "Poder360",
+            "url": "https://www.poder360.com.br/poder-congresso/senado-aprova-adiar-cobranca-de-ibs-e-cbs-sobre-produtos-do-agro/"
           },
           {
             "name": "G1",
-            "url": "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/16/tarcisio-gera-mal-estar-no-republicanos-ao-se-colocar-contra-ida-de-marcos-pereira-para-ministerio.ghtml"
+            "url": "https://g1.globo.com/politica/noticia/2026/12/17/reforma-tributaria-senado-aprova-mudancas-para-o-agro-e-reciclagem.ghtml"
           }
         ],
-        "updatedAt": "2026-12-17T05:00:22.000Z",
-        "imageUrl": "https://images.metroimg.com/2026/10/tarcisio-freitas.jpeg"
+        "updatedAt": "2026-12-17T10:51:52.000Z",
+        "imageUrl": "https://s2-g1.glbimg.com/SSRUugqqqBUIDXwyXfhPqYVp9WY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/R/o/0R0srsSwWqq7ebKSAbRQ/whatsapp-image-2026-12-10-at-15.32.03.jpeg"
+      },
+      {
+        "clusterId": "ab30b482237c4014",
+        "slug": "1ce3f57a5a7ced69",
+        "titulo": "Prefeita de Vitória, Cris Samorini, tem mais de 70% de aprovação",
+        "resumo": "A prefeita de Vitória, Cris Samorini, que assumiu o cargo em abril após a renúncia de Lorenzo Pazolini, recebeu aprovação superior a 70% em pesquisas de opinião. Um levantamento apontou 71,8% de aprovação e 20,5% de desaprovação, com margem de erro de 4,0 pontos percentuais. A pesquisa foi conduzida pela Paraná Pesquisas e pelo Poder360.",
+        "porQueImporta": "A alta aprovação indica forte apoio popular à gestão municipal de Vitória.",
+        "category": "politica",
+        "sources": [
+          {
+            "name": "CartaCapital",
+            "url": "https://www.cartacapital.com.br/cartaexpressa/prefeita-de-vitoria-cris-samorini-tem-mais-de-70-de-aprovacao-diz-parana-pesquisas/"
+          },
+          {
+            "name": "Poder360",
+            "url": "https://www.poder360.com.br/poder-pesquisas/prefeita-de-vitoria-cris-samorini-e-aprovada-por-718/"
+          }
+        ],
+        "updatedAt": "2026-12-17T10:00:33.000Z",
+        "imageUrl": "https://www.cartacapital.com.br/wp-content/uploads/2026/12/Marcos-Salles.jpg"
       },
       {
         "clusterId": "dcdef038155344bd",
@@ -484,181 +412,224 @@
         ],
         "updatedAt": "2026-12-16T09:25:54.000Z",
         "imageUrl": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/eea1/live/ed7859f0-f930-11f1-a6e4-e9bb739c70df.jpg"
+      },
+      {
+        "clusterId": "5d21b6817ca7f9a8",
+        "slug": "eb631da39217c740",
+        "titulo": "Governo sanciona lei que cria tributo sobre big techs e aumenta impostos sobre bancos",
+        "resumo": "O presidente sancionou a lei que institui um imposto sobre grandes empresas de tecnologia, podendo influenciar os preços de serviços digitais. A medida também eleva a contribuição de bancos e altera regras de cobrança de Imposto de Renda sobre aplicações financeiras. A lei foi publicada no Diário Oficial da União e não contou com veto presidencial.",
+        "porQueImporta": "A tributação pode impactar consumidores e a competitividade das plataformas digitais.",
+        "category": "politica",
+        "sources": [
+          {
+            "name": "CartaCapital",
+            "url": "https://www.cartacapital.com.br/politica/senado-aprova-pl-das-big-techs-que-amplia-poderes-do-cade-sobre-plataformas-digitais/"
+          },
+          {
+            "name": "G1",
+            "url": "https://g1.globo.com/politica/noticia/2026/12/16/senado-vota-nesta-quarta-regulamentacao-economica-das-big-techs-sem-moderacao-de-conteudo.ghtml"
+          }
+        ],
+        "updatedAt": "2026-12-16T23:50:30.000Z",
+        "imageUrl": "https://www.cartacapital.com.br/wp-content/uploads/2026/12/55712894325_ffe096f542_b.jpg"
       }
     ],
     "economia": [
       {
-        "clusterId": "94790673baf6cdba",
-        "slug": "ef03dee0c2bfcac3",
-        "titulo": "EUA e Colômbia firmam acordo comercial para reduzir tarifas",
-        "resumo": "O governo dos Estados Unidos e o da Colômbia assinaram um acordo que elimina ou reduz tarifas sobre produtos como flores, roupas e outros bens. O pacto amplia a abertura do mercado colombiano a bens agrícolas e industriais norte‑americanos. O acordo atualiza e fortalece os laços comerciais entre os dois países aliados. Ele faz parte da estratégia americana de renegociar acordos comerciais após a imposição de sobretaxas em 2020.",
-        "porQueImporta": "O acordo facilita o comércio bilateral e pode impulsionar as exportações colombianas para os EUA.",
-        "category": "economia",
-        "sources": [
-          {
-            "name": "CartaCapital",
-            "url": "https://www.cartacapital.com.br/mundo/colombia-anuncia-acordo-comercial-com-eua-para-acabar-com-algumas-tarifas/"
-          },
-          {
-            "name": "CNN Brasil",
-            "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/eua-e-colombia-fecham-acordo-para-reduzir-tarifas-comerciais/"
-          },
-          {
-            "name": "InfoMoney",
-            "url": "https://www.infomoney.com.br/mundo/eua-e-colombia-fecham-acordo-comercial-que-reduz-tarifas-sobre-exportacoes/"
-          },
-          {
-            "name": "G1",
-            "url": "https://g1.globo.com/economia/noticia/2026/12/15/india-e-eua-fecham-acordo-comercial-com-meta-de-us-500-bilhoes-ate-2030.ghtml"
-          }
-        ],
-        "updatedAt": "2026-12-17T01:41:45.000Z",
-        "imageUrl": "https://www.cartacapital.com.br/wp-content/uploads/2026/06/AFP__20260622__B7XD7ZQ__v1__MidRes__ComboColombiaElectionRunoffUsPolitics.jpg"
-      },
-      {
-        "clusterId": "2d8a8568454e5dce",
-        "slug": "58ba6887646d4960",
-        "titulo": "Aneel aprova redução de 27,7% na tarifa de Itaipu para 2027",
-        "resumo": "A Agência Nacional de Energia Elétrica (Aneel) aprovou a cobrança provisória de US$ 12,76 por quilowatt-hora mensal para a usina Itaipu, o que representa uma queda de 27,7% em relação à tarifa anterior. O valor permanece acima do pedido dos consumidores, que defendiam até US$ 9 por kW. A redução pode levar a uma diminuição de até 2,4% nas contas de luz em regiões como Sul, Sudeste e Centro-Oeste, dependendo do acordo com o Paraguai.",
-        "porQueImporta": "A mudança afeta diretamente o custo da energia elétrica para consumidores e pode reduzir as despesas mensais com a conta de luz.",
+        "clusterId": "e9b921637a693f0c",
+        "slug": "7d70b7fe6705a3be",
+        "titulo": "OMC aprova painel para analisar tarifas adicionais dos EUA sobre produtos brasileiros",
+        "resumo": "A Organização Mundial do Comércio aprovou, em 17 de julho, um painel solicitado pelo Brasil para examinar as tarifas adicionais impostas pelos Estados Unidos a produtos brasileiros. O pedido foi aceito após o bloqueio do requerimento inicial pelos EUA. O painel contará com a participação de pelo menos 18 membros da OMC, incluindo China e União Europeia, que podem atuar como partes terceiras.",
+        "porQueImporta": "O painel pode determinar se as tarifas são contrárias ao acordo comercial, afetando o comércio bilateral e a posição do Brasil na OMC.",
         "category": "economia",
         "sources": [
           {
             "name": "InfoMoney",
-            "url": "https://www.infomoney.com.br/minhas-financas/aneel-reduz-tarifa-de-itaipu-em-277-para-2027-e-conta-de-luz-pode-cair/"
+            "url": "https://www.infomoney.com.br/mundo/painel-da-omc-examinara-tarifas-adicionais-dos-eua-sobre-produtos-brasileiros/"
           },
           {
             "name": "CNN Brasil",
-            "url": "https://www.cnnbrasil.com.br/infra/tarifa-de-itaipu-cai-277-mas-fica-acima-do-valor-pedido-por-consumidores/"
+            "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/omc-concorda-com-painel-para-analisar-tarifas-dos-eua-contra-o-brasil/"
+          },
+          {
+            "name": "G1",
+            "url": "https://g1.globo.com/economia/noticia/2026/12/17/omc-tarifas-eua-brasil.ghtml"
           }
         ],
-        "updatedAt": "2026-12-17T03:04:30.000Z",
-        "imageUrl": "https://www.infomoney.com.br/wp-content/uploads/2026/12/Itaipu.jpg?fit=300%2C200&amp;quality=70&amp;strip=all"
+        "updatedAt": "2026-12-17T12:40:31.000Z",
+        "imageUrl": "https://www.infomoney.com.br/wp-content/uploads/2026/11/55636960030_366447a419_k.jpg?fit=300%2C200&amp;quality=70&amp;strip=all"
       },
       {
-        "clusterId": "9027c02b2608df68",
-        "slug": "65b4b8760e69dfbd",
-        "titulo": "Aneel aprova orçamento da Conta de Desenvolvimento Energético para 2027",
-        "resumo": "A Agência Nacional de Energia Elétrica (Aneel) aprovou o orçamento da Conta de Desenvolvimento Energético (CDE) para 2027, que prevê subsídios ao setor elétrico. Enquanto o G1 reporta um valor de R$47,8 bilhões, a CNN Brasil indica R$56,4 bilhões, refletindo divergência entre as fontes. O valor aprovado será repassado aos consumidores na conta de energia elétrica, com variações regionais nas tarifas. O aumento previsto na CDE pode impactar o custo da energia para os usuários.",
-        "porQueImporta": "O montante dos subsídios influencia diretamente o valor da conta de luz dos consumidores.",
+        "clusterId": "c968f75fd7fd2d9b",
+        "slug": "2e8862f045cffb66",
+        "titulo": "Fachin solicita manifestação da PGR sobre rito de investigação de ministros do STF",
+        "resumo": "O presidente do STF, Edson Fachin, enviou à Procuradoria-Geral da República o primeiro relatório da Polícia Federal que aponta relações entre os ministros Moraes e Vorcaro. Fachin pediu que a PGR analise uma questão de ordem levantada pelo ministro Gilmar Mendes na sessão histórica de 15 de setembro, sobre os procedimentos preliminares antes de decidir sobre a abertura de inquérito. A petição também menciona o ministro André Mendonça em relação a um documento de inteligência apresentado.",
+        "porQueImporta": "A decisão pode determinar se os ministros do STF serão investigados formalmente, impactando a confiança no Judiciário.",
         "category": "economia",
         "sources": [
           {
             "name": "G1",
-            "url": "https://g1.globo.com/economia/noticia/2026/12/17/consumidores-pagarao-r478-bilhoes-em-subsidios-na-conta-de-energia-eletrica-em-2027-entenda.ghtml"
+            "url": "https://g1.globo.com/politica/noticia/2026/12/17/fachin-pede-manifestacao-da-pgr-sobre-rito-para-decidir-sobre-investigacao-de-ministros.ghtml"
           },
-          {
-            "name": "CNN Brasil",
-            "url": "https://www.cnnbrasil.com.br/infra/aneel-aprova-r-564-bilhoes-para-subsidios-a-energia-em-2027/"
-          }
-        ],
-        "updatedAt": "2026-12-17T03:00:00.000Z",
-        "imageUrl": "https://s2-g1.glbimg.com/YsMeUHRwizz9S9tR6HMcgHyoSe8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2020/w/s/bXWPNdQ9ew3QKlApLDuQ/2.jpg"
-      },
-      {
-        "clusterId": "3955a37cb2ced723",
-        "slug": "7b14a597d6b03245",
-        "titulo": "Lorival Luz assume comando da Raízen em nova etapa da recuperação extrajudicial",
-        "resumo": "A Raízen nomeou Lorival Nogueira Luz Jr. como presidente da companhia, enquanto Samuel Aguirre lidera o novo conselho, composto por quatro membros indicados pelos credores e três pela Shell. A empresa continua a reestruturar R$ 65,1 bilhões em dívidas financeiras quirografárias e créditos entre empresas do grupo. O plano de recuperação extrajudicial já aprovou o plano de negócios para 2027.",
-        "porQueImporta": "A mudança de liderança e a continuidade da reestruturação financeira são cruciais para a estabilidade e a viabilidade futura da Raízen.",
-        "category": "economia",
-        "sources": [
-          {
-            "name": "InfoMoney",
-            "url": "https://www.infomoney.com.br/business/lorival-luz-assume-comando-da-raizen-em-nova-etapa-da-recuperacao-extrajudicial/"
-          },
-          {
-            "name": "CNN Brasil",
-            "url": "https://www.cnnbrasil.com.br/agro/raizen-anuncia-nova-administracao-e-avanca-em-recuperacao-extrajudicial/"
-          }
-        ],
-        "updatedAt": "2026-12-17T02:59:04.000Z",
-        "imageUrl": "https://www.infomoney.com.br/wp-content/uploads/2021/10/985a34ca-raizen1-1024x681-1.jpeg?fit=300%2C200&amp;quality=70&amp;strip=all"
-      },
-      {
-        "clusterId": "904d1797370cebc0",
-        "slug": "f7d5df9228ea411a",
-        "titulo": "Senado dos EUA aprova proibição de carros chineses no país até pelo menos 2042",
-        "resumo": "Toyota nacionaliza montagem de baterias de híbrido no Brasil com criação de centro técnico em Sorocaba (SP) Marcel Scinocca/g1 O Senado dos Estados Unidos aprovou por unanimidade, nesta quarta-feira (16), um projeto de lei que proíbe a presença de carros chineses no mercado americano até pelo menos 2042. A proposta é considerada a legislação mais importante para o setor automotivo do país em décadas. Segundo a agência de notícias Reuters, o texto ainda precisa passar pela Câmara dos Representantes, que pode votar a proposta ainda nesta quarta-feira. Se aprovada, a medida será enviada ao…",
-        "porQueImporta": "",
-        "category": "economia",
-        "sources": [
-          {
-            "name": "CNN Brasil",
-            "url": "https://www.cnnbrasil.com.br/internacional/senado-dos-eua-aprova-proibicao-de-carros-chineses-ate-2042/"
-          },
-          {
-            "name": "G1",
-            "url": "https://g1.globo.com/carros/noticia/2026/12/16/senado-dos-eua-aprova-proibicao-de-carros-chineses-no-pais-ate-pelo-menos-2042.ghtml"
-          }
-        ],
-        "updatedAt": "2026-12-17T02:46:48.000Z",
-        "imageUrl": "https://s2-g1.glbimg.com/TzVcZHzCuXIx0-I9gADGtDPKU18=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/2/N/35y43hSvejc7tH3pX4AQ/whatsapp-image-2026-04-17-at-12.46.50.jpeg"
-      },
-      {
-        "clusterId": "6fbb64f9a89e188c",
-        "slug": "6478f06650129ac3",
-        "titulo": "Character.AI tenta vender chats privados de usuários após declarar falência",
-        "resumo": "A plataforma de inteligência artificial Character.AI, que entrou em processo de falência em outubro, está oferecendo à venda dados de conversas de cerca de 163 milhões de contas registradas. Aproximadamente 100 milhões desses perfis podem ter pertencido a menores de idade, segundo avaliação independente da Justiça dos EUA. A proposta de leilão de dados enfrenta oposição de 42 procuradores estaduais nos Estados Unidos. A iniciativa tem gerado controvérsia sobre privacidade e proteção de dados de usuários, especialmente de crianças.",
-        "porQueImporta": "A venda de dados de usuários, incluindo menores, levanta questões críticas sobre privacidade e regulamentação de IA.",
-        "category": "economia",
-        "sources": [
-          {
-            "name": "G1",
-            "url": "https://g1.globo.com/tecnologia/noticia/2026/12/16/justica-dos-eua-autoriza-venda-da-characterai-por-us-25-milhoes-em-meio-a-disputa-sobre-chats-privados-de-usuarios.ghtml"
-          },
-          {
-            "name": "DW Brasil",
-            "url": "https://www.dw.com/pt-br/empresa-de-ia-falida-põe-à-venda-chats-privados-de-milhões-de-usuários/a-80223287?maca=bra-rss-br-all-1030-rdf"
-          }
-        ],
-        "updatedAt": "2026-12-16T23:33:14.000Z",
-        "imageUrl": "https://s2-g1.glbimg.com/6uJrSPQ_mJtI7Adv9_B-q-JJ2Kc=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/D/L/BFpxo1TeWswV2QBsLVGg/character-ai.png"
-      },
-      {
-        "clusterId": "532d817360b3d67d",
-        "slug": "999a5cdb178ab854",
-        "titulo": "Chuva forte faz Tietê transbordar e bloqueia marginal em São Paulo",
-        "resumo": "A forte chuva da quarta-feira causou transbordamento do rio Tietê, bloqueando trechos da Marginal Tietê e interrompendo o trânsito na capital paulista. A CET registrou mais de 1.100 km de lentidão nas vias. A prefeitura suspendeu o rodízio municipal e equipes de bombeiros e da CET foram acionadas para lidar com alagamentos e interdições. As linhas da CPTM tiveram alterações operacionais devido à situação.",
-        "porQueImporta": "O evento afetou o transporte urbano e a mobilidade de milhares de pessoas na maior cidade do Brasil.",
-        "category": "economia",
-        "sources": [
           {
             "name": "Veja",
-            "url": "https://veja.abril.com.br/brasil/chuva-forte-transborda-tiete-fecha-marginal-e-trava-transito-em-sao-paulo/"
+            "url": "https://veja.abril.com.br/brasil/fachin-joga-para-2027-definicao-sobre-relacao-de-ministros-com-vorcaro/"
           },
           {
             "name": "Exame",
-            "url": "https://exame.com/brasil/chuva-forte-provoca-alagamentos-interdicoes-e-afeta-trens-e-transito-em-sao-paulo/"
+            "url": "https://exame.com/brasil/fachin-pede-parecer-da-pgr-sobre-rito-para-investigar-ministros-do-stf/"
           }
         ],
-        "updatedAt": "2026-12-16T22:00:13.000Z",
-        "imageUrl": "https://veja.abril.com.br/wp-content/uploads/2026/12/Captura-de-tela-2026-12-16-182224.jpg"
+        "updatedAt": "2026-12-17T12:35:21.000Z",
+        "imageUrl": "https://veja.abril.com.br/wp-content/uploads/2026/12/55712584519_9ea0eb950c_c.jpg"
       },
       {
-        "clusterId": "7da54e8616b9f139",
-        "slug": "7569ff4deae4264a",
-        "titulo": "Ibovespa sobe 0,7% enquanto dólar permanece em R$ 5,77",
-        "resumo": "Na quarta-feira, 16 de dezembro, o Ibovespa avançou 0,70%, fechando em 163.610 pontos, impulsionado principalmente por ganhos nos bancos e queda nas ações da Petrobras e da Vale. O dólar encerrou o dia em R$ 5,7763, praticamente estável em relação ao dia anterior. A ausência de eventos econômicos relevantes no calendário brasileiro contribuiu para a movimentação do índice. Em contraste, na terça-feira anterior, o Ibovespa recuou 0,66% e o dólar caiu 0,03%.",
-        "porQueImporta": "Reflete a reação do mercado brasileiro a fatores internos e a estabilidade cambial, influenciando decisões de investimento.",
+        "clusterId": "e37db59131aa843c",
+        "slug": "a202f5c3277683a3",
+        "titulo": "TikTok multado em quase 2 bilhões de euros pela UE por recursos considerados viciantes",
+        "resumo": "A Comissão Europeia impôs uma multa de 1,91 bilhão de euros ao TikTok por considerar que recursos como rolagem infinita, reprodução automática e recomendações personalizadas incentivam o uso excessivo da plataforma, especialmente entre crianças e adolescentes. A empresa contestou a decisão e afirmou ter tentado resolver as preocupações, mas o regulador não se mostrou receptivo. O valor representa a maior multa já aplicada sob a lei digital da UE. O TikTok planeja recorrer da decisão.",
+        "porQueImporta": "A multa destaca a crescente atenção regulatória sobre o impacto de redes sociais no bem‑estar dos usuários.",
+        "category": "economia",
+        "sources": [
+          {
+            "name": "CNN Brasil",
+            "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/tiktok-e-multado-em-2-bilhoes-de-euros-pela-ue-por-designs-viciantes/"
+          },
+          {
+            "name": "G1",
+            "url": "https://g1.globo.com/tecnologia/noticia/2026/12/17/tik-tok-ue-multa-viciante.ghtml"
+          },
+          {
+            "name": "Exame",
+            "url": "https://exame.com/tecnologia/tiktok-multa-recorde-uniao-europeia/"
+          }
+        ],
+        "updatedAt": "2026-12-17T12:28:28.000Z",
+        "imageUrl": "https://s2-g1.glbimg.com/MtqJoyhAafoeHwp-XJSQMsmc9UM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2023/P/c/HntGYvSymadIA5qxY94w/globo-canal-4-1-9-frame-5786.jpeg"
+      },
+      {
+        "clusterId": "bf2c57dcdb252c26",
+        "slug": "131b8c6f22ba42dd",
+        "titulo": "Câmara aprova mudança que transfere custos de armazenamento de energia para consumidores",
+        "resumo": "A Câmara dos Deputados aprovou em 16 de junho a alteração que transfere os custos de armazenamento de energia elétrica dos geradores para os consumidores, gerando um impacto estimado de R$ 39 bilhões na conta de luz. O orçamento da Conta de Desenvolvimento Energético (CDE) para 2027 prevê que os consumidores paguem R$ 47,8 bilhões em subsídios ao setor elétrico, com variações regionais nas tarifas. A proposta foi aprovada pela diretoria da Agência Nacional de Energia e afetará a composição das tarifas de energia em todo o país.",
+        "porQueImporta": "A mudança altera quem arca com os custos de armazenamento, impactando diretamente o valor da conta de energia dos brasileiros.",
         "category": "economia",
         "sources": [
           {
             "name": "Veja",
-            "url": "https://veja.abril.com.br/economia/ibovespa-avanca-07-e-dolar-fica-estavel-a-r-577-nesta-quarta-feira/"
+            "url": "https://veja.abril.com.br/economia/a-conta-de-r-39-bilhoes-que-pode-parar-na-sua-conta-de-luz/"
           },
           {
             "name": "G1",
-            "url": "https://g1.globo.com/economia/noticia/2026/12/16/dolar-ibovespa.ghtml"
+            "url": "https://g1.globo.com/economia/noticia/2026/12/17/consumidores-pagarao-r478-bilhoes-em-subsidios-na-conta-de-energia-eletrica-em-2027-entenda.ghtml"
           }
         ],
-        "updatedAt": "2026-12-16T21:10:32.000Z",
-        "imageUrl": "https://veja.abril.com.br/wp-content/uploads/2023/06/GettyImages-1229674447.jpg.jpg"
+        "updatedAt": "2026-12-17T11:45:40.000Z",
+        "imageUrl": "https://veja.abril.com.br/wp-content/uploads/2026/12/img20261216175117267.jpg"
+      },
+      {
+        "clusterId": "7b5e25d3a881bfd9",
+        "slug": "ef50cfcaabb8aadc",
+        "titulo": "Congresso vota orçamento de 2027 com R$ 7,45 trilhões e medidas de ajuste fiscal",
+        "resumo": "O Congresso brasileiro votará nesta quinta-feira o orçamento para 2027, que totaliza R$ 7,45 trilhões. A proposta inclui R$ 21,6 bilhões para Agricultura e Pesca, com R$ 1,2 bilhão destinados ao seguro rural, além de recursos para defesa agropecuária e pesquisa. Também serão analisados relatórios que buscam proteger o seguro rural contra contingenciamentos e incorporam novas receitas, cortes de despesas e mudanças na distribuição de recursos da União. A sessão conjunta de deputados e senadores está marcada para as 12h, com 34 vetos presidenciais e projetos de crédito orçamentário em pauta.",
+        "porQueImporta": "O orçamento define prioridades e recursos para o país, impactando setores-chave e a política fiscal.",
+        "category": "economia",
+        "sources": [
+          {
+            "name": "CNN Brasil",
+            "url": "https://www.cnnbrasil.com.br/agro/congresso-vota-orcamento-de-2027-com-r-216-bi-para-agricultura-e-pesca/"
+          },
+          {
+            "name": "Exame",
+            "url": "https://exame.com/brasil/congresso-pode-votar-orcamento-de-2027-e-vetos-de-lula-nesta-quinta-feira-veja-a-pauta/"
+          }
+        ],
+        "updatedAt": "2026-12-17T08:00:52.000Z"
+      },
+      {
+        "clusterId": "0fbdcb797ce232bb",
+        "slug": "11a88b62bd4babdf",
+        "titulo": "Governo de SP formaliza intervenção em Linhas 8 e 9 da ViaMobilidade",
+        "resumo": "O governo do estado de São Paulo formalizou a intervenção nas linhas 8 e 9 da ViaMobilidade, empresa responsável pela operação do metrô. A medida impede que o interventor realize pagamentos a acionistas, como dividendos e juros sobre capital próprio. A gestão da receita tarifária foi transferida para o interventor.",
+        "porQueImporta": "Garantir a correta aplicação da receita tarifária e evitar distribuição indevida de recursos.",
+        "category": "economia",
+        "sources": [
+          {
+            "name": "InfoMoney",
+            "url": "https://www.infomoney.com.br/brasil/governo-de-sp-formaliza-intervencao-em-linhas-8-e-9-da-viamobilidade/"
+          }
+        ],
+        "updatedAt": "2026-12-17T12:36:33.000Z",
+        "imageUrl": "https://www.infomoney.com.br/wp-content/uploads/2026/06/tarcisio-freitas-sao-paulo-politica02.jpg?fit=300%2C191&amp;quality=70&amp;strip=all"
+      },
+      {
+        "clusterId": "0584cb1658ded8f7",
+        "slug": "4d29660b10571259",
+        "titulo": "Câmara aprova projeto que reduz custos de baterias no setor elétrico",
+        "resumo": "O Projeto de Lei 3716/26, apresentado pelo deputado Arnaldo Jardim, foi aprovado sem alterações pela Câmara dos Deputados. O texto prevê a redução dos custos de baterias utilizadas no setor elétrico, beneficiando os consumidores. A medida visa tornar a energia mais acessível e incentivar o uso de tecnologias de armazenamento.",
+        "porQueImporta": "Reduzir os custos de baterias pode diminuir a tarifa de energia para os usuários finais.",
+        "category": "economia",
+        "sources": [
+          {
+            "name": "InfoMoney",
+            "url": "https://www.infomoney.com.br/brasil/camara-aprova-projeto-sobre-custos-de-baterias-do-setor-eletrico-com-consumidores/"
+          }
+        ],
+        "updatedAt": "2026-12-17T12:33:51.000Z",
+        "imageUrl": "https://www.infomoney.com.br/wp-content/uploads/2026/10/Camara-dos-deputados.png?fit=300%2C178&amp;quality=70&amp;strip=all"
+      },
+      {
+        "clusterId": "939c65b0fbd69cac",
+        "slug": "d3a5c034eea1f54c",
+        "titulo": "BC considera cenário de Selic mantida em 13,75% pelo menos até agosto de 2027",
+        "resumo": "O Banco Central divulgou projeções no Relatório de Política Monetária que mantêm a taxa Selic em 13,75% até agosto de 2027. As projeções indicam diferenças de até 0,50 ponto percentual em relação às estimativas de setembro para os anos de 2027, 2028 e 2029. O cenário reflete a expectativa de estabilidade na política de juros no curto prazo.",
+        "porQueImporta": "A manutenção da Selic em nível atual influencia diretamente a inflação, o custo de crédito e a confiança dos investidores no Brasil.",
+        "category": "economia",
+        "sources": [
+          {
+            "name": "InfoMoney",
+            "url": "https://www.infomoney.com.br/mercados/bc-considera-cenario-de-selic-mantida-em-1375-pelo-menos-ate-agosto-de-2027/"
+          }
+        ],
+        "updatedAt": "2026-12-17T12:27:03.000Z",
+        "imageUrl": "https://www.infomoney.com.br/wp-content/uploads/2025/09/BC-Brasil.png?fit=300%2C225&amp;quality=70&amp;strip=all"
       }
     ],
     "mundo": [
       {
-        "clusterId": "aadbd8f090b716ce",
+        "clusterId": "54fb3d1bec8b96da",
+        "slug": "3f107b74896c9f6e",
+        "titulo": "Trump veta projeto de lei que ampliaria divulgação dos arquivos sobre Epstein",
+        "resumo": "O presidente Donald Trump vetou, minutos antes de entrar em vigor, um projeto de lei aprovado com amplo apoio de democratas e republicanos que exigia a divulgação de milhões de documentos sobre Jeffrey Epstein. O veto foi motivado por alegações de que a divulgação prejudicaria vítimas e testemunhas. O Congresso pode anular o veto em votação na Câmara dos Deputados.",
+        "porQueImporta": "A decisão pode afetar a transparência e a investigação sobre o caso de Epstein.",
+        "category": "mundo",
+        "sources": [
+          {
+            "name": "Veja",
+            "url": "https://veja.abril.com.br/mundo/trump-veta-projeto-de-lei-que-ampliaria-divulgacao-dos-arquivos-sobre-epstein/"
+          },
+          {
+            "name": "BBC Brasil",
+            "url": "https://www.bbc.com/portuguese/articles/cm0qjjn9l1nwo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "name": "DW Brasil",
+            "url": "https://www.dw.com/pt-br/trump-veta-lei-que-ampliaria-divulgação-dos-arquivos-de-epstein/a-80250446?maca=bra-rss-br-all-1030-rdf"
+          },
+          {
+            "name": "CartaCapital",
+            "url": "https://www.cartacapital.com.br/mundo/trump-veta-lei-de-transparencia-dos-arquivos-epstein/"
+          },
+          {
+            "name": "G1",
+            "url": "https://g1.globo.com/mundo/noticia/2026/12/17/trump-veta-projeto-que-obriga-governo-a-divulgar-mais-documentos-do-caso-epstein.ghtml"
+          }
+        ],
+        "updatedAt": "2026-12-17T12:08:46.000Z",
+        "imageUrl": "https://veja.abril.com.br/wp-content/uploads/2025/12/GettyImages-681946576.jpg.jpg"
+      },
+      {
+        "clusterId": "e8fc00010c47467c",
         "slug": "b969e481b9e9e339",
         "titulo": "Argentina entra em recessão técnica após queda de 1,6% no PIB",
         "resumo": "O Instituto Nacional de Estadística y Censos (Indec) registrou que o Produto Interno Bruto da Argentina diminuiu 1,6% no terceiro trimestre de 2026, consolidando a recessão técnica. Apenas seis dos 16 setores que compõem o PIB apresentaram crescimento, enquanto a maioria registrou retração. A queda coincide com aumento do desemprego, retração da indústria e comércio, e dificuldades para reativar a economia, apesar da inflação em queda e das contas públicas equilibradas.",
@@ -686,28 +657,8 @@
         "imageUrl": "https://www.cartacapital.com.br/wp-content/uploads/2026/02/000_98874T7.jpg"
       },
       {
-        "clusterId": "a36c52e6be68e44c",
-        "slug": "d297e221554fa2f6",
-        "titulo": "Por dentro da última capital do mundo que segue dividida por arames farpados e torres de vigilância",
-        "resumo": "Grande parte da destruição da guerra ainda é visível em Nicósia até hoje Alamy via BBC Momentos depois de passar pelas desgastadas muralhas venezianas da cidade de Nicósia, sigo por uma série de alambrados com arame farpado por uma \"terra de ninguém\". ✅ Siga o canal de notícias internacionais do g1 no WhatsApp Aqui, no posto de controle, sou subitamente rodeado por torres de vigilância e construções decadentes no centro da zona-tampão das Nações Unidas, uma cicatriz geopolítica que atravessa diretamente a capital do Chipre. Um guarda dentro de uma tenda portátil observa os nossos passaportes…",
-        "porQueImporta": "",
-        "category": "mundo",
-        "sources": [
-          {
-            "name": "G1",
-            "url": "https://g1.globo.com/mundo/noticia/2026/12/17/por-dentro-da-ultima-capital-do-mundo-que-segue-dividida-por-arames-farpados-e-torres-de-vigilancia.ghtml"
-          },
-          {
-            "name": "BBC Brasil",
-            "url": "https://www.bbc.com/portuguese/articles/cq7823rny4jlo?at_medium=RSS&at_campaign=rss"
-          }
-        ],
-        "updatedAt": "2026-12-17T04:00:01.000Z",
-        "imageUrl": "https://s2-g1.glbimg.com/oD6m_csynnEEKytbV-4z7SEQyUI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/9/q/wYdyo8SyqcHJCiFAaIyQ/a2a78640-f7c2-11f1-a177-cdd300155b36.jpg-1-.webp"
-      },
-      {
-        "clusterId": "acacddce995f485a",
-        "slug": "0f3e3aa0e2949c02",
+        "clusterId": "dfcf8fa1a5ac68fa",
+        "slug": "470a80f5d25623b7",
         "titulo": "Coreia do Norte dispara mísseis balísticos pela 3ª vez em uma semana, diz Coreia do Sul",
         "resumo": "Presidente da Coreia do Norte, Kim Jong-un, visita instalação de enriquecimento de urânio e pesquisa nuclear em imagem publicada pela mídia norte-coreana em 26 de novembro de 2026. KCNA via REUTERS A Coreia do Norte lançou vários projéteis nesta quarta-feira (16), incluindo mísseis balísticos de curto alcance, informou o Exército da Coreia do Sul. Esta é a terceira vez em um intervalo de uma semana que o incidente se repete. ✅ Siga o canal de notícias internacionais do g1 no WhatsApp Os militares sul-coreanos detectaram o lançamento de \"vários projéteis, incluindo mísseis balísticos de curto…",
         "porQueImporta": "",
@@ -718,52 +669,96 @@
             "url": "https://www.bbc.com/portuguese/watch/cv62pp4prj40o?at_medium=RSS&at_campaign=rss"
           },
           {
+            "name": "CNN Brasil",
+            "url": "https://www.cnnbrasil.com.br/internacional/kim-jong-un-pede-ampliacao-da-producao-de-armas-na-coreia-do-norte/"
+          },
+          {
             "name": "G1",
             "url": "https://g1.globo.com/mundo/noticia/2026/12/16/coreia-do-norte-dispara-misseis-balisticos-3a-vez-em-uma-semana.ghtml"
           }
         ],
-        "updatedAt": "2026-12-17T01:24:04.000Z",
+        "updatedAt": "2026-12-17T10:18:21.000Z",
         "imageUrl": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5378/live/d74f8e90-f9b8-11f1-857b-116d6e26972c.png"
       },
       {
-        "clusterId": "1390cba7e25e0112",
-        "slug": "8305eef38ca27d20",
-        "titulo": "Zelensky propõe trégua natalina como passo para paz e diz que renunciará se a guerra terminar",
-        "resumo": "O presidente ucraniano Volodymyr Zelensky afirmou que um cessar‑fogo durante as festas de Natal e Ano Novo pode servir como base para negociações de paz com Vladimir Putin. Ele acrescentou que, caso a Rússia encerrasse o conflito, estaria disposto a renunciar ao cargo e não concorrer à reeleição. A declaração foi feita em meio à cúpula do G20, onde o tema da guerra na Ucrânia foi amplamente discutido, mas não mencionado na declaração final. Zelensky criticou a postura de Putin e acusou os EUA de apoiar o Kremlin politicamente.",
-        "porQueImporta": "A proposta de trégua e a disposição de Zelensky de renunciar refletem a urgência de buscar uma solução diplomática para o conflito ucraniano.",
+        "clusterId": "4bb8b26abfdb9cf4",
+        "slug": "b98ad8acb48ee9e0",
+        "titulo": "Israel aprova expansão de assentamentos na Cisjordânia, considerados ilegais pela comunidade internacional",
+        "resumo": "Vista aérea mostra assentamento israelense de Neve Daniel, na Cisjordânia Dedi Hayun/ Reuters O Conselho Superior de Planejamento de Israel aprovou, nesta quarta-feira (16), o avanço da construção de 3.104 casas na Cisjordânia ocupada, segundo a organização de monitoramento de assentamentos Peace Now. A medida deve provocar indignação internacional contra o governo do novo primeiro-ministro do país, Gadi Eisenkot. Por avançarem sobre terras palestinas, os assentamentos são considerados uma forma ilegal de Israel anexar territórios. O ministro da Defesa de Eisenkot, Avigdor Lieberman, ele…",
+        "porQueImporta": "",
         "category": "mundo",
         "sources": [
           {
             "name": "CNN Brasil",
-            "url": "https://www.cnnbrasil.com.br/internacional/lideres-europeus-saem-em-defesa-de-zelensky-apos-criticas-de-trump/"
+            "url": "https://www.cnnbrasil.com.br/internacional/governo-eisenkot-aprova-construir-mais-assentamentos-na-cisjordania-ocupada/"
           },
           {
             "name": "G1",
-            "url": "https://g1.globo.com/mundo/noticia/2026/12/15/a-reacao-de-trump-ao-discurso-de-putin-no-g20-e-as-criticas-de-lideres-europeus.ghtml"
+            "url": "https://g1.globo.com/mundo/noticia/2026/12/16/israel-aprova-expansao-de-assentamentos-na-cisjordania-considerados-ilegais-pela-comunidade-internacional.ghtml"
           }
         ],
-        "updatedAt": "2026-12-17T00:18:34.000Z",
-        "imageUrl": "https://s2-g1.glbimg.com/_KpU-PPn3LuwasKwFHw_1FX-Trw=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/s/k/Wupj77TCqsixBTgIIinA/design-sem-nome-2026-12-15t091708.343.jpg"
+        "updatedAt": "2026-12-17T12:04:06.000Z",
+        "imageUrl": "https://s2-g1.glbimg.com/45payQWUttP3EIz_x7uoS7TbHgk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/8/T/z7KiPATTqtd2KDfdG5sw/2025-09-11t103549z-578480156-rc2dk6ay341a-rtrmadp-3-israel-palestinians-netherlands-sanctions-1-.jpg"
       },
       {
-        "clusterId": "850f0af5e225c7f8",
-        "slug": "1eea80ab90b18a80",
-        "titulo": "Congresso argentino suspende eleições primárias em vitória para Milei",
-        "resumo": "O Congresso da Argentina aprovou, em 16 de abril de 2026, um projeto de lei que suspende as eleições primárias (PASO) previstas para 2027. A Câmara dos Deputados votou 139 a favor e 113 contra, enquanto o Senado já havia aprovado o texto em 26 de novembro, por 43 a 29. A medida é considerada uma vitória para o presidente Javier Milei e pode fortalecer suas perspectivas de reeleição em 2027.",
-        "porQueImporta": "A suspensão das primárias pode alterar o calendário eleitoral e favorecer a reeleição de Milei.",
+        "clusterId": "81ad6fa3c74d4194",
+        "slug": "b4f7261c058b5ccc",
+        "titulo": "Por que Londres conseguiu limpar seu maior rio e São Paulo ainda não fez isso com o Tietê",
+        "resumo": "A cidade de Pirapora do Bom Jesus, no interior de SP, sofre com a espuma produzida pelos poluentes que se acumulam no rio. RAFAEL PACHECO/PREFEITURA DE PIRAPORA DO BOM JESUS A cidade de São Paulo foi atingida por fortes chuvas nesta quarta-feira (16/12), que provocaram o transbordamento de rios, alagaram ruas e avenidas e levaram à interrupção do trânsito na Marginal Tietê, uma das principais vias expressas da capital paulista. Às 18h30, o congestionamento na cidade ultrapassava 1,2 mil quilômetros. A prefeitura chegou a suspender o rodízio de veículos. A Defesa Civil do Estado emitiu um…",
+        "porQueImporta": "",
+        "category": "mundo",
+        "sources": [
+          {
+            "name": "G1",
+            "url": "https://g1.globo.com/meio-ambiente/noticia/2026/12/17/por-que-londres-conseguiu-limpar-seu-maior-rio-e-sao-paulo-ainda-nao-fez-isso-com-o-tiete.ghtml"
+          },
+          {
+            "name": "BBC Brasil",
+            "url": "https://www.bbc.com/portuguese/articles/cqrmyr32w2p3o?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "updatedAt": "2026-12-17T11:32:49.000Z",
+        "imageUrl": "https://s2-g1.glbimg.com/H9Xa_wNHK25WqrDI8_5r0J3wwHI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/S/F/2lQdAYSQqVBe8ZPxZ9aQ/boneca.jpg"
+      },
+      {
+        "clusterId": "ca3f8ad88f25e03f",
+        "slug": "8968a8c9b6ea3e07",
+        "titulo": "Polícia recupera mais de R$ 1 bilhão em chips da Nvidia roubados na Califórnia",
+        "resumo": "A polícia da Califórnia recuperou uma carga de chips da Nvidia avaliada em cerca de US$ 200 milhões (aproximadamente R$ 1,1 bilhão) após perseguir um caminhão roubado em Los Angeles. O veículo foi interceptado em Ontario, e a carga foi encontrada em Fontana. Dois suspeitos foram detidos na operação.",
+        "porQueImporta": "A recuperação demonstra a eficácia das investigações de contrabando de tecnologia e destaca a importância de proteger ativos de alto valor nos EUA.",
         "category": "mundo",
         "sources": [
           {
             "name": "CNN Brasil",
-            "url": "https://www.cnnbrasil.com.br/internacional/em-vitoria-de-milei-congresso-da-argentina-suspende-eleicoes-primarias/"
+            "url": "https://www.cnnbrasil.com.br/internacional/secretario-de-trump-enfrenta-senado-dos-eua-em-meio-a-escandalo-da-nvidia/"
           },
           {
             "name": "G1",
-            "url": "https://g1.globo.com/mundo/noticia/2026/12/16/congresso-da-argentina-aprova-suspensao-das-eleicoes-primarias-em-vitoria-para-milei.ghtml"
+            "url": "https://g1.globo.com/mundo/noticia/2026/12/16/policia-recupera-r-11-bilhao-em-chips-da-nvidia-roubados-nos-eua.ghtml"
           }
         ],
-        "updatedAt": "2026-12-16T21:15:57.000Z",
-        "imageUrl": "https://s2-g1.glbimg.com/M44XAaVAfCk-p79hupjSqjuv-Nk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/d/0/yRg8tlS2OAntMosbipCg/2026-04-13t125046z-1549025287-rc22hkau7c3u-rtrmadp-3-argentina-inflation-poll.jpg"
+        "updatedAt": "2026-12-17T09:36:03.000Z",
+        "imageUrl": "https://s2-g1.glbimg.com/A0o_oHWYVEySBctf3GTLNeHAVRE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/6/H/cPA3cyQqyPX4ekaB1VGg/ap26336635089840.jpg"
+      },
+      {
+        "clusterId": "a50cdecf16cda958",
+        "slug": "aed59d8ab1b4344b",
+        "titulo": "Explosão em mina de carvão na Índia deixa 18 mortos",
+        "resumo": "Uma explosão na mina de carvão do leste da Índia resultou na morte de 18 trabalhadores, segundo autoridades. O acidente deixou pelo menos 50 mineiros presos no subsolo, exigindo operações de busca e salvamento. A tragédia pode ser a pior em uma mina de carvão do país nas últimas duas décadas. Famílias e multidões aguardam notícias sobre os desaparecidos.",
+        "porQueImporta": "O incidente destaca a grave situação de segurança nas minas de carvão indianas.",
+        "category": "mundo",
+        "sources": [
+          {
+            "name": "G1",
+            "url": "https://g1.globo.com/mundo/noticia/2026/12/17/sobe-para-33-mortes-explosao-mina-de-carvao-india.ghtml"
+          },
+          {
+            "name": "CNN Brasil",
+            "url": "https://www.cnnbrasil.com.br/internacional/numero-de-mortos-em-explosao-em-mina-de-carvao-na-india-sobe/"
+          }
+        ],
+        "updatedAt": "2026-12-17T09:26:37.000Z",
+        "imageUrl": "https://s2-g1.glbimg.com/9izedrM0I4k3J1HkZ4Hi6AnjbWY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/q/P/A6GEpcSG6TChqi1L1Iiw/2026-12-17t081705z-1582775108-rc2j9pagc209-rtrmadp-3-india-blast-mine.jpg"
       },
       {
         "clusterId": "fb16ec55579f93a5",
@@ -784,312 +779,281 @@
         ],
         "updatedAt": "2026-12-16T19:50:00.000Z",
         "imageUrl": "https://s2-g1.glbimg.com/fNwFulNsqcoRSw8tTdCyxGf5XF4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/A/y/Uur0SHTnyDmmo2VCgo7w/fotojet-2026-12-16t123944.835.jpg"
-      },
-      {
-        "clusterId": "9b33b6b69113a033",
-        "slug": "d2b0ff0d6e0c3270",
-        "titulo": "AfD anuncia criação de escritório de remigração na Saxônia-Anhalt",
-        "resumo": "O partido de extrema-direita Alternativa para a Alemanha (AfD) anunciou a criação de um escritório de remigração no estado da Saxônia-Anhalt, liderado pelo novo governador Ulrich Siegmund. O órgão terá como objetivo supervisionar a deportação em massa de estrangeiros e descendentes, focando na chamada \"imigração ilegal e descontrolada\". A iniciativa foi divulgada em seu primeiro discurso parlamentar após a vitória nas eleições estaduais.",
-        "porQueImporta": "A medida reflete a política de imigração mais rígida da AfD e pode afetar significativamente a situação de imigrantes e descendentes no estado.",
-        "category": "mundo",
-        "sources": [
-          {
-            "name": "DW Brasil",
-            "url": "https://www.dw.com/pt-br/afd-aprova-plano-de-desmonte-da-mídia-pública-alemã-na-saxônia-anhalt/a-80244188?maca=bra-rss-br-all-1030-rdf"
-          },
-          {
-            "name": "G1",
-            "url": "https://g1.globo.com/mundo/blog/sandra-cohen/post/2026/12/16/extrema-direita-alema-poe-a-remigracao-de-estrangeiros-em-marcha-na-saxonia-anhalt.ghtml"
-          }
-        ],
-        "updatedAt": "2026-12-16T18:35:00.000Z",
-        "imageUrl": "https://s2-g1.glbimg.com/2EHzoFNPmpxmNQfEw4nRTI5WKLo=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/w/O/Ba502ERBAFupNR0XcJJQ/2026-12-16t141353z-129745143-rc229panjuse-rtrmadp-3-germany-politics-saxony-anhalt-afd.jpg"
-      },
-      {
-        "clusterId": "a97859e92efdd755",
-        "slug": "d5e605f0a82f6c77",
-        "titulo": "Novo premiê de Israel promete combater a violência 'racista' contra os árabes israelenses",
-        "resumo": "Gadi Eisenkot participa de uma sessão parlamentar em Israel AP/Ohad Zwigenberg O novo primeiro-ministro de Israel, Gadi Eisenkot, prometeu nesta quarta-feira (16) combater a violência \"racista\" contra os cidadãos árabes após os incidentes registrados nas manifestações em apoio a seu antecessor, Benjamin Netanyahu. ✅ Siga o canal de notícias internacionais do g1 no WhatsApp Na terça-feira (15), em Jerusalém, assim como já havia acontecido no sábado em Tel Aviv, vários manifestantes cercaram e ameaçaram motoristas árabes israelenses aos gritos de \"morte aos árabes\". A polícia anunciou a…",
-        "porQueImporta": "",
-        "category": "mundo",
-        "sources": [
-          {
-            "name": "DW Brasil",
-            "url": "https://www.dw.com/pt-br/novo-governo-em-israel-rearranja-diplomacia-com-países-árabes/a-80244022?maca=bra-rss-br-all-1030-rdf"
-          },
-          {
-            "name": "G1",
-            "url": "https://g1.globo.com/mundo/noticia/2026/12/16/novo-premie-de-israel-promete-combater-a-violencia-racista-contra-os-arabes-israelenses.ghtml"
-          }
-        ],
-        "updatedAt": "2026-12-16T17:40:00.000Z",
-        "imageUrl": "https://s2-g1.glbimg.com/WOPogrj75k7oP3xauTXK0kXj1dk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/I/Y/zhz3KfTpqCvLcbN6O7uQ/ap26343396271613.jpg"
       }
     ],
     "tecnologia": [
       {
-        "clusterId": "c1fe1ab974e183bb",
-        "slug": "21f8134fc5fb6278",
-        "titulo": "Como hackers usam IA para roubar dados íntimos e extorquir vítimas",
-        "resumo": "Como hackers usam IA para roubar dados íntimos e extorquir vítimas Grupos hackers estão usando inteligência artificial para acelerar invasões, identificar informações sensíveis em grandes volumes de dados roubados e ampliar esquemas de extorsão. Uma investigação publicada pelo jornal The New York Times mostra como ferramentas como ChatGPT, Claude e DeepSeek reduziram as barreiras técnicas para realizar ataques e aumentaram o alcance das quadrilhas, que agora também miram hospitais pequenos, escolas e pessoas físicas. A tecnologia ajuda os criminosos a identificar vulnerabilidades em sistemas,…",
-        "porQueImporta": "",
-        "category": "tecnologia",
-        "sources": [
-          {
-            "name": "Olhar Digital",
-            "url": "https://olhardigital.com.br/2026/12/16/seguranca/hackers-usam-ia-para-encontrar-fotos-intimas-em-ataque-a-hospital-e-exigir-resgate/"
-          },
-          {
-            "name": "Canaltech",
-            "url": "https://canaltech.com.br/seguranca/como-hackers-usam-ia-para-roubar-dados-intimos-e-extorquir-vitimas/"
-          }
-        ],
-        "updatedAt": "2026-12-17T01:33:57.000Z",
-        "imageUrl": "https://tl.ctcdn.com.br/W5VKiTfEWiD37t7E3F9vgS5Rwrw=/1200x675/smart/filters:format(webp):quality(85)/51c43451-aea4-4840-8595-0878554d431a.jpeg"
-      },
-      {
-        "clusterId": "02c837800ac79646",
-        "slug": "147b379f0c3cc9e1",
-        "titulo": "Fim de uma era? XBOX pode se separar da Microsoft em 2027?",
-        "resumo": "Fim de uma era? XBOX pode se separar da Microsoft em 2027? Em um texto de previsão publicado nesta terça-feira (15), o chefe de análise de mercado da Alinea Analytics, Rhys Elliot, aposta que a Microsoft irá se separar do XBOX antes de 2027. Para ele, o processo de separação deve se iniciar no próximo ano, mas sua conclusão não deve acontecer antes de 2028. O analista acredita que nesse período \"a Microsoft vai parar de fingir que o XBOX é um negócio de consoles e começará a tratá-lo como aquilo que ele já é: uma publisher. E uma das boas, diga-se de passagem\". De acordo com ele, a divisão de…",
-        "porQueImporta": "",
-        "category": "tecnologia",
-        "sources": [
-          {
-            "name": "Veja",
-            "url": "https://veja.abril.com.br/tecnologia/entenda-previsao-de-analista-que-marca-para-2027-a-separacao-entre-xbox-e-microsoft/"
-          },
-          {
-            "name": "Canaltech",
-            "url": "https://canaltech.com.br/games/fim-de-uma-era-xbox-pode-se-separar-da-microsoft-em-2027/"
-          }
-        ],
-        "updatedAt": "2026-12-16T21:25:34.000Z",
-        "imageUrl": "https://veja.abril.com.br/wp-content/uploads/2026/12/GettyImages-2299273889.jpg"
-      },
-      {
-        "clusterId": "188e4bc20132c6d5",
-        "slug": "fd007523cd386af2",
-        "titulo": "Confira o Olhar Digital News na íntegra (16/12/2026)",
-        "resumo": "Confira as principais notícias do mundo da tecnologia e da ciência no programa Olhar Digital News de hoje! O post Confira o Olhar Digital News na íntegra (16/12/2026) apareceu primeiro em Olhar Digital.",
-        "porQueImporta": "",
-        "category": "tecnologia",
-        "sources": [
-          {
-            "name": "Olhar Digital",
-            "url": "https://olhardigital.com.br/2026/12/16/videos/confira-o-olhar-digital-news-na-integra-16-12-2026/"
-          }
-        ],
-        "updatedAt": "2026-12-17T02:32:55.000Z"
-      },
-      {
-        "clusterId": "046dad63610b0c1b",
-        "slug": "8e2434a7c5691c03",
-        "titulo": "Olhar do Amanhã: Brasil quer regular IA e treinar modelo nacional; é possível?",
-        "resumo": "Álvaro Machado Dias, colunista do Olhar Digital News, analisa os planos do Brasil para o futuro da IA O post Olhar do Amanhã: Brasil quer regular IA e treinar modelo nacional; é possível? apareceu primeiro em Olhar Digital.",
-        "porQueImporta": "",
-        "category": "tecnologia",
-        "sources": [
-          {
-            "name": "Olhar Digital",
-            "url": "https://olhardigital.com.br/2026/12/16/colunistas/olhar-do-amanha-brasil-quer-regular-ia-e-treinar-modelo-nacional-e-possivel/"
-          }
-        ],
-        "updatedAt": "2026-12-17T02:28:28.000Z"
-      },
-      {
-        "clusterId": "0f6dea2c1303e7d7",
-        "slug": "6611937da6525de0",
-        "titulo": "Resultado da Quina de hoje: veja números e ganhadores do concurso 7188 (quarta, 16/12)",
-        "resumo": "O sorteio de R$ 17,5 milhões do concurso 7188 é realizado em São Paulo. Além dos cinco números premiados, confira como resgatar seu prêmio O post Resultado da Quina de hoje: veja números e ganhadores do concurso 7188 (quarta, 16/12) apareceu primeiro em Olhar Digital.",
-        "porQueImporta": "",
-        "category": "tecnologia",
-        "sources": [
-          {
-            "name": "Olhar Digital",
-            "url": "https://olhardigital.com.br/2026/12/16/internet-e-redes-sociais/resultado-da-quina-de-hoje-veja-numeros-e-ganhadores-do-concurso-7188-quarta-16-12/"
-          }
-        ],
-        "updatedAt": "2026-12-16T23:40:00.000Z"
-      },
-      {
-        "clusterId": "2e25bd09677fb1b3",
-        "slug": "4e5957abd8e8cd10",
-        "titulo": "Resultado da Lotofácil de hoje: veja números e ganhadores do concurso 3856 (quarta, 16/12)",
-        "resumo": "O sorteio do concurso 3856 da Lotofácil acontece na noite desta quarta-feira (16), às 21h. O prêmio está estimado em R$ 2 milhões O post Resultado da Lotofácil de hoje: veja números e ganhadores do concurso 3856 (quarta, 16/12) apareceu primeiro em Olhar Digital.",
-        "porQueImporta": "",
-        "category": "tecnologia",
-        "sources": [
-          {
-            "name": "Olhar Digital",
-            "url": "https://olhardigital.com.br/2026/12/16/internet-e-redes-sociais/resultado-da-lotofacil-de-hoje-veja-numeros-e-ganhadores-do-concurso-3856-quarta-16-12/"
-          }
-        ],
-        "updatedAt": "2026-12-16T23:40:00.000Z"
-      },
-      {
-        "clusterId": "4f3e6ae8a8454be7",
-        "slug": "07c7f774ce34493e",
-        "titulo": "Bill Gates recomenda cinco livros para ler nas férias; veja a lista",
-        "resumo": "Lista inclui obras sobre o corpo humano, história e Steve Jobs, além de dois romances que ajudaram o bilionário a descansar das preocupações com IA O post Bill Gates recomenda cinco livros para ler nas férias; veja a lista apareceu primeiro em Olhar Digital.",
-        "porQueImporta": "",
-        "category": "tecnologia",
-        "sources": [
-          {
-            "name": "Olhar Digital",
-            "url": "https://olhardigital.com.br/2026/12/16/pro/bill-gates-recomenda-cinco-livros-para-ler-nas-ferias-veja-a-lista/"
-          }
-        ],
-        "updatedAt": "2026-12-16T23:26:31.000Z"
-      },
-      {
-        "clusterId": "d361776fda32cadc",
-        "slug": "a17676bd00a0888a",
-        "titulo": "Kevin Feige abre portas para retorno de James Gunn à Marvel após saída da DC",
-        "resumo": "Kevin Feige abre portas para retorno de James Gunn à Marvel após saída da DC James Gunn pode estar fora do comando do DC Studios, mas parece que o diretor não irá sofrer com a falta de emprego. Conhecido por comandar a saga dos Guardiões da Galáxia no MCU, Gunn recebeu sinal verde de Kevin Feige para um possível retorno. Questionado pelo New Rockstars sobre a dança das cadeiras na DC, que retirou Gunn e Peter Safran da presidência do estúdio e colocou Jeremy Latcham no lugar, o chefão do Marvel Studios comentou que “está empolgado para ver ótimos filmes”, independentemente de quem esteja na…",
+        "clusterId": "65fdb059c262961a",
+        "slug": "ccd56cef4b11dd76",
+        "titulo": "Google passa a exigir login após 3 páginas de busca no modo anônimo",
+        "resumo": "Google passa a exigir login após 3 páginas de busca no modo anônimo O Google começou a exigir que os usuários façam login em uma conta para acessar resultados de pesquisa a partir da quarta página. A restrição limita a navegação sem autenticação aos primeiros 30 links, distribuídos em três páginas com dez resultados cada. Ao tentar avançar, a plataforma mostra uma mensagem que solicita a identificação do usuário para liberar o restante da busca. A mudança foi identificada pelo portal Search Engine Roundtable e confirmada em testes do PCMag e do Canaltech. Nos testes do PCMag, o Google…",
         "porQueImporta": "",
         "category": "tecnologia",
         "sources": [
           {
             "name": "Canaltech",
-            "url": "https://canaltech.com.br/entretenimento/kevin-feige-abre-portas-para-retorno-de-james-gunn-a-marvel-apos-saida-da-dc/"
+            "url": "https://canaltech.com.br/apps/google-passa-a-exigir-login-apos-3-paginas-de-busca-no-modo-anonimo/"
           }
         ],
-        "updatedAt": "2026-12-16T23:03:00.000Z",
-        "imageUrl": "https://tl.ctcdn.com.br/Aslmp4ipJ0F1oragY9hrRGk9EWg=/1200x675/smart/filters:format(webp):quality(85)/de9cfda9-8121-4597-bcbd-0ac72704356f.jpg"
+        "updatedAt": "2026-12-17T12:30:45.000Z",
+        "imageUrl": "https://tl.ctcdn.com.br/wHS3Lw9nhshQMJqhYtvg0Ggc3tU=/1200x675/smart/filters:format(webp):quality(85)/473a6d1c-ab4f-408c-b83e-7128b3e08bd2.png"
+      },
+      {
+        "clusterId": "ee6fade57a655b84",
+        "slug": "f72c349471657bdc",
+        "titulo": "Ridge Racer 2 de fliperama chega aos consoles pela 1ª vez após 32 anos",
+        "resumo": "Ridge Racer 2 de fliperama chega aos consoles pela 1ª vez após 32 anos A Hamster Corporation anunciou que Arcade Archives 2: Ridge Racer 2 será lançado no PS5, XBOX Series e Nintendo Switch 2 nesta quinta-feira (17) e trará um marco histórico. O título chegou em 1994 exclusivamente aos fliperamas e estará disponível para consoles pela primeira vez desde então. Isso representa 32 anos nos quais a experiência original era inacessível ao público de forma oficial. É importante notar que o PSP teve um Ridge Racer 2 (2006) que, apesar de compartilhar o mesmo nome, era um jogo diferente (a versão…",
+        "porQueImporta": "",
+        "category": "tecnologia",
+        "sources": [
+          {
+            "name": "Canaltech",
+            "url": "https://canaltech.com.br/games/ridge-racer-2-de-fliperama-chega-aos-consoles-pela-1-vez-apos-32-anos/"
+          }
+        ],
+        "updatedAt": "2026-12-17T12:23:00.000Z",
+        "imageUrl": "https://tl.ctcdn.com.br/83oVuh76HM8T7o2r2dBTKP5F2A0=/1200x675/smart/filters:format(webp):quality(85)/6df3992c-a594-4500-a194-0dd6b66c0b41.jpg"
+      },
+      {
+        "clusterId": "fed6097b90bc1ea3",
+        "slug": "82d97a8f178c05b1",
+        "titulo": "Galaxy S27 Ultra pode ter módulo de câmeras ainda maior",
+        "resumo": "Galaxy S27 Ultra pode ter módulo de câmeras ainda maior O Galaxy S27 Ultra pode chegar com um módulo de câmeras ainda maior que o do seu antecessor. Novas informações divulgadas pelo leaker Ice Universe detalham as dimensões do próximo celular da Samsung, que deve ficar ligeiramente mais grosso na região das câmeras. Apesar disso, a mudança no visual pode ajudar a corrigir um problema de gerações anteriores: a instabilidade do celular quando apoiado sobre uma mesa. Isso porque o novo módulo deve ser disposto na horizontal, em vez de concentrado em um dos lados da traseira. Segundo o leaker, a…",
+        "porQueImporta": "",
+        "category": "tecnologia",
+        "sources": [
+          {
+            "name": "Canaltech",
+            "url": "https://canaltech.com.br/smartphone/galaxy-s27-ultra-pode-ter-modulo-de-cameras-ainda-maior/"
+          }
+        ],
+        "updatedAt": "2026-12-17T12:00:57.000Z",
+        "imageUrl": "https://tl.ctcdn.com.br/NNPvQBSZWZO_q7pnCQltCAQ7pd0=/1200x675/smart/filters:format(webp):quality(85)/9088f172-f0f2-42e5-96ce-af7bc6b1ed1f.png"
+      },
+      {
+        "clusterId": "93d8670248728431",
+        "slug": "ac12236caeb2039d",
+        "titulo": "\"Alexa com relógio\" começa a ser vendida no Brasil; veja preço da Echo Time",
+        "resumo": "\"Alexa com relógio\" começa a ser vendida no Brasil; veja preço da Echo Time A Amazon começou a vender oficialmente a Echo Time no Brasil na última quarta-feira (16). O dispositivo chega ao mercado nacional por R$ 1.499 e combina os tradicionais recursos das caixas de som com Alexa com novas funções voltadas para a rotina de sono. A Echo Time foi desenvolvida especialmente para ficar na mesa de cabeceira. Um dos seus diferenciais é a possibilidade de personalizar a aparência do relógio com centenas de mostradores, com diferentes estilos e opções de cores. Despertador inteligente com Alexa Um…",
+        "porQueImporta": "",
+        "category": "tecnologia",
+        "sources": [
+          {
+            "name": "Canaltech",
+            "url": "https://canaltech.com.br/smartphone/alexa-com-relogio-comeca-a-ser-vendida-no-brasil-veja-preco-da-echo-time/"
+          }
+        ],
+        "updatedAt": "2026-12-17T11:37:54.000Z",
+        "imageUrl": "https://tl.ctcdn.com.br/jD1SDhUpk2ZkJsUn8YpLSmAtQd4=/1200x675/smart/filters:format(webp):quality(85)/bfe2b3de-09eb-4cf1-83db-d31b012f7b46.png"
+      },
+      {
+        "clusterId": "3731e1832aa45439",
+        "slug": "33e2ef23eb6a9ad0",
+        "titulo": "Avião supersônico silencioso X-59, da NASA, completa seu 50º voo",
+        "resumo": "Após completar 50 voos, a missão Quesst vai medir o som do X-59 para apoiar novas regras de ruído em voos comerciais supersônicos O post Avião supersônico silencioso X-59, da NASA, completa seu 50º voo apareceu primeiro em Olhar Digital.",
+        "porQueImporta": "",
+        "category": "tecnologia",
+        "sources": [
+          {
+            "name": "Olhar Digital",
+            "url": "https://olhardigital.com.br/2026/12/17/carros-e-tecnologia/aviao-supersonico-silencioso-x-59-da-nasa-completa-seu-50o-voo/"
+          }
+        ],
+        "updatedAt": "2026-12-17T11:32:10.000Z"
+      },
+      {
+        "clusterId": "fb934345b9fa207b",
+        "slug": "8bb0c4180c590dde",
+        "titulo": "Jogos de hoje (17/12/26): onde assistir futebol ao vivo e horários das partidas",
+        "resumo": "Quer saber quem joga hoje? Confira horários e onde assistir ao vivo aos jogos de hoje (17/12/26) do futebol do Brasil e do mundo na TV e no streaming O post Jogos de hoje (17/12/26): onde assistir futebol ao vivo e horários das partidas apareceu primeiro em Olhar Digital.",
+        "porQueImporta": "",
+        "category": "tecnologia",
+        "sources": [
+          {
+            "name": "Olhar Digital",
+            "url": "https://olhardigital.com.br/2026/12/17/internet-e-redes-sociais/jogos-de-hoje-17-12-26-onde-assistir-futebol-ao-vivo-e-horarios-das-partidas/"
+          }
+        ],
+        "updatedAt": "2026-12-17T11:00:00.000Z"
+      },
+      {
+        "clusterId": "2889412d05952540",
+        "slug": "c418fdc22f95c99f",
+        "titulo": "Facebook e Instagram lançam funções para limitar tempo de uso de adolescentes após acordo judicial nos EUA",
+        "resumo": "Adolescente com o celular em mãos Divulgação Facebook e Instagram lançaram novos recursos para limitar o tempo que adolescentes passam nas plataformas. As medidas fazem parte de um acordo judicial firmado pela Meta, empresa controladora das duas redes sociais, para reforçar a proteção de menores de idade nos Estados Unidos. Como as telas têm impactos diferentes para meninos e meninas, segundo especialista Com as mudanças, usuários de 13 a 17 anos receberão notificações após 15 minutos de uso contínuo dos aplicativos. Também serão alertados quando o tempo diário de utilização atingir 60 e 90…",
+        "porQueImporta": "",
+        "category": "tecnologia",
+        "sources": [
+          {
+            "name": "G1",
+            "url": "https://g1.globo.com/tecnologia/noticia/2026/12/17/facebook-e-instagram-lancam-funcoes-para-limitar-tempo-de-uso-de-adolescentes-nos-eua.ghtml"
+          }
+        ],
+        "updatedAt": "2026-12-17T10:45:11.000Z",
+        "imageUrl": "https://s2-g1.glbimg.com/ffu1EwWcJ6skS_Y_mW4FUk5-Mno=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/8/Z/ISwY2KRVGdHAAlq1GAWg/sweetlouise-woman-3236059.jpg"
+      },
+      {
+        "clusterId": "7cdfb05668e774ad",
+        "slug": "c0971f36a437c204",
+        "titulo": "Tempestades avançam sobre Sul, MS e SP a partir desta sexta-feira",
+        "resumo": "Em situações mais favoráveis, as tempestades no Centro-Sul podem provocar granizo, microexplosões e até tornados entre sexta e domingo O post Tempestades avançam sobre Sul, MS e SP a partir desta sexta-feira apareceu primeiro em Olhar Digital.",
+        "porQueImporta": "",
+        "category": "tecnologia",
+        "sources": [
+          {
+            "name": "Olhar Digital",
+            "url": "https://olhardigital.com.br/2026/12/17/ciencia-e-espaco/tempestades-avancam-sobre-sul-ms-e-sp-a-partir-desta-sexta-feira/"
+          }
+        ],
+        "updatedAt": "2026-12-17T10:33:00.000Z"
       }
     ],
     "ciencia": [
       {
-        "clusterId": "66d515eda6ac70aa",
-        "slug": "43e839852e794fe3",
-        "titulo": "Primeiro panda adulto totalmente branco é avistado na natureza",
-        "resumo": "No Parque Nacional do Panda Gigante, na China, animal sem manchas pretas avistado em 2019 é o primeiro a chegar à vida adulta.",
+        "clusterId": "9cdf93d33a9d14db",
+        "slug": "cbeeefdbb7daac7f",
+        "titulo": "Machosfera: como funciona o mercado bilionário que promove ódio às mulheres",
+        "resumo": "Entenda como influenciadores se aproveitam de vulnerabilidades de homens jovens para lucrar.",
         "porQueImporta": "",
         "category": "ciencia",
         "sources": [
           {
             "name": "Super Interessante",
-            "url": "https://super.abril.com.br/ciencia/primeiro-panda-adulto-totalmente-branco-e-avistado-na-natureza/"
+            "url": "https://super.abril.com.br/sociedade/machosfera-como-funciona-o-mercado-bilionario-que-promove-o-odio-as-mulheres/"
           }
         ],
-        "updatedAt": "2026-12-16T22:00:42.000Z",
-        "imageUrl": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_panda-branco-adulto_site-CAPA.jpg"
+        "updatedAt": "2026-12-17T12:01:59.000Z",
+        "imageUrl": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_494_Machosfera.jpg"
       },
       {
-        "clusterId": "c73959ba2179e209",
-        "slug": "40b1038c63b9e45a",
-        "titulo": "COP31, energia limpa e clima extremo: os desafios do setor eletroenergético brasileiro para o próximo mandato presidencial",
-        "resumo": "Por Giovani T. T. Vieira, pós-doutorando na Escola Politécnica da USP, Walquiria N. Silva, pesquisadora do Instituto Tecnológico de Aeronáutica, Maurício B. C. Salles e José Roberto Cardoso, professores da Escola Politécnica da USP",
+        "clusterId": "ff2833c2c293e727",
+        "slug": "7285bdbae0b96d02",
+        "titulo": "José Manuel Santos: “O Brasil é um gigante não ‘pela própria natureza’, mas por dois tratados entre Portugal e Espanha”",
+        "resumo": "Em projeto com financiamento da FAPESP, o historiador busca em arquivos espanhóis as marcas da Espanha na formação brasileira",
+        "porQueImporta": "",
+        "category": "ciencia",
+        "sources": [
+          {
+            "name": "Pesquisa FAPESP",
+            "url": "https://revistapesquisa.fapesp.br/jose-manuel-santos-o-brasil-e-um-gigante-nao-pela-propria-natureza-mas-por-dois-tratados-com-a-espanha/"
+          }
+        ],
+        "updatedAt": "2026-12-17T11:57:43.000Z"
+      },
+      {
+        "clusterId": "55442d962d57dff8",
+        "slug": "8086a7e20228a542",
+        "titulo": "Perdas bilionárias do tabaco ilegal no Brasil",
+        "resumo": "Estima-se que o tráfico de cigarros paraguaios e a conversão de tabaco em vapes asiáticos tenham causado mais de R$90 bilhões de reais em prejuízos no país na última década. Esse montante impulsiona o crescimento do crime organizado e dificulta o controle do comércio ilícito. O estudo destaca a necessidade de políticas mais eficazes de fiscalização e combate ao contrabando.",
+        "porQueImporta": "O impacto econômico e social do tráfico de tabaco ilegal afeta a arrecadação pública e a segurança nacional.",
+        "category": "ciencia",
+        "sources": [
+          {
+            "name": "Jornal da USP",
+            "url": "https://jornal.usp.br/atualidades/dossie-cigarro/"
+          }
+        ],
+        "updatedAt": "2026-12-17T10:50:30.000Z",
+        "imageUrl": "https://jornal.usp.br/wp-content/uploads/2026/10/20261019_abredossiecigarro-1024x538.jpg"
+      },
+      {
+        "clusterId": "d986229e5b12ffb7",
+        "slug": "4a59271c5ad02e38",
+        "titulo": "Pluralidade, um substantivo que define o bairro da Liberdade",
+        "resumo": "Raquel Rolnik fala hoje (17) da exposição \"Liberdade: bairro plural\", em cartaz no Museu do Ipiranga (Museu Paulista da USP), aberta até 31 de janeiro de 2027 e com entrada franca",
         "porQueImporta": "",
         "category": "ciencia",
         "sources": [
           {
             "name": "Jornal da USP",
-            "url": "https://jornal.usp.br/artigos/cop31-energia-limpa-e-clima-extremo-os-desafios-do-setor-eletroenergetico-brasileiro-para-o-proximo-mandato-presidencial/"
+            "url": "https://jornal.usp.br/radio-usp/pluralidade-um-substantivo-que-define-o-bairro-da-liberdade/"
           }
         ],
-        "updatedAt": "2026-12-16T20:22:53.000Z",
-        "imageUrl": "https://jornal.usp.br/wp-content/uploads/2026/12/20261216_artigos-1024x538.jpg"
+        "updatedAt": "2026-12-17T10:13:13.000Z",
+        "imageUrl": "https://jornal.usp.br/wp-content/uploads/2023/03/pasta-dos-20230313_raquel--1024x1024.jpg"
       },
       {
-        "clusterId": "1d117a52d3bb8c42",
-        "slug": "582303099db25796",
-        "titulo": "Queda da vacinação e avanço do movimento antivacina elevam risco de propagação do sarampo",
-        "resumo": "Alerta da OPAS aponta risco muito alto de disseminação da doença na América do Sul",
-        "porQueImporta": "",
-        "category": "ciencia",
-        "sources": [
-          {
-            "name": "Jornal da USP",
-            "url": "https://jornal.usp.br/radio-usp/queda-da-vacinacao-e-avanco-do-movimento-antivacina-elevam-risco-de-propagacao-do-sarampo/"
-          }
-        ],
-        "updatedAt": "2026-12-16T20:17:32.000Z",
-        "imageUrl": "https://jornal.usp.br/wp-content/uploads/2019/08/20190829_00_sarampo2.jpg"
-      },
-      {
-        "clusterId": "424c3812c5e1277a",
-        "slug": "75fca5b3491576e8",
-        "titulo": "São Paulo está entre as melhores cidades do mundo, mas é marcada pela desigualdade socioespacial",
-        "resumo": "Na Zona Sul, moradores enfrentam dificuldades de mobilidade, acesso a serviços públicos e vulnerabilidade ambiental",
-        "porQueImporta": "",
-        "category": "ciencia",
-        "sources": [
-          {
-            "name": "Jornal da USP",
-            "url": "https://jornal.usp.br/radio-usp/sao-paulo-esta-entre-as-melhores-cidades-do-mundo-mas-e-marcada-pela-desigualdade-socioespacial/"
-          }
-        ],
-        "updatedAt": "2026-12-16T20:05:42.000Z",
-        "imageUrl": "https://jornal.usp.br/wp-content/uploads/20170427_00_paraisopolis.jpg"
-      },
-      {
-        "clusterId": "d84088577dd3dfdb",
-        "slug": "6782d2e42d47508c",
-        "titulo": "Ligia Osório Silva e os caminhos da propriedade da terra no Brasil",
-        "resumo": "Por Vagner Henrique Domingos, Marco Antonio Bertoldi e Julia Piconi, mestrandos na Faculdade de Filosofia, Letras e Ciência Humanas da USP",
-        "porQueImporta": "",
-        "category": "ciencia",
-        "sources": [
-          {
-            "name": "Jornal da USP",
-            "url": "https://jornal.usp.br/artigos/ligia-osorio-silva-e-os-caminhos-da-propriedade-da-terra-no-brasil/"
-          }
-        ],
-        "updatedAt": "2026-12-16T19:47:59.000Z",
-        "imageUrl": "https://jornal.usp.br/wp-content/uploads/2026/12/20261216_artigo-1024x537.jpg"
-      },
-      {
-        "clusterId": "677300c6fc3af55c",
-        "slug": "ffd72e0238b4412b",
-        "titulo": "Da memória do mundo ao mundo inexistente: novo livro de Boris Kossoy reúne reflexões e história da fotografia",
-        "resumo": "Cenários distantes, retratos de pessoas famosas, recordações de família, expressão artística; a fotografia capta modos de ver a realidade sobre as quais o professor da Escola de Comunicações e Artes da USP reflete em sua mais recente publicação",
-        "porQueImporta": "",
-        "category": "ciencia",
-        "sources": [
-          {
-            "name": "Jornal da USP",
-            "url": "https://jornal.usp.br/noticias/da-memoria-do-mundo-ao-mundo-inexistente-novo-livro-de-boris-kossoy-reune-reflexoes-e-historia-da-fotografia/"
-          }
-        ],
-        "updatedAt": "2026-12-16T19:41:02.000Z",
-        "imageUrl": "https://jornal.usp.br/wp-content/uploads/2026/12/20261216_mundo-portatil-destaque-1024x538.jpg"
-      },
-      {
-        "clusterId": "80d61c780150321d",
-        "slug": "b4c6c6c5865e619c",
-        "titulo": "A arte de orquestrar a inovação",
-        "resumo": "Por Marcelo Caldeira Pedroso, professor da Faculdade de Economia, Administração, Contabilidade e Atuária da USP",
-        "porQueImporta": "",
-        "category": "ciencia",
-        "sources": [
-          {
-            "name": "Jornal da USP",
-            "url": "https://jornal.usp.br/articulistas/marcelo-caldeira-pedroso/a-arte-de-orquestrar-a-inovacao/"
-          }
-        ],
-        "updatedAt": "2026-12-16T19:19:26.000Z",
-        "imageUrl": "https://jornal.usp.br/wp-content/uploads/2024/02/perfil_-articulistas_marcelocaldeira.jpg"
-      },
-      {
-        "clusterId": "dc21b47af0a1b1e8",
-        "slug": "0a8b26c7d8afe4a3",
-        "titulo": "A vez em que o Dr. Destino virou herói nas HQs",
-        "resumo": "O vilão do novo filme da Marvel já esteve do lado certo da briga",
+        "clusterId": "be281c32d261756d",
+        "slug": "963cc0d04650e8d9",
+        "titulo": "A psicologia por trás dos vídeos de espremer espinhas",
+        "resumo": "Você sente nojo ou prazer assistindo a esses vídeos? Segundo pesquisas, dá para ter os dois ao mesmo tempo.",
         "porQueImporta": "",
         "category": "ciencia",
         "sources": [
           {
             "name": "Super Interessante",
-            "url": "https://super.abril.com.br/mundo-estranho/a-vez-em-que-o-dr-destino-virou-heroi-nas-hqs/"
+            "url": "https://super.abril.com.br/comportamento/a-psicologia-por-tras-dos-videos-de-espremer-espinhas/"
           }
         ],
-        "updatedAt": "2026-12-16T19:00:31.000Z",
-        "imageUrl": "https://super.abril.com.br/wp-content/uploads/2026/12/ME_doutor-destino-heroi-hq_site-CAPA.jpg"
+        "updatedAt": "2026-12-17T10:00:38.000Z",
+        "imageUrl": "https://super.abril.com.br/wp-content/uploads/2026/12/video-espremer-espinhas-psicologia.jpg"
+      },
+      {
+        "clusterId": "d980c0a040c77e79",
+        "slug": "6fbaf77fdd92be50",
+        "titulo": "Da saúde pública às cidades: oito podcasts de 2026 para entender os desafios do Brasil",
+        "resumo": "Canabidiol na medicina ocular, gentrificação turística, combate à fome e saúde bucal estão entre os temas analisados por pesquisadores da USP. Ouça a seleção especial de 2026",
+        "porQueImporta": "",
+        "category": "ciencia",
+        "sources": [
+          {
+            "name": "Jornal da USP",
+            "url": "https://jornal.usp.br/atualidades/da-saude-publica-as-cidades-oito-podcasts-de-2026-para-entender-os-desafios-do-brasil/"
+          }
+        ],
+        "updatedAt": "2026-12-17T09:39:32.000Z",
+        "imageUrl": "https://jornal.usp.br/wp-content/uploads/2026/12/20261214_postpodcast-1024x538.jpg"
+      },
+      {
+        "clusterId": "0b3234a1e7433130",
+        "slug": "10fc30d4ce559905",
+        "titulo": "Espécie rara de rato consegue respirar através da pele, diz estudo",
+        "resumo": "Apesar de ser um mamífero, o rato-toupeira-pelado compartilha algumas características com os anfíbios. Entenda por quê.",
+        "porQueImporta": "",
+        "category": "ciencia",
+        "sources": [
+          {
+            "name": "Super Interessante",
+            "url": "https://super.abril.com.br/ciencia/especie-rara-de-rato-consegue-respirar-atraves-da-pele-diz-estudo/"
+          }
+        ],
+        "updatedAt": "2026-12-17T09:00:25.000Z",
+        "imageUrl": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_-rato-respira-pela-pele_site.jpg"
+      },
+      {
+        "clusterId": "7b474672c769c752",
+        "slug": "36bbb783d1afa4ed",
+        "titulo": "Viagem à Antártica mudou a forma de um médico pensar a velhice",
+        "resumo": "Em 2023, o médico Denilson Fomin fez uma viagem à Antártica. Tinha 57 anos e vivia um momento delicado. Sua mãe recebera o diagnóstico de câncer linfático e, depois de dez anos, seu relacionamento com o companheiro estava em crise. Para culminar, havia desentendimentos com a mãe de seus filhos, embora estivessem legalmente separados desde 2013. Na Passagem de Drake, uma extensa faixa de oceano entre a América do Sul e o continente antártico – conhecida pelas piores condições meteorológicas do planeta –, descobriu que fazia mais do que uma travessia geográfica ao avistar uma baleia jubarte e…",
+        "porQueImporta": "",
+        "category": "ciencia",
+        "sources": [
+          {
+            "name": "G1",
+            "url": "https://g1.globo.com/bemestar/blog/longevidade-modo-de-usar/post/2026/12/17/viagem-a-antartica-mudou-a-forma-de-um-medico-pensar-a-velhice.ghtml"
+          }
+        ],
+        "updatedAt": "2026-12-17T07:00:00.000Z",
+        "imageUrl": "https://s2-g1.glbimg.com/BgovZLb5Koi4TyWCW4rRDwCCQq4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/A/a/5fwDryTZqO3eX7ZpOOQw/denilsonfomin3horizontal.png"
       }
     ],
     "saude": [
+      {
+        "clusterId": "6c611d46d89618f1",
+        "slug": "5ffc40e4b0363ced",
+        "titulo": "Bem-Estar #381 - Propósito de vida: benefícios para o cérebro e para a longevidade",
+        "resumo": "Propósito de vida: benefícios para o cérebro e para a longevidade O que faz você querer levantar da cama todos os dias? A resposta pode ser trabalhar, cuidar de alguém, aprender, ensinar, participar de uma comunidade ou simplesmente ter um projeto que dê sentido à vida. Nas festas de fim de ano, a gente se reúne com a família e os amigos e existe a tradição de distribuir presentes. Hoje vamos falar de um presente que pode fazer diferença na nossa saúde: ter motivos para viver! Quais são as coisas que você gostaria de fazer, mas sempre deixou para depois? Não precisa ser uma grande missão. Às…",
+        "porQueImporta": "",
+        "category": "saude",
+        "sources": [
+          {
+            "name": "G1",
+            "url": "https://g1.globo.com/bemestar/podcast/noticia/2026/12/17/bem-estar-381-proposito-de-vida-beneficios-para-o-cerebro-e-para-a-longevidade.ghtml"
+          }
+        ],
+        "updatedAt": "2026-12-17T09:39:08.000Z",
+        "imageUrl": "https://s2-g1.glbimg.com/HHL05yzEHaC1di4rlruXwpDUQbg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2024/1/x/wJsKAlTgqj53gnrITItQ/captura-de-tela-2024-06-26-084704.png"
+      },
       {
         "clusterId": "f85b409f8ae14987",
         "slug": "a95dd6b8956acfdf",
@@ -1168,51 +1132,51 @@
     ],
     "esportes": [
       {
-        "clusterId": "e8c37af3b1b84559",
-        "slug": "1022d01aa9a31d22",
-        "titulo": "Jorginho do Flamengo recebe suspensão de quatro meses por doping",
-        "resumo": "O volante Jorginho foi suspenso pela Conmebol por quatro meses após testar positivo a um diurético no exame antidoping da semifinal da Libertadores. A punição impede seu retorno ao campo até 16 de abril, o que afeta a equipe em competições como a Supercopa e o Campeonato Carioca. A decisão pode ser recorrida pelo jogador e pela WADA.",
-        "porQueImporta": "A suspensão compromete a formação titular do Flamengo em várias competições importantes.",
+        "clusterId": "20901320ceadb00a",
+        "slug": "4c0fd5b672147a25",
+        "titulo": "Luka Doncic marca 42 pontos e quebra recordes dos Lakers",
+        "resumo": "O esloveno Luka Doncic marcou 42 pontos na vitória do Los Angeles Lakers sobre o Minnesota Timberwolves, 31 deles no primeiro quarto. Ele estabeleceu um novo recorde da franquia no primeiro período e superou a marca histórica de Kobe Bryant. Além disso, ultrapassou Shaquille O’Neal em outra lista de recordes dos Lakers. A performance foi decisiva para a vitória por 121 a 118.",
+        "porQueImporta": "Demonstrou a capacidade de Doncic de liderar o time em momentos críticos, reforçando seu status como estrela dominante da NBA.",
         "category": "esportes",
         "sources": [
           {
-            "name": "GE",
-            "url": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/16/jorginho-vai-desfalcar-o-flamengo-em-quantos-jogos-veja-calendario.ghtml"
-          },
-          {
-            "name": "Veja",
-            "url": "https://veja.abril.com.br/esporte/conmebol-suspende-jorginho-do-flamengo-por-quatro-meses-em-razao-de-doping/"
+            "name": "Metrópoles",
+            "url": "https://www.metropoles.com/esportes/doncic-brilha-pelo-lakers-e-bate-recordes-de-kobe-bryant-e-shaquille-oneal"
           },
           {
             "name": "CNN Brasil",
-            "url": "https://www.cnnbrasil.com.br/esportes/futebol/flamengo/flamengo-jorginho-e-punido-pela-conmebol-por-doping/"
+            "url": "https://www.cnnbrasil.com.br/esportes/basquete/doncic-faz-42-pontos-bate-recorde-de-kobe-e-lakers-vencem-timberwolves/"
+          },
+          {
+            "name": "GE",
+            "url": "https://ge.globo.com/basquete/nba/noticia/2026/12/17/luka-doncic-marca-31-pontos-no-primeiro-quarto-e-bate-recordes-de-kobe-e-shaq-nos-lakers.ghtml"
           }
         ],
-        "updatedAt": "2026-12-16T23:12:12.000Z",
-        "imageUrl": "https://s2-ge.glbimg.com/W3ZlxNqhbeIR-6Lkgff2Zmuf_KY=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/B/Y/QT2rmpSSWEmA3lU0rQrQ/agif26111821001416.jpg"
+        "updatedAt": "2026-12-17T11:56:52.000Z",
+        "imageUrl": "https://images.metroimg.com/2026/11/luka-doncic-nba-los-angeles-lakers.jpg"
       },
       {
-        "clusterId": "6856bee696c97ec7",
-        "slug": "bd85d2b0542c9004",
-        "titulo": "Sorteio da fase prévia da Libertadores: veja onde assistir ao vivo, potes e horário",
-        "resumo": "Conmebol divulga ranking, e Flamengo e Fluminense serão cabeças de chave na Libertadores A Conmebol vai sortear nesta quinta-feira, às 12h (de Brasília), os confrontos e o chaveamento da fase preliminar da Libertadores 2027. Athletico-PR e Santos são os representantes brasileiros na segunda fase e vão conhecer o caminho por vaga na fase de grupos. O ge acompanha o evento em tempo real. Surpresas de 2026 e rivais recentes: os possíveis adversários do Santos Athetico e Santos tentam quebrar escrita do Brasil na pré-Libertadores O Sportv e a ge tv transmitem ao vivo o sorteio da fase preliminar…",
+        "clusterId": "cc8427e944ac9922",
+        "slug": "726ee9f148ba64be",
+        "titulo": "Lewandowski se coloca à disposição para voltar ao Bayern: \"Por que eu não ajudaria?\"",
+        "resumo": "Robert Lewandowski anuncia saída do Barcelona: \"Sensação de missão cumprida\" Ídolo do Bayern de Munique, Robert Lewandowski se colocou à disposição para ajudar o clube alemão, que atravessa um momento de instabilidade na temporada. Atualmente no Chicago Fire, dos Estados Unidos, o atacante polonês de 38 anos comentou as especulações sobre um possível retorno à equipe que defendeu entre 2014 e 2022, mas reconheceu as dificuldades para concretizar a transferência. As declarações foram dadas durante a inauguração de um mural em sua homenagem, em Varsóvia, na Polônia, e repercutidas nesta…",
         "porQueImporta": "",
         "category": "esportes",
         "sources": [
           {
             "name": "Metrópoles",
-            "url": "https://www.metropoles.com/esportes/sorteio-da-pre-libertadores-de-2027-acontece-nesta-quinta-feira-17-12"
+            "url": "https://www.metropoles.com/esportes/lewandowski-oferece-ajuda-ao-bayern-de-munique-em-meio-a-crise-no-ataque"
           },
           {
             "name": "GE",
-            "url": "https://ge.globo.com/pr/futebol/libertadores/noticia/2026/12/17/sorteio-da-fase-previa-da-libertadores-veja-onde-assistir-ao-vivo-potes-e-horario.ghtml"
+            "url": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/17/lewandowski-se-coloca-a-disposicao-para-voltar-ao-bayern-em-meio-a-crise-por-que-eu-nao-ajudaria.ghtml"
           }
         ],
-        "updatedAt": "2026-12-17T05:00:16.000Z",
-        "imageUrl": "https://images.metroimg.com/866c696d-taca-copa-libertadores.jpg"
+        "updatedAt": "2026-12-17T12:22:29.000Z",
+        "imageUrl": "https://images.metroimg.com/2026/12/lewandowski-bayern-de-munique.jpg"
       },
       {
-        "clusterId": "9aedd5b4aa5bf3cb",
+        "clusterId": "dfd95fbd571483d2",
         "slug": "e3c218ceb36505d5",
         "titulo": "Treinador se despede de Gorila Albino: \"Dói demais saber que não vou mais te encontrar\"",
         "resumo": "O treinador Fabricio Pacholok, que participou da preparação de Josué Fabiano para campeonatos em 2026, publicou um texto de despedida ao fisiculturista. Gorila Albino, como era conhecido o atleta que competia na categoria Wheelchair, morreu nesta quarta-feira (16) aos 28 anos, duas semanas após ter sofrido um acidente vascular cerebral (AVC). — Hoje, com o coração apertado e uma tristeza imensa, escrevo esse texto de despedida do nosso querido Gorila Albino. Como era bom encontrar o Gorila nas competições, uma daquelas pessoas que nos faziam bem simplesmente por estar perto. Conheci o Gorila…",
@@ -1220,103 +1184,155 @@
         "category": "esportes",
         "sources": [
           {
-            "name": "CNN Brasil",
-            "url": "https://www.cnnbrasil.com.br/esportes/fisiculturismo/fisiculturista-gorila-albino-morre-aos-28-anos-apos-avc/"
+            "name": "Veja",
+            "url": "https://veja.abril.com.br/esporte/fisiculturista-brasileiro-gorila-albino-morre-aos-28-anos-apos-avc/"
           },
           {
             "name": "GE",
             "url": "https://ge.globo.com/fisiculturismo/noticia/2026/12/16/treinador-se-despede-de-gorila-albino-doi-demais-saber-que-nao-vou-mais-te-encontrar.ghtml"
           }
         ],
-        "updatedAt": "2026-12-17T01:20:42.000Z",
-        "imageUrl": "https://s2-ge.glbimg.com/FRfpCwoj2kkXuQbnMZqLptpZB58=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/2/V/xqkzLDRxC5EQLh7BnAOw/saveclip.app-968994924-18661346545047591-2412402221987945670-n.jpg"
+        "updatedAt": "2026-12-17T11:59:08.000Z",
+        "imageUrl": "https://veja.abril.com.br/wp-content/uploads/2026/12/gorila-albino.jpg"
       },
       {
-        "clusterId": "ac9d0651dc597127",
-        "slug": "1c2ae9beedcb1dac",
-        "titulo": "Resumo da Central: Guanaes no São Paulo, Atlético mira campeão mundial e Cebolinha disputado",
-        "resumo": "Central do Mercado: todas as novidades dos times de São Paulo Uma quarta-feira pra lá de movimentada na Central do Mercado, principalmente envolvendo treinadores. A começar pela oficialização por parte do São Paulo da contratação do técnico Rafael Guanaes, ex-Mirassol. O contrato, validado a partir do dia 1º de janeiro de 2027, será de dois anos. + Confira as últimas atualizações do vai e vem do mercado Ainda com relação aos treinadores, um nome ganha força para assumir o Botafogo, que disputará a Série B na próxima temporada: o uruguaio Paulo Pezzolano, ex-Internacional. Além disso, o clube…",
+        "clusterId": "6e6399266f8d4e12",
+        "slug": "b167e9fe33f9c09b",
+        "titulo": "WSL terá duas etapas da elite no Brasil pela primeira vez; veja o calendário completo de 2027",
+        "resumo": "Pela 1ª vez na história, Brasil terá duas etapas do Circuito Mundial de Surfe na mesma temporada O Brasil terá duas etapas do Circuito Mundial da WSL em 2027. Além da já tradicional Saquarema-RJ, a Praia de Maresias, em São Sebastião-SP, também será uma das paradas da próxima temporada do CT (Championship Tour). Esta será a primeira vez que o país receberá dois eventos da elite do surfe mundial no mesmo ano. Com a novidade, a WSL divulgou, nesta quarta-feira (16), o seu calendário oficial de 2027. O circuito terá um total de 13 etapas, começará no dia 25 de março, em Bells Beach, na…",
         "porQueImporta": "",
         "category": "esportes",
         "sources": [
-          {
-            "name": "GE",
-            "url": "https://ge.globo.com/pe/futebol/noticia/2026/12/16/resumo-da-central-guanaes-no-sao-paulo-atletico-mira-campeao-mundial-e-cebolinha-disputado.ghtml"
-          },
           {
             "name": "CNN Brasil",
-            "url": "https://www.cnnbrasil.com.br/esportes/futebol/sao-paulo/rafael-guanaes-assina-contrato-com-o-sao-paulo-e-aguarda-anuncio-oficial/"
+            "url": "https://www.cnnbrasil.com.br/esportes/surfe-brasil-tera-nova-etapa-do-circuito-mundial-em-2027/"
+          },
+          {
+            "name": "GE",
+            "url": "https://ge.globo.com/surfe/wsl/noticia/2026/12/16/wsl-tera-duas-etapas-da-elite-no-brasil-pela-primeira-vez-veja-o-calendario-completo-de-2027.ghtml"
           }
         ],
-        "updatedAt": "2026-12-16T23:00:39.000Z",
-        "imageUrl": "https://s2-ge.glbimg.com/D9Gcjy04gJZIag8wL86dKqPua0Y=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/R/J/fSIhSiTnmuBZPawXBL3A/agif25111922122085.jpg"
+        "updatedAt": "2026-12-17T11:39:10.000Z",
+        "imageUrl": "https://s2-ge.glbimg.com/ItcP5t_AJq2JR9LE4KpC6qUI2CM=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2025/z/J/5H0KXySnSF6164aWqBvQ/venue-24rio-diz-0113-thiago-diz.jpg"
       },
       {
-        "clusterId": "517d3338e1130681",
-        "slug": "6f4c53f5259a449b",
-        "titulo": "Dois mundiais em cinco meses: \"reserva de luxo\", Ferran Torres volta a brilhar em final",
-        "resumo": "Aos 43 min do 1º tempo - gol de dentro da área de Ferran Torres do PSG contra o Mamelodi Sundowns Entre Nova Jersey, nos Estados Unidos, e Al Rayyan, no Catar, Ferran Torres escreveu os capítulos mais importantes da carreira em um intervalo de cinco meses. Autor do gol que deu o bicampeonato da Copa do Mundo à Espanha, em julho, o atacante de 26 anos voltou a balançar as redes em uma decisão mundial na última quarta-feira, ao marcar um dos gols da vitória do PSG por 2 a 0 sobre o Mamelodi Sundowns, pela final da Copa Intercontinental. PSG domina Mamelodi do início ao fim e se sagra bicampeão…",
+        "clusterId": "5e0a5e6e9478b954",
+        "slug": "fe60be3b1702e7e9",
+        "titulo": "NBA encaminha expansão para Las Vegas e Seattle a partir de 2029",
+        "resumo": "San Antonio Spurs 111 x 106 Los Angeles Clippers | Melhores momentos | NBA 2026/27 A NBA está próxima de ampliar o número de franquias de 30 para 32, com a chegada de equipes a Las Vegas e Seattle a partir da temporada 2029/30. Segundo informações divulgadas nesta quarta-feira (16) pela 'ESPN' e confirmadas pela Associated Press, a liga avançou nas negociações com os grupos interessados nas duas cidades e deve iniciar as votações para aprovar a expansão na próxima semana. Em Las Vegas, a proposta escolhida é liderada por Nancy Walton Laurie, herdeira da família fundadora do Walmart, e seu…",
+        "porQueImporta": "",
+        "category": "esportes",
+        "sources": [
+          {
+            "name": "CNN Brasil",
+            "url": "https://www.cnnbrasil.com.br/esportes/basquete/nba-las-vegas-e-seattle-estao-perto-de-confirmar-novas-franquias/"
+          },
+          {
+            "name": "GE",
+            "url": "https://ge.globo.com/basquete/nba/noticia/2026/12/16/nba-encaminha-expansao-para-las-vegas-e-seattle-a-partir-de-2029.ghtml"
+          }
+        ],
+        "updatedAt": "2026-12-17T10:30:44.000Z",
+        "imageUrl": "https://s2-ge.glbimg.com/oNctJWM42qXV63eOXvBp6oKG7zQ=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/j/S/ZqjHGsQMyt0ECAmByNJQ/2026-11-29t203625z-127552062-mt1usatoday30475509-rtrmadp-3-nba-miami-heat-at-cleveland-cavaliers.jpg"
+      },
+      {
+        "clusterId": "c88b3c186e2f18f5",
+        "slug": "33e16ae286a3d8e6",
+        "titulo": "4 de Julho atrasa última parcela de salários de jogadores e comissão técnica da Série B do Piauiense",
+        "resumo": "2026 ainda não terminou para o 4 de Julho. O clube ainda acumula pendências salariais com jogadores e integrantes da comissão técnica que participaram do Campeonato Piauiense Série B deste ano. O Gavião havia estabelecido um acordo para realizar os pagamentos em três parcelas, mas somente as duas primeiras foram quitadas - o pacote que foi feito para a competição. O ge apurou que o valor da dívida geral está entre R$ 50 mil a R$ 60 mil. + 🔍 Adicione o ge nas suas fontes favoritas do Google + Veja mais informações do 4 de Julho Elenco do 4 de Julho na Série B do Campeonato Piauiense 2026…",
         "porQueImporta": "",
         "category": "esportes",
         "sources": [
           {
             "name": "GE",
-            "url": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/17/dois-mundiais-em-cinco-meses-reserva-de-luxo-ferran-torres-volta-a-brilhar-em-final.ghtml"
+            "url": "https://ge.globo.com/pi/futebol/times/4-de-julho/noticia/2026/12/17/4-de-julho-atrasa-ultima-parcela-de-salarios-de-jogadores-e-comissao-tecnica-da-serie-b-do-piauiense.ghtml"
           }
         ],
-        "updatedAt": "2026-12-17T04:00:00.000Z",
-        "imageUrl": "https://s2-ge.glbimg.com/Kcn1i1Xq6WBS-Xqie9ctW0R4W04=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/o/z/xniizeSiuKCMD7zYlCxQ/2026-12-16t164820z-434619273-up1emcg1aoj84-rtrmadp-3-soccer-intercontinental-psg-mls.jpg"
+        "updatedAt": "2026-12-17T12:08:08.000Z",
+        "imageUrl": "https://s2-ge.glbimg.com/5oL-bI1jLcOT6sb6KAz3EqpY-X8=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/W/6/uSMFDLSXGe293EupBnPg/saveclip.app-821388677-17902164510578680-50345183685876235-n.jpg"
       },
       {
-        "clusterId": "9d0a3e9e5a6a5e2b",
-        "slug": "f04a4af3eafb470b",
-        "titulo": "Flamengo vai contratar substituto de Jorginho? Entenda cenário e veja as opções no elenco",
-        "resumo": "Eric Faria opina sobre o caso de doping do Jorginho Com a confirmação da punição de Jorginho, o Flamengo terá que incluir no planejamento da próxima temporada a ausência do jogador nos primeiros quatro meses de 2027. O técnico Joaquín Papa chega ao Rio de Janeiro nesta quinta-feira e já começará a estudar as possibilidades para o elenco. Quem pode ganhar mais oportunidades é Lucas Paquetá. + Satisfeito com o elenco, Flamengo evita loucuras e planeja a janela de olho em oportunidades de mercado Contratação mais cara da história do clube, com um investimento de R$ 315,6 milhões (somando compra…",
+        "clusterId": "3463d0fa42408d00",
+        "slug": "61626b29517b0d58",
+        "titulo": "Copa do Brasil reduz em 80% emissões estimadas de gás carbônico das viagens",
+        "resumo": "A regionalização do sorteio da primeira fase da Copa do Brasil de 2027 reduziu em cerca de 80% as emissões estimadas de gás carbônico das viagens das delegações: de 240 para 50 toneladas. A mudança também evita 1,3 mil embarques em aviões e economiza 1 milhão de quilômetros percorridos. Dos 20 confrontos, 17 terão deslocamentos de ônibus. + Confira a tabela da Copa do Brasil 2027 Taça da Copa do Brasil Divulgação/CBF A Copa do Brasil do ano que vem terá uma primeira fase com impacto ambiental significativamente menor em relação ao modelo adotado até o ano passado. A mudança no critério de…",
         "porQueImporta": "",
         "category": "esportes",
         "sources": [
           {
             "name": "GE",
-            "url": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/17/flamengo-vai-contratar-substituto-de-jorginho-entenda-cenario-e-veja-as-opcoes-no-elenco.ghtml"
+            "url": "https://ge.globo.com/rj/futebol/noticia/2026/12/17/copa-do-brasil-reduz-em-80percent-emissoes-estimadas-de-gas-carbonico-das-viagens.ghtml"
           }
         ],
-        "updatedAt": "2026-12-17T04:00:00.000Z",
-        "imageUrl": "https://s2-ge.glbimg.com/RcU99sBMXuwd2IeoMNjQbLHJtCI=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/v/q/9Z4EfQSPmOAaMygP5Yvw/agif26112118134160.jpg"
+        "updatedAt": "2026-12-17T12:03:17.000Z",
+        "imageUrl": "https://s2-ge.glbimg.com/cu1Af3r-9HmfHyFhxj8WBxqxxvE=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/u/b/OQC2KXTVqY31VlVDdmdQ/dsc-07647-ea1cf8c14e.webp"
       },
       {
-        "clusterId": "8208560f476cd8f9",
-        "slug": "f271e783e162bc2f",
-        "titulo": "Manaus apresenta elenco jovem e mira retorno à final do Barezão e acesso à Série C em 2027",
-        "resumo": "O Manaus apresentou o elenco e a comissão técnica para a temporada 2027, nesta quarta-feira (16), no Da Vinci Hotel, em Manaus. Com 31 jogadores e média de idade de 24 anos, o Gavião Real aposta em um grupo mais jovem para voltar a conquistar títulos estaduais e buscar o acesso à Série C do Campeonato Brasileiro. Durante o evento, o clube também revelou os três modelos oficiais de uniformes para o próximo ano. O planejamento prevê a disputa do Campeonato Amazonense, da Copa do Brasil e da Série D do Brasileiro. A estreia será no Barezão, no dia 10 de janeiro, contra o Parintins. Apresentação…",
+        "clusterId": "7ac285cf208a4707",
+        "slug": "4191ef1106889aae",
+        "titulo": "Neto de Dener desponta na várzea de SP aos 16 anos e sonha com chance no futebol profissional",
+        "resumo": "Conheça Rafael Cavalcante, neto de Dener que sonha em manter legado do ex-craque Há sobrenomes que chegam ao futebol antes mesmo de seus donos. O de Rafael Augusto carrega uma história conhecida, de dribles desconcertantes, talento e irreverência. Ser neto de Dener, um dos jogadores mais habilidosos de uma geração de craques brasileiros, é conviver desde cedo com a lembrança de um futebol que deixou saudade. Mas, aos poucos, o garoto tenta trocar o peso da herança pela oportunidade de escrever a própria história. Rafael nasceu 16 anos após a morte do avô. Dener foi vítima de um acidente…",
         "porQueImporta": "",
         "category": "esportes",
         "sources": [
           {
             "name": "GE",
-            "url": "https://ge.globo.com/am/futebol/times/manaus/noticia/2026/12/17/manaus-apresenta-elenco-jovem-e-mira-retorno-a-final-do-barezao-e-acesso-a-serie-c-em-2027.ghtml"
+            "url": "https://ge.globo.com/sp/futebol/noticia/2026/12/17/neto-de-dener-desponta-na-varzea-de-sp-aos-16-anos-e-sonha-com-chance-no-futebol-profissional.ghtml"
           }
         ],
-        "updatedAt": "2026-12-17T03:40:29.000Z",
-        "imageUrl": "https://s2-ge.glbimg.com/8eqPVIVFGqfSlLtmJurl_J-UYtM=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/G/y/hErlBjQBuvqfB5ymZF1w/whatsapp-image-2026-12-16-at-19.14.14-1536x879.jpeg"
-      },
-      {
-        "clusterId": "884018b3680fe3ea",
-        "slug": "846cc4fc9e2f5244",
-        "titulo": "Cooper Flagg bate novo recorde na NBA após superar duas marcas de LeBron James",
-        "resumo": "Dallas Mavericks 122 x 129 San Antonio Spurs | Melhores momentos | NBA 2026/27 Cooper Flagg segue fazendo história na NBA. Dois dias depois de superar duas marcas de LeBron James, o jogador de 19 anos do Dallas Mavericks estabeleceu outro recorde nesta quarta-feira (16), durante o confronto contra o Brooklyn Nets. Ele se tornou o primeiro adolescente da história da liga a registrar pelo menos dez pontos, dez assistências e cinco rebotes em um único tempo de partida. Cooper Flagg quebra três recordes históricos na NBA em intervalo de três dias Reuters O feito aconteceu ainda no primeiro tempo…",
-        "porQueImporta": "",
-        "category": "esportes",
-        "sources": [
-          {
-            "name": "GE",
-            "url": "https://ge.globo.com/basquete/nba/noticia/2026/12/17/cooper-flagg-bate-novo-recorde-na-nba-apos-superar-duas-marcas-de-lebron-james.ghtml"
-          }
-        ],
-        "updatedAt": "2026-12-17T03:01:36.000Z",
-        "imageUrl": "https://s2-ge.glbimg.com/CeQbxwSGYMZq4Gfv1T_qqkOocl4=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/b/I/3E3PXJSr2K92DmFDYZUA/2026-12-17t012502z-1066551264-mt1usatoday30606593-rtrmadp-3-nba-dallas-mavericks-at-brooklyn-nets.jpg"
+        "updatedAt": "2026-12-17T12:00:28.000Z",
+        "imageUrl": "https://s2-ge.glbimg.com/g8l7TxIethm4I7KPX_o4_0Ndw8c=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2023/h/W/LaunuQQyAM4tUuSBDreQ/whatsapp-image-2023-07-20-at-18.10.20-1-.jpeg"
       }
     ],
     "entretenimento": [
+      {
+        "clusterId": "35dc215cc6551863",
+        "slug": "df5617530d22c52a",
+        "titulo": "A história de 'Flash', música que conquistou Nando Reis e ganhou 3 versões em menos de um ano",
+        "resumo": "“Flash”: a história da música que ganhou três versões e conquistou Nando Reis Três versões de uma mesma música lançadas em menos de um ano. Cada uma com uma levada (do sertanejo acústico ao piseiro). Mas todas ocupando boas posições nos rankings das plataformas digitais. E até conquistando artistas de outros gêneros musicais. \"Flash\" saiu da bolha mais popular e se tornou o atual \"hiperfoco\" de Nando Reis. Ícone do rock nacional e da MPB, o artista gravou um vídeo elogiando a terceira versão da faixa, com Zé Vaqueiro e a dupla Hugo e Guilherme. \"A melodia é bizarra, é louca. E divisão é…",
+        "porQueImporta": "",
+        "category": "entretenimento",
+        "sources": [
+          {
+            "name": "G1",
+            "url": "https://g1.globo.com/pop-arte/sertanejo/noticia/2026/12/17/a-historia-de-flash-musica-que-conquistou-nando-reis-e-ganhou-3-versoes-em-menos-de-um-ano.ghtml"
+          }
+        ],
+        "updatedAt": "2026-12-17T07:00:01.000Z",
+        "imageUrl": "https://s2-g1.glbimg.com/KFeRKJ6_7XfTvQB96XOExQd3BPo=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/X/2/kT7cLMTPuIHJZXC2n4Ew/novo-projeto-53-.jpg"
+      },
+      {
+        "clusterId": "2c4e672d811cd5a9",
+        "slug": "4a298792ca782038",
+        "titulo": "GTA 6: Justice revela bastidores de hits do jogo com SZA, Tame Impala e Djo",
+        "resumo": "Justice, dupla francesa de música eletrônica, compôs trilha sonora do GTA 6 Divulgação/Rockstar Após mais de 20 anos de carreira, foi com o GTA 6 que a dupla francesa Justice conseguiu seu primeiro grande hit: \"Flower in a Hurricane\", parceria com SZA, Tame Impala e King Gizzard and the Lizard Wizard. Feita para o jogo GTA 6, a música alcançou o topo das paradas globais no fim de novembro. \"Para nós é um pouco surreal. O sucesso da música parece estar dentro do jogo, não sentimos muito que está acontecendo de verdade\", contou Gaspard Augé, do Justice, ao g1. \"Não é que a gente não ligue para…",
+        "porQueImporta": "",
+        "category": "entretenimento",
+        "sources": [
+          {
+            "name": "G1",
+            "url": "https://g1.globo.com/pop-arte/musica/noticia/2026/12/17/gta-6-justice-revela-bastidores-de-hits-do-jogo-com-sza-tame-impala-e-djo.ghtml"
+          }
+        ],
+        "updatedAt": "2026-12-17T07:00:00.000Z",
+        "imageUrl": "https://s2-g1.glbimg.com/bj1P_XW4EC1q3WboePTjm5f3rJg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/k/N/12yKNMR7ydDBVPlnegeA/justice1.webp"
+      },
+      {
+        "clusterId": "3a1287c0106f03b9",
+        "slug": "c66637bd851e02d2",
+        "titulo": "Djavan vive ano consagrador na rota de turnê mundial que celebra os 50 anos de sucesso do artista",
+        "resumo": "Djavan compila as músicas mais famosas da carreira no show 'Djavanear 50 anos – Só sucessos' Pridia / Reprodução Facebook Djavan ♫ RETROSPECTIVA 2026 ♬ Djavan terá muito o que comemorar quando, no dia 31 de dezembro, subir em um dos palcos armados na Praia de Copacabana para animar a multidão que irá celebrar a chegada de 2027 na orla carioca. Atração pela primeira vez do já tradicional réveillon da cidade do Rio de Janeiro (RJ), o cantor teve um 2026 consagrador. Tudo por conta da turnê “Djavanear 50 anos – Só sucessos”, cujo show, aliás, será a base da primeira apresentação de Djavan no…",
+        "porQueImporta": "",
+        "category": "entretenimento",
+        "sources": [
+          {
+            "name": "G1",
+            "url": "https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2026/12/17/djavan-vive-ano-consagrador-na-rota-de-turne-mundial-que-celebra-os-50-anos-de-sucesso-do-artista.ghtml"
+          }
+        ],
+        "updatedAt": "2026-12-17T07:00:00.000Z",
+        "imageUrl": "https://s2-g1.glbimg.com/nnzbBchB5oL9wksVSdI2riN8gv8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/G/n/5vLVRURiStbg7PGBJ9zQ/djavan.jpg"
+      },
       {
         "clusterId": "ca41e4ca2bdad379",
         "slug": "5681227085eebc54",
@@ -1396,54 +1412,6 @@
         ],
         "updatedAt": "2026-12-16T17:36:35.000Z",
         "imageUrl": "https://s2-g1.glbimg.com/YfOdEuZYlcGRU84lJCx_m8PYNOs=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2024/W/O/j7IBT2TGAKcPBzu7E77Q/2024-07-28t072226z-485849276-rc2a39aucsy3-rtrmadp-3-olympics-2024-opening-ceremony.jpg"
-      },
-      {
-        "clusterId": "bf551f5fd4a0d6a2",
-        "slug": "386378667870291d",
-        "titulo": "Influenciadora do OnlyFans é condenada a 4 anos de prisão por usar apps de namoro para furtos nos EUA",
-        "resumo": "Influenciadora do OnlyFans é condenada a 4 anos de prisão por usar apps de namoro para furtos nos EUA LA County Sheriffs/Divulgação/Facebook A influenciadora do OnlyFans Adva Lavie, também conhecida como Mia Ventura, foi condenada a quatro anos de prisão após ser acusada de furtar homens e mulheres nos EUA usando aplicativos de relacionamento. Segundo a revista People, Adva Lavie, de 29 anos, não contestou as acusações. Mas, ainda em 2025, quando recebeu as primeiras acusações, afirmou que estava sendo \"alvo de uma conspiração poderosa\". Segundo informações do promotor público do Condado de…",
-        "porQueImporta": "",
-        "category": "entretenimento",
-        "sources": [
-          {
-            "name": "G1",
-            "url": "https://g1.globo.com/pop-arte/noticia/2026/12/16/influenciadora-do-onlyfans-e-condenada-a-4-anos-de-prisao-por-usar-apps-de-namoro-para-furtos-nos-eua.ghtml"
-          }
-        ],
-        "updatedAt": "2026-12-16T16:14:58.000Z",
-        "imageUrl": "https://s2-g1.glbimg.com/kCVjrhyAATxDUulRyhCEXiGCyZg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/E/M/IJs2EJSA2Ef5AlbUk7dA/mia-.jpg"
-      },
-      {
-        "clusterId": "be75e13f218ca3fa",
-        "slug": "364e94ca9cfc6002",
-        "titulo": "Lista dos dez melhores álbuns brasileiros de 2026",
-        "resumo": "O Blog do Mauro Ferreira publicou a retrospectiva de 2026, apresentando as capas dos dez melhores álbuns brasileiros do ano. A seleção destaca a subjetividade e a incompletude das listas, pois milhares de lançamentos são divulgados semanalmente nas plataformas de streaming. O blog ressalta que ninguém escuta todos os discos lançados, o que influencia a escolha dos títulos. A lista serve como referência para quem busca os destaques da cena musical brasileira em 2026.",
-        "porQueImporta": "Fornece uma visão consolidada dos álbuns mais relevantes do ano, ajudando consumidores e profissionais a identificar tendências e obras de destaque.",
-        "category": "entretenimento",
-        "sources": [
-          {
-            "name": "G1",
-            "url": "https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2026/12/16/os-grandes-albuns-brasileiros-de-2026.ghtml"
-          }
-        ],
-        "updatedAt": "2026-12-16T12:38:49.000Z",
-        "imageUrl": "https://s2-g1.glbimg.com/_Y10lKMnwjXJC0DN-jLJM51SAQU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/0/Q/aPnuBST3WhJfkJpsqitw/albuns2026.jpg"
-      },
-      {
-        "clusterId": "3ecab944dc3b4247",
-        "slug": "3cee6e26e8d5e9d7",
-        "titulo": "Simone revivifica \"Então é Natal\" em animação e evento com filarmônica na Bahia",
-        "resumo": "A cantora Simone reinterpreta a música \"Então é Natal\", versão brasileira de \"Happy Xmas (War is over)\", em um clipe animado com o projeto Mundo Bita. O vídeo foi exibido em evento com a Filarmônica da Bahia, onde Simone também se apresentou. A canção, lançada em 1995 no álbum \"25 de dezembro\", mantém forte presença na temporada natalina. A iniciativa reforça a tradição musical e a mensagem pacifista da obra.",
-        "porQueImporta": "A ação destaca a relevância cultural da música e a continuidade de sua mensagem de paz durante o período festivo.",
-        "category": "entretenimento",
-        "sources": [
-          {
-            "name": "G1",
-            "url": "https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2026/12/16/entao-e-natal-e-simone-revitaliza-a-cancao-em-animacao-com-mundo-bita-e-em-evento-com-filarmonica-na-bahia.ghtml"
-          }
-        ],
-        "updatedAt": "2026-12-16T09:27:04.000Z",
-        "imageUrl": "https://s2-g1.glbimg.com/L3y3tRXc69gLIu-9sl-I0-Sk4D0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/G/C/nnaRFrQLqI3KtxAb3SJQ/simone-dodo-villar.jpg"
       }
     ]
   }
