@@ -1,137 +1,73 @@
 {
-  "date": "2026-12-17",
-  "generatedAt": "2026-12-17T22:42:27.398Z",
+  "date": "2026-12-18",
+  "generatedAt": "2026-12-18T08:02:29.550Z",
   "home": [
     {
-      "clusterId": "1982e975082f2d38",
-      "slug": "68d9bf484efa0611",
-      "titulo": "TSE suspende diplomação de Deltan Dallagnol como senador",
-      "resumo": "O Tribunal Superior Eleitoral (TSE) suspendeu os efeitos da diplomação do senador eleito Deltan Dallagnol (Novo-PR) após o plenário formar maioria para rejeitar sua candidatura. A decisão foi tomada pelo ministro Floriano de Azevedo Marques, atendendo a pedido das coligações Paraná Para Todos e Federação Brasil da Esperança. Deltan foi diplomado pelo Tribunal Regional Eleitoral do Paraná na tarde de 17 de maio, mas a suspensão impede sua posse até o fim do julgamento sobre a inelegibilidade. O caso envolve divergências entre decisões de ministros do STF e do TSE sobre a legitimidade da candidatura.",
-      "porQueImporta": "A suspensão pode impedir que Deltan assuma o mandato de senador, afetando a composição da Câmara e a representação do Paraná.",
+      "clusterId": "d337c65ce7e9b668",
+      "slug": "e3b876891098bde4",
+      "titulo": "Comissão aprova orçamento de 2027 com recorde de emendas parlamentares",
+      "resumo": "A Comissão Mista de Orçamento aprovou o texto-base do orçamento de 2027, que prevê R$ 68,7 bilhões em emendas parlamentares, um aumento de 11,5% em relação ao ano anterior e 28% acima da proposta do governo. O relator, senador Eduardo Braga, também incluiu R$ 24,2 bilhões extras para promessas do presidente Lula. O orçamento, que totaliza R$ 7,5 trilhões, mantém gastos acima do limite fiscal de 1,8% e inclui R$ 57,4 bilhões em emendas individuais, de comissão e de bancada.",
+      "porQueImporta": "O aumento significativo nas emendas pode influenciar a distribuição de recursos entre os estados e impactar a execução de programas sociais.",
+      "category": "politica",
+      "sources": [
+        {
+          "name": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/orcamento-de-2027-preve-r-826-bi-em-juros-e-recorde-em-emendas/"
+        },
+        {
+          "name": "Poder360",
+          "url": "https://www.poder360.com.br/poder-congresso/congresso-aprova-orcamento-de-r-75-tri-com-recorde-de-emendas/"
+        },
+        {
+          "name": "CartaCapital",
+          "url": "https://www.cartacapital.com.br/politica/congresso-aprova-orcamento-de-2027-com-recorde-de-r-687-bilhoes-em-emendas/"
+        },
+        {
+          "name": "Veja",
+          "url": "https://veja.abril.com.br/economia/congresso-aprova-orcamento-de-2027-com-valor-recorde-de-r-687-bilhoes-em-emendas-parlamentares/"
+        },
+        {
+          "name": "G1",
+          "url": "https://g1.globo.com/politica/noticia/2026/12/17/congresso-aprova-orcamento-de-2027-com-recorde-de-r-687-bilhoes-em-emendas-e-recursos-sob-influencia-de-parlamentares.ghtml"
+        }
+      ],
+      "updatedAt": "2026-12-18T02:52:30.000Z",
+      "imageUrl": "https://www.cartacapital.com.br/wp-content/uploads/2026/12/55714836733_fcaebda4a7_k.jpg"
+    },
+    {
+      "clusterId": "9905b4bfcf52fdae",
+      "slug": "8603ef8ea07a7aca",
+      "titulo": "Congresso derruba veto de Lula sobre leis de incentivo ao emprego, reajustes salariais e repasses a municípios",
+      "resumo": "O Congresso Nacional aprovou a revogação de 19 vetos presidenciais, incluindo a flexibilização da CLT para contratação de jovens, a redução de alíquotas do FGTS e da contribuição previdenciária, o reajuste salarial acumulado de quase 26% para servidores do Judiciário e a liberação de repasses a municípios inadimplentes. A medida também permite que municípios de até 65 mil habitantes recebam recursos sem comprovar regularidade fiscal e retoma parcelas salariais do Judiciário entre 2027 e 2029. Os parlamentares mantiveram bloqueios a retroativos e a licença compensatória fora da votação.",
+      "porQueImporta": "Essas decisões ampliam incentivos ao emprego, ajustam remunerações públicas e flexibilizam o acesso a recursos municipais, impactando diretamente a economia e a administração pública.",
       "category": "politica",
       "sources": [
         {
           "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/politica/ministro-do-tse-suspende-diplomacao-de-deltan-apos-conflito-entre-decisoes/"
+          "url": "https://www.infomoney.com.br/politica/congresso-derruba-veto-a-lei-que-flexibiliza-clt-para-contratacao-de-jovens/"
         },
         {
-          "name": "Poder360",
-          "url": "https://www.poder360.com.br/poder-justica/tse-suspende-diplomacao-de-deltan-dallagnol-como-senador/"
+          "name": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/politica/congresso-derruba-veto-de-lula-sobre-lei-de-incentivo-ao-primeiro-emprego/"
         },
         {
           "name": "CartaCapital",
-          "url": "https://www.cartacapital.com.br/politica/tse-suspende-diplomacao-de-deltan-dallagnol-apos-maioria-contra-candidatura/"
-        },
-        {
-          "name": "Veja",
-          "url": "https://veja.abril.com.br/brasil/ministro-do-tse-suspende-efeitos-de-diplomacao-de-deltan-dallagnol/"
-        },
-        {
-          "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/politica/tse-suspende-diplomacao-de-deltan-dallagnol/"
+          "url": "https://www.cartacapital.com.br/politica/congresso-derruba-veto-de-lula-e-garante-novos-aumentos-salariais-a-servidores-do-judiciario/"
         },
         {
           "name": "G1",
-          "url": "https://g1.globo.com/politica/noticia/2026/12/17/tse-barra-diplomacao-de-deltan-dallagnol-apos-ministros-formarem-maioria-para-rejeitar-candidatura.ghtml"
-        },
-        {
-          "name": "BBC Brasil",
-          "url": "https://www.bbc.com/portuguese/articles/ckeq447389weo?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "updatedAt": "2026-12-17T21:56:38.000Z",
-      "imageUrl": "https://www.infomoney.com.br/wp-content/uploads/2026/10/deltan-dallagnol.jpg?fit=300%2C179&amp;quality=70&amp;strip=all"
-    },
-    {
-      "clusterId": "b06452b5cb85f60f",
-      "slug": "736a117d6220abe8",
-      "titulo": "FGTS reduz juros do Minha Casa, Minha Vida e aumenta teto de financiamento",
-      "resumo": "O Conselho Curador do FGTS aprovou a redução da taxa de juros dos financiamentos do programa Minha Casa, Minha Vida para 9% ao ano em famílias da faixa 3 e da modalidade Classe Média, e reduziu para 7,5% na faixa 3. Além disso, aumentou os limites de financiamento dos imóveis nas faixas 1 e 2, com reajuste médio de 7%. A medida visa ampliar o acesso à moradia para famílias com renda mensal de até R$ 11,6 mil.",
-      "porQueImporta": "A mudança facilita a compra de imóveis para famílias de baixa e média renda, ampliando o acesso à casa própria.",
-      "category": "geral",
-      "sources": [
-        {
-          "name": "Veja",
-          "url": "https://veja.abril.com.br/economia/governo-reduz-juros-do-minha-casa-minha-vida-e-eleva-teto-dos-imoveis/"
-        },
-        {
-          "name": "Poder360",
-          "url": "https://www.poder360.com.br/poder-economia/conselho-do-fgts-aprova-reducao-de-juros-no-minha-casa-minha-vida/"
-        },
-        {
-          "name": "G1",
-          "url": "https://g1.globo.com/economia/noticia/2026/12/17/conselho-do-fgts-reduz-juros-do-minha-casa-minha-vida-e-aumenta-teto-de-valor-para-imoveis.ghtml"
-        },
-        {
-          "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/fgts-reduz-juros-do-minha-casa-minha-vida-para-classe-media/"
+          "url": "https://g1.globo.com/politica/noticia/2026/12/17/congresso-derrubou-12-vetos-de-lula-incluindo-reajustes-para-o-poder-judiciario-e-regras-de-portes-de-armas-para-policiais.ghtml"
         },
         {
           "name": "Exame",
-          "url": "https://exame.com/economia/fgts-reduz-juros-do-minha-casa-minha-vida-para-classe-media/"
+          "url": "https://exame.com/brasil/congresso-derruba-vetos-de-lula-e-concede-reajustes-a-servidores-do-judiciario-do-tcu-e-do-mpu/"
         }
       ],
-      "updatedAt": "2026-12-17T21:13:56.000Z",
-      "imageUrl": "https://veja.abril.com.br/wp-content/uploads/2024/05/21995838-high.jpeg.jpg"
+      "updatedAt": "2026-12-18T00:58:12.000Z",
+      "imageUrl": "https://www.infomoney.com.br/wp-content/uploads/2026/12/55714648443_bf6344f81b_z.jpg?fit=300%2C200&amp;quality=70&amp;strip=all"
     },
     {
-      "clusterId": "053907022af65365",
-      "slug": "c6dc1794ae5ff2e4",
-      "titulo": "Congresso dos EUA derruba veto de Trump sobre divulgação de arquivos de Epstein",
-      "resumo": "O Senado aprovou a revogação do veto presidencial de Donald Trump com 98 votos a 1, permitindo que o governo divulgue mais documentos relacionados ao caso Jeffrey Epstein. A Câmara dos Representantes votou 415 a 5 para derrubar o veto. A decisão reflete a diminuição da influência republicana em Washington e garante maior transparência ao processo.",
-      "porQueImporta": "A abertura dos arquivos pode esclarecer investigações e proteger vítimas.",
-      "category": "mundo",
-      "sources": [
-        {
-          "name": "G1",
-          "url": "https://g1.globo.com/politica/noticia/2026/12/17/congresso-derruba-veto-que-permite-a-91percent-dos-municipios-receberem-emendas-mesmo-sem-prestar-contas.ghtml"
-        },
-        {
-          "name": "Poder360",
-          "url": "https://www.poder360.com.br/poder-internacional/congresso-dos-eua-derruba-veto-de-trump-sobre-arquivos-epstein/"
-        },
-        {
-          "name": "BBC Brasil",
-          "url": "https://www.bbc.com/portuguese/articles/cm0qjjn9l1nwo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "DW Brasil",
-          "url": "https://www.dw.com/pt-br/congresso-dos-eua-derruba-veto-de-trump-à-abertura-de-arquivos-epstein/a-80259746?maca=bra-rss-br-all-1030-rdf"
-        }
-      ],
-      "updatedAt": "2026-12-17T22:24:10.000Z",
-      "imageUrl": "https://s2-g1.glbimg.com/lvoWDbkP0gqyTpjG5We0BOVt1UY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/N/A/1G1AGKS460BpIlx8sygQ/vinicius-loures.jpg"
-    },
-    {
-      "clusterId": "df1b085d49c9940f",
-      "slug": "f0aa2b1f2c7e5ccc",
-      "titulo": "STF confirma Lei da Dosimetria e ministro Moraes reduz penas de 37 condenados pelo 8 de janeiro",
-      "resumo": "O Supremo Tribunal Federal reconheceu a constitucionalidade da Lei da Dosimetria, que flexibiliza o cálculo e cumprimento de penas por crimes contra o Estado Democrático de Direito. Em sessão plenária, o ministro Alexandre de Moraes reduziu as penas de 37 condenados pelos atos de 8 de janeiro, priorizando réus presos ou com penas menores. A decisão segue a validação da lei, que pode beneficiar até 455 condenados, incluindo o ex‑presidente Bolsonaro, mediante avaliação individual.",
-      "porQueImporta": "A aplicação da lei pode diminuir o tempo de prisão de dezenas de condenados e abre caminho para pedidos de redução de penas.",
-      "category": "politica",
-      "sources": [
-        {
-          "name": "Veja",
-          "url": "https://veja.abril.com.br/brasil/moraes-comeca-a-aplicar-lei-da-dosimetria-e-reduz-pena-de-mais-de-30-pessoas/"
-        },
-        {
-          "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/politica/moraes-reduz-penas-de-37-condenados-pelo-8-1-apos-stf-validar-dosimetria/"
-        },
-        {
-          "name": "G1",
-          "url": "https://g1.globo.com/politica/noticia/2026/12/17/apos-aval-a-lei-da-dosimetria-moraes-revisa-pena-de-37-condenados-pelo-8-de-janeiro.ghtml"
-        },
-        {
-          "name": "BBC Brasil",
-          "url": "https://www.bbc.com/portuguese/articles/c9kgmj5473dxo?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "updatedAt": "2026-12-17T21:02:03.000Z",
-      "imageUrl": "https://veja.abril.com.br/wp-content/uploads/2026/12/55714363363_a6ce2f4c02_k.jpg"
-    },
-    {
-      "clusterId": "bf06439746be005c",
+      "clusterId": "4ce16a22eed2e718",
       "slug": "e9da5beaf24bda33",
       "titulo": "Ministro Flávio Dino suspende diplomação de Deltan Dallagnol e pede explicações ao TRE-PR",
       "resumo": "O ministro do STF, Flávio Dino, suspendeu a diplomação de Deltan Dallagnol, eleito senador pelo Paraná, e determinou que o TRE-PR esclareça a entrega de um documento ao candidato em 24 horas. A medida vale até que o TSE julgue recursos sobre a inelegibilidade de Deltan, e não afeta a diplomação de outros senadores eleitos.",
@@ -140,70 +76,58 @@
       "sources": [
         {
           "name": "CartaCapital",
-          "url": "https://www.cartacapital.com.br/politica/dino-da-24-horas-para-tre-pr-explicar-diplomacao-de-deltan-dallagnol/"
+          "url": "https://www.cartacapital.com.br/justica/leia-a-decisao-de-fux-que-restabeleceu-diplomacao-de-deltan-dallagnol/"
+        },
+        {
+          "name": "Veja",
+          "url": "https://veja.abril.com.br/politica/fux-contraria-tse-e-restabelece-diplomacao-de-deltan-dallagnol/"
         },
         {
           "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/politica/dino-determina-que-tre-pr-explique-diplomacao-de-deltan-dallagnol/"
+          "url": "https://www.cnnbrasil.com.br/politica/fux-suspende-decisao-de-ministro-do-tse-e-restabelece-diplomacao-de-deltan/"
         },
         {
           "name": "G1",
-          "url": "https://g1.globo.com/politica/noticia/2026/12/17/dino-pede-que-tre-pr-explique-documento-entregue-a-dallagnol-apos-decisoes-sobre-diplomacao.ghtml"
-        }
-      ],
-      "updatedAt": "2026-12-17T22:24:50.000Z",
-      "imageUrl": "https://www.cartacapital.com.br/wp-content/uploads/2025/11/Min-Flavio-Dino-0.jpg"
-    },
-    {
-      "clusterId": "00ec926db310ecc5",
-      "slug": "4f8469f917ab5ca9",
-      "titulo": "Mpox: após uma semana, Ministério da Saúde anuncia distribuição de vacinas aos estados e pede mais 127 mil doses",
-      "resumo": "Adobe Stock O Ministério da Saúde anunciou nesta quinta-feira (17) que começará a distribuir, nesta sexta (18), as 25 mil novas doses da vacina contra a mpox recebidas pelo governo federal há uma semana. A pasta também formalizou um pedido de compra de outras 127 mil doses, com previsão de chegada ao Brasil a partir de janeiro. O anúncio ocorre um dia depois de o g1 mostrar que os imunizantes ainda não haviam sido enviados aos estados, apesar de terem sido recebidos pelo ministério em 10 de dezembro. Até então, a pasta não havia informado um prazo para a distribuição. Das 25 mil doses…",
-      "porQueImporta": "",
-      "category": "geral",
-      "sources": [
-        {
-          "name": "Metrópoles",
-          "url": "https://www.metropoles.com/brasil/mpox-governo-distribui-novas-doses-da-vacina-e-pede-mais-127-mil-unidades"
+          "url": "https://g1.globo.com/politica/noticia/2026/12/17/guerra-de-liminares-fux-suspende-decisao-do-tse-e-restabelece-diplomacao-de-deltan-dallagnol.ghtml"
         },
         {
-          "name": "G1",
-          "url": "https://g1.globo.com/saude/noticia/2026/12/17/mpox-apos-uma-semana-ministerio-da-saude-anuncia-distribuicao-de-vacinas-aos-estados-e-pede-mais-127-mil-doses.ghtml"
-        },
-        {
-          "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/saude/ministerio-da-saude-inicia-distribuicao-de-25-mil-novas-doses-contra-a-mpox/"
+          "name": "Exame",
+          "url": "https://exame.com/brasil/luiz-fux-cassa-decisao-do-tse-e-mantem-diplomacao-de-deltan-dallagnol/"
         }
       ],
-      "updatedAt": "2026-12-17T21:54:23.000Z",
-      "imageUrl": "https://images.metroimg.com/2026/02/pessoa-com-mpox-getty-images.jpg"
+      "updatedAt": "2026-12-18T00:45:38.000Z",
+      "imageUrl": "https://www.cartacapital.com.br/wp-content/uploads/2026/08/17002554866557d6fe3470a_1700255486_3x2_xl.jpg"
     },
     {
-      "clusterId": "416f68e76699ef07",
-      "slug": "521acc3189b495f3",
-      "titulo": "Decisão de Fux sobre diplomação de Deltan é novo episódio da guerra de decisões individuais entre ministros do STF; entenda",
-      "resumo": "Fux suspende decisão de Dino e libera diplomação de Deltan pela Justiça Eleitoral A guerra de decisões individuais sobre a diplomação do senador eleito pelo Paraná Deltan Dallagnol (Novo) pode levar o presidente do Supremo Tribunal Federal (STF), Edson Fachin, a ter que arbitrar a nova disputa entre as alas do tribunal. Os dois grupos apontam irregularidades nas liminares de Flávio Dino, que suspendeu a diplomação, e de Luiz Fux que garantiu que o senador eleito receba e o diploma e possa tomar posse. O regimento do Supremo não prevê que um ministro possa derrubar a decisão de um colega. 🔎Os…",
-      "porQueImporta": "",
-      "category": "politica",
+      "clusterId": "91096e2c7df04792",
+      "slug": "147022fbcbe3c3d0",
+      "titulo": "Senado aprova adiamento da cobrança de IBS e CBS sobre produtos do agro",
+      "resumo": "O Senado Federal aprovou projetos que permitem que produtores rurais e empresas que vendem produtos in natura, como grãos, gado, peixe e madeira, não paguem o Imposto sobre Bens e Serviços (IBS) e a Contribuição sobre Bens e Serviços (CBS) no momento da venda. O diferimento não altera a alíquota nem a base de cálculo dos tributos e não gera renúncia de receita. A escolha de adiamento pode ser indicada na nota fiscal pelo produtor ou empresa.",
+      "porQueImporta": "O adiamento facilita a gestão financeira dos produtores rurais, reduzindo a carga tributária imediata sobre suas vendas.",
+      "category": "economia",
       "sources": [
         {
           "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/politica/gilmar-pede-sessao-urgente-para-limitar-decisoes-individuais-no-stf/"
+          "url": "https://www.infomoney.com.br/politica/stf-forma-maioria-para-manter-inicio-da-reforma-tributaria-em-1o-de-janeiro/"
         },
         {
           "name": "CartaCapital",
-          "url": "https://www.cartacapital.com.br/justica/gilmar-mendes-reage-a-fux-e-propoe-veto-a-decisoes-individuais-contra-atos-de-outros-ministros/"
+          "url": "https://www.cartacapital.com.br/justica/stf-forma-maioria-para-rejeitar-adiamento-da-reforma-tributaria/"
+        },
+        {
+          "name": "Exame",
+          "url": "https://exame.com/esferabrasil/o-que-falta-ser-definido-para-a-reforma-tributaria/"
         },
         {
           "name": "G1",
-          "url": "https://g1.globo.com/politica/noticia/2026/12/17/guerra-de-liminares-no-stf-gilmar-mendes-pede-sessao-extraordinaria-para-discutir-regras-que-evitem-conflitos.ghtml"
+          "url": "https://g1.globo.com/politica/noticia/2026/12/17/reforma-tributaria-senado-aprova-mudancas-para-o-agro-e-reciclagem.ghtml"
         }
       ],
-      "updatedAt": "2026-12-17T21:30:19.000Z",
-      "imageUrl": "https://www.infomoney.com.br/wp-content/uploads/2026/12/supremo_tribunal_federal250620213561.jpg?fit=300%2C179&amp;quality=70&amp;strip=all"
+      "updatedAt": "2026-12-18T01:01:22.000Z",
+      "imageUrl": "https://www.infomoney.com.br/wp-content/uploads/2024/02/justica-stf.png?fit=300%2C179&amp;quality=70&amp;strip=all"
     },
     {
-      "clusterId": "69b2c41463b6e49d",
+      "clusterId": "e5d72acdefe8b48c",
       "slug": "3f107b74896c9f6e",
       "titulo": "Trump veta projeto de lei que ampliaria divulgação dos arquivos sobre Epstein",
       "resumo": "O presidente Donald Trump vetou, minutos antes de entrar em vigor, um projeto de lei aprovado com amplo apoio de democratas e republicanos que exigia a divulgação de milhões de documentos sobre Jeffrey Epstein. O veto foi motivado por alegações de que a divulgação prejudicaria vítimas e testemunhas. O Congresso pode anular o veto em votação na Câmara dos Deputados.",
@@ -211,142 +135,214 @@
       "category": "mundo",
       "sources": [
         {
-          "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/internacional/trump-diz-nao-ter-nada-a-esconder-apos-derrubada-de-veto-sobre-epstein/"
+          "name": "CartaCapital",
+          "url": "https://www.cartacapital.com.br/mundo/congresso-dos-eua-derruba-veto-de-trump-a-lei-que-exige-mais-transparencia-no-caso-epstein/"
+        },
+        {
+          "name": "BBC Brasil",
+          "url": "https://www.bbc.com/portuguese/articles/cm0qjjn9l1nwo?at_medium=RSS&at_campaign=rss"
         },
         {
           "name": "G1",
           "url": "https://g1.globo.com/mundo/noticia/2026/12/17/trump-minimiza-derrota-no-congresso-sobre-caso-epstein-e-diz-que-republicanos-tiveram-medo-de-apoiar-veto-nao-tenho-nada-a-esconder.ghtml"
         },
         {
-          "name": "CartaCapital",
-          "url": "https://www.cartacapital.com.br/mundo/camara-dos-eua-desafia-veto-de-trump-a-lei-sobre-transparencia-do-caso-epstein/"
+          "name": "DW Brasil",
+          "url": "https://www.dw.com/pt-br/congresso-dos-eua-derruba-veto-de-trump-à-abertura-de-arquivos-epstein/a-80259746?maca=bra-rss-br-all-1030-rdf"
         }
       ],
-      "updatedAt": "2026-12-17T20:44:20.000Z",
-      "imageUrl": "https://s2-g1.glbimg.com/_KpU-PPn3LuwasKwFHw_1FX-Trw=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/s/k/Wupj77TCqsixBTgIIinA/design-sem-nome-2026-12-15t091708.343.jpg"
+      "updatedAt": "2026-12-17T22:49:17.000Z",
+      "imageUrl": "https://www.cartacapital.com.br/wp-content/uploads/2026/05/AFP__20260520__B3J26BK__v1__MidRes__776499691.jpg"
     },
     {
-      "clusterId": "7f819dad6c728ed3",
-      "slug": "205161ff5f9dd87a",
-      "titulo": "Polícia recupera R$ 1,1 bilhão em chips da Nvidia roubados nos EUA",
-      "resumo": "O logotipo da Nvidia é exibido em um painel durante a conferência Nvidia. Mark Schiefelbein / AP A polícia da Califórnia, nos Estados Unidos, recuperou uma carga de chips da Nvidia avaliada em cerca de US$ 200 milhões (R$ 1,1 bilhão) após perseguir um caminhão roubado na região de Los Angeles. Duas pessoas foram presas, segundo as autoridades. ✅ Siga o canal de notícias internacionais do g1 no WhatsApp De acordo com a polícia da cidade de Fontana, onde a carga foi encontrada, um dos caminhões foi interceptado em uma rodovia na município de Ontario, na semana passada. 📟 A Nvidia é a principal…",
-      "porQueImporta": "",
-      "category": "mundo",
+      "clusterId": "83479159156dd7d6",
+      "slug": "dc79cecb76995625",
+      "titulo": "Leonardo Valverde é preso em Brasília como elo entre Ibaneis e Vorcaro",
+      "resumo": "O empresário Leonardo Nogueira Valverde de Morais se entregou à Polícia Federal em Brasília e foi preso na noite de quinta-feira. Ele é apontado como interlocutor do ex-governador do Distrito Federal, Ibaneis Rocha, nas relações com o ex-dono do Banco Master, Daniel Vorcaro. A prisão ocorreu no âmbito da operação Compliance Zero, com mandado de prisão preventiva autorizado pelo STF.",
+      "porQueImporta": "A prisão de Valverde reforça a investigação sobre possíveis ligações entre políticos e empresários no contexto da operação Compliance Zero.",
+      "category": "politica",
       "sources": [
         {
-          "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/economia/money/negocios/howard-lutnick-diz-que-ceo-da-nvidia-nao-deve-ser-indiciado/"
+          "name": "Poder360",
+          "url": "https://www.poder360.com.br/poder-justica/investigado-como-elo-entre-ibaneis-e-vorcaro-leo-valverde-e-preso/"
+        },
+        {
+          "name": "CartaCapital",
+          "url": "https://www.cartacapital.com.br/sociedade/pf-prende-leonardo-valverde-apontado-como-elo-entre-ibaneis-e-vorcaro/"
         },
         {
           "name": "G1",
-          "url": "https://g1.globo.com/mundo/noticia/2026/12/17/secretario-de-trump-diz-que-espia-chinesa-ex-amante-de-ceo-da-nvidia-sera-indiciada-em-breve.ghtml"
-        },
-        {
-          "name": "DW Brasil",
-          "url": "https://www.dw.com/pt-br/ceo-da-nvidia-admite-outros-casos-amorosos-com-estrangeiras/a-80242226?maca=bra-rss-br-all-1030-rdf"
+          "url": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/17/leonardo-valverde-investigado-como-elo-entre-ibaneis-e-vorcaro-e-detido.ghtml"
         }
       ],
-      "updatedAt": "2026-12-17T19:51:55.000Z",
-      "imageUrl": "https://s2-g1.glbimg.com/G5K1nZ5k6EzsibuYPgDK4-h85xY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/c/G/Zm8dCGRUGlsRggBr4S7Q/2026-11-10t025315z-781474958-rc2bkoaszbej-rtrmadp-3-nvidia-probe-ceo.jpg"
+      "updatedAt": "2026-12-18T07:46:23.000Z",
+      "imageUrl": "https://www.cartacapital.com.br/wp-content/uploads/2026/12/Leonardo-Valverde.jpg"
     },
     {
-      "clusterId": "4a7a6adff71971ec",
-      "slug": "326b663c88b38935",
-      "titulo": "Estreia de Vingadores: Doutor Destino chega ao Brasil",
-      "resumo": "O filme da Marvel, parte da saga do multiverso, estreou em cinemas brasileiros nesta quarta-feira, 16, após sessões de pré‑estreia. Fãs de super‑heróis formaram filas em shopping de Manaus e em salas de João Pessoa, Campina Grande, Guarabira, Remígio e Patos, demonstrando grande interesse. A produção reúne heróis de três universos diferentes, gerando expectativa entre os fãs apaixonados pelo gênero.",
-      "porQueImporta": "A estreia reflete a forte demanda por filmes de super‑heróis no Brasil e o impacto cultural da franquia Marvel.",
+      "clusterId": "82f9584e286f4538",
+      "slug": "d24663efdf295c12",
+      "titulo": "Endrick declara desejo de sair do Real Madrid",
+      "resumo": "O atacante brasileiro Endrick afirmou que quer deixar o Real Madrid na janela de janeiro, após a partida contra o Real Ávila na Copa do Rei. O clube considerou a declaração um “erro juvenil” e acredita que a vontade de sair diminuirá com mais oportunidades na equipe. Endrick destacou que quer ter minutos e jogar, mas deixou a decisão nas mãos da diretoria.",
+      "porQueImporta": "A declaração pode influenciar negociações futuras e a dinâmica de elenco do Real Madrid.",
+      "category": "esportes",
+      "sources": [
+        {
+          "name": "GE",
+          "url": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/18/real-madrid-minimiza-declaracao-de-endrick-e-classifica-atitude-como-erro-juvenil.ghtml"
+        },
+        {
+          "name": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/futebol-espanhol/endrick-dispara-sobre-momento-no-real-madrid-quero-sair/"
+        },
+        {
+          "name": "CartaCapital",
+          "url": "https://www.cartacapital.com.br/esporte/endrick-forca-saida-do-real-madrid-e-afronta-planos-de-mourinho-quero-ter-minutos/"
+        }
+      ],
+      "updatedAt": "2026-12-18T07:42:32.000Z",
+      "imageUrl": "https://s2-ge.glbimg.com/PLagXyNfuVuT2DKTpR1c3MFwkl0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/1/O/D3F1ohReAx6JRfIlBbyw/afp-20261014-d3bg94l-v1-highres-fbleurc1romarealmadrid.jpg"
+    },
+    {
+      "clusterId": "e59dfd035f2bb30b",
+      "slug": "a168733a121f5975",
+      "titulo": "Ubatuba celebra 2027 com pagode e fogos, enquanto Balneário Camboriú cancela show de Shakira",
+      "resumo": "Ubatuba realizará no dia 31 de dezembro, no Ubafest, um show gratuito de pagode com o grupo Pagode Preto no Branco e queima de fogos, com entrada livre e opções gastronômicas. O evento ocorrerá na Praça de Eventos, na Avenida Iperoig, das 17h às 2h da madrugada. Em Balneário Camboriú, a Prefeitura cancelou a apresentação de Shakira no Réveillon, alegando falta de aportes da empresa contratada e possíveis irregularidades contratuais que podem gerar prejuízo de até R$120 milhões.",
+      "porQueImporta": "Ilustra como cidades brasileiras planejam eventos de celebração de Ano Novo, mas também enfrentam desafios financeiros e de gestão em grandes shows.",
+      "category": "economia",
+      "sources": [
+        {
+          "name": "G1",
+          "url": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/18/ubatuba-tera-show-gratuito-de-pagode-e-queima-de-fogos-no-reveillon-veja-a-programacao.ghtml"
+        },
+        {
+          "name": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/pop/musica/show-de-shakira-no-reveillon-de-balneario-camboriu-e-cancelado-entenda/"
+        },
+        {
+          "name": "Exame",
+          "url": "https://exame.com/brasil/tce-apura-indicios-de-irregularidades-em-contrato-para-show-que-shakira-faria-no-reveillon-de-bc/"
+        }
+      ],
+      "updatedAt": "2026-12-18T07:30:00.000Z",
+      "imageUrl": "https://s2-g1.glbimg.com/KixB1jVcfDeOJyt8igKxMwzqu6s=/s.glbimg.com/jo/g1/f/original/2015/01/01/reveillon-ubatuba-03-foto-erick-nagata.jpg"
+    },
+    {
+      "clusterId": "253e2cbd809de92c",
+      "slug": "b78b1a92425eeb82",
+      "titulo": "STF encerra ano com guerra de liminares sobre Deltan Dallagnol",
+      "resumo": "O Supremo Tribunal Federal concluiu o ano com decisões conflitantes sobre a diplomação de Deltan Dallagnol, ex-procurador da Operação Lava Jato. O ministro Gilmar Mendes solicitou uma sessão extraordinária para discutir os limites da atuação individual na Corte, após divergências entre ministros. A cerimônia de diplomação foi suspensa e restabelecida em sequência de decisões do TSE e do STF.",
+      "porQueImporta": "A disputa demonstra a fragilidade das decisões judiciais e a necessidade de regras claras para evitar conflitos internos no STF.",
       "category": "geral",
       "sources": [
         {
-          "name": "Exame",
-          "url": "https://exame.com/pop/de-thor-a-wolverine-conheca-os-dubladores-brasileiros-de-vingadores-doutor-destino/"
+          "name": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/politica/stf-encerra-ano-judiciario-em-meio-a-nova-guerra-de-liminares/"
+        },
+        {
+          "name": "Poder360",
+          "url": "https://www.poder360.com.br/poder-justica/gilmar-pede-que-stf-debata-regras-para-evitar-decisoes-conflitantes/"
+        },
+        {
+          "name": "BBC Brasil",
+          "url": "https://www.bbc.com/portuguese/articles/ckeq447389weo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "updatedAt": "2026-12-18T06:30:48.000Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3613/live/f0a6c8c0-fa3c-11f1-9bf3-3358e77b22d3.png"
+    },
+    {
+      "clusterId": "e6cf201844c0f55b",
+      "slug": "79e489d18e6fc7f7",
+      "titulo": "Meta integra e expande o assistente de IA Muse em WhatsApp, Instagram e chamadas telefônicas",
+      "resumo": "A Meta lançou o Muse, um agente de inteligência artificial que agora pode conversar em português por voz em WhatsApp, Instagram e via chamadas telefônicas. O assistente oferece 19-20 vozes e permite interações em linguagem natural, além de transformar fotos em vídeos estilizados para Stories. A empresa também disponibilizou os modelos Muse Video 2 e Muse Image 2 para desenvolvedores e integrou-os a outros serviços. A inclusão do Muse nas plataformas gerou denúncia por falta de opção clara de recusa ou ocultação.",
+      "porQueImporta": "A expansão do Muse amplia a presença da IA da Meta nas principais redes sociais, impactando a experiência do usuário e levantando questões sobre privacidade e controle.",
+      "category": "tecnologia",
+      "sources": [
+        {
+          "name": "Olhar Digital",
+          "url": "https://olhardigital.com.br/2026/12/17/inteligencia-artificial/meta-e-denunciada-por-incluir-muse-no-whatsapp-e-instagram-sem-autorizacao/"
         },
         {
           "name": "Canaltech",
-          "url": "https://canaltech.com.br/entretenimento/vingadores-doutor-destino-estreia-com-a-pior-nota-da-historia-do-mcu/"
+          "url": "https://canaltech.com.br/inteligencia-artificial/nova-ia-da-meta-transforma-uma-foto-em-video-cinematografico-para-stories-do-instagram/"
         },
         {
           "name": "G1",
-          "url": "https://g1.globo.com/pop-arte/g1-ja-viu/noticia/2026/12/16/vingadores-doutor-destino-foca-em-fas-apaixonados-e-afasta-quem-esta-cansado-do-genero-g1-ja-viu.ghtml"
+          "url": "https://g1.globo.com/tecnologia/noticia/2026/12/16/muse-agente-de-ia-da-meta-ganha-voz-em-portugues-no-brasil.ghtml"
         }
       ],
-      "updatedAt": "2026-12-17T17:19:46.000Z",
-      "imageUrl": "https://tl.ctcdn.com.br/Wu-007iWLVZW4iyRFqaN30nntGU=/1200x675/smart/filters:format(webp):quality(85)/96a82d1b-ec43-4471-96c7-257771a62194.png"
+      "updatedAt": "2026-12-18T01:34:31.000Z",
+      "imageUrl": "https://tl.ctcdn.com.br/aumYfZU8NYuz83Rg6j-3kZqj-6o=/1200x675/smart/filters:format(webp):quality(85)/ef6bd46e-32b3-4deb-beeb-b5134ba4b0e1.png"
     }
   ],
   "categorias": {
     "politica": [
       {
-        "clusterId": "1982e975082f2d38",
-        "slug": "68d9bf484efa0611",
-        "titulo": "TSE suspende diplomação de Deltan Dallagnol como senador",
-        "resumo": "O Tribunal Superior Eleitoral (TSE) suspendeu os efeitos da diplomação do senador eleito Deltan Dallagnol (Novo-PR) após o plenário formar maioria para rejeitar sua candidatura. A decisão foi tomada pelo ministro Floriano de Azevedo Marques, atendendo a pedido das coligações Paraná Para Todos e Federação Brasil da Esperança. Deltan foi diplomado pelo Tribunal Regional Eleitoral do Paraná na tarde de 17 de maio, mas a suspensão impede sua posse até o fim do julgamento sobre a inelegibilidade. O caso envolve divergências entre decisões de ministros do STF e do TSE sobre a legitimidade da candidatura.",
-        "porQueImporta": "A suspensão pode impedir que Deltan assuma o mandato de senador, afetando a composição da Câmara e a representação do Paraná.",
+        "clusterId": "d337c65ce7e9b668",
+        "slug": "e3b876891098bde4",
+        "titulo": "Comissão aprova orçamento de 2027 com recorde de emendas parlamentares",
+        "resumo": "A Comissão Mista de Orçamento aprovou o texto-base do orçamento de 2027, que prevê R$ 68,7 bilhões em emendas parlamentares, um aumento de 11,5% em relação ao ano anterior e 28% acima da proposta do governo. O relator, senador Eduardo Braga, também incluiu R$ 24,2 bilhões extras para promessas do presidente Lula. O orçamento, que totaliza R$ 7,5 trilhões, mantém gastos acima do limite fiscal de 1,8% e inclui R$ 57,4 bilhões em emendas individuais, de comissão e de bancada.",
+        "porQueImporta": "O aumento significativo nas emendas pode influenciar a distribuição de recursos entre os estados e impactar a execução de programas sociais.",
+        "category": "politica",
+        "sources": [
+          {
+            "name": "CNN Brasil",
+            "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/orcamento-de-2027-preve-r-826-bi-em-juros-e-recorde-em-emendas/"
+          },
+          {
+            "name": "Poder360",
+            "url": "https://www.poder360.com.br/poder-congresso/congresso-aprova-orcamento-de-r-75-tri-com-recorde-de-emendas/"
+          },
+          {
+            "name": "CartaCapital",
+            "url": "https://www.cartacapital.com.br/politica/congresso-aprova-orcamento-de-2027-com-recorde-de-r-687-bilhoes-em-emendas/"
+          },
+          {
+            "name": "Veja",
+            "url": "https://veja.abril.com.br/economia/congresso-aprova-orcamento-de-2027-com-valor-recorde-de-r-687-bilhoes-em-emendas-parlamentares/"
+          },
+          {
+            "name": "G1",
+            "url": "https://g1.globo.com/politica/noticia/2026/12/17/congresso-aprova-orcamento-de-2027-com-recorde-de-r-687-bilhoes-em-emendas-e-recursos-sob-influencia-de-parlamentares.ghtml"
+          }
+        ],
+        "updatedAt": "2026-12-18T02:52:30.000Z",
+        "imageUrl": "https://www.cartacapital.com.br/wp-content/uploads/2026/12/55714836733_fcaebda4a7_k.jpg"
+      },
+      {
+        "clusterId": "9905b4bfcf52fdae",
+        "slug": "8603ef8ea07a7aca",
+        "titulo": "Congresso derruba veto de Lula sobre leis de incentivo ao emprego, reajustes salariais e repasses a municípios",
+        "resumo": "O Congresso Nacional aprovou a revogação de 19 vetos presidenciais, incluindo a flexibilização da CLT para contratação de jovens, a redução de alíquotas do FGTS e da contribuição previdenciária, o reajuste salarial acumulado de quase 26% para servidores do Judiciário e a liberação de repasses a municípios inadimplentes. A medida também permite que municípios de até 65 mil habitantes recebam recursos sem comprovar regularidade fiscal e retoma parcelas salariais do Judiciário entre 2027 e 2029. Os parlamentares mantiveram bloqueios a retroativos e a licença compensatória fora da votação.",
+        "porQueImporta": "Essas decisões ampliam incentivos ao emprego, ajustam remunerações públicas e flexibilizam o acesso a recursos municipais, impactando diretamente a economia e a administração pública.",
         "category": "politica",
         "sources": [
           {
             "name": "InfoMoney",
-            "url": "https://www.infomoney.com.br/politica/ministro-do-tse-suspende-diplomacao-de-deltan-apos-conflito-entre-decisoes/"
+            "url": "https://www.infomoney.com.br/politica/congresso-derruba-veto-a-lei-que-flexibiliza-clt-para-contratacao-de-jovens/"
           },
           {
-            "name": "Poder360",
-            "url": "https://www.poder360.com.br/poder-justica/tse-suspende-diplomacao-de-deltan-dallagnol-como-senador/"
+            "name": "CNN Brasil",
+            "url": "https://www.cnnbrasil.com.br/politica/congresso-derruba-veto-de-lula-sobre-lei-de-incentivo-ao-primeiro-emprego/"
           },
           {
             "name": "CartaCapital",
-            "url": "https://www.cartacapital.com.br/politica/tse-suspende-diplomacao-de-deltan-dallagnol-apos-maioria-contra-candidatura/"
-          },
-          {
-            "name": "Veja",
-            "url": "https://veja.abril.com.br/brasil/ministro-do-tse-suspende-efeitos-de-diplomacao-de-deltan-dallagnol/"
-          },
-          {
-            "name": "CNN Brasil",
-            "url": "https://www.cnnbrasil.com.br/politica/tse-suspende-diplomacao-de-deltan-dallagnol/"
+            "url": "https://www.cartacapital.com.br/politica/congresso-derruba-veto-de-lula-e-garante-novos-aumentos-salariais-a-servidores-do-judiciario/"
           },
           {
             "name": "G1",
-            "url": "https://g1.globo.com/politica/noticia/2026/12/17/tse-barra-diplomacao-de-deltan-dallagnol-apos-ministros-formarem-maioria-para-rejeitar-candidatura.ghtml"
+            "url": "https://g1.globo.com/politica/noticia/2026/12/17/congresso-derrubou-12-vetos-de-lula-incluindo-reajustes-para-o-poder-judiciario-e-regras-de-portes-de-armas-para-policiais.ghtml"
           },
           {
-            "name": "BBC Brasil",
-            "url": "https://www.bbc.com/portuguese/articles/ckeq447389weo?at_medium=RSS&at_campaign=rss"
+            "name": "Exame",
+            "url": "https://exame.com/brasil/congresso-derruba-vetos-de-lula-e-concede-reajustes-a-servidores-do-judiciario-do-tcu-e-do-mpu/"
           }
         ],
-        "updatedAt": "2026-12-17T21:56:38.000Z",
-        "imageUrl": "https://www.infomoney.com.br/wp-content/uploads/2026/10/deltan-dallagnol.jpg?fit=300%2C179&amp;quality=70&amp;strip=all"
+        "updatedAt": "2026-12-18T00:58:12.000Z",
+        "imageUrl": "https://www.infomoney.com.br/wp-content/uploads/2026/12/55714648443_bf6344f81b_z.jpg?fit=300%2C200&amp;quality=70&amp;strip=all"
       },
       {
-        "clusterId": "df1b085d49c9940f",
-        "slug": "f0aa2b1f2c7e5ccc",
-        "titulo": "STF confirma Lei da Dosimetria e ministro Moraes reduz penas de 37 condenados pelo 8 de janeiro",
-        "resumo": "O Supremo Tribunal Federal reconheceu a constitucionalidade da Lei da Dosimetria, que flexibiliza o cálculo e cumprimento de penas por crimes contra o Estado Democrático de Direito. Em sessão plenária, o ministro Alexandre de Moraes reduziu as penas de 37 condenados pelos atos de 8 de janeiro, priorizando réus presos ou com penas menores. A decisão segue a validação da lei, que pode beneficiar até 455 condenados, incluindo o ex‑presidente Bolsonaro, mediante avaliação individual.",
-        "porQueImporta": "A aplicação da lei pode diminuir o tempo de prisão de dezenas de condenados e abre caminho para pedidos de redução de penas.",
-        "category": "politica",
-        "sources": [
-          {
-            "name": "Veja",
-            "url": "https://veja.abril.com.br/brasil/moraes-comeca-a-aplicar-lei-da-dosimetria-e-reduz-pena-de-mais-de-30-pessoas/"
-          },
-          {
-            "name": "CNN Brasil",
-            "url": "https://www.cnnbrasil.com.br/politica/moraes-reduz-penas-de-37-condenados-pelo-8-1-apos-stf-validar-dosimetria/"
-          },
-          {
-            "name": "G1",
-            "url": "https://g1.globo.com/politica/noticia/2026/12/17/apos-aval-a-lei-da-dosimetria-moraes-revisa-pena-de-37-condenados-pelo-8-de-janeiro.ghtml"
-          },
-          {
-            "name": "BBC Brasil",
-            "url": "https://www.bbc.com/portuguese/articles/c9kgmj5473dxo?at_medium=RSS&at_campaign=rss"
-          }
-        ],
-        "updatedAt": "2026-12-17T21:02:03.000Z",
-        "imageUrl": "https://veja.abril.com.br/wp-content/uploads/2026/12/55714363363_a6ce2f4c02_k.jpg"
-      },
-      {
-        "clusterId": "bf06439746be005c",
+        "clusterId": "4ce16a22eed2e718",
         "slug": "e9da5beaf24bda33",
         "titulo": "Ministro Flávio Dino suspende diplomação de Deltan Dallagnol e pede explicações ao TRE-PR",
         "resumo": "O ministro do STF, Flávio Dino, suspendeu a diplomação de Deltan Dallagnol, eleito senador pelo Paraná, e determinou que o TRE-PR esclareça a entrega de um documento ao candidato em 24 horas. A medida vale até que o TSE julgue recursos sobre a inelegibilidade de Deltan, e não afeta a diplomação de outros senadores eleitos.",
@@ -355,50 +351,118 @@
         "sources": [
           {
             "name": "CartaCapital",
-            "url": "https://www.cartacapital.com.br/politica/dino-da-24-horas-para-tre-pr-explicar-diplomacao-de-deltan-dallagnol/"
+            "url": "https://www.cartacapital.com.br/justica/leia-a-decisao-de-fux-que-restabeleceu-diplomacao-de-deltan-dallagnol/"
+          },
+          {
+            "name": "Veja",
+            "url": "https://veja.abril.com.br/politica/fux-contraria-tse-e-restabelece-diplomacao-de-deltan-dallagnol/"
           },
           {
             "name": "CNN Brasil",
-            "url": "https://www.cnnbrasil.com.br/politica/dino-determina-que-tre-pr-explique-diplomacao-de-deltan-dallagnol/"
+            "url": "https://www.cnnbrasil.com.br/politica/fux-suspende-decisao-de-ministro-do-tse-e-restabelece-diplomacao-de-deltan/"
           },
           {
             "name": "G1",
-            "url": "https://g1.globo.com/politica/noticia/2026/12/17/dino-pede-que-tre-pr-explique-documento-entregue-a-dallagnol-apos-decisoes-sobre-diplomacao.ghtml"
+            "url": "https://g1.globo.com/politica/noticia/2026/12/17/guerra-de-liminares-fux-suspende-decisao-do-tse-e-restabelece-diplomacao-de-deltan-dallagnol.ghtml"
+          },
+          {
+            "name": "Exame",
+            "url": "https://exame.com/brasil/luiz-fux-cassa-decisao-do-tse-e-mantem-diplomacao-de-deltan-dallagnol/"
           }
         ],
-        "updatedAt": "2026-12-17T22:24:50.000Z",
-        "imageUrl": "https://www.cartacapital.com.br/wp-content/uploads/2025/11/Min-Flavio-Dino-0.jpg"
+        "updatedAt": "2026-12-18T00:45:38.000Z",
+        "imageUrl": "https://www.cartacapital.com.br/wp-content/uploads/2026/08/17002554866557d6fe3470a_1700255486_3x2_xl.jpg"
       },
       {
-        "clusterId": "416f68e76699ef07",
-        "slug": "521acc3189b495f3",
-        "titulo": "Decisão de Fux sobre diplomação de Deltan é novo episódio da guerra de decisões individuais entre ministros do STF; entenda",
-        "resumo": "Fux suspende decisão de Dino e libera diplomação de Deltan pela Justiça Eleitoral A guerra de decisões individuais sobre a diplomação do senador eleito pelo Paraná Deltan Dallagnol (Novo) pode levar o presidente do Supremo Tribunal Federal (STF), Edson Fachin, a ter que arbitrar a nova disputa entre as alas do tribunal. Os dois grupos apontam irregularidades nas liminares de Flávio Dino, que suspendeu a diplomação, e de Luiz Fux que garantiu que o senador eleito receba e o diploma e possa tomar posse. O regimento do Supremo não prevê que um ministro possa derrubar a decisão de um colega. 🔎Os…",
-        "porQueImporta": "",
+        "clusterId": "83479159156dd7d6",
+        "slug": "dc79cecb76995625",
+        "titulo": "Leonardo Valverde é preso em Brasília como elo entre Ibaneis e Vorcaro",
+        "resumo": "O empresário Leonardo Nogueira Valverde de Morais se entregou à Polícia Federal em Brasília e foi preso na noite de quinta-feira. Ele é apontado como interlocutor do ex-governador do Distrito Federal, Ibaneis Rocha, nas relações com o ex-dono do Banco Master, Daniel Vorcaro. A prisão ocorreu no âmbito da operação Compliance Zero, com mandado de prisão preventiva autorizado pelo STF.",
+        "porQueImporta": "A prisão de Valverde reforça a investigação sobre possíveis ligações entre políticos e empresários no contexto da operação Compliance Zero.",
         "category": "politica",
         "sources": [
           {
-            "name": "InfoMoney",
-            "url": "https://www.infomoney.com.br/politica/gilmar-pede-sessao-urgente-para-limitar-decisoes-individuais-no-stf/"
+            "name": "Poder360",
+            "url": "https://www.poder360.com.br/poder-justica/investigado-como-elo-entre-ibaneis-e-vorcaro-leo-valverde-e-preso/"
           },
           {
             "name": "CartaCapital",
-            "url": "https://www.cartacapital.com.br/justica/gilmar-mendes-reage-a-fux-e-propoe-veto-a-decisoes-individuais-contra-atos-de-outros-ministros/"
+            "url": "https://www.cartacapital.com.br/sociedade/pf-prende-leonardo-valverde-apontado-como-elo-entre-ibaneis-e-vorcaro/"
           },
           {
             "name": "G1",
-            "url": "https://g1.globo.com/politica/noticia/2026/12/17/guerra-de-liminares-no-stf-gilmar-mendes-pede-sessao-extraordinaria-para-discutir-regras-que-evitem-conflitos.ghtml"
+            "url": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/17/leonardo-valverde-investigado-como-elo-entre-ibaneis-e-vorcaro-e-detido.ghtml"
           }
         ],
-        "updatedAt": "2026-12-17T21:30:19.000Z",
-        "imageUrl": "https://www.infomoney.com.br/wp-content/uploads/2026/12/supremo_tribunal_federal250620213561.jpg?fit=300%2C179&amp;quality=70&amp;strip=all"
+        "updatedAt": "2026-12-18T07:46:23.000Z",
+        "imageUrl": "https://www.cartacapital.com.br/wp-content/uploads/2026/12/Leonardo-Valverde.jpg"
+      },
+      {
+        "clusterId": "98b7291148f03e99",
+        "slug": "52305bc01c6ad5d5",
+        "titulo": "Michelle apoia Rogério Marinho na disputa pela presidência do Senado",
+        "resumo": "Michelle Bolsonaro declarou apoio ao senador Rogério Marinho para a presidência do Senado, após ter sido pressionada por seu marido. A declaração veio depois de críticas de Flávio Bolsonaro à madrasta, que preferia Tereza Cristina. A decisão de Michelle foi vista como alinhamento com a liderança do partido. O apoio pode influenciar a escolha do novo presidente do Senado.",
+        "porQueImporta": "O posicionamento de Michelle pode afetar a dinâmica interna do partido e a composição do Senado.",
+        "category": "politica",
+        "sources": [
+          {
+            "name": "Metrópoles",
+            "url": "https://www.metropoles.com/blog-do-noblat/ricardo-noblat/michelle-prova-mais-uma-vez-que-nao-ha-liberdade-no-bolsonarismo"
+          },
+          {
+            "name": "Poder360",
+            "url": "https://www.poder360.com.br/poder-congresso/michelle-declara-apoio-a-marinho-na-disputa-pela-presidencia-do-senado/"
+          }
+        ],
+        "updatedAt": "2026-12-18T07:30:07.000Z",
+        "imageUrl": "https://images.metroimg.com/2026/12/noblat-thumbs-eleicoes-20261218-023526-0000.jpg"
+      },
+      {
+        "clusterId": "f9f9ef65f2d5938d",
+        "slug": "85277755753d39e8",
+        "titulo": "Defesas de Bolsonaro, Braga Netto e Anderson Torres pedem redução de pena com aplicação da Lei da Dosimetria",
+        "resumo": "O Supremo Tribunal Federal aprovou a Lei da Dosimetria, permitindo a revisão das penas dos condenados pela trama golpista. A defesa de Jair Bolsonaro solicitou a redução de sua pena de 27 anos e 3 meses para 22 anos, 1 mês e 10 dias. Walter Braga Netto pediu a diminuição de sua condenação de 27 anos para 14 anos e 1 mês, enquanto Anderson Torres buscou reduzir 24 anos para 13 anos, 1 mês e 10 dias.",
+        "porQueImporta": "A aplicação da Lei da Dosimetria pode alterar significativamente as sentenças de figuras centrais na investigação do golpe de 2022.",
+        "category": "politica",
+        "sources": [
+          {
+            "name": "Veja",
+            "url": "https://veja.abril.com.br/politica/por-que-bolsonaro-deve-ficar-no-fim-da-fila-dos-beneficiados-pela-lei-da-dosimetria/"
+          },
+          {
+            "name": "G1",
+            "url": "https://g1.globo.com/politica/noticia/2026/12/17/dosimetria-bolsonaro-e-aliados-pedem-reducao-de-pena-entenda-como-fica.ghtml"
+          }
+        ],
+        "updatedAt": "2026-12-18T00:27:45.000Z",
+        "imageUrl": "https://veja.abril.com.br/wp-content/uploads/2026/12/14092025-pzzb3235.jpg"
+      },
+      {
+        "clusterId": "b0bcb78daf15ce1f",
+        "slug": "89e3fe46cba87edf",
+        "titulo": "Erika Hilton deixa PSOL e se filia ao PT após reunião com Lula",
+        "resumo": "A deputada federal Erika Hilton, reeleita e ex-PSOL, anunciou em suas redes sociais que deixará o partido e se juntará ao PT depois de encontro com o presidente Lula no Palácio do Planalto. Ela agradeceu ao PSOL por mais de dez anos de trajetória e destacou que entra no PT bem preparada. A mudança foi divulgada em 17 de abril.",
+        "porQueImporta": "A transferência de uma parlamentar de destaque pode influenciar a composição e alianças no Congresso.",
+        "category": "politica",
+        "sources": [
+          {
+            "name": "CNN Brasil",
+            "url": "https://www.cnnbrasil.com.br/politica/erika-hilton-deixa-psol-e-anuncia-filiacao-ao-pt-apos-reuniao-com-lula/"
+          },
+          {
+            "name": "G1",
+            "url": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/17/erika-hilton-confirma-filiacao-ao-pt-apos-encontro-com-lula-o-futuro-e-nosso.ghtml"
+          }
+        ],
+        "updatedAt": "2026-12-17T23:22:19.000Z",
+        "imageUrl": "https://s2-g1.glbimg.com/EzIxz7HG85RJwmH_Bab9jz2Y9ck=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/z/y/vkm9LzRMKBetZgoXW7vw/lula-e-erika.jpeg"
       },
       {
         "clusterId": "7ace22164d3bd974",
         "slug": "36dd9c005fed651b",
-        "titulo": "STF tem 6 votos para aprovar proposta que barra votação de 'pautas-bomba' pelo Congresso",
-        "resumo": "Sessão do STF realizada em 10/12/2026 Luiz Silveira/STF O Supremo Tribunal Federal (STF) já tem seis votos votos para aprovar uma súmula vinculante com objetivo de combater as chamadas \"pautas-bomba\" no Congresso. A maioria da Corte votou nesse sentido, mas para a orientação passar a valer são necessários oito votos. Os ministros votaram para fixar que a Corte tem entendimento consolidado de que são inconstitucionais leis ou atos normativos que criem ou alterem despesas obrigatórias, ou ainda que impliquem renúncia de receitas, sem que sejam acompanhadas da estimativa de impacto orçamentário…",
-        "porQueImporta": "",
+        "titulo": "STF tem 6 ou 7 votos para aprovar súmula vinculante que impede 'pautas-bomba' no Congresso",
+        "resumo": "O Supremo Tribunal Federal já possui seis votos favoráveis à súmula vinculante que visa impedir a votação de 'pautas-bomba' no Congresso, e um voto adicional de Alexandre de Moraes, totalizando sete votos. A súmula requer oito votos para ser aprovada. A medida pretende consolidar entendimento de que leis que criam ou alteram despesas obrigatórias sem estimativa de impacto orçamentário são inconstitucionais.",
+        "porQueImporta": "A decisão pode limitar a capacidade do Congresso de aprovar projetos de lei que aumentem despesas sem previsão de receita.",
         "category": "politica",
         "sources": [
           {
@@ -412,156 +476,25 @@
         ],
         "updatedAt": "2026-12-17T22:11:20.000Z",
         "imageUrl": "https://s2-g1.glbimg.com/ftuiA3ybWPYHg9hYrJhltpuXkP4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/B/k/4D1M2LSkABtw7CEhrAEQ/luiz-silveira-stf.jpg"
-      },
-      {
-        "clusterId": "98431471da4cbea2",
-        "slug": "b3e866f28a285e22",
-        "titulo": "Mensagens de ex-presidente do BRB e Vorcaro apontam envolvimento de Ibaneis em transações com o Master",
-        "resumo": "Fazenda ligada a Ibaneis Rocha no Piauí é alvo de busca da PF em operação sobre o caso Master Reprodução Diálogos entre o ex-presidente do Banco de Brasília (BRB) Paulo Henrique Costa e o ex-dono do Banco Master Daniel Vorcaro mostram que o aumento de capital de R$ 750 milhões feito pelo banco público em 2024 teve o aval do então governador do Distrito Federal, Ibaneis Rocha (MDB). Segundo as mensagens obtidas pelo g1, a operação foi desenhada a partir de setembro de 2024 e concluída em dezembro do mesmo ano. Fundos ligados a Vorcaro ficaram com a maior parte das novas ações. \"No dia seguinte…",
-        "porQueImporta": "",
-        "category": "politica",
-        "sources": [
-          {
-            "name": "Poder360",
-            "url": "https://www.poder360.com.br/poder-justica/tanure-fala-em-sociedade-com-vorcaro-em-mensagens-sobre-master/"
-          },
-          {
-            "name": "G1",
-            "url": "https://g1.globo.com/politica/noticia/2026/12/16/mensagens-de-ex-presidente-do-brb-e-vorcaro-apontam-envolvimento-de-ibaneis-em-transacoes-com-o-master.ghtml"
-          }
-        ],
-        "updatedAt": "2026-12-17T22:09:09.000Z",
-        "imageUrl": "https://s2-g1.glbimg.com/aRyB284ocEV7QN9-z94tTsDEJBY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/K/w/0kypqNSbqRBa2lLkMMfw/edicao-imagens-g1-1-.jpg-9-.jpeg"
-      },
-      {
-        "clusterId": "94bfda358709221b",
-        "slug": "cc2a5b10af8c0894",
-        "titulo": "Ceia de Natal: veja como deixar o cardápio mais leve para o intestino",
-        "resumo": "Pratos especiais, sobremesas e receitas que só aparecem uma vez por ano fazem parte da ceia de Natal. Para quem tem intestino irritável ou sensibilidade a certos alimentos, a mistura de ingredientes, somada a uma refeição mais farta que o normal, pode trazer gases, distensão […]",
-        "porQueImporta": "",
-        "category": "politica",
-        "sources": [
-          {
-            "name": "CartaCapital",
-            "url": "https://www.cartacapital.com.br/receitas/salpicao-de-natal-aprenda-a-fazer-esse-classico-que-nao-pode-faltar-na-ceia/"
-          },
-          {
-            "name": "CNN Brasil",
-            "url": "https://www.cnnbrasil.com.br/saude/ceia-de-natal-de-usuarios-de-canetas-emagrecedoras-tera-adaptacao-no-prato/"
-          }
-        ],
-        "updatedAt": "2026-12-17T22:03:16.000Z",
-        "imageUrl": "https://www.cartacapital.com.br/wp-content/uploads/2026/12/pave-de-chocolate-1024x683.png"
-      },
-      {
-        "clusterId": "2ba6f85ca48a4542",
-        "slug": "42c1345cfed28312",
-        "titulo": "Caetano Veloso receberá título de Doutor Honoris Causa pela UFRJ",
-        "resumo": "Caetano Veloso se apresentou no Festival de Verão Salvador Leawry A Universidade Federal do Rio de Janeiro (UFRJ) aprovou, nesta quinta-feira (17), a concessão do título de Doutor Honoris Causa a Caetano Veloso. A proposta foi aprovada por unanimidade pelo Conselho Universitário. O artista completa 85 anos em 2027. A homenagem foi celebrada pelo reitor Roberto Medronho, que destacou a trajetória artística de Caetano. Ainda neste ano, a universidade já havia concedido o mesmo título a Milton Nascimento, Antônio Pitanga e Celso Amorim. \"A UFRJ se sente muito honrada por conceder esse título a…",
-        "porQueImporta": "",
-        "category": "politica",
-        "sources": [
-          {
-            "name": "G1",
-            "url": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/17/caetano-veloso-recebera-titulo-de-doutor-honoris-causa-pela-ufrj.ghtml"
-          },
-          {
-            "name": "CartaCapital",
-            "url": "https://www.cartacapital.com.br/cultura/caetano-veloso-recebe-titulo-de-doutor-honoris-causa-da-ufrj/"
-          }
-        ],
-        "updatedAt": "2026-12-17T21:43:49.000Z",
-        "imageUrl": "https://s2-g1.glbimg.com/E-o15gAR2rMToaJuPuR9mwwGHLw=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/W/x/r1TdafTs68Q2BUPyK0Hg/caetano-foto-leawry-3.jpeg"
       }
     ],
     "economia": [
       {
-        "clusterId": "65e101e8f69ea139",
-        "slug": "832ad47df92614bc",
-        "titulo": "Moedas Globais: dólar cai com apetite por risco nos EUA; euro sobe após BCE",
-        "resumo": "Os investidores avaliam as decisões de política monetária na zona do euro e na Inglaterra, à espera dos resultados do Banco do Japão (BoJ) The post Moedas Globais: dólar cai com apetite por risco nos EUA; euro sobe após BCE appeared first on InfoMoney.",
-        "porQueImporta": "",
-        "category": "economia",
-        "sources": [
-          {
-            "name": "InfoMoney",
-            "url": "https://www.infomoney.com.br/mercados/moedas-globais-dolar-cai-com-apetite-por-risco-nos-eua-euro-sobe-apos-bce/"
-          },
-          {
-            "name": "CNN Brasil",
-            "url": "https://www.cnnbrasil.com.br/economia/money/mercado/criptomoedas-bitcoin-sobe-com-maior-apetite-por-risco-e-alivio-no-dolar/"
-          }
-        ],
-        "updatedAt": "2026-12-17T21:53:47.000Z",
-        "imageUrl": "https://www.infomoney.com.br/wp-content/uploads/2021/03/currency-3118767_1920.jpg?fit=300%2C225&amp;quality=70&amp;strip=all"
-      },
-      {
-        "clusterId": "e4ec557b71239faa",
-        "slug": "229bdd5dbddf2933",
-        "titulo": "Dólar sobe e fecha a R$ 5,77, de olho em dados econômicos e quadro fiscal; Ibovespa avança",
-        "resumo": "Entenda o que faz o preço do dólar subir ou cair 1%a 9, referente que mede a abertura de vagas no mercado de trabalho do país. Outro indicador importante é o ISM industrial de novembro. Os dois dados podem trazer novos sinais sobre a força da economia americana e ajudar os investidores a calibrar suas apostas para os juros no país. O dólar fechou em alta de 0,08% nesta quarta-feira (16), cotado a R$ 5,7763. Já o Ibovespa, principal índice da bolsa brasileira, avançou 0,70%, aos 163.610 pontos. Sem grandes destaques na agenda econômica brasileira, investidores repercutiram uma série de…",
-        "porQueImporta": "",
-        "category": "economia",
-        "sources": [
-          {
-            "name": "InfoMoney",
-            "url": "https://www.infomoney.com.br/mercados/por-que-o-ibovespa-avanca-mesmo-com-as-perspectivas-desanimadoras-economia-do-banco-central/"
-          },
-          {
-            "name": "G1",
-            "url": "https://g1.globo.com/economia/noticia/2026/12/17/dolar-ibovespa.ghtml"
-          }
-        ],
-        "updatedAt": "2026-12-17T21:45:06.000Z",
-        "imageUrl": "https://www.infomoney.com.br/wp-content/uploads/2026/07/ibovespa-acoes-alta.jpg?fit=300%2C169&amp;quality=70&amp;strip=all"
-      },
-      {
-        "clusterId": "89e436797958cf7e",
-        "slug": "5a232b466d2dce9b",
-        "titulo": "Inframerica dá único lance, vence leilão e mantém administração do Aeroporto de Brasília",
-        "resumo": "Vista aérea do Aeroporto de Brasília Bento Viana/Inframerica A Inframerica, atual administradora do Aeroporto Internacional de Brasília — Presidente Juscelino Kubitschek, venceu nesta quinta-feira (17) o leilão para a renegociação do contrato de concessão do terminal. A empresa foi a única a apresentar proposta e vai continuar responsável pela administração do aeroporto até julho de 2037. O processo de repactuação da concessão foi uma alternativa proposta pela própria Inframerica ao Ministério de Portos e Aeroportos para restabelecer o equilíbrio econômico-financeiro do contrato.…",
-        "porQueImporta": "",
-        "category": "economia",
-        "sources": [
-          {
-            "name": "G1",
-            "url": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/17/inframerica-da-unico-lance-vence-leilao-e-mantem-administracao-do-aeroporto-de-brasilia.ghtml"
-          },
-          {
-            "name": "Exame",
-            "url": "https://exame.com/brasil/infraestrutura/sem-concorrentes-inframerica-vence-leilao-de-r-21-bi-do-aeroporto-de-brasilia/"
-          }
-        ],
-        "updatedAt": "2026-12-17T21:10:21.000Z",
-        "imageUrl": "https://s2-g1.glbimg.com/Yxoo3Bv_SOskONs-RK0cWYt8ZvU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/e/E/BnnKXYQhe9tOTKa2EEog/aeroporto-de-brasilia-bento-viana.webp"
-      },
-      {
-        "clusterId": "4fadb91b4a2c4bdb",
-        "slug": "05054300c528dc7b",
-        "titulo": "Justiça da Argentina manda retirar tornozeleira eletrônica de Cristina Kirchner",
-        "resumo": "Tribunal de apelação também derruba restrições ao regime de visitas da ex-presidente, que cumpre prisão domiciliar desde junho de 2025 em Buenos Aires",
-        "porQueImporta": "",
-        "category": "economia",
-        "sources": [
-          {
-            "name": "CNN Brasil",
-            "url": "https://www.cnnbrasil.com.br/internacional/justica-argentina-ordena-retirada-de-tornozeleira-de-cristina-kirchner/"
-          },
-          {
-            "name": "Exame",
-            "url": "https://exame.com/mundo/justica-da-argentina-manda-retirar-tornozeleira-eletronica-de-cristina-kirchner/"
-          }
-        ],
-        "updatedAt": "2026-12-17T20:04:18.000Z"
-      },
-      {
-        "clusterId": "1f593c46be546473",
+        "clusterId": "91096e2c7df04792",
         "slug": "147022fbcbe3c3d0",
         "titulo": "Senado aprova adiamento da cobrança de IBS e CBS sobre produtos do agro",
         "resumo": "O Senado Federal aprovou projetos que permitem que produtores rurais e empresas que vendem produtos in natura, como grãos, gado, peixe e madeira, não paguem o Imposto sobre Bens e Serviços (IBS) e a Contribuição sobre Bens e Serviços (CBS) no momento da venda. O diferimento não altera a alíquota nem a base de cálculo dos tributos e não gera renúncia de receita. A escolha de adiamento pode ser indicada na nota fiscal pelo produtor ou empresa.",
         "porQueImporta": "O adiamento facilita a gestão financeira dos produtores rurais, reduzindo a carga tributária imediata sobre suas vendas.",
         "category": "economia",
         "sources": [
+          {
+            "name": "InfoMoney",
+            "url": "https://www.infomoney.com.br/politica/stf-forma-maioria-para-manter-inicio-da-reforma-tributaria-em-1o-de-janeiro/"
+          },
+          {
+            "name": "CartaCapital",
+            "url": "https://www.cartacapital.com.br/justica/stf-forma-maioria-para-rejeitar-adiamento-da-reforma-tributaria/"
+          },
           {
             "name": "Exame",
             "url": "https://exame.com/esferabrasil/o-que-falta-ser-definido-para-a-reforma-tributaria/"
@@ -571,89 +504,148 @@
             "url": "https://g1.globo.com/politica/noticia/2026/12/17/reforma-tributaria-senado-aprova-mudancas-para-o-agro-e-reciclagem.ghtml"
           }
         ],
-        "updatedAt": "2026-12-17T17:09:38.000Z",
-        "imageUrl": "https://s2-g1.glbimg.com/SSRUugqqqBUIDXwyXfhPqYVp9WY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/R/o/0R0srsSwWqq7ebKSAbRQ/whatsapp-image-2026-12-10-at-15.32.03.jpeg"
+        "updatedAt": "2026-12-18T01:01:22.000Z",
+        "imageUrl": "https://www.infomoney.com.br/wp-content/uploads/2024/02/justica-stf.png?fit=300%2C179&amp;quality=70&amp;strip=all"
       },
       {
-        "clusterId": "3085f78971862b23",
-        "slug": "f48bf41e611f30d6",
-        "titulo": "Economia do Espírito Santo deve crescer 4,1% em 2026 impulsionada pela indústria extrativa",
-        "resumo": "A projeção do Indicador de Atividade Econômica do Espírito Santo (IAE) aponta crescimento de 4,1% para 2026, com destaque para a indústria extrativa, especialmente petróleo, gás natural e pelotização de minério de ferro. O crescimento deverá desacelerar em 2027, para 1,7%. A previsão foi divulgada pelo Observatório da Federação das Indústrias do Espírito Santo (Findes).",
-        "porQueImporta": "O desempenho econômico do estado influencia investimentos e políticas públicas regionais.",
+        "clusterId": "e59dfd035f2bb30b",
+        "slug": "a168733a121f5975",
+        "titulo": "Ubatuba celebra 2027 com pagode e fogos, enquanto Balneário Camboriú cancela show de Shakira",
+        "resumo": "Ubatuba realizará no dia 31 de dezembro, no Ubafest, um show gratuito de pagode com o grupo Pagode Preto no Branco e queima de fogos, com entrada livre e opções gastronômicas. O evento ocorrerá na Praça de Eventos, na Avenida Iperoig, das 17h às 2h da madrugada. Em Balneário Camboriú, a Prefeitura cancelou a apresentação de Shakira no Réveillon, alegando falta de aportes da empresa contratada e possíveis irregularidades contratuais que podem gerar prejuízo de até R$120 milhões.",
+        "porQueImporta": "Ilustra como cidades brasileiras planejam eventos de celebração de Ano Novo, mas também enfrentam desafios financeiros e de gestão em grandes shows.",
         "category": "economia",
         "sources": [
           {
             "name": "G1",
-            "url": "https://g1.globo.com/es/espirito-santo/ao-vivo/ao-vivo-assista-ao-boa-noite-espirito-santo.ghtml"
+            "url": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/18/ubatuba-tera-show-gratuito-de-pagode-e-queima-de-fogos-no-reveillon-veja-a-programacao.ghtml"
+          },
+          {
+            "name": "CNN Brasil",
+            "url": "https://www.cnnbrasil.com.br/pop/musica/show-de-shakira-no-reveillon-de-balneario-camboriu-e-cancelado-entenda/"
+          },
+          {
+            "name": "Exame",
+            "url": "https://exame.com/brasil/tce-apura-indicios-de-irregularidades-em-contrato-para-show-que-shakira-faria-no-reveillon-de-bc/"
           }
         ],
-        "updatedAt": "2026-12-17T22:38:56.000Z",
-        "imageUrl": "https://s2-g1.glbimg.com/t6wDTJhkEZH4oGMdnsLLCTXWPgk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2023/J/E/FWHo3WQAWAXmBOAgYPgA/boa-noite-es.png"
+        "updatedAt": "2026-12-18T07:30:00.000Z",
+        "imageUrl": "https://s2-g1.glbimg.com/KixB1jVcfDeOJyt8igKxMwzqu6s=/s.glbimg.com/jo/g1/f/original/2015/01/01/reveillon-ubatuba-03-foto-erick-nagata.jpg"
       },
       {
-        "clusterId": "7088e7128ee3498f",
-        "slug": "30b6686339f6ddae",
-        "titulo": "Nike frustra com queda de 31% no lucro no segundo tri fiscal de 2027 e ação cai",
-        "resumo": "A companhia mantém a expectativa de que a receita no ano fiscal de 2027 recue na casa de um dígito alto (entre 7% e 9%) The post Nike frustra com queda de 31% no lucro no segundo tri fiscal de 2027 e ação cai appeared first on InfoMoney.",
-        "porQueImporta": "",
+        "clusterId": "c3fb2eda6f4f62bf",
+        "slug": "58b55f15225f7768",
+        "titulo": "Serginho Hondjakoff vence A Fazenda 18 com 73,72% dos votos",
+        "resumo": "O ator Serginho Hondjakoff foi declarado vencedor do reality A Fazenda 18, conquistando 73,72% dos votos e garantindo o prêmio de R$ 2 milhões. Ele superou as concorrentes Ariela Carasso, Eduarda Braum e Maíra Charken. Eduarda Braum ficou em segundo lugar. O resultado confirma o favoritismo atribuído ao participante.",
+        "porQueImporta": "A vitória de Serginho Hondjakoff demonstra a influência de sua popularidade e o impacto de programas de reality na cultura popular brasileira.",
+        "category": "economia",
+        "sources": [
+          {
+            "name": "CNN Brasil",
+            "url": "https://www.cnnbrasil.com.br/pop/realities/a-fazenda-18-serginho-hondjakoff-vence-com-7372-dos-votos/"
+          },
+          {
+            "name": "Exame",
+            "url": "https://exame.com/pop/sergio-hondjakoff-confirma-favoritismo-e-vence-a-fazenda-18-relembre-a-trajetoria-do-ator/"
+          }
+        ],
+        "updatedAt": "2026-12-18T04:23:57.000Z"
+      },
+      {
+        "clusterId": "f3e075dceeaa1fc9",
+        "slug": "c87898da41969030",
+        "titulo": "Prazo final para pagamento da segunda parcela do 13º salário vence nesta sexta-feira",
+        "resumo": "Empresas com carteira assinada devem pagar a segunda parcela do 13º salário até o fim do dia desta sexta-feira (18). O valor varia conforme tempo de serviço e remuneração. Trabalhadores que ainda não receberam devem verificar se o depósito será efetuado. A primeira parcela já deveria ter sido paga até 30 de novembro.",
+        "porQueImporta": "O prazo determina quando os trabalhadores receberão o último pagamento anual, impactando seu orçamento de início de ano.",
+        "category": "economia",
+        "sources": [
+          {
+            "name": "CNN Brasil",
+            "url": "https://www.cnnbrasil.com.br/economia/seu-bolso/meu-dinheiro/13o-salario-2o-parcela-deve-ser-paga-ate-esta-sexta-18/"
+          },
+          {
+            "name": "G1",
+            "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/18/13o-salario-pagamento-2a-parcela-calculadora.ghtml"
+          }
+        ],
+        "updatedAt": "2026-12-18T03:01:37.000Z",
+        "imageUrl": "https://s2-g1.glbimg.com/6lpXSIepaZyRElzuyuDhIX4bP1A=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/p/L/2fMRliRjKASfLJpGuGYw/salario-2.jpg"
+      },
+      {
+        "clusterId": "ece0342db8500885",
+        "slug": "f3b5b980bab1927b",
+        "titulo": "Mark Zuckerberg e Priscilla Chan anunciam nascimento de quarto filho",
+        "resumo": "O casal, CEO da Meta e médica, teve seu quarto filho, chamado Leo, nesta quinta-feira (17). A notícia veio uma semana após o anúncio da gravidez no Instagram. O bebê nasceu em casa, e os pais já têm três filhas.",
+        "porQueImporta": "A família de Zuckerberg, figura pública, continua crescendo, refletindo sobre privacidade e vida familiar em meio à atenção midiática.",
+        "category": "economia",
+        "sources": [
+          {
+            "name": "G1",
+            "url": "https://g1.globo.com/tecnologia/noticia/2026/12/17/mark-zuckerberg-e-priscilla-chan-tem-quarto-filho-bebe-se-chama-leo.ghtml"
+          },
+          {
+            "name": "Veja",
+            "url": "https://veja.abril.com.br/cultura/mark-zuckerberg-anuncia-nascimento-do-quarto-filho-leo/"
+          }
+        ],
+        "updatedAt": "2026-12-17T22:10:02.000Z",
+        "imageUrl": "https://s2-g1.glbimg.com/xyWHew0hgr5UeJXhNPl4R8quc5E=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/V/P/3yBO8lQ6i9LJQvnCFfww/hzxdjwqbgaamobn.jpg"
+      },
+      {
+        "clusterId": "eaea920eb501e936",
+        "slug": "736a117d6220abe8",
+        "titulo": "FGTS reduz juros do Minha Casa, Minha Vida e aumenta teto de financiamento",
+        "resumo": "O Conselho Curador do FGTS aprovou a redução da taxa de juros dos financiamentos do programa Minha Casa, Minha Vida para 9% ao ano em famílias da faixa 3 e da modalidade Classe Média, e reduziu para 7,5% na faixa 3. Além disso, aumentou os limites de financiamento dos imóveis nas faixas 1 e 2, com reajuste médio de 7%. A medida visa ampliar o acesso à moradia para famílias com renda mensal de até R$ 11,6 mil.",
+        "porQueImporta": "A mudança facilita a compra de imóveis para famílias de baixa e média renda, ampliando o acesso à casa própria.",
+        "category": "economia",
+        "sources": [
+          {
+            "name": "G1",
+            "url": "https://g1.globo.com/economia/noticia/2026/12/17/conselho-do-fgts-reduz-juros-do-minha-casa-minha-vida-e-aumenta-teto-de-valor-para-imoveis.ghtml"
+          },
+          {
+            "name": "Exame",
+            "url": "https://exame.com/economia/fgts-reduz-juros-do-minha-casa-minha-vida-para-classe-media/"
+          }
+        ],
+        "updatedAt": "2026-12-17T20:41:25.000Z",
+        "imageUrl": "https://s2-g1.glbimg.com/rvipgfGV2bJHX09UxCcr7iwmTSQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/a/e/rZIW76Qly1UTvbwPPLxA/minhacasaminhavida.jpg"
+      },
+      {
+        "clusterId": "4e2674cb01ee8055",
+        "slug": "740f36123efb7221",
+        "titulo": "Imóveis sociais em São Paulo são vendidos acima do teto legal",
+        "resumo": "Imóveis sociais na zona sul de São Paulo estão sendo anunciados por valores superiores ao limite legal, como um apartamento de 26 metros quadrados vendido por R$ 755 mil, equivalente a R$ 29 mil por metro quadrado. A prática ocorre apesar de investigações, multas e novas regras. O caso destaca a persistência de preços abusivos em imóveis destinados à população de baixa renda.",
+        "porQueImporta": "A venda acima do teto legal pode violar direitos de habitação e aumentar a desigualdade urbana.",
+        "category": "economia",
+        "sources": [
+          {
+            "name": "G1",
+            "url": "https://g1.globo.com/economia/noticia/2026/12/18/imoveis-sociais-vendidos-acima-do-teto-legal-em-sp.ghtml"
+          }
+        ],
+        "updatedAt": "2026-12-18T08:00:00.000Z",
+        "imageUrl": "https://s2-g1.glbimg.com/cQv5KrBHTRn5zU6Ka9B3uManZDY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/7/O/RaNu2aR2AmVZg7GZatIA/image00001.jpeg"
+      },
+      {
+        "clusterId": "a68cf1ecc5796fe5",
+        "slug": "596c363b4c468d74",
+        "titulo": "Itaú lidera projeções de lucro em 2027 enquanto BB permanece preocupação",
+        "resumo": "Analistas reduzem expectativas de lucro para os grandes bancos devido a juros elevados e aumento da inadimplência. O Itaú (ITUB4) continua como favorito, com crescimento previsto de 4% em 2027, enquanto o Banco do Brasil (BBAS3) permanece como maior preocupação. A elevação da CSLL representa risco adicional para os resultados.",
+        "porQueImporta": "Impacta decisões de investimento e avaliação de risco no setor bancário.",
         "category": "economia",
         "sources": [
           {
             "name": "InfoMoney",
-            "url": "https://www.infomoney.com.br/mercados/nike-frustra-com-queda-de-31-no-lucro-no-segundo-tri-fiscal-de-2027-e-acao-cai/"
+            "url": "https://www.infomoney.com.br/mercados/bbas3-itub4-o-que-esperar-dos-bancos-em-2027/"
           }
         ],
-        "updatedAt": "2026-12-17T22:11:29.000Z",
-        "imageUrl": "https://www.infomoney.com.br/wp-content/uploads/2026/11/Captura-de-tela-2026-11-20-120110.png?fit=300%2C204&amp;quality=70&amp;strip=all"
-      },
-      {
-        "clusterId": "8c1415080a656ccc",
-        "slug": "db443df7721205ae",
-        "titulo": "Micron tem receita e lucro recordes, mas ações caem fote no after hours de NY",
-        "resumo": "Com um ganho de cerca de 200% no ano até o fim da sessão desta quinta-feira, 17, as ações da Micron não resistiam a uma realização The post Micron tem receita e lucro recordes, mas ações caem fote no after hours de NY appeared first on InfoMoney.",
-        "porQueImporta": "",
-        "category": "economia",
-        "sources": [
-          {
-            "name": "InfoMoney",
-            "url": "https://www.infomoney.com.br/mercados/micron-tem-receita-e-lucro-recordes-mas-acoes-caem-fote-no-after-hours-de-ny/"
-          }
-        ],
-        "updatedAt": "2026-12-17T22:09:08.000Z",
-        "imageUrl": "https://www.infomoney.com.br/wp-content/uploads/2026/05/2026-05-26T145001Z_49985133_RC2LEGA0KV76_RTRMADP_3_MICRON-STOCKS.jpg?fit=300%2C200&amp;quality=70&amp;strip=all"
+        "updatedAt": "2026-12-18T08:00:00.000Z",
+        "imageUrl": "https://www.infomoney.com.br/wp-content/uploads/2025/10/ChatGPT-Image-9-de-out.-de-2025-22_30_30-e1797548188590.png?fit=300%2C214&amp;quality=70&amp;strip=all"
       }
     ],
     "mundo": [
       {
-        "clusterId": "053907022af65365",
-        "slug": "c6dc1794ae5ff2e4",
-        "titulo": "Congresso dos EUA derruba veto de Trump sobre divulgação de arquivos de Epstein",
-        "resumo": "O Senado aprovou a revogação do veto presidencial de Donald Trump com 98 votos a 1, permitindo que o governo divulgue mais documentos relacionados ao caso Jeffrey Epstein. A Câmara dos Representantes votou 415 a 5 para derrubar o veto. A decisão reflete a diminuição da influência republicana em Washington e garante maior transparência ao processo.",
-        "porQueImporta": "A abertura dos arquivos pode esclarecer investigações e proteger vítimas.",
-        "category": "mundo",
-        "sources": [
-          {
-            "name": "G1",
-            "url": "https://g1.globo.com/politica/noticia/2026/12/17/congresso-derruba-veto-que-permite-a-91percent-dos-municipios-receberem-emendas-mesmo-sem-prestar-contas.ghtml"
-          },
-          {
-            "name": "Poder360",
-            "url": "https://www.poder360.com.br/poder-internacional/congresso-dos-eua-derruba-veto-de-trump-sobre-arquivos-epstein/"
-          },
-          {
-            "name": "BBC Brasil",
-            "url": "https://www.bbc.com/portuguese/articles/cm0qjjn9l1nwo?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "name": "DW Brasil",
-            "url": "https://www.dw.com/pt-br/congresso-dos-eua-derruba-veto-de-trump-à-abertura-de-arquivos-epstein/a-80259746?maca=bra-rss-br-all-1030-rdf"
-          }
-        ],
-        "updatedAt": "2026-12-17T22:24:10.000Z",
-        "imageUrl": "https://s2-g1.glbimg.com/lvoWDbkP0gqyTpjG5We0BOVt1UY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/N/A/1G1AGKS460BpIlx8sygQ/vinicius-loures.jpg"
-      },
-      {
-        "clusterId": "69b2c41463b6e49d",
+        "clusterId": "e5d72acdefe8b48c",
         "slug": "3f107b74896c9f6e",
         "titulo": "Trump veta projeto de lei que ampliaria divulgação dos arquivos sobre Epstein",
         "resumo": "O presidente Donald Trump vetou, minutos antes de entrar em vigor, um projeto de lei aprovado com amplo apoio de democratas e republicanos que exigia a divulgação de milhões de documentos sobre Jeffrey Epstein. O veto foi motivado por alegações de que a divulgação prejudicaria vítimas e testemunhas. O Congresso pode anular o veto em votação na Câmara dos Deputados.",
@@ -661,71 +653,71 @@
         "category": "mundo",
         "sources": [
           {
-            "name": "CNN Brasil",
-            "url": "https://www.cnnbrasil.com.br/internacional/trump-diz-nao-ter-nada-a-esconder-apos-derrubada-de-veto-sobre-epstein/"
+            "name": "CartaCapital",
+            "url": "https://www.cartacapital.com.br/mundo/congresso-dos-eua-derruba-veto-de-trump-a-lei-que-exige-mais-transparencia-no-caso-epstein/"
+          },
+          {
+            "name": "BBC Brasil",
+            "url": "https://www.bbc.com/portuguese/articles/cm0qjjn9l1nwo?at_medium=RSS&at_campaign=rss"
           },
           {
             "name": "G1",
             "url": "https://g1.globo.com/mundo/noticia/2026/12/17/trump-minimiza-derrota-no-congresso-sobre-caso-epstein-e-diz-que-republicanos-tiveram-medo-de-apoiar-veto-nao-tenho-nada-a-esconder.ghtml"
           },
           {
-            "name": "CartaCapital",
-            "url": "https://www.cartacapital.com.br/mundo/camara-dos-eua-desafia-veto-de-trump-a-lei-sobre-transparencia-do-caso-epstein/"
+            "name": "DW Brasil",
+            "url": "https://www.dw.com/pt-br/congresso-dos-eua-derruba-veto-de-trump-à-abertura-de-arquivos-epstein/a-80259746?maca=bra-rss-br-all-1030-rdf"
           }
         ],
-        "updatedAt": "2026-12-17T20:44:20.000Z",
-        "imageUrl": "https://s2-g1.glbimg.com/_KpU-PPn3LuwasKwFHw_1FX-Trw=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/s/k/Wupj77TCqsixBTgIIinA/design-sem-nome-2026-12-15t091708.343.jpg"
+        "updatedAt": "2026-12-17T22:49:17.000Z",
+        "imageUrl": "https://www.cartacapital.com.br/wp-content/uploads/2026/05/AFP__20260520__B3J26BK__v1__MidRes__776499691.jpg"
       },
       {
-        "clusterId": "7f819dad6c728ed3",
-        "slug": "205161ff5f9dd87a",
-        "titulo": "Polícia recupera R$ 1,1 bilhão em chips da Nvidia roubados nos EUA",
-        "resumo": "O logotipo da Nvidia é exibido em um painel durante a conferência Nvidia. Mark Schiefelbein / AP A polícia da Califórnia, nos Estados Unidos, recuperou uma carga de chips da Nvidia avaliada em cerca de US$ 200 milhões (R$ 1,1 bilhão) após perseguir um caminhão roubado na região de Los Angeles. Duas pessoas foram presas, segundo as autoridades. ✅ Siga o canal de notícias internacionais do g1 no WhatsApp De acordo com a polícia da cidade de Fontana, onde a carga foi encontrada, um dos caminhões foi interceptado em uma rodovia na município de Ontario, na semana passada. 📟 A Nvidia é a principal…",
-        "porQueImporta": "",
+        "clusterId": "6bbc2f3a885c0e41",
+        "slug": "d7fe3952d8448d39",
+        "titulo": "Dois soldados de paz da ONU morrem em ataque de artilharia na Síria",
+        "resumo": "Dois soldados de paz da ONU foram mortos em um ataque de artilharia no sul da Síria, em um posto da ONU localizado na fronteira com Israel. O Exército israelense afirmou que o projétil atingiu o local por engano, descrevendo o incidente como não intencional e anunciando uma investigação. Manifestantes nepaleses protestaram na embaixada de Israel exigindo investigação e punição dos responsáveis. O ataque deixou outras 11 pessoas feridas.",
+        "porQueImporta": "O incidente destaca a tensão entre Israel e a ONU na região e a necessidade de esclarecer responsabilidades em conflitos armados.",
         "category": "mundo",
         "sources": [
           {
             "name": "CNN Brasil",
-            "url": "https://www.cnnbrasil.com.br/economia/money/negocios/howard-lutnick-diz-que-ceo-da-nvidia-nao-deve-ser-indiciado/"
-          },
-          {
-            "name": "G1",
-            "url": "https://g1.globo.com/mundo/noticia/2026/12/17/secretario-de-trump-diz-que-espia-chinesa-ex-amante-de-ceo-da-nvidia-sera-indiciada-em-breve.ghtml"
-          },
-          {
-            "name": "DW Brasil",
-            "url": "https://www.dw.com/pt-br/ceo-da-nvidia-admite-outros-casos-amorosos-com-estrangeiras/a-80242226?maca=bra-rss-br-all-1030-rdf"
-          }
-        ],
-        "updatedAt": "2026-12-17T19:51:55.000Z",
-        "imageUrl": "https://s2-g1.glbimg.com/G5K1nZ5k6EzsibuYPgDK4-h85xY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/c/G/Zm8dCGRUGlsRggBr4S7Q/2026-11-10t025315z-781474958-rc2bkoaszbej-rtrmadp-3-nvidia-probe-ceo.jpg"
-      },
-      {
-        "clusterId": "232d48f489754de1",
-        "slug": "d7fe3952d8448d39",
-        "titulo": "Ataque de artilharia israelense atinge posto da ONU na Síria",
-        "resumo": "Um projétil de artilharia israelense atingiu um posto da Organização das Nações Unidas na fronteira sul da Síria, resultando na morte de dois soldados de paz e ferindo doze pessoas. O Exército israelense afirmou que o ataque foi acidental e que está sendo investigado. A ocorrência ocorreu em área ocupada por tropas israelenses.",
-        "porQueImporta": "O incidente destaca a tensão contínua na região e a vulnerabilidade de instalações da ONU em zonas de conflito.",
-        "category": "mundo",
-        "sources": [
-          {
-            "name": "Metrópoles",
-            "url": "https://www.metropoles.com/mundo/brasil-apoia-siria-em-apelo-na-onu-contra-ocupacao-militar-de-israel"
+            "url": "https://www.cnnbrasil.com.br/internacional/nepaleses-protestam-em-embaixada-de-israel-apos-morte-de-soldados-da-onu/"
           },
           {
             "name": "G1",
             "url": "https://g1.globo.com/mundo/noticia/2026/12/16/exercito-de-israel-diz-que-atacou-posto-da-onu-na-siria-por-engano-imprensa-fala-em-2-mortos.ghtml"
           }
         ],
-        "updatedAt": "2026-12-17T22:29:28.000Z",
-        "imageUrl": "https://images.metroimg.com/2026/12/brasil-siria-onu-1.jpeg"
+        "updatedAt": "2026-12-18T06:42:52.000Z",
+        "imageUrl": "https://s2-g1.glbimg.com/fNwFulNsqcoRSw8tTdCyxGf5XF4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/A/y/Uur0SHTnyDmmo2VCgo7w/fotojet-2026-12-16t123944.835.jpg"
+      },
+      {
+        "clusterId": "04a40bd2bfd4d0bd",
+        "slug": "08b5d4b535650ade",
+        "titulo": "Primeiro-ministro britânico propõe substituir Câmara dos Lordes por Senado eleito",
+        "resumo": "O primeiro-ministro Andy Burnham anunciou plano de extinção da Câmara dos Lordes e criação de um Senado eleito pelo povo. A proposta visa aumentar a representatividade das regiões e nações do Reino Unido. A Câmara dos Lordes, instituição medieval, atualmente possui assentos hereditários e não eleitos. A reforma seria parte de uma mudança no sistema legislativo britânico.",
+        "porQueImporta": "Mudança pode alterar o equilíbrio de poder entre as casas do Parlamento e aumentar a democracia representativa.",
+        "category": "mundo",
+        "sources": [
+          {
+            "name": "G1",
+            "url": "https://g1.globo.com/mundo/noticia/2026/12/18/o-que-e-a-camara-dos-lordes-do-reino-unido-primeiro-ministro-quer-senadores-eleitos-no-lugar.ghtml"
+          },
+          {
+            "name": "DW Brasil",
+            "url": "https://www.dw.com/pt-br/premier-britânico-propõe-trocar-câmara-dos-lordes-por-senado-eleito/a-80257985?maca=bra-rss-br-all-1030-rdf"
+          }
+        ],
+        "updatedAt": "2026-12-18T05:00:00.000Z",
+        "imageUrl": "https://s2-g1.glbimg.com/2djfn28Ssg5IgCkPKolaU6QHTYc=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2020/k/k/A8CRjERjaB0xeATYQjzA/2020-01-21t135323z-938894384-rc2dke92o130-rtrmadp-3-britain-eu.jpg"
       },
       {
         "clusterId": "a0cabd679af14b4a",
         "slug": "82798be591e63760",
-        "titulo": "Cuba denuncia aumento de voos de reconhecimento dos EUA ao redor da ilha neste ano",
-        "resumo": "Os Estados Unidos pressionam Cuba com sanções em busca de uma mudança de regime no país. YAMIL LAGE / AFP Cuba denunciou nesta quinta-feira (17) uma intensificação dos voos de reconhecimento militar americanos ao redor da ilha desde fevereiro, especialmente com drones e aviões de espionagem, e acusou Washington de tentar monitorar suas instalações militares e seu tráfego marítimo. LEIA TAMBÉM: Trump diz que chapa com Vance e Rubio para eleição presidencial de 2028 seria 'ótima' Desde janeiro, os Estados Unidos intensificaram a pressão sobre Cuba com um bloqueio petrolífero e novas sanções…",
-        "porQueImporta": "",
+        "titulo": "US intensifies military surveillance and exercises near Cuba amid accusations of regime change pressure",
+        "resumo": "Os Estados Unidos aumentaram voos de reconhecimento militar, incluindo drones, ao redor de Cuba desde fevereiro, alegando monitoramento de instalações e tráfego marítimo. A imprensa americana afirma que Washington pressiona a liderança cubana a exilar e planeja operações militares semelhantes à derrubada de Maduro. Relatórios indicam que o governo Trump planeja enviar centenas de tropas para exercícios na Baía de Guantánamo em 2026. Um vídeo viral de protestos em Havana, supostamente em 2026, foi identificado como falso, datado de 2021.",
+        "porQueImporta": "A escalada das tensões militares pode afetar a estabilidade regional e as relações entre EUA e Cuba.",
         "category": "mundo",
         "sources": [
           {
@@ -743,9 +735,9 @@
       {
         "clusterId": "b5538eed4623ae6b",
         "slug": "1d4eb2f777859bf6",
-        "titulo": "Maduro comparece a tribunal nos EUA para defender imunidade contra acusações de tráfico e tortura",
-        "resumo": "Maduro após ser capturado em Caracas e levado para julgamento nos Estados Unidos. Reuters O presidente deposto da Venezuela, Nicolás Maduro, compareceu a um tribunal dos Estados Unidos nesta quinta-feira (17) para pedir a uma juíza federal que rejeite as acusações de tráfico de drogas e tortura que pesam contra ele. Sua defesa alega que ele deveria ter imunidade judicial por ser chefe de Estado de um país soberano. ✅ Siga o canal de notícias internacionais do g1 no WhatsApp Chefes de Estado em exercício têm imunidade contra processos judiciais em tribunais estrangeiros, segundo um princípio…",
-        "porQueImporta": "",
+        "titulo": "Maduro busca imunidade soberana em tribunal dos EUA",
+        "resumo": "O ex-presidente Nicolás Maduro compareceu a um tribunal federal nos Estados Unidos para pedir que a juíza arquive as acusações de tráfico de drogas e tortura. Ele argumenta que, como chefe de Estado de um país soberano, tem imunidade judicial. A defesa sustenta que a imunidade protege líderes de processos em tribunais estrangeiros. O caso reflete a disputa entre o governo venezuelano e os Estados Unidos sobre a legitimidade de Maduro.",
+        "porQueImporta": "A decisão pode definir se líderes estrangeiros podem ser processados em tribunais dos EUA.",
         "category": "mundo",
         "sources": [
           {
@@ -763,9 +755,9 @@
       {
         "clusterId": "3c7651c99a9336f6",
         "slug": "c3366d2533e3676f",
-        "titulo": "Em despedida, secretário-geral da ONU fala em 'década de extremos' e faz apelo pela paz",
-        "resumo": "Em despedida, secretário-geral da ONU fala em 'década de extremos' e faz apelo pela paz O secretário-geral da ONU, António Guterres, afirmou que o mundo passou por uma \"década de extremos\" e vive uma crise sem precedentes, que pode acelerar. As declarações foram dadas nesta quarta-feira (16), em sua última coletiva de imprensa como chefe das Nações Unidas. ✅ Siga o canal de notícias internacionais do g1 no WhatsApp \"Vivemos uma década turbulenta, que eu chamaria de uma década de extremos\", afirmou o secretário-geral da ONU, destacando que os últimos anos foram marcados por: O maior número de…",
-        "porQueImporta": "",
+        "titulo": "Guterres faz despedida e cita Tancredo Neves antes de deixar a ONU",
+        "resumo": "O secretário‑geral António Guterres encerrou seu mandato com uma coletiva de imprensa em que destacou a \"década de extremos\" e pediu paciência e paz. Ele citou o ex‑presidente brasileiro Tancredo Neves como exemplo de liderança. Guterres também alertou para a crise sem precedentes que o mundo enfrenta. A escolha do próximo secretário‑geral ainda está em disputa entre potências com direito a veto.",
+        "porQueImporta": "A saída de Guterres marca um momento crítico na ONU, enquanto a escolha do sucessor pode influenciar a direção da organização em tempos de crise global.",
         "category": "mundo",
         "sources": [
           {
@@ -781,31 +773,91 @@
         "imageUrl": "https://s2-g1.glbimg.com/_9GF6c4pqKV8Xd0R-zvvdCVSoRQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/0/0/bXg7f5SQyplAGAoQLGpQ/imagem-tancredo-2.jpg"
       },
       {
-        "clusterId": "8f691df2ef012237",
-        "slug": "8396470ad36d54f7",
-        "titulo": "Lula diz que Trump não reconheceu resultado das eleições no Brasil e que presidente americano deu 'guarida' a quem perdeu",
-        "resumo": "Lula diz que Trump deu 'guarida' a quem perdeu as eleições no Brasil O presidente Luiz Inácio Lula da Silva (PT) disse nesta terça-feira (15), em entrevista coletiva à imprensa no G20 , que o presidente dos Estados Unidos, Donald Trump, deu guarida àqueles que perderam as eleições no Brasil. \"Eu acho que o Trump está cometendo um equívoco político de dar guarida aqui para os milicianos que perderam as eleições para o Brasil. Ele sabe disso e até agora não quis reconhecer publicamente a nossa vitória. Já disse duas vezes que gosta de mim, mas que as eleições foram estranhas. Não tem eleições…",
-        "porQueImporta": "",
+        "clusterId": "f068395ec4ccc309",
+        "slug": "205161ff5f9dd87a",
+        "titulo": "Ex-amante de CEO da Nvidia será indiciada em breve",
+        "resumo": "O secretário de Comércio dos EUA, Howard Lutnick, anunciou que Alice Huang, ex-parceira de Jensen Huang, será indiciada pelo Departamento de Justiça. Huang esteve envolvida em um escândalo que inclui relacionamentos extraconjugais com outras mulheres estrangeiras, revelados em depoimentos ao Senado. A investigação faz parte de uma análise mais ampla sobre a segurança de chips avançados de IA da Nvidia.",
+        "porQueImporta": "A possível acusação pode afetar a reputação e a liderança de Jensen Huang na Nvidia e levantar questões sobre segurança nacional.",
         "category": "mundo",
         "sources": [
           {
-            "name": "BBC Brasil",
-            "url": "https://www.bbc.com/portuguese/articles/cmde18pj724jo?at_medium=RSS&at_campaign=rss"
-          },
-          {
             "name": "G1",
-            "url": "https://g1.globo.com/mundo/noticia/2026/12/16/os-sinais-que-mostram-o-distanciamento-entre-lula-e-trump-na-cupula-do-g20.ghtml"
+            "url": "https://g1.globo.com/mundo/noticia/2026/12/17/secretario-de-trump-diz-que-espia-chinesa-ex-amante-de-ceo-da-nvidia-sera-indiciada-em-breve.ghtml"
           },
           {
             "name": "DW Brasil",
-            "url": "https://www.dw.com/pt-br/lula-critica-g20-e-brasil-não-assina-declaração-final-da-cúpula/a-80235150?maca=bra-rss-br-all-1030-rdf"
+            "url": "https://www.dw.com/pt-br/ceo-da-nvidia-admite-outros-casos-amorosos-com-estrangeiras/a-80242226?maca=bra-rss-br-all-1030-rdf"
           }
         ],
-        "updatedAt": "2026-12-16T09:25:54.000Z",
-        "imageUrl": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/eea1/live/ed7859f0-f930-11f1-a6e4-e9bb739c70df.jpg"
+        "updatedAt": "2026-12-17T14:48:16.000Z",
+        "imageUrl": "https://s2-g1.glbimg.com/G5K1nZ5k6EzsibuYPgDK4-h85xY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/c/G/Zm8dCGRUGlsRggBr4S7Q/2026-11-10t025315z-781474958-rc2bkoaszbej-rtrmadp-3-nvidia-probe-ceo.jpg"
+      },
+      {
+        "clusterId": "8f93986e37bfe7c3",
+        "slug": "d61dc9a08a46e521",
+        "titulo": "Senado das Filipinas destitui vice‑presidente Sara Duterte",
+        "resumo": "O Senado aprovou a destituição de Sara Duterte, vice‑presidente das Filipinas, e a inabilitação permanente para ocupar cargos públicos, em razão de acusações de patrimônio de origem não explicada. Duterte não compareceu ao pronunciamento, mas via seu advogado que respeita a decisão. O veredicto faz parte de um processo mais amplo que envolve seu pai, presidente Rodrigo Duterte, que enfrenta julgamento em Haia por crimes contra a humanidade.",
+        "porQueImporta": "A decisão afeta a estabilidade política das Filipinas e reflete a crescente pressão internacional sobre o governo do país.",
+        "category": "mundo",
+        "sources": [
+          {
+            "name": "DW Brasil",
+            "url": "https://www.dw.com/pt-br/filha-de-duterte-sofre-impeachment-na-filipinas/a-80254708?maca=bra-rss-br-all-1030-rdf"
+          },
+          {
+            "name": "G1",
+            "url": "https://g1.globo.com/mundo/noticia/2026/12/17/filipinas-aprova-impeachment-da-vice-presidente-sara-duterte.ghtml"
+          }
+        ],
+        "updatedAt": "2026-12-17T14:03:00.000Z",
+        "imageUrl": "https://s2-g1.glbimg.com/YfQr5-KXP8tIhDI41awEN4N7MDc=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/3/6/h60M8JT8ebXBAK4SQRFw/2026-12-17t092734z-1868086361-rc2fpcaqtn08-rtrmadp-3-philippines-politics-conviction.jpg"
       }
     ],
     "tecnologia": [
+      {
+        "clusterId": "e6cf201844c0f55b",
+        "slug": "79e489d18e6fc7f7",
+        "titulo": "Meta integra e expande o assistente de IA Muse em WhatsApp, Instagram e chamadas telefônicas",
+        "resumo": "A Meta lançou o Muse, um agente de inteligência artificial que agora pode conversar em português por voz em WhatsApp, Instagram e via chamadas telefônicas. O assistente oferece 19-20 vozes e permite interações em linguagem natural, além de transformar fotos em vídeos estilizados para Stories. A empresa também disponibilizou os modelos Muse Video 2 e Muse Image 2 para desenvolvedores e integrou-os a outros serviços. A inclusão do Muse nas plataformas gerou denúncia por falta de opção clara de recusa ou ocultação.",
+        "porQueImporta": "A expansão do Muse amplia a presença da IA da Meta nas principais redes sociais, impactando a experiência do usuário e levantando questões sobre privacidade e controle.",
+        "category": "tecnologia",
+        "sources": [
+          {
+            "name": "Olhar Digital",
+            "url": "https://olhardigital.com.br/2026/12/17/inteligencia-artificial/meta-e-denunciada-por-incluir-muse-no-whatsapp-e-instagram-sem-autorizacao/"
+          },
+          {
+            "name": "Canaltech",
+            "url": "https://canaltech.com.br/inteligencia-artificial/nova-ia-da-meta-transforma-uma-foto-em-video-cinematografico-para-stories-do-instagram/"
+          },
+          {
+            "name": "G1",
+            "url": "https://g1.globo.com/tecnologia/noticia/2026/12/16/muse-agente-de-ia-da-meta-ganha-voz-em-portugues-no-brasil.ghtml"
+          }
+        ],
+        "updatedAt": "2026-12-18T01:34:31.000Z",
+        "imageUrl": "https://tl.ctcdn.com.br/aumYfZU8NYuz83Rg6j-3kZqj-6o=/1200x675/smart/filters:format(webp):quality(85)/ef6bd46e-32b3-4deb-beeb-b5134ba4b0e1.png"
+      },
+      {
+        "clusterId": "cbecb27d1a1e9acf",
+        "slug": "ccd56cef4b11dd76",
+        "titulo": "Google passa a exigir login após 3 páginas de busca no modo anônimo",
+        "resumo": "Google passa a exigir login após 3 páginas de busca no modo anônimo O Google começou a exigir que os usuários façam login em uma conta para acessar resultados de pesquisa a partir da quarta página. A restrição limita a navegação sem autenticação aos primeiros 30 links, distribuídos em três páginas com dez resultados cada. Ao tentar avançar, a plataforma mostra uma mensagem que solicita a identificação do usuário para liberar o restante da busca. A mudança foi identificada pelo portal Search Engine Roundtable e confirmada em testes do PCMag e do Canaltech. Nos testes do PCMag, o Google…",
+        "porQueImporta": "",
+        "category": "tecnologia",
+        "sources": [
+          {
+            "name": "Olhar Digital",
+            "url": "https://olhardigital.com.br/2026/12/17/internet-e-redes-sociais/google-passa-a-exigir-login-para-mostrar-resultados-apos-30-resultados/"
+          },
+          {
+            "name": "Canaltech",
+            "url": "https://canaltech.com.br/apps/google-passa-a-exigir-login-apos-3-paginas-de-busca-no-modo-anonimo/"
+          }
+        ],
+        "updatedAt": "2026-12-17T23:12:12.000Z",
+        "imageUrl": "https://tl.ctcdn.com.br/wHS3Lw9nhshQMJqhYtvg0Ggc3tU=/1200x675/smart/filters:format(webp):quality(85)/473a6d1c-ab4f-408c-b83e-7128b3e08bd2.png"
+      },
       {
         "clusterId": "c44e6a0c9905d971",
         "slug": "c418fdc22f95c99f",
@@ -827,116 +879,99 @@
         "imageUrl": "https://tl.ctcdn.com.br/l4HxLzQwH4SMLCw8T9c-QIVBeW4=/1200x675/smart/filters:format(webp):quality(85)/9f7608ca-47cd-4b83-9cbd-1b0b9391ce7e.jpg"
       },
       {
-        "clusterId": "00dc236a77ae24f1",
-        "slug": "a9f193e0c59e44c7",
-        "titulo": "Spotify agora permite ouvir arquivos de áudio próprios em diferentes dispositivos",
-        "resumo": "Recurso atualizado permite importar músicas, gravações de voz e anotações para a biblioteca; usuários também podem compartilhar arquivos com até dez pessoas O post Spotify agora permite ouvir arquivos de áudio próprios em diferentes dispositivos apareceu primeiro em Olhar Digital.",
+        "clusterId": "0def8bc5654f141d",
+        "slug": "03d1251bfa961826",
+        "titulo": "Lua hoje: confira a fase da Lua desta sexta-feira 18/12/2026",
+        "resumo": "Em qual fase a Lua está hoje, 18 de dezembro de 2026? Confira e veja o calendário completo do mês O post Lua hoje: confira a fase da Lua desta sexta-feira 18/12/2026 apareceu primeiro em Olhar Digital.",
         "porQueImporta": "",
         "category": "tecnologia",
         "sources": [
           {
             "name": "Olhar Digital",
-            "url": "https://olhardigital.com.br/2026/12/17/cinema-e-streaming/spotify-agora-permite-ouvir-arquivos-de-audio-proprios-em-diferentes-dispositivos/"
+            "url": "https://olhardigital.com.br/2026/12/18/ciencia-e-espaco/lua-hoje-confira-a-fase-da-lua-desta-sexta-feira-18-12-2026/"
           }
         ],
-        "updatedAt": "2026-12-17T22:22:09.000Z"
+        "updatedAt": "2026-12-18T07:16:00.000Z"
       },
       {
-        "clusterId": "682894dadbea412f",
-        "slug": "e78a927c9ea3e526",
-        "titulo": "Conheça o Tech a Tech, novo programa sobre os bastidores da tecnologia",
-        "resumo": "Conheça o Tech a Tech, novo programa sobre os bastidores da tecnologia Você não precisa saber tudo sobre tecnologia. Mas já imaginou sentar à mesa com quem está criando as inovações que fazem parte da sua vida? É com essa proposta que o Canaltech lança o Tech a Tech, seu novo programa audiovisual, que reúne grandes nomes da tecnologia, inovação e negócios para conversar sobre o que está mudando no mundo e como isso afeta nossas vidas. Comandado pelos jornalistas Fernanda Santos e Marcelo Fischer, o mesacast combina informação, entretenimento e boas histórias em um formato descontraído,…",
+        "clusterId": "f0feec9698b41453",
+        "slug": "14f8dc28f27344fb",
+        "titulo": "iPhone Duo: tela fosca e visual de mini tablet acertam, mas software não está no nível do preço cobrado",
+        "resumo": "A VERDADE sobre o iPhone Duo! Com R$ 22 mil sobrando, você compra um carro popular usado ou um iPhone Duo, o novo celular dobrável da Apple? O Guia de Compras teve acesso a uma unidade do aparelho para entender se a experiência justifica o preço. Lançado em outubro, o modelo inicialmente tinha prazos longos de entrega, no Brasil e no exterior. Agora, a disponibilidade parece ter melhorado e já é possível encontrar unidades com entrega a tempo do Natal nas lojas da internet. iPhone Duo aberto Henrique Martin/g1 Após passar um tempo com o aparelho, a avaliação é que o iPhone Duo acerta no…",
         "porQueImporta": "",
         "category": "tecnologia",
         "sources": [
           {
-            "name": "Canaltech",
-            "url": "https://canaltech.com.br/canaltech/conheca-o-tech-a-tech-novo-programa-sobre-os-bastidores-da-tecnologia/"
+            "name": "G1",
+            "url": "https://g1.globo.com/guia/guia-de-compras/tecnologia/celulares/iphone-duo-tela-fosca-e-visual-de-mini-tablet-acertam-mas-software-nao-esta-no-nivel-do-preco-cobrado.ghtml"
           }
         ],
-        "updatedAt": "2026-12-17T22:01:00.000Z",
-        "imageUrl": "https://tl.ctcdn.com.br/5G9LNoMeREZpuTvdd6IkseZvv_4=/1200x675/smart/filters:format(webp):quality(85)/b692a161-6d10-4e87-97bf-bbf319cc7b71.webp"
+        "updatedAt": "2026-12-18T05:00:00.000Z",
+        "imageUrl": "https://s2-g1.glbimg.com/XhQiSlfCD-FHYBwUUp4IG2XiQNc=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/f/5/Rwqp64Qw6hIWUpeB39uA/img-8132.jpg"
       },
       {
-        "clusterId": "326452e508a0a38c",
-        "slug": "ae8c60363736c0d3",
-        "titulo": "EXODUS supera 1 milhão de wishlists e 650 mil downloads da demo em menos de uma semana",
-        "resumo": "RPG de ficção científica da Archetype Entertainment registra forte interesse antes do lançamento e ganha novos conteúdos sobre sua narrativa e trilha sonora O post EXODUS supera 1 milhão de wishlists e 650 mil downloads da demo em menos de uma semana apareceu primeiro em Olhar Digital.",
-        "porQueImporta": "",
-        "category": "tecnologia",
-        "sources": [
-          {
-            "name": "Olhar Digital",
-            "url": "https://olhardigital.com.br/2026/12/17/games-e-consoles/exodus-1-milhao-wishlists-650-mil-downloads-demo/"
-          }
-        ],
-        "updatedAt": "2026-12-17T21:00:00.000Z"
-      },
-      {
-        "clusterId": "01d3eb747a3cb39f",
-        "slug": "443b304437ab96f4",
-        "titulo": "Por que planetas podem \"enganar\" telescópios e criar sinais falsos de vida",
-        "resumo": "Por que planetas podem \"enganar\" telescópios e criar sinais falsos de vida O sistema Trappist-1 é um dos “queridinhos” dos estudos sobre vida fora do Sistema Solar, e não é sem motivo: ali, há sete planetas parecidos com a Terra e três ficam na zona habitável da estrela, ou seja, orbitam o astro em uma distância suficiente para a água ocorrer no estado líquido. Mas e se a estrela tiver “enganado” os astrônomos? É o que propõe um novo estudo liderado por Evan Sneed, da Universidade da Califórnia. Basicamente, os autores propõem uma espécie de “alarme falso” focado no oxigênio e no metano. Na…",
-        "porQueImporta": "",
-        "category": "tecnologia",
-        "sources": [
-          {
-            "name": "Canaltech",
-            "url": "https://canaltech.com.br/ciencia-e-espaco/por-que-planetas-podem-enganar-telescopios-e-criar-sinais-falsos-de-vida/"
-          }
-        ],
-        "updatedAt": "2026-12-17T21:00:00.000Z",
-        "imageUrl": "https://tl.ctcdn.com.br/xOZgjGOMgRv5MKEYb3nlyG6-5bc=/1200x675/smart/filters:format(webp):quality(85)/8444c90c-2ed5-42d7-b93c-324fdcc1e2f7.png"
-      },
-      {
-        "clusterId": "6cb604afc3d1f871",
-        "slug": "43cf7ee8a755fb8d",
-        "titulo": "Satélites identificam incêndios escondidos na Amazônia brasileira",
-        "resumo": "Imagens captadas por equipamentos da NASA revelam queimadas pequenas ou de baixa temperatura na região de Santarém (PA), que podem escapar dos sistemas convencionais de detecção O post Satélites identificam incêndios escondidos na Amazônia brasileira apareceu primeiro em Olhar Digital.",
+        "clusterId": "059f3c6ac9563808",
+        "slug": "243204367f5988cd",
+        "titulo": "Google ignorou alertas internos ao levar Gemini a crianças, aponta denúncia",
+        "resumo": "Informações aparecem em uma denúncia apresentada pela FTC, que acusa a companhia de violar regras de proteção à privacidade infantil O post Google ignorou alertas internos ao levar Gemini a crianças, aponta denúncia apareceu primeiro em Olhar Digital.",
         "porQueImporta": "",
         "category": "tecnologia",
         "sources": [
           {
             "name": "Olhar Digital",
-            "url": "https://olhardigital.com.br/2026/12/17/ciencia-e-espaco/satelites-identificam-incendios-escondidos-na-amazonia-brasileira/"
+            "url": "https://olhardigital.com.br/2026/12/17/inteligencia-artificial/google-ignorou-alertas-internos-ao-levar-gemini-a-criancas-aponta-denuncia/"
           }
         ],
-        "updatedAt": "2026-12-17T20:38:58.000Z"
+        "updatedAt": "2026-12-18T02:01:56.000Z"
       },
       {
-        "clusterId": "e6a8fea333f48875",
-        "slug": "74089be87a0fa837",
-        "titulo": "YouTube Premium ganha feeds personalizados, Modo Rua no iPhone e mais recursos",
-        "resumo": "YouTube Premium ganha feeds personalizados, Modo Rua no iPhone e mais recursos O YouTube anunciou nesta terça-feira (15) um pacote de seis atualizações para os assinantes do YouTube Premium. Entre elas estão a possibilidade de criar até oito feeds personalizados, alterar o ícone do aplicativo no celular e organizar filas de reprodução diretamente pela TV. A liberação dos recursos ocorre gradualmente em todo o mundo, segundo a plataforma. Algumas das ferramentas já estavam disponíveis em determinados dispositivos e agora chegam a outros sistemas operacionais. Como funcionam os feeds…",
+        "clusterId": "99b4eed011891781",
+        "slug": "2b305294cf50930a",
+        "titulo": "Confira o Olhar Digital News na íntegra (17/12/2026)",
+        "resumo": "Confira as principais notícias do mundo da tecnologia e da ciência no programa Olhar Digital News de hoje! O post Confira o Olhar Digital News na íntegra (17/12/2026) apareceu primeiro em Olhar Digital.",
         "porQueImporta": "",
         "category": "tecnologia",
         "sources": [
           {
-            "name": "Canaltech",
-            "url": "https://canaltech.com.br/apps/youtube-premium-ganha-feeds-personalizados-modo-rua-no-iphone-e-mais-recursos/"
+            "name": "Olhar Digital",
+            "url": "https://olhardigital.com.br/2026/12/17/videos/confira-o-olhar-digital-news-na-integra-17-12-2026/"
           }
         ],
-        "updatedAt": "2026-12-17T20:01:00.000Z",
-        "imageUrl": "https://tl.ctcdn.com.br/E2FWCGMDf7gjEHAFPSxuu-4LiDA=/1200x675/smart/filters:format(webp):quality(85)/332bb04e-15e7-48f3-b872-be7d903b2d87.png"
+        "updatedAt": "2026-12-18T01:28:28.000Z"
       },
       {
-        "clusterId": "a7cfeb7c18c11f20",
-        "slug": "bdc382efc896993e",
-        "titulo": "Projeto aprovado nos EUA quer refletir luz solar na Terra com espelhos gigantes no espaço",
-        "resumo": "Projeto aprovado nos EUA quer refletir luz solar na Terra com espelhos gigantes no espaço A empresa espacial Reflect Orbital recebeu aprovação da Comissão Federal de Comunicações (FCC) dos Estados Unidos para lançar no ano que vem um satélite experimental. O novo equipamento promete espelhos de 18 m², com o objetivo refletir luz solar para a Terra sob demanda. Futuramente, a empresa quer posicionar até 50 mil refletores de 54 metros na órbita terrestre baixa até 2035 como uma forma de ampliar a geração de energia solar, apoiar resgates em desastres e iluminar áreas de trabalho externas.…",
+        "clusterId": "c30981ca3593042e",
+        "slug": "3b54bbec183a4181",
+        "titulo": "Resultado da Quina de hoje: veja números e ganhadores do concurso 7189 (quinta, 17/12)",
+        "resumo": "O sorteio de R$ 19 milhões do concurso 7189 é realizado em São Paulo. Além dos cinco números premiados, confira como resgatar seu prêmio O post Resultado da Quina de hoje: veja números e ganhadores do concurso 7189 (quinta, 17/12) apareceu primeiro em Olhar Digital.",
         "porQueImporta": "",
         "category": "tecnologia",
         "sources": [
           {
-            "name": "Canaltech",
-            "url": "https://canaltech.com.br/ciencia-e-espaco/projeto-aprovado-nos-eua-quer-refletir-luz-solar-na-terra-com-espelhos-gigantes-no-espaco/"
+            "name": "Olhar Digital",
+            "url": "https://olhardigital.com.br/2026/12/17/internet-e-redes-sociais/resultado-da-quina-de-hoje-veja-numeros-e-ganhadores-do-concurso-7189-quinta-17-12/"
           }
         ],
-        "updatedAt": "2026-12-17T20:00:09.000Z",
-        "imageUrl": "https://tl.ctcdn.com.br/AVr5KpljBSqYmKuVN40e0iH6fMs=/1200x675/smart/filters:format(webp):quality(85)/d7bdc95e-d0f8-4045-b630-021b496e5a4e.png"
+        "updatedAt": "2026-12-17T23:40:00.000Z"
       }
     ],
     "ciencia": [
+      {
+        "clusterId": "93bffd7f1a035ff6",
+        "slug": "1db94443c0c068bb",
+        "titulo": "Revista USP 151 – Estudos clássicos",
+        "resumo": "Poesia, filosofia e educação na Antiguidade greco-romana",
+        "porQueImporta": "",
+        "category": "ciencia",
+        "sources": [
+          {
+            "name": "Jornal da USP",
+            "url": "https://jornal.usp.br/revistausp/revista-usp-151-estudos-classicos/"
+          }
+        ],
+        "updatedAt": "2026-12-17T22:50:33.000Z",
+        "imageUrl": "https://jornal.usp.br/wp-content/uploads/2026/12/imagem_destacada_151.jpg"
+      },
       {
         "clusterId": "98912e0bf20226b7",
         "slug": "aa389a3490ed994e",
@@ -952,6 +987,54 @@
         ],
         "updatedAt": "2026-12-17T22:41:22.000Z",
         "imageUrl": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_neandertais-retiravam-carne-mortos_site-CAPA.jpg"
+      },
+      {
+        "clusterId": "a6aaca8fcb09c34b",
+        "slug": "59b42d17e52a016d",
+        "titulo": "Prêmio Alumni USP celebra seus egressos com trajetórias profissionais de destaque",
+        "resumo": "A quarta edição do Prêmio Alumni USP homenageou profissionais que se destacaram na ciência, no empreendedorismo, na cultura, na economia, na promoção da qualidade de vida, na inclusão social e na sustentabilidade ambiental",
+        "porQueImporta": "",
+        "category": "ciencia",
+        "sources": [
+          {
+            "name": "Jornal da USP",
+            "url": "https://jornal.usp.br/institucional/premio-alumni-usp-celebra-seus-egressos-com-trajetorias-profissionais-de-destaque/"
+          }
+        ],
+        "updatedAt": "2026-12-17T22:22:08.000Z",
+        "imageUrl": "https://jornal.usp.br/wp-content/uploads/2026/12/Premio-Alumni-USP-2026_Foto-Cecilia-Bastos_01-1024x543.jpg"
+      },
+      {
+        "clusterId": "47d14e047879f293",
+        "slug": "89f9cdd3f4ff4c27",
+        "titulo": "90 anos de “Sobrados e Mucambos”",
+        "resumo": "Por Daniel Afonso da Silva, pesquisador do Núcleo de Pesquisas em Relações Internacionais da USP",
+        "porQueImporta": "",
+        "category": "ciencia",
+        "sources": [
+          {
+            "name": "Jornal da USP",
+            "url": "https://jornal.usp.br/articulistas/daniel-afonso-da-silva/90-anos-de-sobrados-e-mucambos/"
+          }
+        ],
+        "updatedAt": "2026-12-17T22:08:43.000Z",
+        "imageUrl": "https://jornal.usp.br/wp-content/uploads/2024/02/perfil_-articulistas_daniel-afonso.jpg"
+      },
+      {
+        "clusterId": "ce0708bc79f0a6de",
+        "slug": "616d5d8a3a8d816e",
+        "titulo": "Comunicado sobre o expediente na Universidade durante as festas de final de ano",
+        "resumo": "O expediente estará suspenso na USP entre os dias 21 de dezembro e 1º de janeiro. As atividades serão retomadas no dia 4 de janeiro de 2027",
+        "porQueImporta": "",
+        "category": "ciencia",
+        "sources": [
+          {
+            "name": "Jornal da USP",
+            "url": "https://jornal.usp.br/institucional/comunicado-sobre-o-expediente-na-universidade-durante-as-festas-de-final-de-ano-3/"
+          }
+        ],
+        "updatedAt": "2026-12-17T22:00:31.000Z",
+        "imageUrl": "https://jornal.usp.br/wp-content/uploads/2026/12/Praca-do-Relogio-Aerea_USP-Imagens-1024x538.jpg"
       },
       {
         "clusterId": "4913ad510cb7e4d6",
@@ -1000,88 +1083,9 @@
         ],
         "updatedAt": "2026-12-17T20:40:45.000Z",
         "imageUrl": "https://jornal.usp.br/wp-content/uploads/2026/04/20260417-Foto-RadioUSP-CAPA-1024x538.jpg"
-      },
-      {
-        "clusterId": "5caf8525d97c5976",
-        "slug": "5c171ed3864f3755",
-        "titulo": "Qual a sua relação com a Super? Responda à pesquisa e ganhe três meses de assinatura digital",
-        "resumo": "Vocês sempre nos fazem perguntas. Agora, é a nossa vez.",
-        "porQueImporta": "",
-        "category": "ciencia",
-        "sources": [
-          {
-            "name": "Super Interessante",
-            "url": "https://super.abril.com.br/sociedade/qual-a-sua-relacao-com-a-super-responda-a-pesquisa-e-ganhe-tres-meses-de-assinatura-digital/"
-          }
-        ],
-        "updatedAt": "2026-12-17T19:04:19.000Z",
-        "imageUrl": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_pesquisa-super-40-anos_site.jpg"
-      },
-      {
-        "clusterId": "5e204efa9e77d056",
-        "slug": "935e36ce9d5f86d6",
-        "titulo": "Expedição identifica espécies potencialmente novas na Amazônia",
-        "resumo": "Pesquisa reuniu 16 cientistas durante 19 dias na Serra do Aracá para investigar a biodiversidade de uma região ainda pouco explorada",
-        "porQueImporta": "",
-        "category": "ciencia",
-        "sources": [
-          {
-            "name": "Jornal da USP",
-            "url": "https://jornal.usp.br/radio-usp/expedicao-identifica-especies-potencialmente-novas-na-amazonia/"
-          }
-        ],
-        "updatedAt": "2026-12-17T18:17:49.000Z",
-        "imageUrl": "https://jornal.usp.br/wp-content/uploads/2026/12/20261217_serradoaraca-1024x538.png"
-      },
-      {
-        "clusterId": "b33c461431d07013",
-        "slug": "369b6b853c7f8797",
-        "titulo": "Série “Rios Voadores”: floresta urbana conserva a diversidade genética e ameniza o calor em Ribeirão Preto",
-        "resumo": "No quinto episódio da série da Rádio USP Ribeirão Preto, Antônio Justino da Silva conta como foi formada a floresta do campus da USP e destaca a importância do banco genético para a recuperação de outras áreas verdes da região",
-        "porQueImporta": "",
-        "category": "ciencia",
-        "sources": [
-          {
-            "name": "Jornal da USP",
-            "url": "https://jornal.usp.br/campus-ribeirao-preto/serie-rios-voadores-floresta-urbana-conserva-a-diversidade-genetica-e-ameniza-o-calor-em-ribeirao-preto/"
-          }
-        ],
-        "updatedAt": "2026-12-17T17:23:34.000Z",
-        "imageUrl": "https://jornal.usp.br/wp-content/uploads/2026/11/20261117_arvore-se-1024x538.jpg"
-      },
-      {
-        "clusterId": "09e619177768acfa",
-        "slug": "ccfd624a922600d1",
-        "titulo": "Como uma vacina promete reduzir risco de retorno do melanoma",
-        "resumo": "Terapia experimental a partir das características genéticas do tumor dos pacientes reduziu em 42% o risco de recidiva ou morte quando combinada a imunoterapia",
-        "porQueImporta": "",
-        "category": "ciencia",
-        "sources": [
-          {
-            "name": "Super Interessante",
-            "url": "https://super.abril.com.br/saude/como-uma-vacina-promete-reduzir-risco-de-retorno-do-melanoma/"
-          }
-        ],
-        "updatedAt": "2026-12-17T17:00:12.000Z",
-        "imageUrl": "https://super.abril.com.br/wp-content/uploads/2026/12/vacina-melanoma-einstein-528024.jpg"
       }
     ],
     "saude": [
-      {
-        "clusterId": "8cc03bfa8d00b1ca",
-        "slug": "44df1c252da7bc08",
-        "titulo": "Mpox: por que não temos uma política de vacinação em massa?",
-        "resumo": "Ministério da Saúde relata dificuldades para adquirir mais doses da vacina contra a mpox. OMS não recomenda vacinação em massa. Saiba mais na coluna de Mariana Varella. The post Mpox: por que não temos uma política de vacinação em massa? first appeared on Portal Drauzio Varella.",
-        "porQueImporta": "",
-        "category": "saude",
-        "sources": [
-          {
-            "name": "Drauzio Varella",
-            "url": "https://drauziovarella.uol.com.br/coluna-da-mariana-varella/mpox-por-que-nao-temos-uma-politica-de-vacinacao-em-massa/"
-          }
-        ],
-        "updatedAt": "2026-12-17T20:07:20.000Z"
-      },
       {
         "clusterId": "0d836e894fadb10e",
         "slug": "1629c6478a9ef497",
@@ -1161,162 +1165,218 @@
     ],
     "esportes": [
       {
-        "clusterId": "b7117f47d4d39e4c",
-        "slug": "ae5c8ee99a5aac83",
-        "titulo": "Regulamento da Libertadores 2027 veta confrontos entre equipes do mesmo grupo nas oitavas",
-        "resumo": "Seleção debate novas regras da Taça Libertadores 2027 A Conmebol alterou o regulamento da Libertadores do próximo ano para impedir que times de um mesmo grupo voltem a se enfrentar nas oitavas de final da competição. O Manual de Clubes, divulgado nesta semana, afirma, ao definir a metodologia do sorteio das oitavas, que “equipes que compartilharam um mesmo grupo não poderão se enfrentar nesta fase”. Neste ano, três confrontos no primeiro mata-mata foram entre clubes de um mesmo grupo: Fluminense x Independiente Rivadavia, Palmeiras x Cerro Porteño e Mirassol x LDU. Ana Thaís Matos avalia…",
-        "porQueImporta": "",
+        "clusterId": "82f9584e286f4538",
+        "slug": "d24663efdf295c12",
+        "titulo": "Endrick declara desejo de sair do Real Madrid",
+        "resumo": "O atacante brasileiro Endrick afirmou que quer deixar o Real Madrid na janela de janeiro, após a partida contra o Real Ávila na Copa do Rei. O clube considerou a declaração um “erro juvenil” e acredita que a vontade de sair diminuirá com mais oportunidades na equipe. Endrick destacou que quer ter minutos e jogar, mas deixou a decisão nas mãos da diretoria.",
+        "porQueImporta": "A declaração pode influenciar negociações futuras e a dinâmica de elenco do Real Madrid.",
         "category": "esportes",
         "sources": [
+          {
+            "name": "GE",
+            "url": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/18/real-madrid-minimiza-declaracao-de-endrick-e-classifica-atitude-como-erro-juvenil.ghtml"
+          },
           {
             "name": "CNN Brasil",
-            "url": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/libertadores-da-america/libertadores-tera-mudanca-de-regra-no-mata-mata-em-2027-entenda/"
+            "url": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/futebol-espanhol/endrick-dispara-sobre-momento-no-real-madrid-quero-sair/"
           },
           {
-            "name": "GE",
-            "url": "https://ge.globo.com/sp/futebol/libertadores/noticia/2026/12/17/regulamento-da-libertadores-2027-veta-equipes-do-mesmo-grupo-de-se-enfrentarem-nas-oitavas.ghtml"
+            "name": "CartaCapital",
+            "url": "https://www.cartacapital.com.br/esporte/endrick-forca-saida-do-real-madrid-e-afronta-planos-de-mourinho-quero-ter-minutos/"
           }
         ],
-        "updatedAt": "2026-12-17T22:25:19.000Z",
-        "imageUrl": "https://s2-ge.glbimg.com/LECumHOSPsuVlt5O0ody_O9HaRw=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/Y/i/tnBbOdRB6JelVBArSgJQ/libertadores-trofeu.jpg"
+        "updatedAt": "2026-12-18T07:42:32.000Z",
+        "imageUrl": "https://s2-ge.glbimg.com/PLagXyNfuVuT2DKTpR1c3MFwkl0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/1/O/D3F1ohReAx6JRfIlBbyw/afp-20261014-d3bg94l-v1-highres-fbleurc1romarealmadrid.jpg"
       },
       {
-        "clusterId": "6bd245793f357316",
-        "slug": "7c9ed96912ebd8f0",
-        "titulo": "Endrick avisa que quer deixar o Real Madrid: \"Quero sair e ter minutos\"",
-        "resumo": "Mourinho, sobre Endrick: \"Jogador de cara feia terá mais dificuldades ainda\" Endrick quer deixar o Real Madrid. O próprio atacante deixou clara a vontade de sair do clube espanhol em entrevista logo depois do confronto contra o Real Ávila, pela Copa do Rei, nesta quinta-feira. O brasileiro foi titular, deu uma assistência e, após a partida, mandou o recado na saída do estádio. Mourinho é um grande treinador, claro. Eu quero sair, quero ter minutos, jogar. Mas vamos ver o vão fazer. Tenho fé que eu possa sair, possa jogar. Estou muito feliz, e vamos ver o que acontecer.\" + Milan se mostra…",
+        "clusterId": "d74c0033a881c0e9",
+        "slug": "76c7397814b7fe9a",
+        "titulo": "O que Guanaes dizia sobre assumir um grande clube e o cenário que vai encontrar agora no São Paulo",
+        "resumo": "De ex-jogador frustrado à melhor técnico do campeonato: Rafael Guanaes relembra trajetória Logo depois de ser eleito técnico do ano no Brasileirão de 2025, Rafael Guanaes concedeu uma entrevista ao quadro “Abre Aspas”, do ge. Nele, o treinador falou sobre o sonho de dirigir um clube grande, algo que fará no São Paulo, com o qual assinou um vínculo de dois anos. Guanaes não escondeu que refletia sobre os próximos passos na carreira, mas indicou, com perguntas, o que precisaria encontrar para ter sucesso em um futuro trabalho. — É algo que penso muito (treinar um time grande). Nesse determinado…",
         "porQueImporta": "",
         "category": "esportes",
         "sources": [
           {
             "name": "GE",
-            "url": "https://ge.globo.com/futebol/futebol-internacional/futebol-espanhol/noticia/2026/12/17/endrick-avisa-que-quer-deixar-o-real-madrid.ghtml"
+            "url": "https://ge.globo.com/futebol/times/sao-paulo/noticia/2026/12/18/o-que-guanaes-dizia-sobre-assumir-um-grande-clube-e-o-cenario-que-vai-encontrar-agora-no-sao-paulo.ghtml"
           },
           {
-            "name": "Metrópoles",
-            "url": "https://www.metropoles.com/esportes/vini-jr-marca-real-madrid-vence-real-avila-e-avanca-na-copa-do-rei"
+            "name": "Exame",
+            "url": "https://exame.com/esporte/como-pode-jogar-o-sao-paulo-de-rafael-guanaes-veja-estilo-do-treinador/"
           }
         ],
-        "updatedAt": "2026-12-17T22:22:24.000Z",
-        "imageUrl": "https://s2-ge.glbimg.com/t3navptkm7-QDM6tOyW7ySCwOgw=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/z/x/RMbVwxRRWuYXuGG9Vnow/67a315f2e5753b56041710daee2041e8809dd757.jpg"
+        "updatedAt": "2026-12-18T07:00:47.000Z",
+        "imageUrl": "https://s2-ge.glbimg.com/ynMCshbdlX4Wl1D6NLlR_q1CrhM=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/j/s/sYDwxuSIOLaAdYdJlmnA/2.png"
       },
       {
-        "clusterId": "b2a707c2965a7184",
-        "slug": "f76a065d5ca81fbe",
-        "titulo": "Joaquín Papa chega ao Rio para assinar contrato com o Flamengo",
-        "resumo": "Joaquín Papa chega ao Rio para assinar com o Flamengo O técnico Joaquín Papa, de 40 anos, desembarcou na tarde desta quinta-feira no Rio de Janeiro para assinar contrato até o fim de 2028 e conhecer a estrutura do Flamengo. O treinador uruguaio chegou sozinho e encontrou o coordenador Eduardo Barroca no aeroporto. Os quatro auxiliares que estavam com ele no Independiente del Valle, e que formarão sua comissão técnica no time rubro-negro, não vieram junto. São eles: Ignacio Risso, Adrián Magallanes, Ignacio Barboza e Juan Giuffra. + Contratações do Flamengo para 2027: veja quem chega, quem…",
+        "clusterId": "7bf644630ba41dc4",
+        "slug": "8decc4e824f3d0e5",
+        "titulo": "Entenda por que o Santos trata a renovação de Cebolinha como batalha vencida nos bastidores",
+        "resumo": "Aos 3 min do 1º tempo - gol de cabeça de Everton Cebolinha do Santos contra o Botafogo O Santos tornou a renovação de Everton Cebolinha sua prioridade nos últimos dias, em conversa liderada pelo diretor de futebol Alexandre Mattos. Preocupado com a procura do Grêmio, o clube intensificou as conversas e conseguiu concluir a negociação. + Siga o canal ge Santos no WhatsApp! O dirigente passou a quinta-feira focado no tema, tentando virar a \"maré ruim\": com o salário de novembro atrasado, havia um receio de não conseguir acelerar as renovações enquanto não houvesse uma quitação, o que não deve…",
         "porQueImporta": "",
         "category": "esportes",
         "sources": [
           {
-            "name": "Metrópoles",
-            "url": "https://www.metropoles.com/esportes/joaquin-papa-desembarca-no-rio-para-assinar-contrato-com-o-flamengo"
+            "name": "GE",
+            "url": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/18/entenda-por-que-o-santos-trata-a-renovacao-de-cebolinha-como-batalha-vencida-nos-bastidores.ghtml"
           },
           {
-            "name": "GE",
-            "url": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/17/joaquin-papa-chega-ao-rio-para-assinar-contrato-com-o-flamengo.ghtml"
+            "name": "CNN Brasil",
+            "url": "https://www.cnnbrasil.com.br/esportes/futebol/santos/santos-anuncia-renovacao-de-everton-cebolinha-saiba-detalhes/"
           }
         ],
-        "updatedAt": "2026-12-17T21:58:54.000Z",
-        "imageUrl": "https://images.metroimg.com/2026/12/eduardobarroca-e-joaquinpapa.jpeg"
+        "updatedAt": "2026-12-18T07:00:32.000Z",
+        "imageUrl": "https://s2-ge.glbimg.com/iTENHM-cS7ehtXflbqfBc_oovd8=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/6/Q/3kz2PPQF6zXXvIqzSOGQ/agif26120221452523.jpg"
       },
       {
-        "clusterId": "3b4b1978e97e2ecb",
-        "slug": "c2e41c8b00e818f7",
-        "titulo": "Reforço do CRB apresenta edema muscular na coxa e vai passar por tratamento",
-        "resumo": "Confira a íntegra da entrevista de Ítalo Rodrigues ao AB1, da TV Asa Branca AL O CRB informou na noite desta quinta-feira que o lateral-esquerdo Raí Lopes apresenta um edema muscular na coxa e vai precisar passar por tratamento junto ao departamento médico. Segundo a nota oficial (veja abaixo), o jogador realizou os exames que constataram a lesão na parte posterior da coxa. Raí Lopes se apresentou ao CRB na última terça-feira, quando o elenco começou a pré-temporada no Ninho do Galo. Reapresentação do CRB ocorreu na última terça-feira Francisco Cedrim/Ascom CRB Antes de acertar com a equipe…",
+        "clusterId": "dd798b0a02316deb",
+        "slug": "85e40f84e1b72223",
+        "titulo": "Gabriel Medina avança às quartas em Pipeline e fica a uma vitória do tetra mundial",
+        "resumo": "Olha ele aí! Medina consegue dropar a onda, pega parte profunda do tubo e recebe 7.67 Atual líder do ranking da WSL, Gabriel Medina está a uma vitória de sagrar-se tetracampeão mundial. Nesta quinta, o paulista venceu o japonês Connor O'Leary nas oitavas, avançando de fase em Pipeline (Havaí), a última etapa do CT (Championship Tour). Medina foi beneficiado pela eliminação do seu principal concorrente, Yago Dora (#2), que caiu para o francês Marco Mignot nas oitavas e não tem mais chances de chegar ao bi. Gabriel enfrenta o australiano Ethan Ewing nas quartas. Se chegar à semi, o paulista não…",
         "porQueImporta": "",
         "category": "esportes",
         "sources": [
           {
             "name": "GE",
-            "url": "https://ge.globo.com/al/futebol/times/crb/noticia/2026/12/17/reforco-do-crb-apresenta-edema-muscular-na-coxa-e-vai-passar-por-tratamento.ghtml"
+            "url": "https://ge.globo.com/surfe/wsl/ao-vivo/wsl-pipeline-2026-siga-os-brasileiros-na-disputa-do-titulo.ghtml"
+          },
+          {
+            "name": "CNN Brasil",
+            "url": "https://www.cnnbrasil.com.br/esportes/outros-esportes/yago-dora-cai-em-pipeline-e-medina-fica-a-uma-vitoria-do-tetra-mundial/"
           }
         ],
-        "updatedAt": "2026-12-17T22:27:49.000Z",
-        "imageUrl": "https://s2-ge.glbimg.com/v7BPIb2G20xCOxalW9FV-fMSS5s=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/J/6/EToyosRLi7a5NSMBGwZA/55709517482-26f83a57e5-k.jpg"
+        "updatedAt": "2026-12-18T02:27:29.000Z",
+        "imageUrl": "https://s2-ge.glbimg.com/nfxw0E1w7wABp0VhtDHmByypwaA=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2020/E/y/Nc5UMmStaGgf0uxxZBkA/medina-g6239pipe20brent.jpg"
       },
       {
-        "clusterId": "fbcdc4413b86140d",
-        "slug": "45dea893b3f128c9",
-        "titulo": "Ex-Inter de Milão e Seleção, Zé Maria divulga vídeo com currículo e se oferece como treinador",
-        "resumo": "Ex-Inter de Milão e Seleção, Zé Maria divulga vídeo se oferecendo trabalhos como treinador Ex-lateral-direito da Inter de Milão e da seleção brasileira, Zé Maria está à disposição para trabalhar como treinador. O anúncio de que está disponível para novos projetos na função foi divulgado nas redes sociais do ex-jogador. O profissional de 53 anos compartilhou seu currículo como atleta, com passagens por clubes brasileiros como Vasco, Flamengo, Palmeiras e Cruzeiro, e destacou os principais pontos de seus trabalhos como técnico. Confira vídeo acima. + 🔍 Adicione o ge nas suas fontes favoritas…",
+        "clusterId": "480948b95ee2666c",
+        "slug": "f61983d6c3ff8231",
+        "titulo": "Danilo Pereira encerra primeira temporada no futebol do Brasil e tem futuro aberto no Botafogo; veja cenário",
+        "resumo": "\"A pedida do Botafogo pelo Danilo é fora da realidade do clube\", diz Grafite Opção em um dos setores mais críticos do elenco do Botafogo, Danilo Pereira terminou a temporada 2026 sem tantas oportunidades. Desde que chegou em julho, visto como opção de mobilidade e preenchendo requisitos antigos do scout alvinegro, disputou menos de 15 partidas. Agora, é um dos atletas que tem o futuro aberto de olho em 2027 e na disputa da Série B. Conforme apurou o ge, Danilo Pereira conta com sondagens de clubes da Série A do Brasileirão, mas também não irá se opor à disputa da segunda divisão com o…",
         "porQueImporta": "",
         "category": "esportes",
         "sources": [
           {
             "name": "GE",
-            "url": "https://ge.globo.com/pi/futebol/noticia/2026/12/17/ex-inter-de-milao-e-selecao-ze-maria-divulga-video-com-curriculo-e-se-oferece-como-treinador.ghtml"
+            "url": "https://ge.globo.com/futebol/times/botafogo/noticia/2026/12/18/danilo-pereira-encerra-primeira-temporada-no-futebol-do-brasil-e-tem-futuro-aberto-no-botafogo-veja-cenario.ghtml"
           }
         ],
-        "updatedAt": "2026-12-17T22:25:05.000Z",
-        "imageUrl": "https://s2-ge.glbimg.com/JxNry1rSe4vwEWmLP1Vy5Aky28w=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/v/A/hOQProQXGzODN49dVIMA/design-sem-nome-38-.png"
+        "updatedAt": "2026-12-18T07:01:07.000Z",
+        "imageUrl": "https://s2-ge.glbimg.com/DriG_TmjBw3mkFSiDFep32R62eM=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/I/F/HNSwOLTHmAu97aZAHQyQ/55477755663-848c35c0ef-k.jpg"
       },
       {
-        "clusterId": "d1aa216b998dc5fc",
-        "slug": "bf5a8d87a11a517a",
-        "titulo": "Primeiro paraense a jogar em 2027, Capitão Poço tem elenco reformulado e técnico da casa",
-        "resumo": "Assista a íntegra do Globo Esporte Pará desta quinta, dia 17 de dezembro de 2026 O Capitão Poço viveu uma temporada histórica em 2026, marcada pela conquista do inédito título da Copa Grão-Pará, que lhe rendeu uma vaga na Copa do Brasil pela primeira vez. Aliás, a equipe da “Terra da Laranja” será a primeira do Pará a entrar em campo no próximo ano, em sua estreia na competição nacional, cinco dias antes de disputar um título em nível estadual. Confira os destaques do esporte paraense no BDP desta quinta-feira, 17 de dezembro 📲Clique aqui para seguir o canal do ge PA no WhatsApp Logo no…",
+        "clusterId": "8bc5e1581c41834d",
+        "slug": "3ecf3fd82d70491b",
+        "titulo": "Obras no hotel do CT da Maravilha do Contorno não serão retomadas pelo Botafogo-PB em 2027",
+        "resumo": "Novo camisa 9 do Botafogo-PB é apresentado Com o cenário de investimentos mais baixos no futebol em 2027, o Botafogo-PB não deve retomar as obras de construção do hotel no CT da Maravilha do Contorno. A informação foi confirmada pelo CEO do Alvinegro da Estrela Vermelha, Paulo Assis, que revelou que o clube tem outras prioridades para a temporada. + CLIQUE AQUI para receber as notícias do Belo pelo WhatsApp CEO do Botafogo-PB detalha planejamento para 2027 As intervenções para a construção do hotel ao lado do campo principal do CT foram iniciadas em 2025 e não tiveram continuidade neste ano.…",
         "porQueImporta": "",
         "category": "esportes",
         "sources": [
           {
             "name": "GE",
-            "url": "https://ge.globo.com/pa/futebol/times/capitao-poco/noticia/2026/12/17/primeiro-paraense-a-jogar-em-2027-capitao-poco-tem-elenco-reformulado-e-tecnico-da-casa.ghtml"
+            "url": "https://ge.globo.com/pb/futebol/times/botafogo-pb/noticia/2026/12/18/obras-no-hotel-do-ct-da-maravilha-do-contorno-nao-serao-retomadas-pelo-botafogo-pb-em-2027.ghtml"
           }
         ],
-        "updatedAt": "2026-12-17T22:22:02.000Z",
-        "imageUrl": "https://s2-ge.glbimg.com/XKfy9_zlD_GMY5S_5KuscyV5kQI=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/p/A/UpH4HkSBWzutQKrGhxgQ/whatsapp-image-2026-03-09-at-10.53.43-1-.jpeg"
+        "updatedAt": "2026-12-18T07:00:46.000Z",
+        "imageUrl": "https://s2-ge.glbimg.com/jU4c8ql0UM24ftwRmUuSxgWD6Fo=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2025/l/0/nB6FDZRBadcIjdPTAwOA/ct-maravilha-do-contorno-botafogo-pb.jpeg"
       },
       {
-        "clusterId": "a6ab2c589e8e58d6",
-        "slug": "ca67a04653e57eda",
-        "titulo": "Spindel explica como Cruzeiro venceu Flamengo para contratar Zé Lucas, da Seleção Sub-20",
-        "resumo": "Símbolo de raça, Villalba renova contrato com o Cruzeiro até 2028 Ex-diretor executivo do Cruzeiro, Bruno Spindel explicou como o clube venceu concorrência no mercado para contratar Zé Lucas, volante chamado para defender a seleção brasileira no Sul-Americano Sub-20, em janeiro. Ele estava no Sport e chegou à Toca da Raposa na janela do meio do ano, após despertar interesse do Flamengo. + 🔍 Adicione o ge nas suas fontes favoritas do Google Destaque da seleção brasileira sub-17 nos últimos anos, o jovem se tornou uma oportunidade de mercado após decisão do Sport de negociá-lo. O Flamengo…",
+        "clusterId": "8bc374c8bec87a0f",
+        "slug": "7db4960be542f78e",
+        "titulo": "Sport considera iniciar Pernambucano com Sued Lima e mantém dois técnicos em pauta",
+        "resumo": "As novidades da apresentação do elenco do Sport com Juan Torres O Sport considera internamente a possibilidade de iniciar o Campeonato Pernambucano de 2027 com o auxiliar técnico Sued Lima no comando da equipe. Segundo apurou o ge, a diretoria avalia começar a temporada com o profissional enquanto continua analisando opções no mercado \"com calma\", conforme disse uma fonte do clube. + ✅Clique aqui para seguir o novo canal ge Sport no WhatsApp + Veja mais notícias do Sport no ge Léo Condé e Fábio Matias, apesar das dificuldades nas negociações, continuam interessando ao clube. Presidente eleito…",
         "porQueImporta": "",
         "category": "esportes",
         "sources": [
           {
             "name": "GE",
-            "url": "https://ge.globo.com/futebol/times/cruzeiro/noticia/2026/12/17/spindel-explica-como-cruzeiro-venceu-flamengo-para-contratar-ze-lucas-da-selecao-sub-20.ghtml"
+            "url": "https://ge.globo.com/pe/futebol/times/sport/noticia/2026/12/18/sport-considera-iniciar-pernambucano-com-sued-lima-e-mantem-dois-tecnicos-em-pauta.ghtml"
           }
         ],
-        "updatedAt": "2026-12-17T22:11:21.000Z",
-        "imageUrl": "https://s2-ge.glbimg.com/XhjglDeENLCDBML7jgemgsu_i-8=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/5/m/iITB3VTY6BE47qOwetIQ/hxbsrr-xqaaeq4a.jpg"
+        "updatedAt": "2026-12-18T07:00:46.000Z",
+        "imageUrl": "https://s2-ge.glbimg.com/uwfJiAO550RRaXgqQY387A1MrUA=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/h/o/S0oL7GSmq5KqAwzSsMPg/fabio.jpeg"
       },
       {
-        "clusterId": "d136966ee9943dcb",
-        "slug": "070d14b84f8c7ebc",
-        "titulo": "Flamengo-PI anuncia dupla de laterais, ex-Pantanal-MS e ex-Costa Rica-MS para 2027",
-        "resumo": "Flamengo-PI será o 5º clube piauiense no currículo de Fernando Tonet O Flamengo-PI anunciou a contratação de dois jogadores para a disputa do Campeonato Piauiense de 2027: o lateral-direito Nininho, de 34 anos, que estava no Costa Rica na disputa do Campeonato Sul-Mato-Grossense de 2026, e o lateral-esquerdo Izaldo, de 33 anos, que estava no FC Pantanal, onde disputou a Copa Sul-Mato-Grossense desta temporada. Dessa forma, o Rubro-Negro possui tem 14 jogadores anunciados para disputa da elite estadual do próximo ano. Confira os perfis abaixo. + 🔍 Adicione o ge nas suas fontes favoritas do…",
+        "clusterId": "02b6b0ca2dd05f2c",
+        "slug": "d60d4fbc791e7612",
+        "titulo": "Em fim de contrato, Samuel Granada se despede do Fluminense",
+        "resumo": "'Casa da Cultura Tricolor' reúne artistas e apaixonados pelo Fluminense Samuel Granada, atacante formado nas categorias de base do Fluminense, usou as redes sociais para se despedir do clube. O jogador tem vínculo ativo até o fim desta temporada, está emprestado ao North District, de Hong Kong, e não voltará ao Flu. Ao todo, Samuel ficou no Fluminense por 16 anos. Ele chegou no clube aos 10 e teve suas principais temporadas no sub-19 e no sub-20, entre 2018 e 2020. — Primeiro contato com o Fluminense foi muito doido. Meu pai me colocou um uniforme do Fluminense e me jogou lá dentro para fazer…",
         "porQueImporta": "",
         "category": "esportes",
         "sources": [
           {
             "name": "GE",
-            "url": "https://ge.globo.com/pi/futebol/noticia/2026/12/17/flamengo-pi-anuncia-dupla-de-laterais-ex-pantanal-ms-e-ex-costa-rica-ms-para-2027.ghtml"
+            "url": "https://ge.globo.com/futebol/times/fluminense/noticia/2026/12/18/john-kennedy-fabio-e-mais-veja-jogadores-que-entrarao-no-ultimo-ano-de-contrato-com-o-fluminense.ghtml"
           }
         ],
-        "updatedAt": "2026-12-17T22:08:09.000Z",
-        "imageUrl": "https://s2-ge.glbimg.com/wHfZCo7Q06I32DsLaJ9PewzbUrU=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/C/j/uBid7sTpuJ2P4GcaQkQA/design-sem-nome-39-.png"
+        "updatedAt": "2026-12-18T07:00:46.000Z",
+        "imageUrl": "https://s2-ge.glbimg.com/PpRTw8TONLqIf2cqBjrxq12_L1k=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/X/Y/Vq3A3fRJSCuZ1ccOiTBw/10-3-.jpg"
       }
     ],
     "entretenimento": [
       {
-        "clusterId": "0585b472c3474400",
-        "slug": "3cee6e26e8d5e9d7",
-        "titulo": "Simone revivifica \"Então é Natal\" em animação e evento com filarmônica na Bahia",
-        "resumo": "A cantora Simone reinterpreta a música \"Então é Natal\", versão brasileira de \"Happy Xmas (War is over)\", em um clipe animado com o projeto Mundo Bita. O vídeo foi exibido em evento com a Filarmônica da Bahia, onde Simone também se apresentou. A canção, lançada em 1995 no álbum \"25 de dezembro\", mantém forte presença na temporada natalina. A iniciativa reforça a tradição musical e a mensagem pacifista da obra.",
-        "porQueImporta": "A ação destaca a relevância cultural da música e a continuidade de sua mensagem de paz durante o período festivo.",
+        "clusterId": "a56a60450ac874dd",
+        "slug": "ff22ab72a1d78039",
+        "titulo": "Sagrado e profano: mudanças em letras de samba, incluindo palavrões, geram debate",
+        "resumo": "Roda de Samba Poeira Pura Rian Souza/Divulgação Nos anos 1990, o grupo Ginga Pura lançou a música \"Vergonha na Cara\", que acabou virando um grande sucesso do pagode. A letra fala da história de um homem que, ao cometer um erro, perde o amor da sua vida. Mas ele não pensa em desistir. O refrão diz: \"Vou ligar pra ela e vou dizer: Amo você / Volta logo, que eu não quero mais sofrer\". Com o passar dos anos, ela foi regravada por vários grupos e, com a força do público, ganhou uma adaptação. Essa \"nova versão\" ganhou fama com os paulistanos do Inimigos da HP, que lançaram um álbum ao vivo em 2004…",
+        "porQueImporta": "",
         "category": "entretenimento",
         "sources": [
           {
             "name": "G1",
-            "url": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/17/cancao-nova-divulga-horarios-de-missas-de-natal-em-cachoeira-paulista-veja-a-programacao.ghtml"
+            "url": "https://g1.globo.com/pop-arte/musica/noticia/2026/12/18/sagrado-e-profano-mudancas-em-letras-de-samba-incluindo-palavroes-geram-debate.ghtml"
           }
         ],
-        "updatedAt": "2026-12-17T21:36:24.000Z",
-        "imageUrl": "https://s2-g1.glbimg.com/lO3gJJkOLp4CU1AmoiSXwCb-q9o=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2024/I/x/aZvrSVQAqnOJyIH7TMZA/whatsapp-image-2024-04-22-at-1.25.32-pm.jpeg"
+        "updatedAt": "2026-12-18T05:00:00.000Z",
+        "imageUrl": "https://s2-g1.glbimg.com/cVroQF5fB97vACOY0Ygb0jLdERs=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/V/d/2JW8w8QGST9BJ1JaKQMQ/fotos-g1-1920-x-1080-px-43-.png"
+      },
+      {
+        "clusterId": "a3301401c40c0034",
+        "slug": "ff2c05bb949208dc",
+        "titulo": "'Peão Todo Tatuado', 'Choosin' Texas', 'Jetski'... As 10 músicas que marcaram 2026",
+        "resumo": "10 hits que marcaram 2026 De hits inesperados a grandes retornos, 2026 foi um ano movimentado na música. Teve o BTS de volta após o serviço militar, Shakira embalando mais uma Copa do Mundo e Anitta apostando novamente na música brasileira. O funk mostrou sua força nas plataformas digitais, mas o sertanejo não ficou para trás. E a onda country seguiu dominando as rádios, com uma cantora até então pouco conhecida e um hit inesperado. Veja, no vídeo acima, a lista das músicas mais marcantes de 2026; saiba mais abaixo. Shakira, Melody, Pedro Sampaio, Jeninho e Mariana Fagundes, Ella Langley e…",
+        "porQueImporta": "",
+        "category": "entretenimento",
+        "sources": [
+          {
+            "name": "G1",
+            "url": "https://g1.globo.com/pop-arte/musica/noticia/2026/12/18/peao-todo-tatuado-choosin-texas-jetski-as-10-musicas-que-marcaram-2026.ghtml"
+          }
+        ],
+        "updatedAt": "2026-12-18T05:00:00.000Z",
+        "imageUrl": "https://s2-g1.glbimg.com/EZmnWR4-5A83TJ3HDhb-LN2634s=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/f/Q/q7pXF0QXOlBMJidY0AXA/musicas2026.png"
+      },
+      {
+        "clusterId": "69fffb9a3452c56b",
+        "slug": "46d81c7cba595e74",
+        "titulo": "Letrista de hits de Zizi Possi e Ritchie nos anos 1980, Paulinho Lima lança álbum dedicado ao samba-canção",
+        "resumo": "Paulinho Lima lança o álbum 'Doce samba-canção' em 28 de dezembro com 12 músicas do gênero mencionado no título do disco Divulgação ♫ NOTÍCIA ♬ Há 40 anos, em 1986, o Brasil ouvia e cantava uma música, “Transas”, que revigorou a carreira de Ritchie, então desacreditado na indústria do disco por conta de álbum que fracassara em 1985. “Transas” era música de Nico Rezende com letra de Paulinho Lima. Naquele mesmo ano de 1986, a dupla de compositores saboreou outro sucesso nacional, “Perigo”, música gravada por Zizi Possi em 1985, mas amplificada em 1986 ao ser veiculada como um dos principais…",
+        "porQueImporta": "",
+        "category": "entretenimento",
+        "sources": [
+          {
+            "name": "G1",
+            "url": "https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2026/12/18/letrista-de-hits-de-zizi-possi-e-ritchie-nos-anos-1980-paulinho-lima-lanca-album-dedicado-ao-samba-cancao.ghtml"
+          }
+        ],
+        "updatedAt": "2026-12-18T03:02:00.000Z",
+        "imageUrl": "https://s2-g1.glbimg.com/YOkHGXXo7cMATp3rw1D7-v5Lldg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/y/q/lKYR6xSMAcvP26tdhodA/paulinholimacapa.jpg"
+      },
+      {
+        "clusterId": "e90982926966264f",
+        "slug": "d7141d65ac052cc8",
+        "titulo": "Leonardo revive sucesso da dupla com Leandro na gravação ao vivo de álbum audiovisual de Pablo em Salvador",
+        "resumo": "Pablo (à esquerda) canta com Leonardo na gravação do álbum audiovisual 'Pablo e as estrelas' na noite de ontem, 16 de dezembro Rudeggry / Divulgação ♫ NOTÍCIA ♬ Cantor e compositor baiano associado ao universo do arrocha, Pablo gravou álbum audiovisual em Salvador (BA) na noite de ontem, quarta-feira, 16 de dezembro. O cantor goiano Leonardo foi convidado do artista na gravação ao vivo feita na Quinta Portuguesa, espaço de eventos da capital da Bahia, sob direção musical de Rafinha RSQ, Rodrigo Barbosa e do próprio Pablo. Com Pablo, Leonardo reviveu “Esta noite foi maravilhosa” (1991), versão…",
+        "porQueImporta": "",
+        "category": "entretenimento",
+        "sources": [
+          {
+            "name": "G1",
+            "url": "https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2026/12/17/leonardo-revive-sucesso-da-dupla-com-leandro-na-gravacao-ao-vivo-de-album-audiovisual-de-pablo-em-salvador.ghtml"
+          }
+        ],
+        "updatedAt": "2026-12-17T19:55:56.000Z",
+        "imageUrl": "https://s2-g1.glbimg.com/c6NhhJC6HdxThR4nuQmDkwDYmiU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/k/s/yLe4rVSxq3PVFT5fzBww/pabloleonardofoto.jpg"
       },
       {
         "clusterId": "71e8d358f40178f3",
@@ -1333,6 +1393,22 @@
         ],
         "updatedAt": "2026-12-17T19:24:55.000Z",
         "imageUrl": "https://s2-g1.glbimg.com/K24kg0cUsLQYlXIUPPFQswMCSG4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/p/Z/TCZsddSVOlxXWllQ3wyQ/fotos-g1-1920-x-1080-px-42-.png"
+      },
+      {
+        "clusterId": "cccfa46a7abc01bb",
+        "slug": "f69c2aa3ac02d42b",
+        "titulo": "Flamengo anuncia filme dirigido por José Padilha e escrito por Antonio Tabet",
+        "resumo": "Flamengo anuncia longa-metragem de ficção dirigido por José Padilha Reprodução/X O Flamengo anunciou nesta quinta-feira (17) que produzirá um longa-metragem de ficção, dirigido por José Padilha e roteirizado por Antonio Tabet. Segundo o clube, o filme falará sobre como o urubu se tornou mascote da torcida flamenguista. Será o primeiro longa-metragem dirigido por Padilha em 16 anos. \"Rio de Janeiro, 1969. Quatro jovens rubro-negros decidem responder às provocações com irreverência e levar um urubu para o Maracanã. O resto é história\", diz o texto publicado pela equipe. O título do filme ainda…",
+        "porQueImporta": "",
+        "category": "entretenimento",
+        "sources": [
+          {
+            "name": "G1",
+            "url": "https://g1.globo.com/pop-arte/cinema/noticia/2026/12/17/flamengo-anuncia-filme-dirigido-por-jose-padilha-e-escrito-por-antonio-tabet.ghtml"
+          }
+        ],
+        "updatedAt": "2026-12-17T17:32:09.000Z",
+        "imageUrl": "https://s2-g1.glbimg.com/ozF5Ny44EHgLApDpWmWAWyoqEuE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/d/g/fcBHAhSaqXXqLbfmXpag/flamengo.png"
       },
       {
         "clusterId": "31ed81fc7e799879",
@@ -1365,70 +1441,6 @@
         ],
         "updatedAt": "2026-12-17T14:50:03.000Z",
         "imageUrl": "https://s2-g1.glbimg.com/ZvWFeMZiSe91OfZaK0YZ1An37Ss=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/b/2/rjpBXcT1WFafsufaP1zg/zeropeubarbosa.jpg"
-      },
-      {
-        "clusterId": "7dd02520cdefc817",
-        "slug": "29d8e08012d00e52",
-        "titulo": "Katy Perry vai gravar acústico no Rio com transmissão da TV Globo e Globoplay",
-        "resumo": "Katy Perry se apresenta durante cerimônia de abertura da Copa nos EUA Daniel Cole/Reuters Katy Perry vai gravar um show acústico no Rio de Janeiro, que será exibido pela TV Globo e pelo Globoplay no dia 21 de dezembro. O especial vai ao ar logo após a novela \"Quem Ama Cuida\". A apresentação terá versões acústicas de alguns dos maiores sucessos da cantora americana, com o pôr do sol do Rio de Janeiro como cenário. A última vez que a cantora esteve no Brasil foi em setembro de 2025 com a turnê \"The Lifetimes Tour\". Agora no g1 O especial é uma iniciativa da marca de cerveja Corona, da Ambev, e…",
-        "porQueImporta": "",
-        "category": "entretenimento",
-        "sources": [
-          {
-            "name": "G1",
-            "url": "https://g1.globo.com/pop-arte/musica/noticia/2026/12/17/katy-perry-vai-gravar-acustico-no-rio-com-transmissao-da-tv-globo-e-globoplay.ghtml"
-          }
-        ],
-        "updatedAt": "2026-12-17T13:34:18.000Z",
-        "imageUrl": "https://s2-g1.glbimg.com/MvksWDVwxsONp14aqzY306PGB_o=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/i/q/D1OGOBRRSjuErNQKOqQA/fotos-g1-1920-x-1080-px-95-.png"
-      },
-      {
-        "clusterId": "35dc215cc6551863",
-        "slug": "df5617530d22c52a",
-        "titulo": "A história de 'Flash', música que conquistou Nando Reis e ganhou 3 versões em menos de um ano",
-        "resumo": "“Flash”: a história da música que ganhou três versões e conquistou Nando Reis Três versões de uma mesma música lançadas em menos de um ano. Cada uma com uma levada (do sertanejo acústico ao piseiro). Mas todas ocupando boas posições nos rankings das plataformas digitais. E até conquistando artistas de outros gêneros musicais. \"Flash\" saiu da bolha mais popular e se tornou o atual \"hiperfoco\" de Nando Reis. Ícone do rock nacional e da MPB, o artista gravou um vídeo elogiando a terceira versão da faixa, com Zé Vaqueiro e a dupla Hugo e Guilherme. \"A melodia é bizarra, é louca. E divisão é…",
-        "porQueImporta": "",
-        "category": "entretenimento",
-        "sources": [
-          {
-            "name": "G1",
-            "url": "https://g1.globo.com/pop-arte/sertanejo/noticia/2026/12/17/a-historia-de-flash-musica-que-conquistou-nando-reis-e-ganhou-3-versoes-em-menos-de-um-ano.ghtml"
-          }
-        ],
-        "updatedAt": "2026-12-17T07:00:01.000Z",
-        "imageUrl": "https://s2-g1.glbimg.com/KFeRKJ6_7XfTvQB96XOExQd3BPo=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/X/2/kT7cLMTPuIHJZXC2n4Ew/novo-projeto-53-.jpg"
-      },
-      {
-        "clusterId": "2c4e672d811cd5a9",
-        "slug": "4a298792ca782038",
-        "titulo": "GTA 6: Justice revela bastidores de hits do jogo com SZA, Tame Impala e Djo",
-        "resumo": "Justice, dupla francesa de música eletrônica, compôs trilha sonora do GTA 6 Divulgação/Rockstar Após mais de 20 anos de carreira, foi com o GTA 6 que a dupla francesa Justice conseguiu seu primeiro grande hit: \"Flower in a Hurricane\", parceria com SZA, Tame Impala e King Gizzard and the Lizard Wizard. Feita para o jogo GTA 6, a música alcançou o topo das paradas globais no fim de novembro. \"Para nós é um pouco surreal. O sucesso da música parece estar dentro do jogo, não sentimos muito que está acontecendo de verdade\", contou Gaspard Augé, do Justice, ao g1. \"Não é que a gente não ligue para…",
-        "porQueImporta": "",
-        "category": "entretenimento",
-        "sources": [
-          {
-            "name": "G1",
-            "url": "https://g1.globo.com/pop-arte/musica/noticia/2026/12/17/gta-6-justice-revela-bastidores-de-hits-do-jogo-com-sza-tame-impala-e-djo.ghtml"
-          }
-        ],
-        "updatedAt": "2026-12-17T07:00:00.000Z",
-        "imageUrl": "https://s2-g1.glbimg.com/bj1P_XW4EC1q3WboePTjm5f3rJg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/k/N/12yKNMR7ydDBVPlnegeA/justice1.webp"
-      },
-      {
-        "clusterId": "3a1287c0106f03b9",
-        "slug": "c66637bd851e02d2",
-        "titulo": "Djavan vive ano consagrador na rota de turnê mundial que celebra os 50 anos de sucesso do artista",
-        "resumo": "Djavan compila as músicas mais famosas da carreira no show 'Djavanear 50 anos – Só sucessos' Pridia / Reprodução Facebook Djavan ♫ RETROSPECTIVA 2026 ♬ Djavan terá muito o que comemorar quando, no dia 31 de dezembro, subir em um dos palcos armados na Praia de Copacabana para animar a multidão que irá celebrar a chegada de 2027 na orla carioca. Atração pela primeira vez do já tradicional réveillon da cidade do Rio de Janeiro (RJ), o cantor teve um 2026 consagrador. Tudo por conta da turnê “Djavanear 50 anos – Só sucessos”, cujo show, aliás, será a base da primeira apresentação de Djavan no…",
-        "porQueImporta": "",
-        "category": "entretenimento",
-        "sources": [
-          {
-            "name": "G1",
-            "url": "https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2026/12/17/djavan-vive-ano-consagrador-na-rota-de-turne-mundial-que-celebra-os-50-anos-de-sucesso-do-artista.ghtml"
-          }
-        ],
-        "updatedAt": "2026-12-17T07:00:00.000Z",
-        "imageUrl": "https://s2-g1.glbimg.com/nnzbBchB5oL9wksVSdI2riN8gv8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/G/n/5vLVRURiStbg7PGBJ9zQ/djavan.jpg"
       }
     ]
   }
