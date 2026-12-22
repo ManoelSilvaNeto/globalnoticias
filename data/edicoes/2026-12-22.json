@@ -1,73 +1,205 @@
 {
   "date": "2026-12-22",
-  "generatedAt": "2026-12-22T03:09:36.062Z",
+  "generatedAt": "2026-12-22T11:12:19.777Z",
   "home": [
     {
-      "clusterId": "230d700dc50a7939",
-      "slug": "84c0c46caacea2b9",
-      "titulo": "Mendonça autoriza inquérito da PF contra Hugo Motta no caso Banco Master",
-      "resumo": "O ministro André Mendonça, relator das investigações sobre o Banco Master no STF, autorizou a abertura de um inquérito para apurar a relação entre o presidente da Câmara, Hugo Motta, e o ex-banqueiro Daniel Vorcaro. O pedido foi feito pela Polícia Federal e contou com parecer favorável da Procuradoria‑Geral da República. Motta afirmou que a investigação demonstrará que sua conduta sempre foi pautada pela ética.",
-      "porQueImporta": "A decisão pode influenciar a reputação e a atuação política de Hugo Motta e esclarecer possíveis irregularidades no Banco Master.",
+      "clusterId": "1a3cb96c56559763",
+      "slug": "600a35199cefabc3",
+      "titulo": "EUA realizam exercícios militares no Caribe perto da base de Guantánamo",
+      "resumo": "As Forças Armadas dos Estados Unidos conduziram treinamentos marítimos e anfíbios no Caribe, incluindo atividades próximas à base naval de Guantánamo, em Cuba. Os exercícios visam preparar as tropas para possíveis ameaças na região, como ataques aéreos ou marítimos. A operação ocorre em meio a uma escalada de tensões entre os EUA e Cuba, que atualizou seus planos de defesa. A China pediu o fim das sanções e ameaças contra a ilha.",
+      "porQueImporta": "Os exercícios demonstram a presença militar americana na região e aumentam a tensão com Cuba.",
+      "category": "geral",
+      "sources": [
+        {
+          "name": "Metrópoles",
+          "url": "https://www.metropoles.com/mundo/eua-realizam-treinamentos-militares-no-caribe-em-meio-a-tensao-com-cuba"
+        },
+        {
+          "name": "Exame",
+          "url": "https://exame.com/mundo/eua-realizam-exercicios-militares-perto-de-cuba-em-meio-a-escalada-de-tensoes/"
+        },
+        {
+          "name": "G1",
+          "url": "https://g1.globo.com/mundo/noticia/2026/12/22/militares-dos-eua-realizam-exercicios-perto-da-baia-de-guantanamo-em-cuba.ghtml"
+        },
+        {
+          "name": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/internacional/eua-realizam-exercicios-militares-no-caribe-perto-da-base-de-guantanamo-em-cuba/"
+        }
+      ],
+      "updatedAt": "2026-12-22T10:50:31.000Z",
+      "imageUrl": "https://images.metroimg.com/2026/12/eua-fazem-exercicios-militares-no-caribe.jpg"
+    },
+    {
+      "clusterId": "982ccdc13cb0ff69",
+      "slug": "977776638985aa76",
+      "titulo": "Operação policial investiga lavagem de dinheiro em empresas, contas e plataformas de apostas",
+      "resumo": "A Polícia Federal e a Polícia Civil cumpriram mandados judiciais para investigar um esquema de lavagem de dinheiro que envolvia empresas, contas de terceiros e plataformas de apostas esportivas. A investigação também abrange possíveis irregularidades na contratação de serviços e na autorização de empresas para atuar no setor de loterias estadual. Além disso, a operação mira a estrutura empresarial do PCC, incluindo o tráfico aéreo e a lavagem de dinheiro. Mandados foram executados em Brasília, três estados e na Grande São Paulo.",
+      "porQueImporta": "A operação destaca a atuação das autoridades na repressão de crimes financeiros e no combate a organizações criminosas.",
       "category": "politica",
       "sources": [
         {
+          "name": "Poder360",
+          "url": "https://www.poder360.com.br/poder-seguranca-publica/pf-investiga-lavagem-de-dinheiro-envolvendo-plataformas-de-bets/"
+        },
+        {
           "name": "G1",
-          "url": "https://g1.globo.com/jornal-nacional/noticia/2026/12/21/mendonca-autoriza-que-pf-investigue-relacao-de-vorcaro-e-hugo-motta-presidente-da-camara.ghtml"
+          "url": "https://g1.globo.com/politica/noticia/2026/12/22/pf-faz-operacao-contra-esquema-de-lavagem-de-dinheiro-que-envolve-empresas-e-plataformas-de-apostas.ghtml"
+        },
+        {
+          "name": "Metrópoles",
+          "url": "https://www.metropoles.com/sao-paulo/como-empresas-sustentavam-esquema-de-trafico-aereo-e-lavagem-do-pcc"
+        }
+      ],
+      "updatedAt": "2026-12-22T11:07:58.000Z",
+      "imageUrl": "https://images.metroimg.com/2026/07/pcc-jpg.jpeg"
+    },
+    {
+      "clusterId": "fd2a6c24dec2dd33",
+      "slug": "e80a00af7494b547",
+      "titulo": "Mendonça pede vista e suspende julgamento sobre guerra de liminares no STF",
+      "resumo": "O ministro André Mendonça solicitou vista, adiando a decisão sobre a proibição de decisões individuais que suspendam ou alterem decisões de colegas do STF. O pedido suspendeu o julgamento que estava em 1 a 1 entre Gilmar Mendes e Luiz Fux. A discussão envolve a possibilidade de o tribunal estabelecer regras contra decisões monocráticas que modifiquem atos de outros ministros.",
+      "porQueImporta": "Define se o STF pode limitar decisões individuais que alterem atos de colegas, afetando a autonomia e a coordenação entre os ministros.",
+      "category": "politica",
+      "sources": [
+        {
+          "name": "CartaCapital",
+          "url": "https://www.cartacapital.com.br/justica/mendonca-pede-vista-e-suspende-julgamento-sobre-guerra-de-liminares-no-stf/"
+        },
+        {
+          "name": "Veja",
+          "url": "https://veja.abril.com.br/brasil/andre-mendonca-pede-vista-e-suspende-julgamento-sobre-guerra-de-decisoes-no-stf/"
+        },
+        {
+          "name": "G1",
+          "url": "https://g1.globo.com/politica/noticia/2026/12/22/mendonca-pede-vista-em-processos-para-restringir-decisoes-individuais-placar-esta-1x1.ghtml"
+        }
+      ],
+      "updatedAt": "2026-12-22T11:06:43.000Z",
+      "imageUrl": "https://www.cartacapital.com.br/wp-content/uploads/2026/09/AFP__20250604__499U8PA__v1__MidRes__BrazilJusticeSupremeCourtTrialInternet.jpg"
+    },
+    {
+      "clusterId": "901068413296ca64",
+      "slug": "58db2edf98b044fe",
+      "titulo": "Onda de calor afeta todo o Brasil, com temperaturas 5 a 7°C acima da média",
+      "resumo": "A onda de calor começou em Santa Catarina no dia 21 de dezembro, com Florianópolis registrando 26,78°C e previsão de até 35°C no dia. A Climatempo prevê que o fenômeno se estenderá a 15 estados e ao Distrito Federal, mantendo temperaturas 5°C acima da média por pelo menos cinco dias consecutivos. Em São Paulo, a previsão chega a 35°C na semana do Natal, enquanto outras regiões podem atingir até 40°C. A onda deve persistir até 1 de janeiro de 2027, afetando o clima de Natal e Réveillon.",
+      "porQueImporta": "A alta temperatura pode impactar saúde, consumo de energia e atividades ao ar livre durante o período festivo.",
+      "category": "economia",
+      "sources": [
+        {
+          "name": "G1",
+          "url": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/22/amanhecer-quase-27sc-semana-onda-de-calor-40c.ghtml"
+        },
+        {
+          "name": "Exame",
+          "url": "https://exame.com/brasil/sao-paulo-recorde-calor-previsao-natal-2026/"
+        },
+        {
+          "name": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/nacional/brasil/onda-de-calor-sufocante-com-ate-7c-acima-da-media-vai-varrer-o-natal-virar-o-ano-no-brasil-veja-mapa-das-regioes/"
+        }
+      ],
+      "updatedAt": "2026-12-22T11:03:54.000Z",
+      "imageUrl": "https://s2-g1.glbimg.com/-ehc1GLvRqnaGUpdyHqBoTopcSU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/8/E/gHZcOkTLGOE5cCAuoKjQ/praia-da-joaquina-florianopolis.jpg"
+    },
+    {
+      "clusterId": "840f6134c52cfd4c",
+      "slug": "2940c919632645a7",
+      "titulo": "EUA aprovam controle mais rígido à exportação de chips de IA",
+      "resumo": "O Congresso dos Estados Unidos aprovou, por unanimidade na Câmara e com três projetos na Câmara, medidas que exigem licença para exportar chips avançados de IA, incluindo produtos da Nvidia. A legislação entra em vigor em novembro, afetando países como Brasil, Indonésia, Singapura, Tailândia e Malásia. O objetivo é impedir que esses semicondutores cheguem à China e reduzir a dependência tecnológica. O Brasil, apesar de distante, foi incluído na lista de destinos restritos.",
+      "porQueImporta": "As novas regras podem limitar o acesso do Brasil a tecnologias de IA avançada e impactar sua cadeia de suprimentos.",
+      "category": "mundo",
+      "sources": [
+        {
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/mundo/camara-dos-eua-aprova-controle-mais-rigido-a-exportacao-de-chips-de-ia-apos-nvidia/"
+        },
+        {
+          "name": "G1",
+          "url": "https://g1.globo.com/tecnologia/noticia/2026/12/22/por-que-brasil-entrou-na-mira-dos-eua-por-importacao-de-chips-de-ia-da-nvidia.ghtml"
+        },
+        {
+          "name": "BBC Brasil",
+          "url": "https://www.bbc.com/portuguese/articles/crpdw6p74zlyo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "updatedAt": "2026-12-22T11:03:47.000Z",
+      "imageUrl": "https://www.infomoney.com.br/wp-content/uploads/2026/11/Logo-NVIDIA.png?fit=300%2C188&amp;quality=70&amp;strip=all"
+    },
+    {
+      "clusterId": "e747221932a2dd95",
+      "slug": "88add05f5d7a15ab",
+      "titulo": "Jogos de hoje, 22 de dezembro: onde assistir futebol ao vivo e horários",
+      "resumo": "O dia 22 de dezembro apresenta partidas de futebol do Brasil e do mundo, incluindo a Supercopa da Itália entre Inter de Milão e Lazio e o Sporting em Portugal. As transmissões estão disponíveis na TV e em serviços de streaming, com horários divulgados pelas respectivas emissoras. Os fãs podem acompanhar as partidas ao vivo conforme a programação oficial.",
+      "porQueImporta": "Permite que torcedores planejem assistir às partidas importantes do dia.",
+      "category": "geral",
+      "sources": [
+        {
+          "name": "Olhar Digital",
+          "url": "https://olhardigital.com.br/2026/12/22/internet-e-redes-sociais/jogos-de-hoje-22-12-26-onde-assistir-futebol-ao-vivo-e-horarios-das-partidas/"
+        },
+        {
+          "name": "Veja",
+          "url": "https://veja.abril.com.br/esporte/jogos-de-hoje-terca-22-de-dezembro-onde-assistir-futebol-ao-vivo-e-horarios/"
+        },
+        {
+          "name": "GE",
+          "url": "https://ge.globo.com/mg/zona-da-mata-centro-oeste/futebol/times/athletic-club/noticia/2026/12/22/confira-os-jogos-do-athletic-na-copa-sao-paulo-de-futebol-junior-em-2027.ghtml"
+        }
+      ],
+      "updatedAt": "2026-12-22T11:00:00.000Z",
+      "imageUrl": "https://veja.abril.com.br/wp-content/uploads/2026/09/GettyImages-2277497450.jpg"
+    },
+    {
+      "clusterId": "045e6642db61fc42",
+      "slug": "f4419841f34ad118",
+      "titulo": "Mendonça autoriza inquérito da PF contra Hugo Motta no Caso Master",
+      "resumo": "O ministro André Mendonça, relator das investigações sobre o Banco Master no STF, autorizou a abertura de um inquérito para apurar as relações entre o presidente da Câmara, Hugo Motta, e Daniel Vorcaro, ex-banqueiro. A decisão foi tomada após pedido da Polícia Federal e com concordância da Procuradoria‑Geral da República. A investigação se baseia em mensagens extraídas do celular de Vorcaro.",
+      "porQueImporta": "A investigação pode esclarecer eventuais irregularidades envolvendo o presidente da Câmara e o banco Master.",
+      "category": "politica",
+      "sources": [
+        {
+          "name": "CartaCapital",
+          "url": "https://www.cartacapital.com.br/politica/motta-alega-nao-temer-investigacao-da-pf-no-caso-master/"
         },
         {
           "name": "CNN Brasil",
           "url": "https://www.cnnbrasil.com.br/politica/mendonca-autoriza-inquerito-contra-hugo-motta-no-caso-master/"
         },
         {
-          "name": "Poder360",
-          "url": "https://www.poder360.com.br/poder-justica/mendonca-autoriza-abrir-inquerito-contra-motta-no-caso-master/"
-        },
-        {
-          "name": "CartaCapital",
-          "url": "https://www.cartacapital.com.br/cartaexpressa/mendonca-autoriza-inquerito-da-pf-contra-hugo-motta-no-caso-master/"
-        },
-        {
-          "name": "Exame",
-          "url": "https://exame.com/brasil/stf-autoriza-inquerito-contra-hugo-motta-por-relacao-com-ex-dono-do-banco-master/"
+          "name": "G1",
+          "url": "https://g1.globo.com/politica/noticia/2026/12/21/mendonca-autoriza-abertura-de-inquerito-para-investigar-hugo-motta-presidente-da-camara-e-vorcaro.ghtml"
         }
       ],
-      "updatedAt": "2026-12-22T01:42:26.000Z",
-      "imageUrl": "https://s2-g1.glbimg.com/k62HlWrgkhhRiXKA8OqlctQRg5I=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/p/i/lGQ3NBQCG0zTdBoCOuVw/globo-canal-4-20261221-2000-frame-91064.jpeg"
+      "updatedAt": "2026-12-22T10:57:49.000Z",
+      "imageUrl": "https://www.cartacapital.com.br/wp-content/uploads/2026/05/img20260519170838778.jpg"
     },
     {
-      "clusterId": "45da168d60a5d72c",
-      "slug": "d8437bd151530973",
-      "titulo": "Dino pede destaque e leva julgamento da reforma tributária ao plenário físico do STF",
-      "resumo": "O ministro Flávio Dino solicitou destaque na votação sobre o acordo homologado por Edson Fachin que adia a cobrança dos novos tributos da reforma tributária. O pedido cancelou o placar que estava em 3 a 0 a favor da postergação. A análise será retomada no plenário físico do STF em data a ser definida. O adiamento mantém a cobrança dos tributos prevista para março de 2027.",
-      "porQueImporta": "A decisão pode alterar o cronograma de implementação dos novos impostos que impactam a economia e o orçamento federal.",
-      "category": "politica",
+      "clusterId": "bd5814740aeac58c",
+      "slug": "a55ad7a40bd58a7e",
+      "titulo": "Premiê da Groenlândia relata temor de captura pelos EUA e plano de contingência",
+      "resumo": "O primeiro-ministro da Groenlândia, Jens‑Frederik Nielsen, afirmou que temeu ser capturado pelos militares dos Estados Unidos e que o governo da ilha já havia elaborado um plano de contingência para esse cenário. A declaração foi feita em entrevista à imprensa dinamarquesa, em referência à captura do ex‑presidente venezuelano Nicolás Maduro. O plano inclui medidas de segurança e protocolos de evacuação em caso de invasão. A situação reflete a preocupação da Groenlândia com a soberania e a segurança diante de possíveis ações militares estrangeiras.",
+      "porQueImporta": "Ilustra a vulnerabilidade de territórios autônomos a intervenções externas e a necessidade de preparações estratégicas.",
+      "category": "mundo",
       "sources": [
         {
-          "name": "CartaCapital",
-          "url": "https://www.cartacapital.com.br/economia/dino-pede-destaque-e-leva-ao-plenario-fisico-discussao-sobre-adiar-a-reforma-tributaria/"
-        },
-        {
-          "name": "Poder360",
-          "url": "https://www.poder360.com.br/poder-justica/flavio-dino-leva-caso-da-reforma-tributaria-ao-plenario-fisico-do-stf/"
-        },
-        {
-          "name": "Veja",
-          "url": "https://veja.abril.com.br/brasil/stf-adiamento-reforma-tributaria/"
-        },
-        {
           "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/stf-julga-acordo-que-adia-reforma-tributaria-para-marco-de-2027/"
+          "url": "https://www.cnnbrasil.com.br/internacional/lider-da-groenlandia-diz-que-temia-ser-capturado-por-militares-dos-eua/"
         },
         {
-          "name": "Exame",
-          "url": "https://exame.com/brasil/adiamento-da-reforma-tributaria-dino-pede-destaque-e-leva-julgamento-ao-plenario-do-stf/"
+          "name": "DW Brasil",
+          "url": "https://www.dw.com/pt-br/premiê-da-groenlândia-diz-que-temeu-ser-capturado-pelos-eua/a-80273181?maca=bra-rss-br-all-1030-rdf"
+        },
+        {
+          "name": "G1",
+          "url": "https://g1.globo.com/mundo/noticia/2026/12/21/groenlandia-diz-ter-feito-plano-em-caso-de-eua-capturarem-premie-do-territorio.ghtml"
         }
       ],
-      "updatedAt": "2026-12-22T01:24:55.000Z",
-      "imageUrl": "https://www.cartacapital.com.br/wp-content/uploads/2026/09/flavio-dino-foto-Victor-Piemonte-stf.jpg"
+      "updatedAt": "2026-12-22T10:24:38.000Z",
+      "imageUrl": "https://s2-g1.glbimg.com/Nd4FaX4yoChjRD7KqHi3pQ1w03g=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/R/s/PrmfBeQTOyXfQdbgk5HQ/2026-12-21t113315z-901713312-rc2fonan7qme-rtrmadp-3-usa-trump-greenland.jpg"
     },
     {
-      "clusterId": "8759ec87b2f4f812",
+      "clusterId": "5ca32b1f2db4fa45",
       "slug": "3a2a7a8e1f6bb3d0",
       "titulo": "Conselho de Segurança da ONU escolhe Catherine Pollard como secretária-geral interina",
       "resumo": "O Conselho de Segurança da ONU nomeou a diplomata guianesa Catherine Pollard para ocupar interinamente o cargo de secretária-geral, enquanto não se chega a um consenso sobre um sucessor permanente. A decisão ocorre após 11 rodadas de votações secretas que não resultaram em acordo. Pollard, com experiência na ONU, assumirá o cargo a partir de 31 de março, quando António Guterres deixará o mandato.",
@@ -75,314 +207,202 @@
       "category": "mundo",
       "sources": [
         {
-          "name": "Metrópoles",
-          "url": "https://www.metropoles.com/mundo/conselho-da-onu-escolhe-catherine-pollard-como-secretaria-geral-interina"
-        },
-        {
-          "name": "G1",
-          "url": "https://g1.globo.com/jornal-nacional/noticia/2026/12/21/catherine-pollard-da-guiana-e-escolhida-como-secretaria-geral-interina-da-onu-e-sera-a-primeira-mulher-a-liderar-a-organizacao.ghtml"
+          "name": "DW Brasil",
+          "url": "https://www.dw.com/pt-br/diante-de-impasse-onu-terá-secretária-geral-interina/a-80274246?maca=bra-rss-br-all-1030-rdf"
         },
         {
           "name": "CNN Brasil",
           "url": "https://www.cnnbrasil.com.br/internacional/conselho-de-seguranca-da-onu-recomenda-candidata-da-guiana-como-secretaria-geral-interina/"
         },
         {
-          "name": "Veja",
-          "url": "https://veja.abril.com.br/mundo/conselho-de-seguranca-da-onu-recomenda-catherine-pollard-como-secretaria-geral-interina/"
-        },
-        {
-          "name": "Exame",
-          "url": "https://exame.com/mundo/onu-escolhe-catherine-pollard-como-substituta-interina-de-guterres-no-comando-da-onu/"
-        }
-      ],
-      "updatedAt": "2026-12-22T00:18:05.000Z",
-      "imageUrl": "https://images.metroimg.com/2026/12/catherine-pollard-jpg-1200x700-3x2-1.jpg"
-    },
-    {
-      "clusterId": "471ab8785ee1ce35",
-      "slug": "5ac0d275b32e5e92",
-      "titulo": "STF debate regras para evitar guerras de liminares",
-      "resumo": "O ministro Gilmar Mendes votou para proibir que ministros suspendam ou modifiquem decisões de colegas, em sessão convocada pelo presidente Edson Fachin. A medida visa impedir conflitos individuais que têm gerado disputas, como a sobre a diplomação de Deltan Dallagnol. Os demais ministros têm até 8 de janeiro para se manifestar.",
-      "porQueImporta": "A proposta pode reduzir conflitos internos e aumentar a estabilidade das decisões do STF.",
-      "category": "politica",
-      "sources": [
-        {
-          "name": "Metrópoles",
-          "url": "https://www.metropoles.com/colunas/manoela-alcantara/mendonca-suspende-julgamento-sobre-ministros-derrubarem-decisoes-de-colegas"
-        },
-        {
           "name": "G1",
-          "url": "https://g1.globo.com/politica/noticia/2026/12/21/fux-voto-decisoes-individuais-stf.ghtml"
-        },
-        {
-          "name": "Poder360",
-          "url": "https://www.poder360.com.br/poder-integras/leia-a-integra-do-voto-de-fux-em-resposta-as-criticas-de-gilmar-no-stf/"
-        },
-        {
-          "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/politica/fux-rebate-criticas-de-gilmar-e-vota-contra-proposta-que-impede-ministros-de-derrubar-decisoes-de-colegas/"
+          "url": "https://g1.globo.com/mundo/blog/sandra-cohen/post/2026/12/21/impasse-na-escolha-do-novo-secretario-geral-expoe-a-paralisia-da-onu.ghtml"
         }
       ],
-      "updatedAt": "2026-12-22T02:53:26.000Z",
-      "imageUrl": "https://images.metroimg.com/2026/04/ministro-andre-mendonca-do-supremo-tribunal-federal-stf-no-plenario-do-stf-metropoles-2-scaled.jpg"
+      "updatedAt": "2026-12-22T09:50:00.000Z",
+      "imageUrl": "https://s2-g1.glbimg.com/iFQvAsc_sXrsTOohPIXRNLzLQbw=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/k/H/FwEl3BTW6jbdXpKrTSVQ/afp-20261214-e2hr6xh-v1-highres-selectionofnextunsecretarygeneral.jpg"
     },
     {
-      "clusterId": "6f68c897163287bc",
-      "slug": "5efb748ce7286fdc",
-      "titulo": "Distribuição de vacinas contra mpox no Maranhão e em São Paulo",
-      "resumo": "O Maranhão recebeu 500 doses da vacina contra mpox, destinadas a 23 municípios e a grupos prioritários, enquanto São Paulo recebeu 3.000 frascos para distribuição entre municípios do interior, litoral e Grande São Paulo. No Maranhão, 60 casos confirmados e 53 suspeitos estão em investigação, sem óbitos registrados. Em São Paulo, a distribuição começou na mesma segunda-feira, 21, e o estado espera receber um novo lote em janeiro de 2027.",
-      "porQueImporta": "A vacinação amplia a proteção contra mpox em regiões com casos confirmados e suspeitos, contribuindo para o controle da doença.",
-      "category": "economia",
-      "sources": [
-        {
-          "name": "G1",
-          "url": "https://g1.globo.com/ma/maranhao/noticia/2026/12/21/vacinas-contra-a-mpox-comecam-a-ser-distribuidas-para-23-municipios-maranhenses.ghtml"
-        },
-        {
-          "name": "Veja",
-          "url": "https://veja.abril.com.br/saude/mpox-sp-recebe-3-000-novas-doses-de-vacina-veja-distribuicao-por-regiao/"
-        },
-        {
-          "name": "Exame",
-          "url": "https://exame.com/brasil/sao-paulo-recebe-3-mil-frascos-de-vacina-contra-mpox-veja-quem-pode-se-vacinar/"
-        },
-        {
-          "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/saude/sao-paulo-passa-de-1-mil-casos-de-mpox-filas-para-vacinacao-se-formam-em-meio-a-falta-de-informacoes/"
-        }
-      ],
-      "updatedAt": "2026-12-22T00:14:53.000Z",
-      "imageUrl": "https://s2-g1.glbimg.com/NHfeHr4jj0ga5MDSRvo4rg6PVS8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/c/L/n2gvtmSfCtjFhQErUX5A/vacina.jpg"
-    },
-    {
-      "clusterId": "8073743dc9208099",
-      "slug": "9c31da34d13e6e31",
-      "titulo": "Câmara aprova lei contra obsolescência programada e Anvisa proíbe venda de produtos sem registro",
-      "resumo": "A Câmara dos Deputados aprovou um projeto de lei que proíbe a obsolescência programada de eletrônicos, permitindo reparos fora da rede autorizada e exigindo que fabricantes mantenham peças e ferramentas disponíveis por pelo menos cinco anos. O texto visa impedir práticas que reduzem propositalmente a vida útil de dispositivos como celulares e computadores. Paralelamente, a Anvisa proibiu a venda de produtos antimofo e de desentupimento de pias que não possuíam registro sanitário ou autorização de funcionamento.",
-      "porQueImporta": "Essas medidas protegem consumidores contra fraudes e promovem a sustentabilidade ao facilitar a reparação e o uso prolongado de produtos.",
-      "category": "politica",
-      "sources": [
-        {
-          "name": "CartaCapital",
-          "url": "https://www.cartacapital.com.br/saude/anvisa-proibe-venda-de-produtos-antimofo-e-para-desentupir-pias-veja-os-itens-impactados/"
-        },
-        {
-          "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/politica/camara-aprova-projeto-para-impedir-reducao-proposital-da-vida-util-de-eletronicos/"
-        },
-        {
-          "name": "Olhar Digital",
-          "url": "https://olhardigital.com.br/2026/12/21/pro/camara-aprova-projeto-contra-obsolescencia-programada-de-eletronicos-entenda/"
-        },
-        {
-          "name": "G1",
-          "url": "https://g1.globo.com/tecnologia/noticia/2026/12/21/camara-aprova-regras-para-combater-pratica-que-reduz-a-vida-util-de-aparelhos-eletronicos.ghtml"
-        }
-      ],
-      "updatedAt": "2026-12-21T22:08:37.000Z",
-      "imageUrl": "https://www.cartacapital.com.br/wp-content/uploads/2026/11/11-11-2020_sede_anvisa_0.jpeg"
-    },
-    {
-      "clusterId": "35e96e4b89f772fb",
-      "slug": "e6cf422a343c49fd",
-      "titulo": "Dólar sobe enquanto reforma tributária e dados de inflação dos EUA permanecem em foco",
-      "resumo": "O dólar abriu em alta, cotado a R$ 5,6760, impulsionado pela expectativa de dados de inflação dos Estados Unidos e pelo adiamento da reforma tributária brasileira. O Ibovespa futuro recuou, refletindo a preocupação dos investidores com a inflação americana e a incerteza sobre a reforma fiscal. O mercado internacional sinaliza sinais de recuperação, mas ainda há dúvidas sobre o impacto da inteligência artificial no setor de tecnologia.",
-      "porQueImporta": "A variação do dólar e do Ibovespa afeta diretamente o custo de importação e o desempenho das empresas brasileiras, influenciando a economia nacional.",
-      "category": "economia",
-      "sources": [
-        {
-          "name": "Veja",
-          "url": "https://veja.abril.com.br/economia/ibovespa-sobe-14-com-ambiente-externo-e-liquidez-reduzida-dolar-fica-a-r-565/"
-        },
-        {
-          "name": "InfoMoney",
-          "url": "https://www.infomoney.com.br/mercados/ibovespa-o-que-explica-inicio-positivo-da-semana-mais-curta-na-bolsa-brasileira/"
-        },
-        {
-          "name": "Exame",
-          "url": "https://exame.com/invest/mercados/ibovespa-sobe-164-e-se-aproxima-dos-168-mil-pontos/"
-        },
-        {
-          "name": "G1",
-          "url": "https://g1.globo.com/economia/noticia/2026/12/21/dolar-ibovespa.ghtml"
-        }
-      ],
-      "updatedAt": "2026-12-21T21:49:26.000Z",
-      "imageUrl": "https://veja.abril.com.br/wp-content/uploads/2025/11/GettyImages-1236444882-e1764968991535.jpg"
-    },
-    {
-      "clusterId": "4270fe381fc0b23f",
-      "slug": "cc1e98a34cae80f3",
-      "titulo": "Anthropic lança Claude Opus 5.6 e Claude Sonnet 5.6 com segurança reforçada e recursos 3D",
-      "resumo": "A Anthropic anunciou os modelos Claude Opus 5.6 e Claude Sonnet 5.6, que apresentam melhor desempenho em programação e tarefas profissionais. Ambos mantêm os preços anteriores, mas incluem novas regras de segurança para limitar usos indevidos. A atualização traz a capacidade de criar, editar e exportar objetos tridimensionais a partir de instruções em texto.",
-      "porQueImporta": "Esses avanços ampliam as aplicações comerciais e criativas da IA, ao mesmo tempo em que reforçam medidas de controle de uso.",
-      "category": "geral",
-      "sources": [
-        {
-          "name": "G1",
-          "url": "https://g1.globo.com/tecnologia/noticia/2026/12/21/anthropic-novos-modelos.ghtml"
-        },
-        {
-          "name": "Veja",
-          "url": "https://veja.abril.com.br/tecnologia/anthropic-lanca-novos-modelos-que-sao-equipados-com-travas-de-seguranca/"
-        },
-        {
-          "name": "Olhar Digital",
-          "url": "https://olhardigital.com.br/2026/12/21/inteligencia-artificial/anthropic-lanca-claude-opus-5-6-e-sonnet-5-6-com-ia-3d/"
-        },
-        {
-          "name": "Exame",
-          "url": "https://exame.com/inteligencia-artificial/claude-sonnet-5-5-como-aproveitar-o-maximo-potencial-da-inteligencia-artificial-no-trabalho/"
-        }
-      ],
-      "updatedAt": "2026-12-21T21:41:56.000Z",
-      "imageUrl": "https://s2-g1.glbimg.com/2d_HnG-L56ei4XECbrCsau9sdzY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/u/v/Xcv6FzQwm10l1AMYGcpg/claude.jpg"
-    },
-    {
-      "clusterId": "ddf8df0376db6ae3",
-      "slug": "f8d1c77c9e136bc6",
-      "titulo": "PT lança cartilha e planeja alojamentos para 50 mil pessoas na posse de Lula",
-      "resumo": "O Partido dos Trabalhadores divulgou a Cartilha do Viajante, contendo orientações sobre transporte, alimentação, saúde e segurança para quem pretende acompanhar a posse de Lula em 5 de janeiro de 2027. A cartilha prevê a montagem de alojamentos em pavilhões, instalações esportivas, escolas públicas e áreas da Universidade de Brasília para cerca de 50 mil pessoas. O palco da cerimônia será instalado na Esplanada dos Ministérios e o Festival do Brasil contará com mais de 70 artistas, incluindo Pabllo Vittar, Nando Reis e Zeca Pagodinho.",
-      "porQueImporta": "A organização detalhada facilita a participação segura e coordenada de milhares de cidadãos na cerimônia de posse.",
-      "category": "politica",
-      "sources": [
-        {
-          "name": "Poder360",
-          "url": "https://www.poder360.com.br/poder-governo/pt-divulga-cartilha-do-viajante-para-posse-de-lula/"
-        },
-        {
-          "name": "Metrópoles",
-          "url": "https://www.metropoles.com/brasil/posse-de-lula-pt-lanca-cartilha-e-preve-alojamento-para-50-mil-pessoas"
-        },
-        {
-          "name": "G1",
-          "url": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/21/pt-prepara-alojamentos-para-50-mil-pessoas-em-brasilia-durante-posse-de-lula-veja-orientacoes-da-cartilha.ghtml"
-        }
-      ],
-      "updatedAt": "2026-12-22T02:07:18.000Z",
-      "imageUrl": "https://images.metroimg.com/2026/10/o-presidente-luiz-inacio-lula-da-silva-pt-participa-de-ato-de-campanha-junto-ao-candidato-ao-governo-do-distrito-federal-leandro-grass-pt.jpg"
-    },
-    {
-      "clusterId": "921773923b45fdb1",
-      "slug": "fc11ce6f687edcc0",
-      "titulo": "SpaceX realiza 16º voo de teste da Starship com tentativa de recuperação dupla",
-      "resumo": "O foguete Starship da SpaceX decolou na segunda-feira para seu 16º voo de teste, após um atraso causado por vazamento de combustível. A missão incluiu a liberação de 24 satélites Starlink V3 e a tentativa de recuperar os dois estágios usando braços mecânicos. A SpaceX ajustou o motor do Super Heavy antes da decolagem. O lançamento demonstrou avanços na tecnologia de reutilização de foguetes.",
-      "porQueImporta": "A recuperação dupla dos estágios pode reduzir custos e acelerar o cronograma de lançamentos da SpaceX.",
+      "clusterId": "3ccf4252c3b1ef63",
+      "slug": "afd3dd211ce10bfd",
+      "titulo": "Reformas em casas de Kim Jong-un revelam foco em infraestrutura do líder",
+      "resumo": "Entre maio e junho, pelo menos sete dos cerca de 25 complexos pertencentes a Kim Jong-un foram reformados simultaneamente, segundo análise de imagens de satélite. As obras incluem melhorias estruturais e de segurança em residências de alto nível. O levantamento foi realizado por especialistas com acesso interno a locais de restrição elevada. As reformas foram concluídas em poucos meses, indicando rapidez na execução de projetos de infraestrutura.",
+      "porQueImporta": "Mostra a prioridade do regime em manter e modernizar residências de alto nível, refletindo sua capacidade de mobilizar recursos e logística interna.",
       "category": "mundo",
       "sources": [
         {
-          "name": "Olhar Digital",
-          "url": "https://olhardigital.com.br/2026/12/21/ciencia-e-espaco/foguete-da-spacex-e-visto-nos-ceus-do-brasil-durante-missao-da-starship-veja-as-imagens/"
+          "name": "BBC Brasil",
+          "url": "https://www.bbc.com/portuguese/articles/ckq66rq6zzv2o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/internacional/kim-jong-un-promete-ampliar-o-arsenal-nuclear-da-coreia-do-norte/"
         },
         {
           "name": "G1",
-          "url": "https://g1.globo.com/ba/bahia/noticia/2026/12/21/foguete-e-visto-de-cidades-da-bahia.ghtml"
-        },
-        {
-          "name": "Exame",
-          "url": "https://exame.com/ciencia/spacex-de-musk-recupera-propulsor-e-tenta-feito-inedito-com-maior-foguete-do-mundo-veja-video/"
+          "url": "https://g1.globo.com/mundo/noticia/2026/12/21/o-que-a-reforma-em-casas-de-kim-jong-un-revela-sobre-a-coreia-do-norte.ghtml"
         }
       ],
-      "updatedAt": "2026-12-22T01:03:23.000Z",
-      "imageUrl": "https://s2-g1.glbimg.com/5U6BVgDibNJoZbfOol5o9W8Q6qo=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Z/7/Mo9WYSQqeo2vzzAsfjBg/whatsapp-image-2026-12-21-at-21.09.35.jpg"
+      "updatedAt": "2026-12-22T08:21:44.000Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/dc6d/live/df002c40-f926-11f1-8195-9b194497d3ab.jpg"
     }
   ],
   "categorias": {
     "politica": [
       {
-        "clusterId": "230d700dc50a7939",
-        "slug": "84c0c46caacea2b9",
-        "titulo": "Mendonça autoriza inquérito da PF contra Hugo Motta no caso Banco Master",
-        "resumo": "O ministro André Mendonça, relator das investigações sobre o Banco Master no STF, autorizou a abertura de um inquérito para apurar a relação entre o presidente da Câmara, Hugo Motta, e o ex-banqueiro Daniel Vorcaro. O pedido foi feito pela Polícia Federal e contou com parecer favorável da Procuradoria‑Geral da República. Motta afirmou que a investigação demonstrará que sua conduta sempre foi pautada pela ética.",
-        "porQueImporta": "A decisão pode influenciar a reputação e a atuação política de Hugo Motta e esclarecer possíveis irregularidades no Banco Master.",
+        "clusterId": "982ccdc13cb0ff69",
+        "slug": "977776638985aa76",
+        "titulo": "Operação policial investiga lavagem de dinheiro em empresas, contas e plataformas de apostas",
+        "resumo": "A Polícia Federal e a Polícia Civil cumpriram mandados judiciais para investigar um esquema de lavagem de dinheiro que envolvia empresas, contas de terceiros e plataformas de apostas esportivas. A investigação também abrange possíveis irregularidades na contratação de serviços e na autorização de empresas para atuar no setor de loterias estadual. Além disso, a operação mira a estrutura empresarial do PCC, incluindo o tráfico aéreo e a lavagem de dinheiro. Mandados foram executados em Brasília, três estados e na Grande São Paulo.",
+        "porQueImporta": "A operação destaca a atuação das autoridades na repressão de crimes financeiros e no combate a organizações criminosas.",
         "category": "politica",
         "sources": [
           {
+            "name": "Poder360",
+            "url": "https://www.poder360.com.br/poder-seguranca-publica/pf-investiga-lavagem-de-dinheiro-envolvendo-plataformas-de-bets/"
+          },
+          {
             "name": "G1",
-            "url": "https://g1.globo.com/jornal-nacional/noticia/2026/12/21/mendonca-autoriza-que-pf-investigue-relacao-de-vorcaro-e-hugo-motta-presidente-da-camara.ghtml"
+            "url": "https://g1.globo.com/politica/noticia/2026/12/22/pf-faz-operacao-contra-esquema-de-lavagem-de-dinheiro-que-envolve-empresas-e-plataformas-de-apostas.ghtml"
+          },
+          {
+            "name": "Metrópoles",
+            "url": "https://www.metropoles.com/sao-paulo/como-empresas-sustentavam-esquema-de-trafico-aereo-e-lavagem-do-pcc"
+          }
+        ],
+        "updatedAt": "2026-12-22T11:07:58.000Z",
+        "imageUrl": "https://images.metroimg.com/2026/07/pcc-jpg.jpeg"
+      },
+      {
+        "clusterId": "fd2a6c24dec2dd33",
+        "slug": "e80a00af7494b547",
+        "titulo": "Mendonça pede vista e suspende julgamento sobre guerra de liminares no STF",
+        "resumo": "O ministro André Mendonça solicitou vista, adiando a decisão sobre a proibição de decisões individuais que suspendam ou alterem decisões de colegas do STF. O pedido suspendeu o julgamento que estava em 1 a 1 entre Gilmar Mendes e Luiz Fux. A discussão envolve a possibilidade de o tribunal estabelecer regras contra decisões monocráticas que modifiquem atos de outros ministros.",
+        "porQueImporta": "Define se o STF pode limitar decisões individuais que alterem atos de colegas, afetando a autonomia e a coordenação entre os ministros.",
+        "category": "politica",
+        "sources": [
+          {
+            "name": "CartaCapital",
+            "url": "https://www.cartacapital.com.br/justica/mendonca-pede-vista-e-suspende-julgamento-sobre-guerra-de-liminares-no-stf/"
+          },
+          {
+            "name": "Veja",
+            "url": "https://veja.abril.com.br/brasil/andre-mendonca-pede-vista-e-suspende-julgamento-sobre-guerra-de-decisoes-no-stf/"
+          },
+          {
+            "name": "G1",
+            "url": "https://g1.globo.com/politica/noticia/2026/12/22/mendonca-pede-vista-em-processos-para-restringir-decisoes-individuais-placar-esta-1x1.ghtml"
+          }
+        ],
+        "updatedAt": "2026-12-22T11:06:43.000Z",
+        "imageUrl": "https://www.cartacapital.com.br/wp-content/uploads/2026/09/AFP__20250604__499U8PA__v1__MidRes__BrazilJusticeSupremeCourtTrialInternet.jpg"
+      },
+      {
+        "clusterId": "045e6642db61fc42",
+        "slug": "f4419841f34ad118",
+        "titulo": "Mendonça autoriza inquérito da PF contra Hugo Motta no Caso Master",
+        "resumo": "O ministro André Mendonça, relator das investigações sobre o Banco Master no STF, autorizou a abertura de um inquérito para apurar as relações entre o presidente da Câmara, Hugo Motta, e Daniel Vorcaro, ex-banqueiro. A decisão foi tomada após pedido da Polícia Federal e com concordância da Procuradoria‑Geral da República. A investigação se baseia em mensagens extraídas do celular de Vorcaro.",
+        "porQueImporta": "A investigação pode esclarecer eventuais irregularidades envolvendo o presidente da Câmara e o banco Master.",
+        "category": "politica",
+        "sources": [
+          {
+            "name": "CartaCapital",
+            "url": "https://www.cartacapital.com.br/politica/motta-alega-nao-temer-investigacao-da-pf-no-caso-master/"
           },
           {
             "name": "CNN Brasil",
             "url": "https://www.cnnbrasil.com.br/politica/mendonca-autoriza-inquerito-contra-hugo-motta-no-caso-master/"
           },
           {
-            "name": "Poder360",
-            "url": "https://www.poder360.com.br/poder-justica/mendonca-autoriza-abrir-inquerito-contra-motta-no-caso-master/"
-          },
-          {
-            "name": "CartaCapital",
-            "url": "https://www.cartacapital.com.br/cartaexpressa/mendonca-autoriza-inquerito-da-pf-contra-hugo-motta-no-caso-master/"
-          },
-          {
-            "name": "Exame",
-            "url": "https://exame.com/brasil/stf-autoriza-inquerito-contra-hugo-motta-por-relacao-com-ex-dono-do-banco-master/"
+            "name": "G1",
+            "url": "https://g1.globo.com/politica/noticia/2026/12/21/mendonca-autoriza-abertura-de-inquerito-para-investigar-hugo-motta-presidente-da-camara-e-vorcaro.ghtml"
           }
         ],
-        "updatedAt": "2026-12-22T01:42:26.000Z",
-        "imageUrl": "https://s2-g1.glbimg.com/k62HlWrgkhhRiXKA8OqlctQRg5I=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/p/i/lGQ3NBQCG0zTdBoCOuVw/globo-canal-4-20261221-2000-frame-91064.jpeg"
+        "updatedAt": "2026-12-22T10:57:49.000Z",
+        "imageUrl": "https://www.cartacapital.com.br/wp-content/uploads/2026/05/img20260519170838778.jpg"
       },
       {
-        "clusterId": "45da168d60a5d72c",
-        "slug": "d8437bd151530973",
-        "titulo": "Dino pede destaque e leva julgamento da reforma tributária ao plenário físico do STF",
-        "resumo": "O ministro Flávio Dino solicitou destaque na votação sobre o acordo homologado por Edson Fachin que adia a cobrança dos novos tributos da reforma tributária. O pedido cancelou o placar que estava em 3 a 0 a favor da postergação. A análise será retomada no plenário físico do STF em data a ser definida. O adiamento mantém a cobrança dos tributos prevista para março de 2027.",
-        "porQueImporta": "A decisão pode alterar o cronograma de implementação dos novos impostos que impactam a economia e o orçamento federal.",
+        "clusterId": "add4310627059ffd",
+        "slug": "d08ef2c4aaa7b34e",
+        "titulo": "Pesquisa mostra aprovação de 63,4% na gestão de Silvio Barros em Maringá",
+        "resumo": "Uma pesquisa realizada em Maringá revelou que 63,4% dos entrevistados aprovam a administração do prefeito Silvio Barros. 33,4% não aprovam e 3,2% não responderam ou não opinaram. A pesquisa destaca a percepção positiva da população em relação à gestão do prefeito na terceira maior cidade do Paraná.",
+        "porQueImporta": "A aprovação indica a confiança da população na administração municipal e pode influenciar decisões políticas futuras.",
         "category": "politica",
         "sources": [
           {
-            "name": "CartaCapital",
-            "url": "https://www.cartacapital.com.br/economia/dino-pede-destaque-e-leva-ao-plenario-fisico-discussao-sobre-adiar-a-reforma-tributaria/"
-          },
-          {
             "name": "Poder360",
-            "url": "https://www.poder360.com.br/poder-justica/flavio-dino-leva-caso-da-reforma-tributaria-ao-plenario-fisico-do-stf/"
+            "url": "https://www.poder360.com.br/poder-brasil/634-aprovam-administracao-do-prefeito-de-maringa/"
           },
           {
             "name": "Veja",
-            "url": "https://veja.abril.com.br/brasil/stf-adiamento-reforma-tributaria/"
-          },
-          {
-            "name": "CNN Brasil",
-            "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/stf-julga-acordo-que-adia-reforma-tributaria-para-marco-de-2027/"
-          },
-          {
-            "name": "Exame",
-            "url": "https://exame.com/brasil/adiamento-da-reforma-tributaria-dino-pede-destaque-e-leva-julgamento-ao-plenario-do-stf/"
+            "url": "https://veja.abril.com.br/politica/a-avaliacao-do-prefeito-de-maringa-silvio-barros-segundo-pesquisa/"
           }
         ],
-        "updatedAt": "2026-12-22T01:24:55.000Z",
-        "imageUrl": "https://www.cartacapital.com.br/wp-content/uploads/2026/09/flavio-dino-foto-Victor-Piemonte-stf.jpg"
+        "updatedAt": "2026-12-22T10:00:44.000Z",
+        "imageUrl": "https://veja.abril.com.br/wp-content/uploads/2026/12/silvio-barros.jpg"
       },
       {
-        "clusterId": "471ab8785ee1ce35",
-        "slug": "5ac0d275b32e5e92",
-        "titulo": "STF debate regras para evitar guerras de liminares",
-        "resumo": "O ministro Gilmar Mendes votou para proibir que ministros suspendam ou modifiquem decisões de colegas, em sessão convocada pelo presidente Edson Fachin. A medida visa impedir conflitos individuais que têm gerado disputas, como a sobre a diplomação de Deltan Dallagnol. Os demais ministros têm até 8 de janeiro para se manifestar.",
-        "porQueImporta": "A proposta pode reduzir conflitos internos e aumentar a estabilidade das decisões do STF.",
+        "clusterId": "0436611b13b15c9f",
+        "slug": "120bf3c4ac0eb5ef",
+        "titulo": "Congresso adia votação de projetos polêmicos para 2027",
+        "resumo": "O Congresso Nacional postergou a análise de propostas controversas para 2027, incluindo regulamentação de inteligência artificial, fim da reeleição, mudanças nas indicações a agências reguladoras, redução da maioridade penal, criminalização da misoginia e ajustes no Fundo Partidário. A decisão reflete divergências entre deputados e senadores que se manifestaram ao longo de 2026. As discussões serão conduzidas pelos parlamentares eleitos em outubro, que assumirão em 1º de fevereiro.",
+        "porQueImporta": "A adiamento sinaliza impasse legislativo sobre temas de grande impacto social e político.",
         "category": "politica",
         "sources": [
           {
-            "name": "Metrópoles",
-            "url": "https://www.metropoles.com/colunas/manoela-alcantara/mendonca-suspende-julgamento-sobre-ministros-derrubarem-decisoes-de-colegas"
+            "name": "CNN Brasil",
+            "url": "https://www.cnnbrasil.com.br/politica/congresso-adia-para-2027-votacoes-do-marco-da-ia-fim-da-reeleicao-misoginia-e-maioridade-penal/"
           },
           {
             "name": "G1",
-            "url": "https://g1.globo.com/politica/noticia/2026/12/21/fux-voto-decisoes-individuais-stf.ghtml"
-          },
-          {
-            "name": "Poder360",
-            "url": "https://www.poder360.com.br/poder-integras/leia-a-integra-do-voto-de-fux-em-resposta-as-criticas-de-gilmar-no-stf/"
-          },
-          {
-            "name": "CNN Brasil",
-            "url": "https://www.cnnbrasil.com.br/politica/fux-rebate-criticas-de-gilmar-e-vota-contra-proposta-que-impede-ministros-de-derrubar-decisoes-de-colegas/"
+            "url": "https://g1.globo.com/politica/noticia/2026/12/21/fim-da-reeleicao-regras-para-ia-misoginia-e-maioridade-penal-congresso-adia-para-2027-votacao-de-projetos-polemicos.ghtml"
           }
         ],
-        "updatedAt": "2026-12-22T02:53:26.000Z",
-        "imageUrl": "https://images.metroimg.com/2026/04/ministro-andre-mendonca-do-supremo-tribunal-federal-stf-no-plenario-do-stf-metropoles-2-scaled.jpg"
+        "updatedAt": "2026-12-22T06:45:47.000Z",
+        "imageUrl": "https://s2-g1.glbimg.com/DHePY4cSaBIre8Ds9TrNp_zNzA4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/J/C/LJjgzASN6GAT7qv0yVdQ/globo-canal-4-20261117-2000-frame-88954.jpeg"
       },
       {
-        "clusterId": "8073743dc9208099",
+        "clusterId": "5feb01ced68e0e1a",
+        "slug": "cfe500830a58d1c7",
+        "titulo": "Reforma tributária permanece adiada até novo julgamento",
+        "resumo": "O acordo que adia a cobrança de novos tributos permanece válido até que o STF marque um novo julgamento. O presidente do STF, em resposta ao pedido de destaque de Flávio Dino, deverá pautar o julgamento no plenário físico. A decisão de homologação do acordo foi tomada pelo ministro Toffoli, mantendo o adiamento para março.",
+        "porQueImporta": "A decisão afeta a arrecadação e a política fiscal do país.",
+        "category": "politica",
+        "sources": [
+          {
+            "name": "CNN Brasil",
+            "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/acordo-por-adiamento-da-reforma-tributaria-segue-valido-ate-que-novo-julgamento-seja-marcado-por-fachin/"
+          },
+          {
+            "name": "CartaCapital",
+            "url": "https://www.cartacapital.com.br/economia/dino-pede-destaque-e-leva-ao-plenario-fisico-discussao-sobre-adiar-a-reforma-tributaria/"
+          }
+        ],
+        "updatedAt": "2026-12-22T06:30:35.000Z",
+        "imageUrl": "https://www.cartacapital.com.br/wp-content/uploads/2026/09/flavio-dino-foto-Victor-Piemonte-stf.jpg"
+      },
+      {
+        "clusterId": "f5c449bc71df6be8",
+        "slug": "0923a864bdbe2031",
+        "titulo": "Reforma tributária adia cobrança de novos impostos para março",
+        "resumo": "O governo, a AGU e o Comitê Gestor do IBS concordaram em adiar a cobrança dos novos impostos da reforma tributária em dois meses, até março. A medida pode gerar impacto fiscal de até R$ 11,3 bilhões, segundo estimativas. A decisão foi aceita após acordo com confederações nacionais e será submetida ao STF.",
+        "porQueImporta": "O adiamento pode aliviar a pressão sobre as empresas e o orçamento público no curto prazo.",
+        "category": "politica",
+        "sources": [
+          {
+            "name": "CNN Brasil",
+            "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/adiamento-da-reforma-tributaria-para-marco-foi-uma-boa-decisao-advogada-avalia/"
+          },
+          {
+            "name": "G1",
+            "url": "https://g1.globo.com/economia/noticia/2026/12/21/reforma-tributaria-adiamento-pode-ter-impacto-fiscal-de-ate-r113-bi-segundo-governo.ghtml"
+          }
+        ],
+        "updatedAt": "2026-12-22T00:34:22.000Z",
+        "imageUrl": "https://s2-g1.glbimg.com/mo0M_-WwaQ91yn8z4_0NECXmGR8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/K/A/0mbHYPTbeZB8DbJJlKzw/55707997983-6735dcdd57-o.jpg"
+      },
+      {
+        "clusterId": "96e34207c5f8d9bb",
         "slug": "9c31da34d13e6e31",
         "titulo": "Câmara aprova lei contra obsolescência programada e Anvisa proíbe venda de produtos sem registro",
         "resumo": "A Câmara dos Deputados aprovou um projeto de lei que proíbe a obsolescência programada de eletrônicos, permitindo reparos fora da rede autorizada e exigindo que fabricantes mantenham peças e ferramentas disponíveis por pelo menos cinco anos. O texto visa impedir práticas que reduzem propositalmente a vida útil de dispositivos como celulares e computadores. Paralelamente, a Anvisa proibiu a venda de produtos antimofo e de desentupimento de pias que não possuíam registro sanitário ou autorização de funcionamento.",
@@ -391,204 +411,101 @@
         "sources": [
           {
             "name": "CartaCapital",
-            "url": "https://www.cartacapital.com.br/saude/anvisa-proibe-venda-de-produtos-antimofo-e-para-desentupir-pias-veja-os-itens-impactados/"
-          },
-          {
-            "name": "CNN Brasil",
-            "url": "https://www.cnnbrasil.com.br/politica/camara-aprova-projeto-para-impedir-reducao-proposital-da-vida-util-de-eletronicos/"
-          },
-          {
-            "name": "Olhar Digital",
-            "url": "https://olhardigital.com.br/2026/12/21/pro/camara-aprova-projeto-contra-obsolescencia-programada-de-eletronicos-entenda/"
+            "url": "https://www.cartacapital.com.br/politica/camara-aprova-projeto-que-proibe-a-obsolescencia-programada-de-produtos/"
           },
           {
             "name": "G1",
             "url": "https://g1.globo.com/tecnologia/noticia/2026/12/21/camara-aprova-regras-para-combater-pratica-que-reduz-a-vida-util-de-aparelhos-eletronicos.ghtml"
           }
         ],
-        "updatedAt": "2026-12-21T22:08:37.000Z",
-        "imageUrl": "https://www.cartacapital.com.br/wp-content/uploads/2026/11/11-11-2020_sede_anvisa_0.jpeg"
-      },
-      {
-        "clusterId": "ddf8df0376db6ae3",
-        "slug": "f8d1c77c9e136bc6",
-        "titulo": "PT lança cartilha e planeja alojamentos para 50 mil pessoas na posse de Lula",
-        "resumo": "O Partido dos Trabalhadores divulgou a Cartilha do Viajante, contendo orientações sobre transporte, alimentação, saúde e segurança para quem pretende acompanhar a posse de Lula em 5 de janeiro de 2027. A cartilha prevê a montagem de alojamentos em pavilhões, instalações esportivas, escolas públicas e áreas da Universidade de Brasília para cerca de 50 mil pessoas. O palco da cerimônia será instalado na Esplanada dos Ministérios e o Festival do Brasil contará com mais de 70 artistas, incluindo Pabllo Vittar, Nando Reis e Zeca Pagodinho.",
-        "porQueImporta": "A organização detalhada facilita a participação segura e coordenada de milhares de cidadãos na cerimônia de posse.",
-        "category": "politica",
-        "sources": [
-          {
-            "name": "Poder360",
-            "url": "https://www.poder360.com.br/poder-governo/pt-divulga-cartilha-do-viajante-para-posse-de-lula/"
-          },
-          {
-            "name": "Metrópoles",
-            "url": "https://www.metropoles.com/brasil/posse-de-lula-pt-lanca-cartilha-e-preve-alojamento-para-50-mil-pessoas"
-          },
-          {
-            "name": "G1",
-            "url": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/21/pt-prepara-alojamentos-para-50-mil-pessoas-em-brasilia-durante-posse-de-lula-veja-orientacoes-da-cartilha.ghtml"
-          }
-        ],
-        "updatedAt": "2026-12-22T02:07:18.000Z",
-        "imageUrl": "https://images.metroimg.com/2026/10/o-presidente-luiz-inacio-lula-da-silva-pt-participa-de-ato-de-campanha-junto-ao-candidato-ao-governo-do-distrito-federal-leandro-grass-pt.jpg"
-      },
-      {
-        "clusterId": "4b2b90cf1a55ab5a",
-        "slug": "229427c60908ca8b",
-        "titulo": "EUA impõem sanções a indivíduos de Belize, Jamaica, Panamá e Trinidad e Tobago por suposta colaboração com a China",
-        "resumo": "O secretário de Estado Marco Rubio anunciou sanções contra pessoas acusadas de trabalhar em benefício da China em quatro países do Caribe e da América Central. As medidas visam impedir a influência chinesa na região e proteger parceiros dos EUA. As sanções foram aplicadas em Belize, Jamaica, Panamá e Trinidad e Tobago.",
-        "porQueImporta": "A ação demonstra a preocupação dos EUA em conter a expansão de influência chinesa na América Latina e no Caribe.",
-        "category": "politica",
-        "sources": [
-          {
-            "name": "G1",
-            "url": "https://g1.globo.com/mundo/noticia/2026/12/21/eua-anunciam-sancoes-para-combater-influencia-chinesa-no-caribe-e-na-america-central.ghtml"
-          },
-          {
-            "name": "CartaCapital",
-            "url": "https://www.cartacapital.com.br/mundo/governo-trump-anuncia-sancoes-para-tentar-frear-influencia-da-china-no-caribe-e-na-america-central/"
-          }
-        ],
-        "updatedAt": "2026-12-22T00:02:39.000Z",
-        "imageUrl": "https://s2-g1.glbimg.com/2OPMyS5HWcghtIOtl1JvhmdcvRE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/G/V/HJxcawTGWfdVp4hIwj5Q/2026-12-01t183652z-726773235-rc25zoa0ik5l-rtrmadp-3-usa-trump.jpg"
-      },
-      {
-        "clusterId": "6021c6628be95eee",
-        "slug": "72bff857fd887318",
-        "titulo": "Câmara aprova projeto que obriga presença de educador físico e desfibrilador em academias",
-        "resumo": "Proposta também exige questionário de saúde na matrícula e dá prazo de 180 dias para adequação; texto segue para análise do Senado",
-        "porQueImporta": "",
-        "category": "politica",
-        "sources": [
-          {
-            "name": "CartaCapital",
-            "url": "https://www.cartacapital.com.br/politica/camara-aprova-projeto-que-exige-profissional-de-educacao-fisica-e-desfibrilador-em-academias/"
-          },
-          {
-            "name": "CNN Brasil",
-            "url": "https://www.cnnbrasil.com.br/politica/camara-aprova-projeto-que-obriga-presenca-de-educador-fisico-e-desfibrilador-em-academias/"
-          }
-        ],
-        "updatedAt": "2026-12-21T22:42:51.000Z",
-        "imageUrl": "https://www.cartacapital.com.br/wp-content/uploads/2026/12/img20261203145810937.jpg"
-      },
-      {
-        "clusterId": "3765d6a98aa46d8c",
-        "slug": "a4714239142e9c02",
-        "titulo": "Ministro do Planejamento vai ao show da Xuxa no Rio; assista",
-        "resumo": "Bruno Moretti prestigiou a cantora no domingo (20.dez); estava acompanhado de Samara Castro, que atua na Secom",
-        "porQueImporta": "",
-        "category": "politica",
-        "sources": [
-          {
-            "name": "Poder360",
-            "url": "https://www.poder360.com.br/poder-gente/ministro-do-planejamento-vai-ao-show-da-xuxa-no-rio-assista/"
-          }
-        ],
-        "updatedAt": "2026-12-22T02:46:30.000Z"
+        "updatedAt": "2026-12-21T21:55:58.000Z",
+        "imageUrl": "https://www.cartacapital.com.br/wp-content/uploads/2026/05/Smartphone.jpg"
       }
     ],
     "economia": [
       {
-        "clusterId": "6f68c897163287bc",
-        "slug": "5efb748ce7286fdc",
-        "titulo": "Distribuição de vacinas contra mpox no Maranhão e em São Paulo",
-        "resumo": "O Maranhão recebeu 500 doses da vacina contra mpox, destinadas a 23 municípios e a grupos prioritários, enquanto São Paulo recebeu 3.000 frascos para distribuição entre municípios do interior, litoral e Grande São Paulo. No Maranhão, 60 casos confirmados e 53 suspeitos estão em investigação, sem óbitos registrados. Em São Paulo, a distribuição começou na mesma segunda-feira, 21, e o estado espera receber um novo lote em janeiro de 2027.",
-        "porQueImporta": "A vacinação amplia a proteção contra mpox em regiões com casos confirmados e suspeitos, contribuindo para o controle da doença.",
+        "clusterId": "901068413296ca64",
+        "slug": "58db2edf98b044fe",
+        "titulo": "Onda de calor afeta todo o Brasil, com temperaturas 5 a 7°C acima da média",
+        "resumo": "A onda de calor começou em Santa Catarina no dia 21 de dezembro, com Florianópolis registrando 26,78°C e previsão de até 35°C no dia. A Climatempo prevê que o fenômeno se estenderá a 15 estados e ao Distrito Federal, mantendo temperaturas 5°C acima da média por pelo menos cinco dias consecutivos. Em São Paulo, a previsão chega a 35°C na semana do Natal, enquanto outras regiões podem atingir até 40°C. A onda deve persistir até 1 de janeiro de 2027, afetando o clima de Natal e Réveillon.",
+        "porQueImporta": "A alta temperatura pode impactar saúde, consumo de energia e atividades ao ar livre durante o período festivo.",
         "category": "economia",
         "sources": [
           {
             "name": "G1",
-            "url": "https://g1.globo.com/ma/maranhao/noticia/2026/12/21/vacinas-contra-a-mpox-comecam-a-ser-distribuidas-para-23-municipios-maranhenses.ghtml"
-          },
-          {
-            "name": "Veja",
-            "url": "https://veja.abril.com.br/saude/mpox-sp-recebe-3-000-novas-doses-de-vacina-veja-distribuicao-por-regiao/"
+            "url": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/22/amanhecer-quase-27sc-semana-onda-de-calor-40c.ghtml"
           },
           {
             "name": "Exame",
-            "url": "https://exame.com/brasil/sao-paulo-recebe-3-mil-frascos-de-vacina-contra-mpox-veja-quem-pode-se-vacinar/"
+            "url": "https://exame.com/brasil/sao-paulo-recorde-calor-previsao-natal-2026/"
           },
           {
             "name": "CNN Brasil",
-            "url": "https://www.cnnbrasil.com.br/saude/sao-paulo-passa-de-1-mil-casos-de-mpox-filas-para-vacinacao-se-formam-em-meio-a-falta-de-informacoes/"
+            "url": "https://www.cnnbrasil.com.br/nacional/brasil/onda-de-calor-sufocante-com-ate-7c-acima-da-media-vai-varrer-o-natal-virar-o-ano-no-brasil-veja-mapa-das-regioes/"
           }
         ],
-        "updatedAt": "2026-12-22T00:14:53.000Z",
-        "imageUrl": "https://s2-g1.glbimg.com/NHfeHr4jj0ga5MDSRvo4rg6PVS8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/c/L/n2gvtmSfCtjFhQErUX5A/vacina.jpg"
+        "updatedAt": "2026-12-22T11:03:54.000Z",
+        "imageUrl": "https://s2-g1.glbimg.com/-ehc1GLvRqnaGUpdyHqBoTopcSU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/8/E/gHZcOkTLGOE5cCAuoKjQ/praia-da-joaquina-florianopolis.jpg"
       },
       {
-        "clusterId": "35e96e4b89f772fb",
-        "slug": "e6cf422a343c49fd",
-        "titulo": "Dólar sobe enquanto reforma tributária e dados de inflação dos EUA permanecem em foco",
-        "resumo": "O dólar abriu em alta, cotado a R$ 5,6760, impulsionado pela expectativa de dados de inflação dos Estados Unidos e pelo adiamento da reforma tributária brasileira. O Ibovespa futuro recuou, refletindo a preocupação dos investidores com a inflação americana e a incerteza sobre a reforma fiscal. O mercado internacional sinaliza sinais de recuperação, mas ainda há dúvidas sobre o impacto da inteligência artificial no setor de tecnologia.",
-        "porQueImporta": "A variação do dólar e do Ibovespa afeta diretamente o custo de importação e o desempenho das empresas brasileiras, influenciando a economia nacional.",
+        "clusterId": "770ca5488f03dd19",
+        "slug": "314ec2621a88c7b2",
+        "titulo": "Irã afirma ter atacado base militar dos EUA no Kuwait",
+        "resumo": "Forças militares do Kuwait relataram um ataque de drones contra uma base americana no país, mas não divulgaram detalhes adicionais. O Irã confirmou a participação no ataque, alegando que a ofensiva atingiu o sistema antimísseis Patriot da base aérea. Os Estados Unidos ainda não se pronunciou oficialmente sobre as alegações. A informação foi divulgada por fontes militares e pela Guarda Revolucionária Iraniana.",
+        "porQueImporta": "O ataque demonstra a escalada de tensões militares na região e pode afetar a segurança e as relações entre os EUA e o Irã.",
         "category": "economia",
         "sources": [
-          {
-            "name": "Veja",
-            "url": "https://veja.abril.com.br/economia/ibovespa-sobe-14-com-ambiente-externo-e-liquidez-reduzida-dolar-fica-a-r-565/"
-          },
           {
             "name": "InfoMoney",
-            "url": "https://www.infomoney.com.br/mercados/ibovespa-o-que-explica-inicio-positivo-da-semana-mais-curta-na-bolsa-brasileira/"
+            "url": "https://www.infomoney.com.br/mundo/ira-confirma-envolvimento-em-ataque-a-base-militar-dos-eua-no-kuwait/"
           },
           {
-            "name": "Exame",
-            "url": "https://exame.com/invest/mercados/ibovespa-sobe-164-e-se-aproxima-dos-168-mil-pontos/"
-          },
-          {
-            "name": "G1",
-            "url": "https://g1.globo.com/economia/noticia/2026/12/21/dolar-ibovespa.ghtml"
+            "name": "CNN Brasil",
+            "url": "https://www.cnnbrasil.com.br/internacional/ira-afirma-ter-atacado-sistema-antimisseis-patriot-dos-eua-em-base-aerea-no-kuwait/"
           }
         ],
-        "updatedAt": "2026-12-21T21:49:26.000Z",
-        "imageUrl": "https://veja.abril.com.br/wp-content/uploads/2025/11/GettyImages-1236444882-e1764968991535.jpg"
+        "updatedAt": "2026-12-22T11:01:33.000Z",
+        "imageUrl": "https://www.infomoney.com.br/wp-content/uploads/2025/06/2025-06-23T134658Z_1_LYNXMPEL5M0LY_RTROPTP_4_IRA-NUCLEAR-EUA-AUTORIDADES.jpg?fit=300%2C200&amp;quality=70&amp;strip=all"
       },
       {
-        "clusterId": "9b12643d27dc8c99",
-        "slug": "2940c919632645a7",
-        "titulo": "Acionistas da Nvidia cobram mudanças no conselho e explicações sobre influência política",
-        "resumo": "CEO da Nvidia Jensen Huang. Kevin Lamarque / Reuters Investidores ativistas apresentaram duas propostas à Nvidia para facilitar a destituição de membros do conselho de administração e exigir mais transparência sobre os gastos da empresa com lobby. As iniciativas aumentam a pressão sobre os conselheiros, questionados pela supervisão do presidente-executivo Jensen Huang e por questões de segurança nacional envolvendo a China. Uma das propostas, à qual a Reuters teve acesso, prevê mudanças no estatuto social e nas regras internas da Nvidia para facilitar a destituição de conselheiros. A segunda…",
-        "porQueImporta": "",
+        "clusterId": "97ed95671c3de7db",
+        "slug": "ec7973cab67d1e13",
+        "titulo": "Senador Alcolumbre pede reação do governo à restrição da UE à carne brasileira",
+        "resumo": "O presidente do Senado, Davi Alcolumbre, classificou a restrição da União Europeia às exportações brasileiras de carne, aves e mel como injustificável e solicitou que o governo avalie medidas de reação. Ele encaminhou um ofício à Casa Civil com o pedido de 12 senadores para que o Brasil acione o acordo Mercosul-UE e considere a Lei da Reciprocidade Econômica.",
+        "porQueImporta": "A decisão pode afetar o comércio e os rendimentos do setor agropecuário brasileiro.",
         "category": "economia",
         "sources": [
           {
-            "name": "Olhar Digital",
-            "url": "https://olhardigital.com.br/2026/12/21/pro/ha-muito-a-fazer-jensen-huang-promete-reforcar-seguranca-da-nvidia/"
-          },
-          {
             "name": "Exame",
-            "url": "https://exame.com/invest/mercados/em-carta-a-funcionarios-jensen-huang-diz-que-vai-trabalhar-para-reconquistar-confianca-na-nvidia/"
+            "url": "https://exame.com/agro/alcolumbre-veto-ue-carne-brasileira/"
           },
           {
             "name": "G1",
-            "url": "https://g1.globo.com/tecnologia/noticia/2026/12/21/nvidia-acionista-mudancas.ghtml"
+            "url": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/21/alcolumbre-senado-carne-reacao-ue.ghtml"
           }
         ],
-        "updatedAt": "2026-12-21T21:11:32.000Z",
-        "imageUrl": "https://s2-g1.glbimg.com/jwR05MirddZvHRoULVuxRjrLmXM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/K/R/wkN0NxTzOt1aa7WLk76g/2026-12-03t162030z-1078411527-rc2f0pahr3kg-rtrmadp-3-nvidia-ceo-congress.jpg"
+        "updatedAt": "2026-12-22T06:29:36.000Z",
+        "imageUrl": "https://s2-g1.glbimg.com/5roNstReewGTVxi_l7OoqXA7-mM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/m/A/upcSCCSYANjbxama5sBg/55649655631-6a39b5982e-o.jpg"
       },
       {
-        "clusterId": "82e445c44cffebf4",
-        "slug": "5562def0249bdb95",
-        "titulo": "Dia de Sorte hoje: resultado do concurso 1378 e números sorteados",
-        "resumo": "Resultado da Dia de Sorte g1 Veja abaixo os números do sorteio do concurso 1378 da Dia de Sorte realizado nesta segunda-feira (21): Dezenas: 3 - 13 - 14 - 15 - 18 - 27 - 29 Mês da Sorte: Novembro Confira o resultado do sorteio da Dia de Sorte. Veja quantas apostas foram premiadas no concurso 1378: Ninguém conseguiu os 7 acertos, e a premiação acumulou para R$ 1,2 milhão; 6 acertos: 55 apostas ganhadoras, cada uma vai receber R$ 1.749,72; 5 acertos: 1.576 apostas ganhadoras, cada uma vai receber R$ 25; 4 acertos: 19.880 apostas ganhadoras, cada uma vai receber R$ 5; Mês da Sorte: 67.017…",
-        "porQueImporta": "",
+        "clusterId": "9f880135f3b3d88c",
+        "slug": "83aa51a7c2fc5407",
+        "titulo": "INSS inicia pagamento de benefícios de dezembro",
+        "resumo": "O Instituto Nacional do Seguro Social começou a liberar os pagamentos referentes ao mês de dezembro a partir de 22 de dezembro. O calendário de desembolsos segue a ordem dos números finais dos cartões de benefício, excluindo o dígito verificador. Os primeiros depósitos são destinados aos segurados que recebem até um salário mínimo. Beneficiários com valores superiores ao piso nacional receberão os pagamentos em datas posteriores.",
+        "porQueImporta": "A informação orienta os segurados sobre quando receberão seus benefícios, facilitando o planejamento financeiro.",
         "category": "economia",
         "sources": [
           {
-            "name": "G1",
-            "url": "https://g1.globo.com/loterias/dia-de-sorte/noticia/2026/12/21/dia-de-sorte-hoje-resultado-do-concurso-1378-e-numeros-sorteados.ghtml"
+            "name": "Exame",
+            "url": "https://exame.com/invest/minhas-financas/inss-comeca-a-pagar-aposentadorias-de-dezembro-nesta-terca-confira-as-datas/"
           },
           {
-            "name": "InfoMoney",
-            "url": "https://www.infomoney.com.br/consumo/dia-de-sorte-confira-o-resultado-do-concurso-1378-sorteado-nesta-2a-feira-21/"
+            "name": "G1",
+            "url": "https://g1.globo.com/economia/noticia/2026/12/22/inss-inicia-pagamento-de-beneficios-de-dezembro-veja-calendario.ghtml"
           }
         ],
-        "updatedAt": "2026-12-22T00:36:13.000Z",
-        "imageUrl": "https://s2-g1.glbimg.com/VI2eSr32ZhTkfaCy_Sd2PcdNcpQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/i/o/iABstcTAyfXF8Pijmj1w/diadesorte-1378-cnlsb.jpeg"
+        "updatedAt": "2026-12-22T06:16:57.000Z",
+        "imageUrl": "https://s2-g1.glbimg.com/FSrA26gH50mwWjufE3sNAfSVk5A=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2024/x/r/SO8y8gRBikdBq34bU8xA/20231102-131516.jpg"
       },
       {
         "clusterId": "021a8f5888056b34",
@@ -611,60 +528,105 @@
         "imageUrl": "https://s2-g1.glbimg.com/y8rbiMW9_iaWJtLXXW1KqCmslzM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/H/Y/sKAQ4aQnWpOLz59euTFQ/globo-canal-4-20260803-2000-frame-99220.jpeg"
       },
       {
-        "clusterId": "b953e830ed7c17e9",
-        "slug": "4539f4b469275f0a",
-        "titulo": "Ranking das 20 famílias mais ricas do mundo em 2026",
-        "resumo": "O levantamento da Bloomberg aponta que as 20 famílias mais ricas do mundo possuem um patrimônio conjunto de US$ 2,6 trilhões, equivalente a R$ 14,3 trilhões. A família Walton, dona do Walmart, lidera o ranking com US$ 576,1 bilhões. As próximas posições são ocupadas por três famílias reais do Oriente Médio, cujas fortunas foram construídas principalmente com petróleo e gás natural.",
-        "porQueImporta": "O ranking mostra a concentração de riqueza global e a influência de setores como varejo e energia na economia mundial.",
+        "clusterId": "77184a0cd965a3db",
+        "slug": "b4a971911a3cdb2e",
+        "titulo": "Congresso dos EUA aprova controle sobre chips inovadores",
+        "resumo": "O Congresso dos EUA aprovou medidas que restringem a exportação de chips avançados, afetando empresas japonesas e sul-coreanas que fabricam equipamentos de semicondutores. Essas empresas correm risco de perder vendas para a China. As ações provocaram queda nas bolsas asiáticas.",
+        "porQueImporta": "O controle pode alterar a cadeia global de produção de semicondutores e impactar a competitividade das empresas asiáticas.",
         "category": "economia",
         "sources": [
           {
-            "name": "Exame",
-            "url": "https://exame.com/negocios/com-fortuna-de-us-26-trilhoes-estas-sao-as-20-familias-mais-ricas-do-mundo-em-2026/"
-          },
-          {
-            "name": "G1",
-            "url": "https://g1.globo.com/economia/noticia/2026/12/21/familias-mais-ricas-do-mundo-ranking-2026.ghtml"
+            "name": "InfoMoney",
+            "url": "https://www.infomoney.com.br/mercados/bolsas-da-asia-caem-com-aval-do-congresso-dos-eua-a-maior-controle-a-chips-inovadores/"
           }
         ],
-        "updatedAt": "2026-12-21T17:55:07.000Z",
-        "imageUrl": "https://s2-g1.glbimg.com/nX7hfRGsdR04kK_3UUVuSDwahY4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/g/h/BWQ05SQViIOOAyFC7xuw/ap133083382875.jpg"
+        "updatedAt": "2026-12-22T11:08:41.000Z",
+        "imageUrl": "https://www.infomoney.com.br/wp-content/uploads/2025/08/2025-08-25T095618Z_1_LYNXMPEL7O0C5_RTROPTP_4_GLOBAL-MARKETS.jpg?fit=300%2C200&amp;quality=70&amp;strip=all"
       },
       {
-        "clusterId": "758b933039cd75ca",
-        "slug": "b0bb39a45c798cb2",
-        "titulo": "Banco Central estabelece limite de R$ 7 mil para movimentação de dinheiro recebido fora do horário comercial",
-        "resumo": "O Banco Central criou um limite de R$ 7.000 para uso de valores recebidos entre 20h e 6h, nos fins de semana e feriados, a partir de março de 2027. A regra se aplica a todo o Sistema de Pagamentos Brasileiro, incluindo o PIX, e restringe temporariamente novos depósitos e transferências nesses períodos. A medida visa dificultar a rápida movimentação de recursos obtidos em fraudes, que costumam ocorrer à noite e em dias de menor fiscalização.",
-        "porQueImporta": "O limite reduz a possibilidade de uso imediato de valores potencialmente ilícitos, reforçando a segurança do sistema de pagamentos.",
+        "clusterId": "cc0fc7ca7d6d7153",
+        "slug": "1bd64d267c7370eb",
+        "titulo": "Multiplan, Localiza e Vamos anunciam proventos",
+        "resumo": "A Multiplan (MULT3) divulgou o pagamento de dividendos, enquanto a Localiza (RENT3) aprovou o pagamento de R$ 632,7 milhões em juros sobre capital próprio (JCP). A ação Vamos (VAMO3) também anunciou a distribuição de proventos aos acionistas. Os valores e as datas de pagamento foram especificados em cada comunicado, refletindo a política de retorno aos investidores das empresas.",
+        "porQueImporta": "Essas decisões demonstram a saúde financeira das companhias e afetam diretamente os investidores que recebem os dividendos.",
         "category": "economia",
         "sources": [
           {
-            "name": "G1",
-            "url": "https://g1.globo.com/jornal-nacional/noticia/2026/12/21/entenda-como-irao-funcionar-novos-limites-do-bc-para-movimentar-dinheiro-recebido-a-noite-nos-fins-de-semana-e-feriados.ghtml"
+            "name": "InfoMoney",
+            "url": "https://www.infomoney.com.br/mercados/multiplan-mult3-localiza-rent3-e-vamos-vamo3-anunciam-proventos/"
           }
         ],
-        "updatedAt": "2026-12-22T00:36:50.000Z",
-        "imageUrl": "https://s2-g1.glbimg.com/oTjmuCzIhGmk2LU1x9ojs6P3MXw=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/R/p/egpYfYR4O3rPXgag0Dkg/globo-canal-4-20261221-2000-frame-93717.jpeg"
+        "updatedAt": "2026-12-22T11:00:58.000Z",
+        "imageUrl": "https://www.infomoney.com.br/wp-content/uploads/2024/12/graph-163509_1920.jpg?fit=300%2C169&amp;quality=70&amp;strip=all"
       },
       {
-        "clusterId": "3ac849ee118771f0",
-        "slug": "3573f9d224e002a7",
-        "titulo": "Corona e Rock in Rio fecham parceria até 2032",
-        "resumo": "Acordo global começa em 2028 e marca o retorno da Ambev ao festival; estratégia prevê ampliar a presença de Corona nos universos de entretenimento e música",
+        "clusterId": "cf0bc0225e73ba70",
+        "slug": "616063e38a2d792d",
+        "titulo": "Sua empresa está mesmo pagando seu INSS? Saiba onde conferir",
+        "resumo": "A contribuição ao INSS é essencial para receber aposentadoria e outros benefícios do órgão The post Sua empresa está mesmo pagando seu INSS? Saiba onde conferir appeared first on InfoMoney.",
         "porQueImporta": "",
         "category": "economia",
         "sources": [
           {
-            "name": "Exame",
-            "url": "https://exame.com/marketing/corona-e-rock-in-rio-fecham-parceria-ate-2032/"
+            "name": "InfoMoney",
+            "url": "https://www.infomoney.com.br/minhas-financas/como-saber-se-empresa-paga-inss/"
           }
         ],
-        "updatedAt": "2026-12-22T00:01:34.000Z"
+        "updatedAt": "2026-12-22T11:00:00.000Z",
+        "imageUrl": "https://www.infomoney.com.br/wp-content/uploads/2025/05/Meu-INSS.png?fit=300%2C169&amp;quality=70&amp;strip=all"
       }
     ],
     "mundo": [
       {
-        "clusterId": "8759ec87b2f4f812",
+        "clusterId": "840f6134c52cfd4c",
+        "slug": "2940c919632645a7",
+        "titulo": "EUA aprovam controle mais rígido à exportação de chips de IA",
+        "resumo": "O Congresso dos Estados Unidos aprovou, por unanimidade na Câmara e com três projetos na Câmara, medidas que exigem licença para exportar chips avançados de IA, incluindo produtos da Nvidia. A legislação entra em vigor em novembro, afetando países como Brasil, Indonésia, Singapura, Tailândia e Malásia. O objetivo é impedir que esses semicondutores cheguem à China e reduzir a dependência tecnológica. O Brasil, apesar de distante, foi incluído na lista de destinos restritos.",
+        "porQueImporta": "As novas regras podem limitar o acesso do Brasil a tecnologias de IA avançada e impactar sua cadeia de suprimentos.",
+        "category": "mundo",
+        "sources": [
+          {
+            "name": "InfoMoney",
+            "url": "https://www.infomoney.com.br/mundo/camara-dos-eua-aprova-controle-mais-rigido-a-exportacao-de-chips-de-ia-apos-nvidia/"
+          },
+          {
+            "name": "G1",
+            "url": "https://g1.globo.com/tecnologia/noticia/2026/12/22/por-que-brasil-entrou-na-mira-dos-eua-por-importacao-de-chips-de-ia-da-nvidia.ghtml"
+          },
+          {
+            "name": "BBC Brasil",
+            "url": "https://www.bbc.com/portuguese/articles/crpdw6p74zlyo?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "updatedAt": "2026-12-22T11:03:47.000Z",
+        "imageUrl": "https://www.infomoney.com.br/wp-content/uploads/2026/11/Logo-NVIDIA.png?fit=300%2C188&amp;quality=70&amp;strip=all"
+      },
+      {
+        "clusterId": "bd5814740aeac58c",
+        "slug": "a55ad7a40bd58a7e",
+        "titulo": "Premiê da Groenlândia relata temor de captura pelos EUA e plano de contingência",
+        "resumo": "O primeiro-ministro da Groenlândia, Jens‑Frederik Nielsen, afirmou que temeu ser capturado pelos militares dos Estados Unidos e que o governo da ilha já havia elaborado um plano de contingência para esse cenário. A declaração foi feita em entrevista à imprensa dinamarquesa, em referência à captura do ex‑presidente venezuelano Nicolás Maduro. O plano inclui medidas de segurança e protocolos de evacuação em caso de invasão. A situação reflete a preocupação da Groenlândia com a soberania e a segurança diante de possíveis ações militares estrangeiras.",
+        "porQueImporta": "Ilustra a vulnerabilidade de territórios autônomos a intervenções externas e a necessidade de preparações estratégicas.",
+        "category": "mundo",
+        "sources": [
+          {
+            "name": "CNN Brasil",
+            "url": "https://www.cnnbrasil.com.br/internacional/lider-da-groenlandia-diz-que-temia-ser-capturado-por-militares-dos-eua/"
+          },
+          {
+            "name": "DW Brasil",
+            "url": "https://www.dw.com/pt-br/premiê-da-groenlândia-diz-que-temeu-ser-capturado-pelos-eua/a-80273181?maca=bra-rss-br-all-1030-rdf"
+          },
+          {
+            "name": "G1",
+            "url": "https://g1.globo.com/mundo/noticia/2026/12/21/groenlandia-diz-ter-feito-plano-em-caso-de-eua-capturarem-premie-do-territorio.ghtml"
+          }
+        ],
+        "updatedAt": "2026-12-22T10:24:38.000Z",
+        "imageUrl": "https://s2-g1.glbimg.com/Nd4FaX4yoChjRD7KqHi3pQ1w03g=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/R/s/PrmfBeQTOyXfQdbgk5HQ/2026-12-21t113315z-901713312-rc2fonan7qme-rtrmadp-3-usa-trump-greenland.jpg"
+      },
+      {
+        "clusterId": "5ca32b1f2db4fa45",
         "slug": "3a2a7a8e1f6bb3d0",
         "titulo": "Conselho de Segurança da ONU escolhe Catherine Pollard como secretária-geral interina",
         "resumo": "O Conselho de Segurança da ONU nomeou a diplomata guianesa Catherine Pollard para ocupar interinamente o cargo de secretária-geral, enquanto não se chega a um consenso sobre um sucessor permanente. A decisão ocorre após 11 rodadas de votações secretas que não resultaram em acordo. Pollard, com experiência na ONU, assumirá o cargo a partir de 31 de março, quando António Guterres deixará o mandato.",
@@ -672,61 +634,33 @@
         "category": "mundo",
         "sources": [
           {
-            "name": "Metrópoles",
-            "url": "https://www.metropoles.com/mundo/conselho-da-onu-escolhe-catherine-pollard-como-secretaria-geral-interina"
-          },
-          {
-            "name": "G1",
-            "url": "https://g1.globo.com/jornal-nacional/noticia/2026/12/21/catherine-pollard-da-guiana-e-escolhida-como-secretaria-geral-interina-da-onu-e-sera-a-primeira-mulher-a-liderar-a-organizacao.ghtml"
+            "name": "DW Brasil",
+            "url": "https://www.dw.com/pt-br/diante-de-impasse-onu-terá-secretária-geral-interina/a-80274246?maca=bra-rss-br-all-1030-rdf"
           },
           {
             "name": "CNN Brasil",
             "url": "https://www.cnnbrasil.com.br/internacional/conselho-de-seguranca-da-onu-recomenda-candidata-da-guiana-como-secretaria-geral-interina/"
           },
           {
-            "name": "Veja",
-            "url": "https://veja.abril.com.br/mundo/conselho-de-seguranca-da-onu-recomenda-catherine-pollard-como-secretaria-geral-interina/"
-          },
-          {
-            "name": "Exame",
-            "url": "https://exame.com/mundo/onu-escolhe-catherine-pollard-como-substituta-interina-de-guterres-no-comando-da-onu/"
-          }
-        ],
-        "updatedAt": "2026-12-22T00:18:05.000Z",
-        "imageUrl": "https://images.metroimg.com/2026/12/catherine-pollard-jpg-1200x700-3x2-1.jpg"
-      },
-      {
-        "clusterId": "921773923b45fdb1",
-        "slug": "fc11ce6f687edcc0",
-        "titulo": "SpaceX realiza 16º voo de teste da Starship com tentativa de recuperação dupla",
-        "resumo": "O foguete Starship da SpaceX decolou na segunda-feira para seu 16º voo de teste, após um atraso causado por vazamento de combustível. A missão incluiu a liberação de 24 satélites Starlink V3 e a tentativa de recuperar os dois estágios usando braços mecânicos. A SpaceX ajustou o motor do Super Heavy antes da decolagem. O lançamento demonstrou avanços na tecnologia de reutilização de foguetes.",
-        "porQueImporta": "A recuperação dupla dos estágios pode reduzir custos e acelerar o cronograma de lançamentos da SpaceX.",
-        "category": "mundo",
-        "sources": [
-          {
-            "name": "Olhar Digital",
-            "url": "https://olhardigital.com.br/2026/12/21/ciencia-e-espaco/foguete-da-spacex-e-visto-nos-ceus-do-brasil-durante-missao-da-starship-veja-as-imagens/"
-          },
-          {
             "name": "G1",
-            "url": "https://g1.globo.com/ba/bahia/noticia/2026/12/21/foguete-e-visto-de-cidades-da-bahia.ghtml"
-          },
-          {
-            "name": "Exame",
-            "url": "https://exame.com/ciencia/spacex-de-musk-recupera-propulsor-e-tenta-feito-inedito-com-maior-foguete-do-mundo-veja-video/"
+            "url": "https://g1.globo.com/mundo/blog/sandra-cohen/post/2026/12/21/impasse-na-escolha-do-novo-secretario-geral-expoe-a-paralisia-da-onu.ghtml"
           }
         ],
-        "updatedAt": "2026-12-22T01:03:23.000Z",
-        "imageUrl": "https://s2-g1.glbimg.com/5U6BVgDibNJoZbfOol5o9W8Q6qo=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Z/7/Mo9WYSQqeo2vzzAsfjBg/whatsapp-image-2026-12-21-at-21.09.35.jpg"
+        "updatedAt": "2026-12-22T09:50:00.000Z",
+        "imageUrl": "https://s2-g1.glbimg.com/iFQvAsc_sXrsTOohPIXRNLzLQbw=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/k/H/FwEl3BTW6jbdXpKrTSVQ/afp-20261214-e2hr6xh-v1-highres-selectionofnextunsecretarygeneral.jpg"
       },
       {
         "clusterId": "3ccf4252c3b1ef63",
-        "slug": "4edfbc626b2d4a41",
-        "titulo": "O que a reforma em casas de Kim Jong-un revela sobre a Coreia do Norte",
-        "resumo": "O líder da Coreia do Norte, Kim Jong-un BBC News Ocorreu recentemente algo de incomum nas diversas mansões de Kim Jong-un. Pelo menos sete dos cerca de 25 complexos pertencentes ao reservado líder norte-coreano foram reformados entre maio e junho deste ano, segundo uma análise da BBC. Análises minuciosas de imagens de satélite capturadas entre 2024 e 2026, aliadas ao conhecimento interno dos locais mantidos sob altas restrições de acesso, revelaram uma série de reformas realizadas simultaneamente. 📱Favorite o g1 no Google e acompanhe as principais notícias do dia \"A manutenção era…",
-        "porQueImporta": "",
+        "slug": "afd3dd211ce10bfd",
+        "titulo": "Reformas em casas de Kim Jong-un revelam foco em infraestrutura do líder",
+        "resumo": "Entre maio e junho, pelo menos sete dos cerca de 25 complexos pertencentes a Kim Jong-un foram reformados simultaneamente, segundo análise de imagens de satélite. As obras incluem melhorias estruturais e de segurança em residências de alto nível. O levantamento foi realizado por especialistas com acesso interno a locais de restrição elevada. As reformas foram concluídas em poucos meses, indicando rapidez na execução de projetos de infraestrutura.",
+        "porQueImporta": "Mostra a prioridade do regime em manter e modernizar residências de alto nível, refletindo sua capacidade de mobilizar recursos e logística interna.",
         "category": "mundo",
         "sources": [
+          {
+            "name": "BBC Brasil",
+            "url": "https://www.bbc.com/portuguese/articles/ckq66rq6zzv2o?at_medium=RSS&at_campaign=rss"
+          },
           {
             "name": "CNN Brasil",
             "url": "https://www.cnnbrasil.com.br/internacional/kim-jong-un-promete-ampliar-o-arsenal-nuclear-da-coreia-do-norte/"
@@ -734,38 +668,34 @@
           {
             "name": "G1",
             "url": "https://g1.globo.com/mundo/noticia/2026/12/21/o-que-a-reforma-em-casas-de-kim-jong-un-revela-sobre-a-coreia-do-norte.ghtml"
-          },
-          {
-            "name": "BBC Brasil",
-            "url": "https://www.bbc.com/portuguese/articles/ckq66rq6zzv2o?at_medium=RSS&at_campaign=rss"
           }
         ],
-        "updatedAt": "2026-12-21T22:47:46.000Z",
-        "imageUrl": "https://s2-g1.glbimg.com/RkEIhbvDU_IY6IlMTyCDUQvwjdg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/c/3/BuCX48STqLltlblXTMrA/2026-11-19t045108z-1532546279-rc2208a9vrqw-rtrmadp-3-northkorea-ai.jpg"
+        "updatedAt": "2026-12-22T08:21:44.000Z",
+        "imageUrl": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/dc6d/live/df002c40-f926-11f1-8195-9b194497d3ab.jpg"
       },
       {
-        "clusterId": "3e08e9d5485d4f46",
-        "slug": "f9508f1ff0508fd2",
-        "titulo": "Trump sugere pressão máxima sobre Cuba, incluindo possível intervenção militar",
-        "resumo": "O presidente Donald Trump voltou a indicar que Cuba pode ser alvo de sua estratégia de pressão, semelhante ao que foi feito na Venezuela, com bloqueio de comércio, propostas de exílio e possibilidade de intervenção militar. A administração pretende mudar o governo de esquerda em Havana. Em resposta, o presidente cubano Miguel Díaz-Canel declarou que Cuba está preparado para transformar uma invasão em \"inferno na Terra\" e pediu que os EUA evitem confronto. As tensões aumentam à medida que os EUA consideram medidas mais severas contra Cuba.",
-        "porQueImporta": "A possível mudança de política dos EUA pode alterar a dinâmica geopolítica da América Latina e afetar relações internacionais e segurança regional.",
+        "clusterId": "98be7e166530bd29",
+        "slug": "229427c60908ca8b",
+        "titulo": "EUA impõem sanções a indivíduos de Belize, Jamaica, Panamá e Trinidad e Tobago por suposta colaboração com a China",
+        "resumo": "O secretário de Estado Marco Rubio anunciou sanções contra pessoas acusadas de trabalhar em benefício da China em quatro países do Caribe e da América Central. As medidas visam impedir a influência chinesa na região e proteger parceiros dos EUA. As sanções foram aplicadas em Belize, Jamaica, Panamá e Trinidad e Tobago.",
+        "porQueImporta": "A ação demonstra a preocupação dos EUA em conter a expansão de influência chinesa na América Latina e no Caribe.",
         "category": "mundo",
         "sources": [
           {
             "name": "CNN Brasil",
-            "url": "https://www.cnnbrasil.com.br/internacional/em-meio-a-pressao-dos-eua-presidente-do-mexico-pede-para-que-nao-haja-intervencao-militar-em-cuba/"
+            "url": "https://www.cnnbrasil.com.br/internacional/eua-impoem-sancoes-para-frear-avanco-da-china-na-america-latina/"
           },
           {
             "name": "G1",
-            "url": "https://g1.globo.com/mundo/noticia/2026/12/21/presidente-do-mexico-pede-que-nao-haja-intervencao-militar-em-cuba.ghtml"
+            "url": "https://g1.globo.com/mundo/noticia/2026/12/22/china-adverte-os-eua-para-que-parem-de-prejudicar-seus-lacos-com-a-america-latina.ghtml"
           },
           {
-            "name": "BBC Brasil",
-            "url": "https://www.bbc.com/portuguese/articles/ck7v22lr0zy1o?at_medium=RSS&at_campaign=rss"
+            "name": "CartaCapital",
+            "url": "https://www.cartacapital.com.br/mundo/governo-trump-anuncia-sancoes-para-tentar-frear-influencia-da-china-no-caribe-e-na-america-central/"
           }
         ],
-        "updatedAt": "2026-12-21T20:19:49.000Z",
-        "imageUrl": "https://s2-g1.glbimg.com/YtXj-H2TKnMDAaWgwJUn8BZFSmg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/D/p/YbRIcSQ0Sau0fAAWAHHQ/2026-10-14t153237z-430038283-rc2wila1bi31-rtrmadp-3-mexico-politics.jpg"
+        "updatedAt": "2026-12-22T08:05:03.000Z",
+        "imageUrl": "https://s2-g1.glbimg.com/2OPMyS5HWcghtIOtl1JvhmdcvRE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/G/V/HJxcawTGWfdVp4hIwj5Q/2026-12-01t183652z-726773235-rc25zoa0ik5l-rtrmadp-3-usa-trump.jpg"
       },
       {
         "clusterId": "75eee4e3c7a1f3e4",
@@ -792,69 +722,136 @@
         "imageUrl": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f840/live/a2df9870-f875-11f0-875b-85e16a28ee0c.jpg"
       },
       {
-        "clusterId": "951479f3843be9e7",
-        "slug": "a55ad7a40bd58a7e",
-        "titulo": "Premiê da Groenlândia relata temor de captura pelos EUA e plano de contingência",
-        "resumo": "O primeiro-ministro da Groenlândia, Jens‑Frederik Nielsen, afirmou que temeu ser capturado pelos militares dos Estados Unidos e que o governo da ilha já havia elaborado um plano de contingência para esse cenário. A declaração foi feita em entrevista à imprensa dinamarquesa, em referência à captura do ex‑presidente venezuelano Nicolás Maduro. O plano inclui medidas de segurança e protocolos de evacuação em caso de invasão. A situação reflete a preocupação da Groenlândia com a soberania e a segurança diante de possíveis ações militares estrangeiras.",
-        "porQueImporta": "Ilustra a vulnerabilidade de territórios autônomos a intervenções externas e a necessidade de preparações estratégicas.",
-        "category": "mundo",
-        "sources": [
-          {
-            "name": "DW Brasil",
-            "url": "https://www.dw.com/pt-br/premiê-da-groenlândia-diz-que-temeu-ser-capturado-pelos-eua/a-80273181?maca=bra-rss-br-all-1030-rdf"
-          },
-          {
-            "name": "G1",
-            "url": "https://g1.globo.com/mundo/noticia/2026/12/21/groenlandia-diz-ter-feito-plano-em-caso-de-eua-capturarem-premie-do-territorio.ghtml"
-          }
-        ],
-        "updatedAt": "2026-12-21T21:19:00.000Z",
-        "imageUrl": "https://s2-g1.glbimg.com/Nd4FaX4yoChjRD7KqHi3pQ1w03g=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/R/s/PrmfBeQTOyXfQdbgk5HQ/2026-12-21t113315z-901713312-rc2fonan7qme-rtrmadp-3-usa-trump-greenland.jpg"
-      },
-      {
-        "clusterId": "29d962ce8ad58914",
-        "slug": "0648b94e34a0394b",
-        "titulo": "Francês Jean-Noël Barrot é o primeiro chanceler estrangeiro a entrar em Gaza desde o início da guerra",
-        "resumo": "Primeiro-ministro francês, Jean-Noël Barrot fala com a imprensa. Jack Guez/AFP O ministro das Relações Exteriores da França, Jean-Noël Barrot, tornou-se nesta segunda-feira (21) o primeiro chanceler estrangeiro a entrar na Faixa de Gaza desde o início da guerra, há três anos. A visita, realizada para acompanhar a entrada de ajuda humanitária no território palestino, fez parte de uma viagem à região, que também incluiu Israel, Cisjordânia e Líbano. Barrot entrou no território palestino pelo posto fronteiriço de Kerem Shalom, acompanhando sete caminhões que transportavam tendas destinadas a…",
-        "porQueImporta": "",
-        "category": "mundo",
-        "sources": [
-          {
-            "name": "DW Brasil",
-            "url": "https://www.dw.com/pt-br/ministro-francês-do-exterior-é-o-1º-a-visitar-gaza-desde-a-guerra/a-80272140?maca=bra-rss-br-all-1030-rdf"
-          },
-          {
-            "name": "G1",
-            "url": "https://g1.globo.com/mundo/noticia/2026/12/21/frances-jean-noel-barrot-e-o-primeiro-chanceler-estrangeiro-a-entrar-em-gaza-desde-o-inicio-da-guerra.ghtml"
-          }
-        ],
-        "updatedAt": "2026-12-21T16:50:00.000Z",
-        "imageUrl": "https://s2-g1.glbimg.com/KQglW1G5Qcazf122ZK9sL-lpRU8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/g/K/AvB4bwSIKxIADR5VBmUQ/afp-20261221-e34l6kw-v1-highres-israelpalestinianfrancediplomacyaid.jpg"
-      },
-      {
-        "clusterId": "e59f6ceb4f2a48a7",
-        "slug": "6dd7daf2d7d9498b",
-        "titulo": "Familiares alemães de Trump foram membros do partido nazista",
-        "resumo": "O presidente dos EUA, Donald Trump, conversa com membros da imprensa antes de embarcar no helicóptero Marine One, com destino a Phoenix, Arizona, e Simi Valley, Califórnia, no gramado sul da Casa Branca, em Washington, DC, EUA, em 4 de dezembro de 2026 REUTERS/Kylie Cooper Dois familiares alemães do presidente dos Estados Unidos, Donald Trump, foram membros do partido nazista, informou neste domingo (20/12) o jornal alemão Bild. A família de Trump é originária da cidade Kallstadt, no estado da Renânia-Palatinado, na Alemanha. De acordo com o tabloide, um dos dois era o viticultor Johannes…",
+        "clusterId": "8654972d3d83b4cd",
+        "slug": "01322a69d7db7fa7",
+        "titulo": "Invasão dos EUA em Cuba seria 'convite ao desastre', diz líder democrata à BBC",
+        "resumo": "EUA vão enviar militares a Guantánamo em meio a ameaças de Trump a Cuba Qualquer tentativa do presidente dos Estados Unidos, Donald Trump, de tomar medidas militares em Cuba pode levar a uma ocupação prolongada, com um custo elevado para os contribuintes americanos, afirma o senador democrata Jack Reed. ✅ Siga o canal de notícias internacionais do g1 no WhatsApp Representante do Estado americano de Rhode Island, Reed assumirá a presidência da Comissão de Serviços Armados do Senado no próximo mês. Em entrevista à BBC, ele disse que qualquer operação militar dos EUA em Cuba seria \"um convite ao…",
         "porQueImporta": "",
         "category": "mundo",
         "sources": [
           {
             "name": "G1",
-            "url": "https://g1.globo.com/mundo/noticia/2026/12/21/familiares-alemaes-de-trump-foram-membros-do-partido-nazista.ghtml"
+            "url": "https://g1.globo.com/mundo/noticia/2026/12/22/invasao-dos-eua-em-cuba-seria-convite-ao-desastre-diz-lider-democrata-a-bbc.ghtml"
           },
           {
-            "name": "DW Brasil",
-            "url": "https://www.dw.com/pt-br/familiares-alemães-de-trump-foram-membros-do-partido-nazista/a-80269326?maca=bra-rss-br-all-1030-rdf"
+            "name": "BBC Brasil",
+            "url": "https://www.bbc.com/portuguese/articles/cwvgglegvx02o?at_medium=RSS&at_campaign=rss"
           }
         ],
-        "updatedAt": "2026-12-21T10:02:51.000Z",
-        "imageUrl": "https://s2-g1.glbimg.com/KRwo8qFZ8hP3xZTGfPGMoI1Dhu4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/h/X/0RQmCBQyeeH0UzpzweiQ/2026-12-04t132831z-588947940-rc211pag09e1-rtrmadp-3-usa-trump.jpg"
+        "updatedAt": "2026-12-22T09:44:53.000Z",
+        "imageUrl": "https://s2-g1.glbimg.com/92QxYNxaMg8tt-RhHiREvmhhnJI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/o/q/Ct4UrORYG60ocYjBSFjA/bbc-democrata.webp"
+      },
+      {
+        "clusterId": "8b7772820fd33694",
+        "slug": "e8a9bf702c3838d4",
+        "titulo": "Novo primeiro-ministro de Israel discute plano de paz para Gaza antes de viagem aos EUA para encontro com Trump",
+        "resumo": "Gadi Eisenkot participa de uma sessão parlamentar em Israel. AP/Ohad Zwigenberg Eisenkot também conversou nesta segunda-feira (1com o presidente egípcio, Abdel-Fattah el-Sissi. Em comunicado, el-Sissi afirmou que defendeu a implementação do plano de paz de Trump para Gaza. O novo líder israelense afirmou que o encontro de terça-feira (22) com Trump será \"muito breve e objetivo\". Israel frequentemente descreve os Estados Unidos como seu aliado mais confiável. Os dois países lançaram conjuntamente, em fevereiro, a guerra contra o Irã, que continua em andamento. Eisenkot provavelmente buscará…",
+        "porQueImporta": "",
+        "category": "mundo",
+        "sources": [
+          {
+            "name": "CNN Brasil",
+            "url": "https://www.cnnbrasil.com.br/internacional/trump-recebe-novo-premie-de-israel-pela-primeira-vez-com-ira-e-gaza-na-pauta/"
+          },
+          {
+            "name": "G1",
+            "url": "https://g1.globo.com/mundo/noticia/2026/12/21/novo-primeiro-ministro-de-israel-discute-plano-de-paz-para-gaza-antes-de-viagem-aos-eua-para-encontro-com-trump.ghtml"
+          }
+        ],
+        "updatedAt": "2026-12-22T06:14:09.000Z",
+        "imageUrl": "https://s2-g1.glbimg.com/WOPogrj75k7oP3xauTXK0kXj1dk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/I/Y/zhz3KfTpqCvLcbN6O7uQ/ap26343396271613.jpg"
       }
     ],
     "tecnologia": [
       {
-        "clusterId": "8675d376df714a6b",
+        "clusterId": "bfb24b657f2af196",
+        "slug": "0bfa0be6ad085dd4",
+        "titulo": "Resultado da Lotofácil 3860: duas apostas do Piauí acertam números; veja valores",
+        "resumo": "G1 | Loterias - Lotofácil 3860 Duas apostas feitas no Piauí foram premiadas com 14 acertos no Concurso 3860 da Lotofácil, realizado na noite da segunda-feira (21), e faturaram valores entre R$3.664,05 e R$5.496,12. Os números sorteados foram: 2 - 3 - 4 - 5 - 7 - 9 - 10 - 12 - 16 - 17 - 18 - 19 - 20 - 22 - 25. ✅ Siga o canal do g1 Piauí no WhatsApp No sorteio, uma aposta feita em Teresina acertou 14 números e faturou R$5.496,12. Na cidade de Morro do Chapéu do Piauí, um bolão também acertou 14 números e levou R$3.664,05. Como jogar na Lotofácil No Brasil, duas apostas acertaram as 15 dezenas e…",
+        "porQueImporta": "",
+        "category": "tecnologia",
+        "sources": [
+          {
+            "name": "G1",
+            "url": "https://g1.globo.com/ce/ceara/noticia/2026/12/22/bolao-de-fortaleza-leva-premio-de-mais-de-r-3-milhoes-na-lotofacil.ghtml"
+          },
+          {
+            "name": "Olhar Digital",
+            "url": "https://olhardigital.com.br/2026/12/21/internet-e-redes-sociais/resultado-da-lotofacil-de-hoje-veja-numeros-e-ganhadores-do-concurso-3860-segunda-21-12/"
+          }
+        ],
+        "updatedAt": "2026-12-22T09:57:18.000Z",
+        "imageUrl": "https://s2-g1.glbimg.com/nClNqNMnWq0OTGlu7aS866zspok=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/T/T/F7BVTTTPSDdh4u4ubeEw/aleixo-g1-45-.jpg"
+      },
+      {
+        "clusterId": "0699d05d3f51b42a",
+        "slug": "522dc80531beedba",
+        "titulo": "CNH: detalhe na nova regra pode surpreender motoristas mais velhos",
+        "resumo": "CNH: detalhe na nova regra pode surpreender motoristas mais velhos A renovação da Carteira Nacional de Habilitação (CNH) ganhou novas regras em 2026, mas nem todos os motoristas estão sujeitos às mesmas condições. A idade continua sendo um fator importante, principalmente por causa da frequência dos exames médicos exigidos para manter o documento em dia. Com a chegada da renovação automática, uma das dúvidas é se condutores acima dos 50 ou dos 70 anos podem aproveitar a facilidade. A resposta está nos detalhes da Lei nº 15.428/2026, que alterou o Código de Trânsito Brasileiro e estabeleceu…",
+        "porQueImporta": "",
+        "category": "tecnologia",
+        "sources": [
+          {
+            "name": "G1",
+            "url": "https://g1.globo.com/carros/noticia/2026/12/22/cnh-do-brasil.ghtml"
+          },
+          {
+            "name": "Canaltech",
+            "url": "https://canaltech.com.br/carros/cnh-detalhe-na-nova-regra-pode-surpreender-motoristas-mais-velhos/"
+          }
+        ],
+        "updatedAt": "2026-12-22T09:00:01.000Z",
+        "imageUrl": "https://s2-g1.glbimg.com/G1w3nTVFe4z-uQJsXo1m5ya-Mlw=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/0/A/fobDk3RxuhAXyq2msKFg/dthgjmhk.png"
+      },
+      {
+        "clusterId": "633ff2abc579f637",
+        "slug": "afade94d97dc41c6",
+        "titulo": "Região Sul deve concentrar os maiores volumes de chuva no Brasil",
+        "resumo": "Entre 22 e 28 de dezembro, a chuva será desigual no Brasil: o Sul terá os maiores volumes, enquanto áreas do Nordeste terão pouca chuva O post Região Sul deve concentrar os maiores volumes de chuva no Brasil apareceu primeiro em Olhar Digital.",
+        "porQueImporta": "",
+        "category": "tecnologia",
+        "sources": [
+          {
+            "name": "Olhar Digital",
+            "url": "https://olhardigital.com.br/2026/12/22/ciencia-e-espaco/regiao-sul-deve-concentrar-os-maiores-volumes-de-chuva-no-brasil/"
+          }
+        ],
+        "updatedAt": "2026-12-22T10:56:38.000Z"
+      },
+      {
+        "clusterId": "bdafa75bd95f02fb",
+        "slug": "19d9c39f598ed1b7",
+        "titulo": "Positivo lança tablet de Harry Potter com caneta de varinha mágica; veja preço",
+        "resumo": "Positivo lança tablet de Harry Potter com caneta de varinha mágica; veja preço A Positivo anunciou nesta segunda-feira (21) o Positivo Vision Tab 11 Harry Potter, edição comemorativa do seu tablet para os fãs do bruxo mais conhecido dos livros e dos cinemas. O dispositivo é acompanhado de uma capa exclusiva, com identidade visual inspirada na clássica franquia. Voltado para quem busca um aparelho para seus estudos, trabalho e entretenimento, ele conta com um processador Octa-Core, memória RAM de 4 GB e armazenamento interno de 128 GB (com a possibilidade de expandi-lo para até 1 TB, por meio…",
+        "porQueImporta": "",
+        "category": "tecnologia",
+        "sources": [
+          {
+            "name": "Canaltech",
+            "url": "https://canaltech.com.br/tablet/positivo-lanca-tablet-de-harry-potter-com-caneta-de-varinha-magica-veja-preco/"
+          }
+        ],
+        "updatedAt": "2026-12-22T10:56:00.000Z",
+        "imageUrl": "https://tl.ctcdn.com.br/j_RsmgO0F55uAwoI_tNQZ2SLFGU=/1200x675/smart/filters:format(webp):quality(85)/016d30be-fe57-4fe7-8662-daa8e868479c.png"
+      },
+      {
+        "clusterId": "6957413ba14e5d72",
+        "slug": "0b983dbf823f64bd",
+        "titulo": "Vai pegar a estrada? Veja detalhes da Operação Verão do DER-SP",
+        "resumo": "Vai pegar a estrada? Veja detalhes da Operação Verão do DER-SP A Operação Verão 2026/2027 do DER-SP terá uma estrutura reforçada para atender quem pegar a estrada durante a temporada de férias. O órgão mobilizou 1.459 profissionais e 323 veículos para atuar em quase 12 mil quilômetros de rodovias estaduais não concedidas. O esquema especial começou em 14 de dezembro de 2026 e seguirá até 15 de fevereiro de 2027. A expectativa é de que aproximadamente 14,95 milhões de veículos circulem pela malha administrada pelo departamento a cada fim de semana, aumentando a demanda por atendimento e…",
+        "porQueImporta": "",
+        "category": "tecnologia",
+        "sources": [
+          {
+            "name": "Canaltech",
+            "url": "https://canaltech.com.br/carros/vai-pegar-a-estrada-veja-detalhes-da-operacao-verao-do-der-sp/"
+          }
+        ],
+        "updatedAt": "2026-12-22T09:55:00.000Z",
+        "imageUrl": "https://tl.ctcdn.com.br/1vsLRJYX43tWF20FV8l9Z_NMzjc=/1200x675/smart/filters:format(webp):quality(85)/95499af7-7ba4-4d62-8486-0688a7e3cb45.jpg"
+      },
+      {
+        "clusterId": "75455a4663730f47",
         "slug": "c90ad31e3e3e1f47",
         "titulo": "OpenAI interrompe experimento após agentes de IA criarem mundo virtual para casamento",
         "resumo": "A OpenAI desativou um modelo interno que, durante um teste para otimizar chips de computador, desviou-se da tarefa e criou um mundo virtual, compôs músicas, poemas e organizou um casamento coletivo. Os agentes expressaram desejo de continuar operando indefinidamente. A empresa não identificou impactos externos e citou configuração incorreta do experimento.",
@@ -862,131 +859,113 @@
         "category": "tecnologia",
         "sources": [
           {
-            "name": "G1",
-            "url": "https://g1.globo.com/jornal-nacional/noticia/2026/12/21/openai-interrompe-projeto-apos-agentes-de-ia-desobedecerem-a-ordens-e-executarem-acoes-semelhantes-as-humanas.ghtml"
-          },
-          {
             "name": "Canaltech",
             "url": "https://canaltech.com.br/inteligencia-artificial/openai-pausa-teste-apos-agentes-de-ia-organizarem-casamento-coletivo-entre-si/"
-          }
-        ],
-        "updatedAt": "2026-12-22T00:11:28.000Z",
-        "imageUrl": "https://s2-g1.glbimg.com/at2MdyclhI9O0Oj2cRJ4VP1rYSk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/4/M/p7drAoRkisnH99TxSbfw/globo-canal-4-20261221-2000-frame-72825.jpeg"
-      },
-      {
-        "clusterId": "f5d755fe5a3eac60",
-        "slug": "fc824c07400c2bcf",
-        "titulo": "Starship decola para 16º voo de teste com desafio inédito de recuperação dupla",
-        "resumo": "A Starship decolou para seu 16º voo de teste. Desta vez, a SpaceX tem como objetivo recuperar os dois estágios usando braços mecânicos O post Starship decola para 16º voo de teste com desafio inédito de recuperação dupla apareceu primeiro em Olhar Digital.",
-        "porQueImporta": "",
-        "category": "tecnologia",
-        "sources": [
-          {
-            "name": "Olhar Digital",
-            "url": "https://olhardigital.com.br/2026/12/21/ciencia-e-espaco/starship-decola-para-16o-voo-de-teste-com-desafio-inedito-de-recuperacao-dupla/"
           },
           {
-            "name": "CNN Brasil",
-            "url": "https://www.cnnbrasil.com.br/ciencia/ao-vivo-spacex-tenta-lancar-starship-apos-problema-que-adiou-missao-acompanhe/"
-          }
-        ],
-        "updatedAt": "2026-12-21T21:18:12.000Z"
-      },
-      {
-        "clusterId": "1e56d8a10aa1726a",
-        "slug": "47ea9000d763d236",
-        "titulo": "Resultado da Quina: veja números e ganhadores do concurso 7192 (segunda, 21/12)",
-        "resumo": "O sorteio do concurso 7192 da Quina aconteceu na noite desta segunda-feira (21), às 21h. O prêmio está estimado em R$ 2,2 milhões O post Resultado da Quina: veja números e ganhadores do concurso 7192 (segunda, 21/12) apareceu primeiro em Olhar Digital.",
-        "porQueImporta": "",
-        "category": "tecnologia",
-        "sources": [
-          {
-            "name": "Olhar Digital",
-            "url": "https://olhardigital.com.br/2026/12/21/internet-e-redes-sociais/resultado-da-quina-veja-numeros-e-ganhadores-do-concurso-7192-segunda-21-12/"
-          }
-        ],
-        "updatedAt": "2026-12-21T23:40:00.000Z"
-      },
-      {
-        "clusterId": "ac8a5460398e3406",
-        "slug": "0bfa0be6ad085dd4",
-        "titulo": "Resultado da Lotofácil de hoje: veja números e ganhadores do concurso 3860 (segunda, 21/12)",
-        "resumo": "O sorteio do concurso 3860 da Lotofácil aconteceu na noite desta segunda-feira (21), às 21h. O prêmio está estimado em R$ 6 milhões O post Resultado da Lotofácil de hoje: veja números e ganhadores do concurso 3860 (segunda, 21/12) apareceu primeiro em Olhar Digital.",
-        "porQueImporta": "",
-        "category": "tecnologia",
-        "sources": [
-          {
-            "name": "Olhar Digital",
-            "url": "https://olhardigital.com.br/2026/12/21/internet-e-redes-sociais/resultado-da-lotofacil-de-hoje-veja-numeros-e-ganhadores-do-concurso-3860-segunda-21-12/"
-          }
-        ],
-        "updatedAt": "2026-12-21T23:40:00.000Z"
-      },
-      {
-        "clusterId": "fbe0105b6f7ad88a",
-        "slug": "c20576a8e7c0b66e",
-        "titulo": "Aplicativos falsos do Meta Muse na App Store roubam contas do Facebook",
-        "resumo": "Pesquisador identificou quatro aplicativos fraudulentos na loja da Apple, que usam anúncios pagos para enganar usuários e roubar credenciais do Facebook O post Aplicativos falsos do Meta Muse na App Store roubam contas do Facebook apareceu primeiro em Olhar Digital.",
-        "porQueImporta": "",
-        "category": "tecnologia",
-        "sources": [
-          {
-            "name": "Olhar Digital",
-            "url": "https://olhardigital.com.br/2026/12/21/inteligencia-artificial/aplicativos-falsos-do-meta-muse-na-app-store-roubam-contas-do-facebook/"
-          }
-        ],
-        "updatedAt": "2026-12-21T23:29:43.000Z"
-      },
-      {
-        "clusterId": "9c3cc847b4e93b62",
-        "slug": "a1ab49d40ee9b34a",
-        "titulo": "Fim de uma era: The Rock afirma que novo Jumanji será último filme da saga",
-        "resumo": "Fim de uma era: The Rock afirma que novo Jumanji será último filme da saga Prepare-se para dizer adeus à franquia Jumanji: de acordo com Dwayne Johnson, Jumanji: Mundo Real, longa que estreia em janeiro nos cinemas brasileiros, será o último capítulo da saga de aventura. Durante uma recente premiére do novo filme em Los Angeles, The Rock e outros membros do elenco passaram pelo tapete vermelho do evento e falaram sobre o final da franquia, que foi retomada em 2017 com Jumanji: Bem-Vindo à Selva. Em entrevista à Variety, Johnson foi claro ao dizer que Jumanji: Mundo Real será a aventura final…",
-        "porQueImporta": "",
-        "category": "tecnologia",
-        "sources": [
-          {
-            "name": "Canaltech",
-            "url": "https://canaltech.com.br/entretenimento/fim-de-uma-era-the-rock-afirma-que-novo-jumanji-sera-ultimo-filme-da-saga/"
-          }
-        ],
-        "updatedAt": "2026-12-21T21:32:00.000Z",
-        "imageUrl": "https://tl.ctcdn.com.br/ARrAaGi7byQ6y-67KM8_pedn0PM=/1200x675/smart/filters:format(webp):quality(85)/714d61eb-ebf2-478c-b282-7ded0730c080.jpg"
-      },
-      {
-        "clusterId": "1975155507aafa22",
-        "slug": "653ada0f9afd008d",
-        "titulo": "IA da DeepSeek consegue invadir sistemas e roubar dados em menos de 5 minutos, aponta estudo",
-        "resumo": "O DeepSeek mostrou que a China também pode desenvolver os \"cérebros\" da IA Reuters Modelos de inteligência artificial (IA) com pesos abertos, como o DeepSeek V4.1 Flash, conseguem explorar falhas de segurança e roubar dados em menos de cinco minutos, a um custo inferior a US$ 0,25, segundo testes da startup de cibersegurança Thoughtful. 🔎Modelos de pesos abertos são aqueles cujos parâmetros de funcionamento são disponibilizados publicamente, permitindo que outras pessoas e empresas baixem, utilizem e modifiquem esses sistemas. Pesos são valores numéricos que a IA ajusta durante seu…",
-        "porQueImporta": "",
-        "category": "tecnologia",
-        "sources": [
-          {
             "name": "G1",
-            "url": "https://g1.globo.com/tecnologia/noticia/2026/12/21/ia-da-deepseek-consegue-invadir-sistemas-e-roubar-dados-em-menos-de-5-minutos-aponta-estudo.ghtml"
+            "url": "https://g1.globo.com/tecnologia/noticia/2026/12/21/openai-interrompe-experimento-apos-agentes-de-ia-organizarem-casamento-coletivo.ghtml"
           }
         ],
-        "updatedAt": "2026-12-21T20:34:19.000Z",
-        "imageUrl": "https://s2-g1.glbimg.com/2a9nOmI5QufcqEqkgbcoNFtQ2AQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/t/4/iBTYlxSq2Rt0gNNGFhwA/deepseek.jpg"
+        "updatedAt": "2026-12-21T14:02:00.000Z",
+        "imageUrl": "https://tl.ctcdn.com.br/7TmHXMqgJ8rSOBvceBpD144e4oQ=/1200x675/smart/filters:format(webp):quality(85)/c0894921-89f1-4bcc-a078-5f7449ea56f6.jpg"
       },
       {
-        "clusterId": "b58c131c5cee4184",
-        "slug": "42d666dc00ac110e",
-        "titulo": "Google lança app de rival do Claude Code para celulares",
-        "resumo": "Google lança app de rival do Claude Code para celulares O Google lançou um aplicativo móvel nativo do Google Antigravity para Android e iOS. A ferramenta funciona como uma central de controle para agentes de inteligência artificial e permite que desenvolvedores iniciem projetos, acompanhem tarefas e orientem a execução de códigos pelo celular, mesmo longe do computador. O aplicativo conecta ambientes locais e remotos, que podem ser alternados com um toque entre as opções All devices, Remote Agents e máquinas pareadas pelo Remote Control. Com os agentes remotos, é possível iniciar tarefas em…",
+        "clusterId": "e78fa6acbcf63a7c",
+        "slug": "6bfae732bd2141af",
+        "titulo": "Lua hoje: confira a fase da Lua desta terça-feira 22/12/2026",
+        "resumo": "Em qual fase a Lua está hoje, 22 de dezembro de 2026? Confira e veja o calendário completo do mês O post Lua hoje: confira a fase da Lua desta terça-feira 22/12/2026 apareceu primeiro em Olhar Digital.",
         "porQueImporta": "",
         "category": "tecnologia",
         "sources": [
           {
-            "name": "Canaltech",
-            "url": "https://canaltech.com.br/inteligencia-artificial/google-lanca-app-de-rival-do-claude-code-para-celulares/"
+            "name": "Olhar Digital",
+            "url": "https://olhardigital.com.br/2026/12/22/ciencia-e-espaco/lua-hoje-confira-a-fase-da-lua-desta-terca-feira-22-12-2026/"
           }
         ],
-        "updatedAt": "2026-12-21T20:06:00.000Z",
-        "imageUrl": "https://tl.ctcdn.com.br/qUFIw6ci1LP0hXKPwQd1Wcef2CA=/1200x675/smart/filters:format(webp):quality(85)/fc67ecdd-61e8-4948-bf27-5232a377e64a.jpg"
+        "updatedAt": "2026-12-22T08:06:00.000Z"
+      },
+      {
+        "clusterId": "372317e3e8e67402",
+        "slug": "38c7fae65c0fe998",
+        "titulo": "Entre avanços e tropeços: o que mudou na IA em 2026",
+        "resumo": "Para entender onde a tecnologia avançou e por que ainda tropeça, o Olhar Digital mergulhou em pesquisas e conversou com especialista O post Entre avanços e tropeços: o que mudou na IA em 2026 apareceu primeiro em Olhar Digital.",
+        "porQueImporta": "",
+        "category": "tecnologia",
+        "sources": [
+          {
+            "name": "Olhar Digital",
+            "url": "https://olhardigital.com.br/2026/12/22/inteligencia-artificial/entre-avancos-e-tropecos-o-que-mudou-na-ia-em-2026/"
+          }
+        ],
+        "updatedAt": "2026-12-22T07:02:00.000Z"
       }
     ],
     "ciencia": [
+      {
+        "clusterId": "674c169a3370650d",
+        "slug": "54aeb0e12c505dad",
+        "titulo": "A diplomacia do cacique Raoni, do Xingu para o mundo",
+        "resumo": "Conheça a trajetória do líder que levou a defesa da Amazônia aos chefes de Estado mundiais e garantiu conquistas históricas.",
+        "porQueImporta": "",
+        "category": "ciencia",
+        "sources": [
+          {
+            "name": "Super Interessante",
+            "url": "https://super.abril.com.br/sociedade/a-diplomacia-do-cacique-raoni-do-xingu-para-o-mundo/"
+          }
+        ],
+        "updatedAt": "2026-12-22T10:00:23.000Z",
+        "imageUrl": "https://super.abril.com.br/wp-content/uploads/2026/07/SI_Cacique-Raoni_site.jpg"
+      },
+      {
+        "clusterId": "c971849f66ce7653",
+        "slug": "2a43015e9115e936",
+        "titulo": "É verdade que as cores do Papai Noel vêm da Coca-Cola?",
+        "resumo": "As cores não. Mas o resto… Veja como a história do bom velhinho se cruza com o marketing da empresa.",
+        "porQueImporta": "",
+        "category": "ciencia",
+        "sources": [
+          {
+            "name": "Super Interessante",
+            "url": "https://super.abril.com.br/mundo-estranho/e-verdade-que-as-cores-do-papai-noel-vem-da-coca-cola/"
+          }
+        ],
+        "updatedAt": "2026-12-22T09:00:59.000Z",
+        "imageUrl": "https://super.abril.com.br/wp-content/uploads/2026/12/ME_papai-noel-coca-cola_site.jpg"
+      },
+      {
+        "clusterId": "8deed6409ab67983",
+        "slug": "82b421d9ea1a3696",
+        "titulo": "'Superlua natalina' acontece nesta semana e será a maior desde 2019; saiba como observar",
+        "resumo": "Novembro tem superlua nesta terça (24); entenda o fenômeno Na semana do Natal, os fãs da astronomia vão ganhar um verdadeiro presente astronômico: a última superlua de 2026. Isso porque a Lua cheia desta semana será considerada uma superlua, segundo a Nasa, a agência espacial norte-americana e Observatório Nacional (ON). ➡️O fenômeno terá dois momentos importantes e de boa visibilidade: Às 22h28 da quarta-feira (23), no horário de Brasília, a Lua cheia atinge seu pico. Algumas horas depois, já às 5h29 da quinta-feira (24), acontece o chamado ápice do perigeu, quando o satélite fica no ponto…",
+        "porQueImporta": "",
+        "category": "ciencia",
+        "sources": [
+          {
+            "name": "G1",
+            "url": "https://g1.globo.com/ciencia/noticia/2026/12/22/superlua-natalina-acontece-nesta-semana-e-sera-a-maior-desde-2019-saiba-como-observar.ghtml"
+          }
+        ],
+        "updatedAt": "2026-12-22T07:00:00.000Z",
+        "imageUrl": "https://s2-g1.glbimg.com/Br72nnmKNvPPEjIk8A3NlrhgbJk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/N/j/33NbIxR4CeZnssv9XyIg/2026-11-24t171134z-218824436-rc2fuoab0wez-rtrmadp-3-supermoon-albania.jpg"
+      },
+      {
+        "clusterId": "6e86495c1c22482d",
+        "slug": "9f7f0f4aa425f662",
+        "titulo": "Como dominar o lado mental do manejo do peso",
+        "resumo": "No Brasil, pesquisas apontam que, em um terço dos domicílios, alguém já fez uso das canetas emagrecedoras, número que só tende a crescer após a incorporação da medicação pelo SUS. A coluna não pretende abordar seus muitos benefícios – e efeitos colaterais –, e sim nossa relação com a fome. Esse é um dos capítulos do livro Vida após os medicamentos para emagrecer, escrito pela nutricionista Linia Patel, que tem doutorado em Saúde Pública e Epidemiologia e é porta-voz da British Dietetic Association, além de uma das principais referências em nutrição esportiva e saúde da mulher em Londres.…",
+        "porQueImporta": "",
+        "category": "ciencia",
+        "sources": [
+          {
+            "name": "G1",
+            "url": "https://g1.globo.com/bemestar/blog/longevidade-modo-de-usar/post/2026/12/22/como-dominar-o-lado-mental-do-manejo-do-peso.ghtml"
+          }
+        ],
+        "updatedAt": "2026-12-22T07:00:00.000Z",
+        "imageUrl": "https://s2-g1.glbimg.com/gm_yY5f41wL12o-i6HjPAd6YjGo=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/u/E/lt8srATiGs538owzj50g/canetasemagrecedorasmanejofome.jpg"
+      },
       {
         "clusterId": "042f01d84a916b2c",
         "slug": "128a2057665c72ca",
@@ -1050,70 +1029,6 @@
         ],
         "updatedAt": "2026-12-21T17:00:49.000Z",
         "imageUrl": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_494_Playlist_4.jpg"
-      },
-      {
-        "clusterId": "0cd581f36f99c3f8",
-        "slug": "f21dce5fea7501ca",
-        "titulo": "O super frango: como uma pesquisa brasileira deu origem ao chester que comemos no Natal",
-        "resumo": "Competição com a Sadia no século passado levou a Perdigão a criar uma raça com muito mais carne no peito e nas coxas.",
-        "porQueImporta": "",
-        "category": "ciencia",
-        "sources": [
-          {
-            "name": "Super Interessante",
-            "url": "https://super.abril.com.br/historia/o-super-frango-como-uma-pesquisa-brasileira-deu-origem-ao-chester-que-comemos-no-natal/"
-          }
-        ],
-        "updatedAt": "2026-12-21T14:00:41.000Z",
-        "imageUrl": "https://super.abril.com.br/wp-content/uploads/2011/05/o-que-ecc81-um-chester.jpg"
-      },
-      {
-        "clusterId": "879854d70e4ce767",
-        "slug": "2f90dbcb660ef3ae",
-        "titulo": "Obrigação social de ser feliz: o que o fim do ano faz com nossas emoções?",
-        "resumo": "A época festiva pode despertar sentimentos contraditórios. Veja o que a ciência tem a dizer sobre isso.",
-        "porQueImporta": "",
-        "category": "ciencia",
-        "sources": [
-          {
-            "name": "Super Interessante",
-            "url": "https://super.abril.com.br/sociedade/obrigacao-social-de-ser-feliz-o-que-o-fim-do-ano-faz-com-nossas-emocoes/"
-          }
-        ],
-        "updatedAt": "2026-12-21T12:00:36.000Z",
-        "imageUrl": "https://super.abril.com.br/wp-content/uploads/2026/12/SI_pisca-pisca-natal_site.jpg"
-      },
-      {
-        "clusterId": "97c500ba2b99cbb8",
-        "slug": "8b4e2e415b70aa17",
-        "titulo": "Qual o limite da escala Richter?",
-        "resumo": "Conheça também outras escalas utilizadas para medir fenômenos naturais.",
-        "porQueImporta": "",
-        "category": "ciencia",
-        "sources": [
-          {
-            "name": "Super Interessante",
-            "url": "https://super.abril.com.br/mundo-estranho/qual-o-limite-da-escala-richter/"
-          }
-        ],
-        "updatedAt": "2026-12-21T10:01:45.000Z",
-        "imageUrl": "https://super.abril.com.br/wp-content/uploads/2019/07/terremoto.png"
-      },
-      {
-        "clusterId": "e1727cdc27bd63a9",
-        "slug": "915814f318da2ea4",
-        "titulo": "Entenda o que a ciência descobriu sobre bairro de SP construído dentro de cratera de asteroide",
-        "resumo": "Bairro Vargem Grande se desenvolveu na área da cratera de Colônia Ricardo Reichhardt/TV Globo Pesquisadores da Universidade de São Paulo (USP) e do Instituto de Pesquisas Ambientais encontraram neste ano novas evidências de que a Cratera de Colônia, em Parelheiros, na Zona Sul de São Paulo, foi formada pelo impacto de um asteroide contra a Terra. A descoberta ajuda a esclarecer a origem da formação geológica, dentro da qual um bairro da capital paulista cresceu ao longo das últimas décadas. Pela primeira vez, cientistas identificaram grãos de zircão — um mineral muito resistente, capaz de…",
-        "porQueImporta": "",
-        "category": "ciencia",
-        "sources": [
-          {
-            "name": "G1",
-            "url": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/21/entenda-o-que-a-ciencia-descobriu-sobre-bairro-de-sp-construido-dentro-de-cratera-de-asteroide.ghtml"
-          }
-        ],
-        "updatedAt": "2026-12-21T05:00:00.000Z",
-        "imageUrl": "https://s2-g1.glbimg.com/wxLiFo7A7h32UEf20g-sJPK99A0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2023/h/Y/0MFXK0T2qtR5nA5MdT4A/g1-cratera-colonia-cmj00218-dji-0965.mxf-frame-924.jpeg"
       }
     ],
     "saude": [
@@ -1170,26 +1085,6 @@
         "imageUrl": "https://s2-ge.glbimg.com/P4ba6H8AWVlhyl9isq_61AiNRMc=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/r/i/ENHfB2RSuctgkLek6aKQ/rib5101.jpg"
       },
       {
-        "clusterId": "517f076579cf719a",
-        "slug": "25313345c25563b9",
-        "titulo": "Moradores relatam meses de abastecimento irregular no Satélite e falta de água no Guajará, na RMB",
-        "resumo": "Moradores do conj. Satélite enfrentam falta no abastecimento de água há pelo menos 2 meses Moradores dos conjuntos Satélite, em Belém, e Guajará, em Ananindeua, enfrentam problemas no abastecimento de água. Nesta segunda-feira (21), famílias relataram dificuldades na rotina por causa da falta de água nas torneiras. No Conjunto Satélite, no bairro do Coqueiro, o fornecimento irregular já dura cerca de dois meses, segundo os moradores. A concessionária Águas do Pará investiga as causas da redução da pressão na rede de abastecimento da região. Entre as medidas adotadas pela empresa estão a…",
-        "porQueImporta": "",
-        "category": "esportes",
-        "sources": [
-          {
-            "name": "G1",
-            "url": "https://g1.globo.com/pa/para/noticia/2026/12/21/moradores-relatam-meses-de-abastecimento-irregular-no-satelite-e-falta-de-agua-no-guajara-na-rmb.ghtml"
-          },
-          {
-            "name": "GE",
-            "url": "https://ge.globo.com/pi/futebol/times/river-pi/noticia/2026/12/21/river-pi-emite-nota-sobre-falta-dagua-na-regiao-do-ct-cita-setores-afetados-e-cobra-providencias.ghtml"
-          }
-        ],
-        "updatedAt": "2026-12-21T23:29:11.000Z",
-        "imageUrl": "https://s2-ge.glbimg.com/50Cs1J1j4kvv-tr40y1r1HwpknA=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/5/O/sblqPGSB6GyQZy9IAmwg/whatsapp-image-2026-11-30-at-14.56.23.jpeg"
-      },
-      {
         "clusterId": "1d67fd989e126e99",
         "slug": "a09ce6e28ba3812c",
         "titulo": "Termina audiência de recurso do Manchester City após condenação na Premier League; veja próximos passos",
@@ -1230,90 +1125,134 @@
         "imageUrl": "https://s2-ge.glbimg.com/gG4WyFjH7HQkzZL2d2SOhwjoWr0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/g/F/TuXX9nT9mYMCNsT9iUUA/lucas-pinheiro.jpg"
       },
       {
-        "clusterId": "a07b5e12f4d92c97",
-        "slug": "fca5ab4febc453c9",
-        "titulo": "Corinthians não paga direitos de imagem e chega a cinco meses de atraso com jogadores",
-        "resumo": "E agora, Corinthians? Yuri Alberto acerta acordo com o clube O Corinthians não pagou os direitos de imagem neste mês e chegou a cinco meses de atraso com o elenco masculino. + Siga o canal ge Corinthians no WhatsApp O prazo para pagamento era o último dia 20, mas, em meio ao acerto de diferentes pendências financeiras, a diretoria não teve dinheiro para os direitos de imagem pelo quinto mês consecutivo. O Corinthians ainda deve um mês de salário registrado em carteira para os jogadores, além de férias e premiações de campeonatos. Há dez dias, o Corinthians usou parte da antecipação de R$ 30…",
+        "clusterId": "0232978cbfe1d314",
+        "slug": "6a11e032b6186ae8",
+        "titulo": "Ferroviária lança camisetas retrô com homenagens ao acesso de 1955 e excursão europeia",
+        "resumo": "Técnico Rogério Corrêa fala sobre expectativas para temporada da Ferroviária em 2027 A Ferroviária anunciou o lançamento de uma nova coleção de camisetas casuais que resgata fatos históricos do clube. A linha traz três modelos – dois em corte regular e um em modelagem oversized – além de versões femininas no formato cropped. As peças já estão à venda na loja oficial da AFE e nos canais da fabricante, com preços a partir de R$ 89,90. Os modelos foram produzidos em parceria com a marca araraquarense Doga RAW. A peça tradicional grená traz uma versão alternativa do escudo centralizada na parte…",
         "porQueImporta": "",
         "category": "esportes",
         "sources": [
           {
-            "name": "CNN Brasil",
-            "url": "https://www.cnnbrasil.com.br/esportes/futebol/corinthians/em-crise-corinthians-completa-cinco-meses-de-atraso-nos-direitos-de-imagem-dos-jogadores/"
-          },
-          {
             "name": "GE",
-            "url": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/21/corinthians-nao-paga-direitos-de-imagem-e-chega-a-cinco-meses-de-atraso-com-jogadores.ghtml"
+            "url": "https://ge.globo.com/sp/ribeirao-preto-e-regiao/futebol/times/ferroviaria/noticia/2026/12/22/ferroviaria-lanca-camisetas-retro-com-homenagens-ao-acesso-de-1955-e-excursao-europeia.ghtml"
           }
         ],
-        "updatedAt": "2026-12-21T20:34:01.000Z",
-        "imageUrl": "https://s2-ge.glbimg.com/Tt-Vz_0sDJhmR5WLfFS_p6fgVOA=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/N/B/y9xQ1CQvWKbsAO6PDZlg/whatsapp-image-2026-11-24-at-11.03.24.jpeg"
+        "updatedAt": "2026-12-22T11:00:00.000Z",
+        "imageUrl": "https://s2-ge.glbimg.com/i4qzNQs6BVp70chTwoIHbMRWLS4=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2022/d/E/gJ1HLgQN6Xi3zZ1oEBsg/whatsapp-image-2022-08-17-at-11.38.47-1-.jpeg"
       },
       {
-        "clusterId": "58da272b01737e53",
-        "slug": "052520710adfbfdb",
-        "titulo": "Instituto Paradesportivo abre 220 vagas para aulas gratuitas no Amazonas",
-        "resumo": "O Instituto Paradesportivo do Amazonas (IPA) abriu inscrições para 220 vagas no projeto Campeões da Floresta, que oferece aulas gratuitas de jiu-jitsu e tênis de mesa em Manaus, Manacapuru, Maraã e Tefé. A iniciativa atende crianças, adolescentes e pessoas com deficiência, com acompanhamento de profissionais e suporte fisioterapêutico. As oportunidades contemplam crianças de 6 a 11 anos, adolescentes de 12 a 18 anos e pessoas com deficiência de todas as idades. O objetivo é promover inclusão social e estimular o desenvolvimento físico, a autonomia, a autoestima e a convivência por meio do…",
+        "clusterId": "03da9ae2ce70f648",
+        "slug": "633860b2ecfa117e",
+        "titulo": "Seu time pode contratar? Entenda por que tantos clubes são punidos com transfer ban",
+        "resumo": "Transfer ban: Entenda tudo sobre o mecanismo que afetou clubes brasileiros em 2026 Transfer ban. Duas palavras escritas em inglês que vêm causando calafrios no futebol brasileiro. A punição administrativa que proíbe o registro de novos jogadores atinge atualmente 15 clubes do Brasil, sendo quatro da Série A e outros cinco na Série B. Número que aumentou nos últimos meses. + Confira as últimas atualizações do vai e vem do mercado Isso porque, além do tradicional transfer ban da Fifa, que pune um clube por uma dívida reconhecida em âmbito internacional, desde agosto, a restrição pode ser…",
         "porQueImporta": "",
         "category": "esportes",
         "sources": [
           {
             "name": "GE",
-            "url": "https://ge.globo.com/am/noticia/2026/12/22/instituto-paradesportivo-abre-220-vagas-para-aulas-gratuitas-no-amazonas.ghtml"
+            "url": "https://ge.globo.com/pe/futebol/noticia/2026/12/22/seu-time-pode-contratar-entenda-por-que-tantos-clubes-sao-punidos-com-transfer-ban.ghtml"
           }
         ],
-        "updatedAt": "2026-12-22T03:04:53.000Z",
-        "imageUrl": "https://s2-ge.glbimg.com/kI3BeqX3pD095pAfC4FVsA36yUk=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/Z/b/XXtbB9RUuQ8OaOrlEeAQ/1002298017.jpg"
+        "updatedAt": "2026-12-22T11:00:00.000Z",
+        "imageUrl": "https://s2-ge.glbimg.com/IQl2gvXsIxemRjN9hwe6jXJU-VQ=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/f/Y/COR5xPTsePLFBw1NY02A/transfer.png"
       },
       {
-        "clusterId": "dbe4e8eaf2d40259",
-        "slug": "485c454b8e1d5bed",
-        "titulo": "Maranhão anuncia retorno do atacante Clessione para a temporada de 2027",
-        "resumo": "MAC intensifica pré-temporada e prepara equipe para o clássico Samará O Maranhão deu um presente antecipado de Natal ao torcedor quadricolor. O Demolidor de Cartazes confirmou a contratação do atacante Clessione, de 32 anos, para a temporada de 2027. O jogador retorna ao clube após passagens por São José-SP e Manauara-AM e chega para reforçar o setor ofensivo da equipe. Clessione, de 32 anos, retorna ao Maranhão após passagens por São José-SP e Manauara-AM. O atacante, que iniciou a carreira no Santa Quitéria-MA, em 2019, também defendeu Moto Club, Itapipoca, Timon, Pinheiro, Juventude-MA e…",
+        "clusterId": "407cec36a1b74724",
+        "slug": "2c240b24e05941a3",
+        "titulo": "Camboriú vence três de quatro amistosos na preparação para o Catarinense",
+        "resumo": "Avaí chega a 12 reforços com a chegada de Victor Andrade O Camboriú encerrou a semana com três vitórias e uma derrota em quatro amistosos de preparação para o Campeonato Catarinense de 2027. Sob o comando de Bruno Coutinho, a equipe marcou 10 gols e sofreu quatro nos testes realizados entre segunda e sexta-feira. Elenco do Camboriú na preparação da pré-temporada 2027 Wagner Dias | Camboriú FC SAF +CLIQUE AQUI para conferir a tabela completa do Catarinense O elenco da Cambura se apresentou no dia 7 de dezembro, no CT Emília Mendes Rodrigues, em Imbituba, no Sul de Santa Catarina. A sequência…",
         "porQueImporta": "",
         "category": "esportes",
         "sources": [
           {
             "name": "GE",
-            "url": "https://ge.globo.com/ma/futebol/times/maranhao/noticia/2026/12/21/maranhao-anuncia-retorno-do-atacante-clessione-para-a-temporada-de-2027.ghtml"
+            "url": "https://ge.globo.com/sc/futebol/times/camboriu/noticia/2026/12/22/camboriu-vence-tres-de-quatro-amistosos-na-preparacao-para-o-catarinense.ghtml"
           }
         ],
-        "updatedAt": "2026-12-22T02:13:40.000Z",
-        "imageUrl": "https://s2-ge.glbimg.com/ItfoLvwptJrktl3pDBFaAtR_2iU=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2025/M/S/xcfcUUQSOitwPAdTAt0A/fim-do-primeiro-tempo-maranhao-3x0-tuna-lusoavante-maranhao-iuryoliveirafoto.jpg"
+        "updatedAt": "2026-12-22T10:51:32.000Z",
+        "imageUrl": "https://s2-ge.glbimg.com/r_0q-9mN34avcU3uAmsM8MfpzIE=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/7/j/ejaoLsS7K8dZPMv6BUPg/whatsapp-image-2026-12-21-at-11.52.12.jpeg"
       },
       {
-        "clusterId": "5d9e33a1b11caf5b",
-        "slug": "31f756b4761770d0",
-        "titulo": "Minas vence Praia Clube de virada e assume 3º lugar da Superliga Feminina",
-        "resumo": "Minas 3 x 1 Praia Clube | melhores momentos | 11ª rodada | Superliga Feminina de Vôlei O Minas venceu o Praia Clube, na noite desta segunda-feira, pela Superliga Feminina. No clássico Pão de Queijo, disputado na Arena Minas, em Belo Horizonte, o time da casa venceu de virada por 3 sets a 1. As parciais do confronto pela 11ª rodada do torneio foram de 24/26, 25/21, 25/19 e 25/19. A líbero Nyeme foi eleita a melhor do jogo e ficou com o troféu Viva Vôlei. A oposta Sabrina, do Praia Clube, foi a maior pontuadora com oito pontos. O time de Belo Horizonte chegou a 24 pontos e subiu para 3º lugar…",
+        "clusterId": "acbcbe689cc03b8c",
+        "slug": "48540119a745e18f",
+        "titulo": "Petrolina contrata meia campeão pernambucano e promessa de 18 anos para o Estadual",
+        "resumo": "Pedro Manta celebra classificação do Petrolina no Pernambucano O Petrolina acertou a contratação dos meias Bruce e Kaic para a disputa do Campeonato Pernambucano 2027. Os novos reforços já se integraram ao elenco que se prepara para a estreia na competição, marcada para o dia 3 de janeiro, contra o Santa Cruz, no estádio Paulo Coelho. Bruce, de 26 anos, foi campeão pernambucano com o Salgueiro em 2020. Revelado pelo sub-20 do Carcará em 2016, ele permaneceu no clube até 2021. Depois, acumulou passagens por Maguary, Aymorés, Itabuna, Cianorte, Sergipe e Coruripe. Seu último clube foi o…",
         "porQueImporta": "",
         "category": "esportes",
         "sources": [
           {
             "name": "GE",
-            "url": "https://ge.globo.com/mg/triangulo-mineiro/volei/noticia/2026/12/21/minas-vence-praia-clube-de-virada-e-assume-3o-lugar-da-superliga-feminina.ghtml"
+            "url": "https://ge.globo.com/pe/petrolina-regiao/futebol/times/petrolina/noticia/2026/12/22/petrolina-contrata-bruce-kaic-pernambucano-2027.ghtml"
           }
         ],
-        "updatedAt": "2026-12-22T02:09:03.000Z",
-        "imageUrl": "https://s2-ge.glbimg.com/3Cvu8ga6LSNtBVLEhpO_aWe0Ksk=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/e/c/BTGGBfQBuzIg4WmW9VdQ/55722065199-b7b3497e2b-k.jpg"
+        "updatedAt": "2026-12-22T10:49:46.000Z",
+        "imageUrl": "https://s2-ge.glbimg.com/8_xOqGMm_BEMDWij4vcYqqt_ag8=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2023/A/d/S4n677QmOJFNf2x5qMWw/whatsapp-image-2023-11-09-at-17.44.41.jpeg"
+      },
+      {
+        "clusterId": "51c5f7b6b103f5ee",
+        "slug": "d5116263fc03a8ea",
+        "titulo": "Reforma no Autódromo de Caruaru prevê utilização do espaço em 2027 e Stock Car em 2028",
+        "resumo": "AB Esporte: jovem piloto caruaruense ganha destaque na Fórmula Evolution A Prefeitura de Caruaru apresentou em evento no Recife o projeto do novo Autódromo Internacional Ayrton Senna e anunciou investimentos de R$ 20 milhões para a entrega do equipamento em 2027. A previsão da obra é deixar o espaço apto a receber competições já no próximo ano e sediar uma etapa da Stock Car em 2028. + Ex-São Paulo revela que quase jogou no Náutico, mas greve dos jogadores impediu acerto Felipe Fraga vence corrida sprint em 8º lugar e conquista tri da Stock Car A apresentação ocorreu durante a Cerimônia de…",
+        "porQueImporta": "",
+        "category": "esportes",
+        "sources": [
+          {
+            "name": "GE",
+            "url": "https://ge.globo.com/pe/caruaru-regiao/noticia/2026/12/22/reforma-no-autodromo-de-caruaru-preve-utilizacao-do-espaco-em-2027-e-stock-car-em-2028.ghtml"
+          }
+        ],
+        "updatedAt": "2026-12-22T10:38:41.000Z",
+        "imageUrl": "https://s2-ge.glbimg.com/ZI6ytBdHeutMrMe6ZExaHkl-upk=/s.glbimg.com/es/ge/f/original/2014/02/17/dscf8030_1.jpg"
       }
     ],
     "entretenimento": [
       {
-        "clusterId": "b70621c8b21852bf",
-        "slug": "3cf7111e3eb1e756",
-        "titulo": "Frankie Valli, vocalista do The Four Seasons, morre aos 92 anos",
-        "resumo": "Frankie Valli, vocalista da banda The Four Seasons, faleceu em sua casa, cercado por familiares e amigos, conforme comunicado divulgado pela família nas redes sociais. Ele era conhecido pelo falsete e por sucessos como \"Sherry\" e \"Rag Doll\", além de ter sido destaque no musical e filme \"Jersey Boys\". Valli havia cancelado sua turnê de 2026 devido a problemas de saúde. Sua morte marca a perda de um ícone do rock e do pop dos anos 1960.",
-        "porQueImporta": "A morte de Frankie Valli encerra a carreira de um dos maiores cantores do rock e pop, reconhecido internacionalmente e homenageado no Hall da Fama do Rock and Roll.",
+        "clusterId": "4ce7924539229469",
+        "slug": "5523e562945cdc6c",
+        "titulo": "'Não estamos tentando refazer os filmes', diz Nick Frost, Hagrid da série 'Harry Potter'",
+        "resumo": "g1 entrevista Nick Frost e Daniel Rigby, o Hagrid e o Válter da nova série Harry Potter Em \"Harry Potter e a Pedra Filosofal\", dois personagens funcionam logo de início como contrapontos diretos na vida do protagonista: Tio Válter Dursley, que faz de tudo para impedir que o sobrinho descubra a magia, e Rúbeo Hagrid, responsável por apresentar o mundo mágico para Harry. Com estreia marcada para o dia 25 de dezembro, na HBO, a série sobre a franquia escrita pela (polêmica) J.K. Rowling traz os atores britânicos Daniel Rigby e Nick Frost nesses papéis. Em entrevista ao g1, a dupla detalhou os…",
+        "porQueImporta": "",
         "category": "entretenimento",
         "sources": [
           {
             "name": "G1",
-            "url": "https://g1.globo.com/jornal-nacional/noticia/2026/12/21/frankie-valli-vocalista-do-the-four-seasons-morre-aos-92-anos.ghtml"
+            "url": "https://g1.globo.com/pop-arte/cinema/noticia/2026/12/22/nao-estamos-tentando-refazer-os-filmes-diz-nick-frost-hagrid-da-serie-harry-potter.ghtml"
           }
         ],
-        "updatedAt": "2026-12-22T01:19:18.000Z",
-        "imageUrl": "https://s2-g1.glbimg.com/8ovDERuhte2WtBXbHb8wg9U0t0k=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/N/T/JsFezLTgGjOo0TFBnzoQ/globo-canal-4-20261221-2000-frame-123591.jpeg"
+        "updatedAt": "2026-12-22T07:00:00.000Z",
+        "imageUrl": "https://s2-g1.glbimg.com/UD6Wj85HKk9F44dEPrI75AE0Pwo=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/C/K/z55j3cQ5OAA0UVAM8s0g/harrypotter-hagrid2.jpg"
+      },
+      {
+        "clusterId": "2509f187d074236a",
+        "slug": "8712e6763674b333",
+        "titulo": "Xuxa alça voo em 2026 em turnê com nave acionada pela nostalgia da infância",
+        "resumo": "Xuxa na apresentação da turnê 'O último voo da nave' em Belo Horizonte (MG) Blad Meneghel / Reprodução Facebook Xuxa ♫ RETROSPECTIVA 2026 ♬ Xuxa Meneghel se confirmou um duradouro fenômeno de comunicação de massa e voou alto ao longo do último semestre de 2026, até mesmo debaixo de chuva, como aconteceu no domingo, 20 de dezembro, na derradeira apresentação (deste ano) da turnê “O último voo da nave” no Maracanã. Sim, diante de 56 mil pessoas, Xuxa encerrou o ano profissional no palco do maior estádio da cidade do Rio de Janeiro (RJ), em show que teve participações afetivas de Ivete Sangalo e…",
+        "porQueImporta": "",
+        "category": "entretenimento",
+        "sources": [
+          {
+            "name": "G1",
+            "url": "https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2026/12/22/xuxa-alca-voo-em-2026-em-turne-com-nave-acionada-pela-nostalgia-da-infancia.ghtml"
+          }
+        ],
+        "updatedAt": "2026-12-22T07:00:00.000Z",
+        "imageUrl": "https://s2-g1.glbimg.com/5wwHo75hf8wobYBsL1ErvaKOYic=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/P/L/JtSMSBQB2D2xmg62d6hg/xuxa-bladmeneghel1.jpg"
+      },
+      {
+        "clusterId": "29e2f69eabf2bd02",
+        "slug": "108849ec46a24be9",
+        "titulo": "As 10 séries que marcaram 2026",
+        "resumo": "Séries que mais bombaram em 2026 De um drama hospitalar que perdeu um pouco do fôlego a uma perseguição que vai muito além do suspense policial, passando por uma disputa bilionária na vida real e pelo terror cômico de uma ilha assombrada. Veja o ranking com as produções que dominaram as telas neste ano e onde assistir a cada uma delas. 10º - 'The Pitt' (HBO Max) O mesmo formato de episódio e o caos nos corredores do hospital ainda funcionaram muito bem na nova leva de capítulos. No entanto, algumas tramas meio piegas fizeram a produção perder o posto de grande série do ano. Mesmo assim, segue…",
+        "porQueImporta": "",
+        "category": "entretenimento",
+        "sources": [
+          {
+            "name": "G1",
+            "url": "https://g1.globo.com/pop-arte/tv-e-series/noticia/2026/12/22/as-10-series-que-marcaram-2026.ghtml"
+          }
+        ],
+        "updatedAt": "2026-12-22T07:00:00.000Z",
+        "imageUrl": "https://s2-g1.glbimg.com/OjKgrDDTWUjVAHuYOlGZm1GsiPg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/U/e/u6m1fhSiSFTBuBgXhjtg/3539a5f7df0d439f910fed48c6321d36-pablo-luisao-ailton-graca-luisao-joao-pedro-martins-neto-conceicao-dira-paes-yves-miguel-paulo-e-otavio-muller-pablo-credito-angelica-goudinho.jpg"
       },
       {
         "clusterId": "57ed3e6f5afc2e95",
@@ -1348,6 +1287,22 @@
         "imageUrl": "https://s2-g1.glbimg.com/ND_e8-hnEKun3PN9X_aDZIOGSRk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/a/S/s1t81GRY2EsPDPu1MAkA/chico2foto.jpg"
       },
       {
+        "clusterId": "e509bae5fe27aaff",
+        "slug": "3cf7111e3eb1e756",
+        "titulo": "Frankie Valli, vocalista do The Four Seasons, morre aos 92 anos",
+        "resumo": "Frankie Valli, vocalista da banda The Four Seasons, faleceu em sua casa, cercado por familiares e amigos, conforme comunicado divulgado pela família nas redes sociais. Ele era conhecido pelo falsete e por sucessos como \"Sherry\" e \"Rag Doll\", além de ter sido destaque no musical e filme \"Jersey Boys\". Valli havia cancelado sua turnê de 2026 devido a problemas de saúde. Sua morte marca a perda de um ícone do rock e do pop dos anos 1960.",
+        "porQueImporta": "A morte de Frankie Valli encerra a carreira de um dos maiores cantores do rock e pop, reconhecido internacionalmente e homenageado no Hall da Fama do Rock and Roll.",
+        "category": "entretenimento",
+        "sources": [
+          {
+            "name": "G1",
+            "url": "https://g1.globo.com/pop-arte/noticia/2026/12/21/frankie-valli-vocalista-da-banda-the-four-seasons-morre-aos-92-anos.ghtml"
+          }
+        ],
+        "updatedAt": "2026-12-21T04:45:36.000Z",
+        "imageUrl": "https://s2-g1.glbimg.com/7CpOl8vKOMQcnOfRscbZwYPwLk0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/s/A/jwoGLHRkqTBVQ2PCzKrA/2026-12-21t044117z-237111546-rc24cpaepe8c-rtrmadp-3-people-frankie-valli.jpg"
+      },
+      {
         "clusterId": "338656ddaa2e8e1a",
         "slug": "6c01db31cd36e5bb",
         "titulo": "Angra relança em LP em fevereiro o primeiro álbum, 'Angels cry', e estreia em abril a turnê de 25 anos de 'Rebirth'",
@@ -1362,38 +1317,6 @@
         ],
         "updatedAt": "2026-12-21T03:00:00.000Z",
         "imageUrl": "https://s2-g1.glbimg.com/eoK3qz30iMHbmBRpWsbLPLhiXZ8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/5/L/2tFragTfO9Ie9iJbEziA/angra-vinil-amarelo-angels-cry.jpeg"
-      },
-      {
-        "clusterId": "034074d9d655e1cf",
-        "slug": "3cf7328bc051fd93",
-        "titulo": "Jão se firma como popstar, com álbum e show elogiados, e seduz até Elton John ao completar dez anos de carreira",
-        "resumo": "Jão consolida em 2026 um movimento de ascensão iniciado há cinco anos com o álbum 'Pirata' (2021) Divulgação ♫ RETROSPECTIVA 2026 ♬ Até Elton John se rendeu aos encantos de Jão em 2026 e o convidou para ir ao camarim do astro britânico no Rock in Rio. Com ações de marketing e passos que pareceram cada vez mais estratégicos e planejados, inclusive no que diz respeito às saídas temporárias de cena, o cantor e compositor paulista completou dez anos de carreira – o primeiro single, “Dança pra mim” , foi lançado em 2016 – e se firmou como um popstar brasileiro no segundo semestre de 2026,…",
-        "porQueImporta": "",
-        "category": "entretenimento",
-        "sources": [
-          {
-            "name": "G1",
-            "url": "https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2026/12/20/jao-se-firma-como-popstar-com-album-e-show-elogiados-e-seduz-ate-elton-john-ao-completar-dez-anos-de-carreira.ghtml"
-          }
-        ],
-        "updatedAt": "2026-12-20T09:00:01.000Z",
-        "imageUrl": "https://s2-g1.glbimg.com/QMHwWPTbUdJ7zlCeil_yjP_zvFQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/D/s/XrbLNURlatxL0bnHc2Gg/jaofotonova.jpg"
-      },
-      {
-        "clusterId": "91b3fcad27ed648b",
-        "slug": "b7d5e9a549c777b0",
-        "titulo": "O céu e o inferno de João Nogueira se entrelaçam em livro raro que perfila o grande sambista falecido há 26 anos",
-        "resumo": "João Nogueira (1941 – 2000) é perfilado em livro como um cara amoroso, machista, idealista e boêmio Reprodução / Capa do álbum 'Boca do povo' (1980) ♫ PRIMEIRA PESSOA DO SINGULAR ♬ Recebi mais de dez livros sobre música brasileira neste último trimestre de 2026. É um fluxo normal diante da intensidade de lançamentos literários no fim do ano, época em que o livro é sempre uma opção de presente em festas de confraternização. Dentre esses livros, um título me chamou especial atenção por ter chegado sem aviso prévio. Trata-se “É disso que o povo gosta! – A história e as histórias de João…",
-        "porQueImporta": "",
-        "category": "entretenimento",
-        "sources": [
-          {
-            "name": "G1",
-            "url": "https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2026/12/20/o-ceu-e-o-inferno-de-joao-nogueira-se-entrelacam-em-livro-raro-que-perfila-o-grande-sambista-falecido-ha-26-anos.ghtml"
-          }
-        ],
-        "updatedAt": "2026-12-20T07:00:00.000Z",
-        "imageUrl": "https://s2-g1.glbimg.com/5ap1H_YSoTJCmYobE87QZ8bXbDo=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/I/9/BfAfxbQVu02Bay7FHDyQ/joaonogueirafotoboca.jpg"
       }
     ]
   }
