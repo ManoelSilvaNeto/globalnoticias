@@ -1,11 +1,8 @@
 {
-  "ranAt": "2026-12-28T15:57:45.913Z",
+  "ranAt": "2026-12-29T00:35:16.758Z",
   "editionDate": "2026-12-28",
-  "hourUtc": 15,
-  "outcome": "not-generated",
-  "reason": "IA fora ou validação reprovou",
-  "attempts": [
-    "erro — sem cota (429)",
-    "erro — Error: cerebras 402: {\"message\":\"Payment required to access this resource. Visit your billing tab.\",\"type\":\"payment_requ"
-  ]
+  "hourUtc": 0,
+  "outcome": "skipped",
+  "reason": "fora da janela (0h < 11h UTC)",
+  "attempts": []
 }
